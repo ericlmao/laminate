@@ -39,8 +39,8 @@ classes:
   - io.papermc.paper.tag.BaseTag
   - org.bukkit.plugin.SimplePluginManager
   - org.bukkit.plugin.UnknownDependencyException
-prs: [5095, 5130, 5093, 4723, 5294, 5285, 5244, 5350, 5463, 5471, 5416, 5532, 5528, 5376, 5020, 5598, 5030, 5614, 5610, 5597, 5608, 5665, 5651, 5673, 5701, 5593, 5707, 5752, 5749]
-commits: ["97d0c571b4", "2eda45c34f", "732b2f6b5a", "e9a87b72be", "01082503ec", "3eefafbafd", "313b5020b2", "0514fc4e2d", "002f65b8b8", "6fab1ee3aa", "5d779a6212", "45bc531dd3", "616b1f3cd0", "7bb92e750c", "2e70796c7f", "20e709c1d6", "c229f90c1a", "0e06e912ec", "7259c32bac", "dc529c7a93", "d8e384a164", "8756d232c6", "33fb8cf63c", "86d684ad19", "ba8eb3d4b7", "840e72091f", "48aa061063", "b3cc88799f", "c5fa3f0d4c", "ad45f316cd", "239935d183", "53d71b7179", "cd6ae8816e", "1514576281", "c0cb5c129c", "aae1c54a98", "dab6ec6cdf", "f3e541ca1b", "2d34898b55", "507cf19b3a", "b7976b9568", "86ffde0384", "0daded2f25"]
+prs: [5095, 5130, 5093, 4723, 5294, 5285, 5244, 5350, 5463, 5471, 5416, 5532, 5528, 5376, 5020, 5598, 5030, 5614, 5610, 5597, 5608, 5665, 5651, 5673, 5701, 5593, 5707, 5752, 5749, 5542]
+commits: ["97d0c571b4", "2eda45c34f", "732b2f6b5a", "e9a87b72be", "01082503ec", "3eefafbafd", "313b5020b2", "0514fc4e2d", "002f65b8b8", "6fab1ee3aa", "5d779a6212", "45bc531dd3", "616b1f3cd0", "7bb92e750c", "2e70796c7f", "20e709c1d6", "c229f90c1a", "0e06e912ec", "7259c32bac", "dc529c7a93", "d8e384a164", "8756d232c6", "33fb8cf63c", "86d684ad19", "ba8eb3d4b7", "840e72091f", "48aa061063", "b3cc88799f", "c5fa3f0d4c", "ad45f316cd", "239935d183", "53d71b7179", "cd6ae8816e", "1514576281", "c0cb5c129c", "aae1c54a98", "dab6ec6cdf", "f3e541ca1b", "2d34898b55", "507cf19b3a", "b7976b9568", "86ffde0384", "0daded2f25", "db464b099e"]
 roundup: true
 ---
 
@@ -140,3 +140,7 @@ roundup: true
 - Javadoc: links from `org.bukkit.Tag` to Paper's tag classes (7bb92e750c),
   `PreCreatureSpawnEvent` (2e70796c7f), `MaterialTags.COLORABLE` (ba8eb3d4b7).
 - Automatic patch rebuilds without API changes: 732b2f6b5a, 7259c32bac, 840e72091f, 507cf19b3a.
+
+## Paper-MojangAPI and build
+
+- `io.papermc.paper.brigadier.PaperBrigadier` (Paper-MojangAPI) converts between Adventure and Brigadier text. `PaperBrigadier.message(ComponentLike)` returns a Brigadier `Message`, mainly for rich suggestion tooltips; `PaperBrigadier.componentFromMessage(Message)` turns a `Message` back into a `Component`, or into a plain `TextComponent` of `Message#getString()` when it was not created from a component. (#5542, `db464b099e`)

@@ -32,8 +32,8 @@ classes:
   - com.destroystokyo.paper.event.player.PlayerLaunchProjectileEvent
   - com.destroystokyo.paper.event.entity.TurtleLayEggEvent
   - org.bukkit.plugin.java.PluginClassLoader
-prs: [8454, 5840, 8349, 8316, 8382, 8455, 8458, 8456, 8477, 8049, 7595, 8258, 8608, 8453, 8498, 8027, 8385, 8335, 8417, 8484, 8506, 8250, 8263, 8291, 8244, 7719, 8390, 8539, 8068, 8573]
-commits: ["b097a241c0", "4516aedb43", "f5f84ff476", "36a5f150c5", "4d52f1d247", "abe53a7eb4", "514a60647d", "eb68bd49a2", "236a29623c", "d713b47b14", "5bf259115c", "3d50709776", "2432233d24", "5f4952fbce", "476ef25d05", "b560034488", "aaf5e3997f", "ebc0f6bfb5", "6d630052fd", "f8742e26cc", "e9618f8780", "011caa4d8e", "3dcfec4499", "8a4b752fe2", "bef2c9d005", "3624637a19", "db17048325", "34777cdcbe", "f528f53e81", "f7d16f656a", "8ee344f18e", "b58c0cf14a", "f7e68091a0", "b95d4b28b8"]
+prs: [8454, 5840, 8349, 8316, 8382, 8455, 8458, 8456, 8477, 8049, 7595, 8258, 8608, 8453, 8498, 8027, 8385, 8335, 8417, 8484, 8506, 8250, 8263, 8291, 8244, 7719, 8390, 8539, 8068, 8573, 8249, 8261]
+commits: ["b097a241c0", "4516aedb43", "f5f84ff476", "36a5f150c5", "4d52f1d247", "abe53a7eb4", "514a60647d", "eb68bd49a2", "236a29623c", "d713b47b14", "5bf259115c", "3d50709776", "2432233d24", "5f4952fbce", "476ef25d05", "b560034488", "aaf5e3997f", "ebc0f6bfb5", "6d630052fd", "f8742e26cc", "e9618f8780", "011caa4d8e", "3dcfec4499", "8a4b752fe2", "bef2c9d005", "3624637a19", "db17048325", "34777cdcbe", "f528f53e81", "f7d16f656a", "8ee344f18e", "b58c0cf14a", "f7e68091a0", "b95d4b28b8", "a15152e96a", "0118c0bd79"]
 ---
 
 ## Entities and players
@@ -115,3 +115,8 @@ commits: ["b097a241c0", "4516aedb43", "f5f84ff476", "36a5f150c5", "4d52f1d247", 
   (`f528f53e81`, #7719); `SpawnReason.EXPLOSION` wording (`f7d16f656a`, #8390); comment marker
   (`8ee344f18e`, #8539).
 - Patch renumbering and renames only: `f7e68091a0` (#8068), `b95d4b28b8` (#8573).
+
+## Paper-MojangAPI and build
+
+- `CommandRegisteredEvent#setRawCommand(boolean)` / `isRawCommand()`: a "raw" command only uses the event's node for the command tree sent to clients, while execution keeps Bukkit's default greedy-string handling. This was the only behaviour on older Paper versions; it is now opt-in. (#8249, `a15152e96a`)
+- The Paper-MojangAPI Brigadier events (`AsyncPlayerSendCommandsEvent`, `AsyncPlayerSendSuggestionsEvent`, `CommandRegisteredEvent`) are marked `@ApiStatus.Experimental` instead of `@Deprecated`, and their javadoc now says when they fire. `AsyncPlayerSendCommandsEvent` usually fires twice (async, then sync), so guard with `event.isAsynchronous() || !event.hasFiredAsync()`. (#8261, `0118c0bd79`)

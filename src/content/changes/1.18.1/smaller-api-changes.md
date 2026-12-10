@@ -29,7 +29,7 @@ classes:
   - org.bukkit.plugin.Plugin
   - org.spigotmc.CustomTimingsHandler
 prs: [6514, 7102, 6443, 6790, 7181, 7141, 7174, 6400, 6439, 7120, 7471, 5739, 7055, 7392, 7205, 6842, 7076, 7096, 7227, 7500]
-commits: ["8a21c1742b", "a058ac05d8", "75f4cb074a", "392acfdaa4", "b757019dc5", "329912b816", "3d9385e665", "2be9beb5dc", "9490475b02", "f5b9e07a2a", "92c777d393", "128691a963", "2a4aef3d97", "686bbd33d4", "0a9602c412", "9567753460", "04a337af59", "874532613c", "8f65f378ce", "f1db23e47f", "1c779c2d2e", "df8d28a450", "58c41d0f60"]
+commits: ["8a21c1742b", "a058ac05d8", "75f4cb074a", "392acfdaa4", "b757019dc5", "329912b816", "3d9385e665", "2be9beb5dc", "9490475b02", "f5b9e07a2a", "92c777d393", "128691a963", "2a4aef3d97", "686bbd33d4", "0a9602c412", "9567753460", "04a337af59", "874532613c", "8f65f378ce", "f1db23e47f", "1c779c2d2e", "df8d28a450", "58c41d0f60", "e9947f8145"]
 ---
 
 ## Entities
@@ -98,3 +98,7 @@ Javadoc fixes (`8f65f378ce` for `getNearbyLivingEntities`, `f1db23e47f` for `Pat
 version bump (`1c779c2d2e`), and dependency updates: checker-qual 3.21.0 and log4j-api 2.17.0
 (`df8d28a450`), then log4j-api 2.17.1 (`58c41d0f60`). The log4j-api version in `paper-api` only affects
 what plugins compile against, not the server's runtime version.
+
+## Paper-MojangAPI and build
+
+- Paper-MojangAPI dependency versions synced with paper-api. No API change. (`e9947f8145`)

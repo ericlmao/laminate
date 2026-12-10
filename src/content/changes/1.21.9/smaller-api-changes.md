@@ -26,7 +26,7 @@ classes:
   - org.bukkit.inventory.EquipmentSlot
   - io.papermc.paper.annotation.GeneratedClass
 prs: [13097, 13125]
-commits: ["cb9fc05d6d", "60cb0dfc7f", "cf78f2a288", "2779a538bb", "388e6936ea", "1f79388ddd", "1d6ee7dbcc", "5613a35972", "922c85fe9d", "c1013989b4", "ce3fe65457", "36e0c0ab4e", "b4b1f11f40", "7e706369b4"]
+commits: ["cb9fc05d6d", "60cb0dfc7f", "cf78f2a288", "2779a538bb", "388e6936ea", "1f79388ddd", "1d6ee7dbcc", "5613a35972", "922c85fe9d", "c1013989b4", "ce3fe65457", "36e0c0ab4e", "b4b1f11f40", "7e706369b4", "03eb18bb32", "b3d215831a"]
 ---
 
 ## Players and profiles
@@ -88,3 +88,8 @@ servers) can drop their own implementations.
   several internal classes are now hidden from javadoc.
 - `MerchantInventoryViewBuilder#merchant` javadoc now refers to the no-argument
   `Server#createMerchant()` for virtual merchants instead of the `createMerchant(Component)` overload (PR 13125).
+
+## Build and docs (no API effect)
+
+- Removed an unused import from `JavaPlugin`. No API change. (`03eb18bb32`)
+- Javadoc build: links to javadoc.io disabled. (`b3d215831a`)

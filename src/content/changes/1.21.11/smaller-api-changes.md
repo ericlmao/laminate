@@ -29,8 +29,8 @@ classes:
   - org.bukkit.potion.PotionEffectTypeWrapper
   - org.bukkit.util.OldEnum
   - org.bukkit.metadata.Metadatable
-prs: [13338, 13348, 12994, 13371, 13416, 13067, 12896, 13468, 13502, 13429, 13062, 13508, 13519, 13515, 13518, 13601, 13585, 13621, 13192, 13561, 13591, 13569, 13659, 13596]
-commits: ["f8cf03d68c", "1d09b617f2", "84a789b263", "f08aad23a7", "f76defd390", "8b35361faf", "6aa085b830", "a47cb98c41", "179626d555", "5fa4be9335", "5be5b3876a", "a0f626b552", "0bd2eca070", "3bf1cb81d3", "b5e7257841", "e5718dce6d", "04739de18f", "d10c3129c5", "37e02efd95", "13887c99a2", "47aef92a92", "7e80cef519", "75bbf4fb27", "c58f844300", "a2c9f58a8a"]
+prs: [13338, 13348, 12994, 13371, 13416, 13067, 12896, 13468, 13502, 13429, 13062, 13508, 13519, 13515, 13518, 13601, 13585, 13621, 13192, 13561, 13591, 13569, 13659, 13596, 13743]
+commits: ["f8cf03d68c", "1d09b617f2", "84a789b263", "f08aad23a7", "f76defd390", "8b35361faf", "6aa085b830", "a47cb98c41", "179626d555", "5fa4be9335", "5be5b3876a", "a0f626b552", "0bd2eca070", "3bf1cb81d3", "b5e7257841", "e5718dce6d", "04739de18f", "d10c3129c5", "37e02efd95", "13887c99a2", "47aef92a92", "7e80cef519", "75bbf4fb27", "c58f844300", "a2c9f58a8a", "1fdbce138a"]
 ---
 
 ## Entities
@@ -111,3 +111,7 @@ commits: ["f8cf03d68c", "1d09b617f2", "84a789b263", "f08aad23a7", "f76defd390", 
 ## Docs
 - `Server#createWorldBorder()` documents that virtual borders never damage players (PR 13338,
   also in 1.21.10).
+
+## Build and docs (no API effect)
+
+- ASM test dependency bumped. No API change. (#13743, `1fdbce138a`)

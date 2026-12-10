@@ -28,8 +28,8 @@ classes:
   - org.bukkit.World
   - com.destroystokyo.paper.MaterialTags
   - com.destroystokyo.paper.event.player.PlayerSetSpawnEvent
-prs: [7548, 7695, 7037, 6886, 7602, 7325, 7543, 7081, 7587, 7638, 7800, 7681, 7380, 7635, 7851, 7880, 6754, 7837, 7275, 7869, 7538]
-commits: ["f9b05cc3f1", "29144573e6", "f3a8a0b953", "78e6431008", "4dc78ae8b9", "b8c90d2428", "a3ad720749", "2d17a50b8b", "00c6ae8419", "ab666a48ee", "9b492cff36", "443c5062c1", "3f7111d4e1", "b3deb2589e", "3f7fbe316d", "072f54c5f9", "7b9c30fb82", "e564110f9e", "fc1752ff15", "8fc0999b09", "fd069dd5af", "0ee6ddaf33", "42a9c3789d", "e0b3f3f8cb"]
+prs: [7548, 7695, 7037, 6886, 7602, 7325, 7543, 7081, 7587, 7638, 7800, 7681, 7380, 7635, 7851, 7880, 6754, 7837, 7275, 7869, 7538, 7733]
+commits: ["f9b05cc3f1", "29144573e6", "f3a8a0b953", "78e6431008", "4dc78ae8b9", "b8c90d2428", "a3ad720749", "2d17a50b8b", "00c6ae8419", "ab666a48ee", "9b492cff36", "443c5062c1", "3f7111d4e1", "b3deb2589e", "3f7fbe316d", "072f54c5f9", "7b9c30fb82", "e564110f9e", "fc1752ff15", "8fc0999b09", "fd069dd5af", "0ee6ddaf33", "42a9c3789d", "e0b3f3f8cb", "a9f252e56a"]
 ---
 
 ## Entities and players
@@ -94,3 +94,7 @@ commits: ["f9b05cc3f1", "29144573e6", "f3a8a0b953", "78e6431008", "4dc78ae8b9", 
 `Server` spawn-limit javadoc fixes (`fc1752ff15`, #7837), nullability corrections in `Bukkit`
 (`8fc0999b09`, #7275), javadoc links to adventure-text-minimessage (`0ee6ddaf33`, #7538), reordering
 the Adventure patch (`42a9c3789d`, no API change) and Adventure 4.10.1 (`e0b3f3f8cb`).
+
+## Paper-MojangAPI and build
+
+- The Paper-MojangAPI build resolves its dependencies from Paper's own repository instead of third-party repositories. No API change. (#7733, `a9f252e56a`)

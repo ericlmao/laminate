@@ -21,8 +21,8 @@ classes:
   - org.bukkit.entity.AbstractVillager
   - org.bukkit.World
   - org.bukkit.Server
-prs: [13127, 13180, 13157, 13166, 13104, 13126, 13128, 12582, 13195, 13015, 13096, 13260, 12627, 13338]
-commits: ["bae47d3e6b", "b57d6410f6", "ae1e6b72b7", "dd8f9f86f6", "c710b6679b", "1e67ca8ec5", "cf02a0719a", "97452e19d9", "7b9a47298c", "952a024fed", "056268edf2", "ae5e78a487", "6794db4fcb", "f8cf03d68c"]
+prs: [13127, 13180, 13157, 13166, 13104, 13126, 13128, 12582, 13195, 13015, 13096, 13260, 12627, 13338, 13205]
+commits: ["bae47d3e6b", "b57d6410f6", "ae1e6b72b7", "dd8f9f86f6", "c710b6679b", "1e67ca8ec5", "cf02a0719a", "97452e19d9", "7b9a47298c", "952a024fed", "056268edf2", "ae5e78a487", "6794db4fcb", "f8cf03d68c", "bac3da12da"]
 ---
 
 ## Blocks and world
@@ -72,3 +72,7 @@ commits: ["bae47d3e6b", "b57d6410f6", "ae1e6b72b7", "dd8f9f86f6", "c710b6679b", 
 
 ## Build
 - Adventure updated to the 4.25.0 release (PR 13127).
+
+## Build and docs (no API effect)
+
+- Javadoc build: external links now point to javadocs.dev. (#13205, `bac3da12da`)

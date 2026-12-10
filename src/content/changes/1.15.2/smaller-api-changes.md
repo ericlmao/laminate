@@ -25,7 +25,7 @@ classes:
   - org.bukkit.command.defaults.ReloadCommand
   - org.bukkit.UnsafeValues
 prs: [2887, 2968, 2998, 2803, 3026, 3216, 3511, 3535]
-commits: ["19de9af63c", "ba71c5d6e7", "49503ef043", "892f479fb4", "5ce1dd48e1", "ccf1d5908f", "0ad8cf73ff", "ebbca5cedb", "fce69af70c", "5553e6b3e3", "f2d1b6e549", "75819fac2d", "a6a197b11f", "5729bc716e", "a9e20e5f62", "52564b1f89", "b4e629a283", "5ca5f131bb", "7befec4420", "edd6b6a2ba", "b6cf80ee66", "e470f1effe", "51f9edf22d", "2c4499b71c", "c7e4c45f26", "b6a25a5356", "24b2f54b7b", "be4d74d933"]
+commits: ["19de9af63c", "ba71c5d6e7", "49503ef043", "892f479fb4", "5ce1dd48e1", "ccf1d5908f", "0ad8cf73ff", "ebbca5cedb", "fce69af70c", "5553e6b3e3", "f2d1b6e549", "75819fac2d", "a6a197b11f", "5729bc716e", "a9e20e5f62", "52564b1f89", "b4e629a283", "5ca5f131bb", "7befec4420", "edd6b6a2ba", "b6cf80ee66", "e470f1effe", "51f9edf22d", "2c4499b71c", "c7e4c45f26", "b6a25a5356", "24b2f54b7b", "be4d74d933", "8ce3dd5f71"]
 roundup: true
 ---
 
@@ -99,3 +99,7 @@ roundup: true
 - Commits that only touched API patch metadata or context while changing server code, with no
   API effect: ba71c5d6e7, ccf1d5908f, 0ad8cf73ff, fce69af70c, a9e20e5f62, b4e629a283, and the
   full patch rebuild 5ca5f131bb.
+
+## Paper-MojangAPI and build
+
+- Build fix for the Brigadier dependency of the Paper-MojangAPI module. No API change. (`8ce3dd5f71`)

@@ -14,7 +14,7 @@ classes:
   - org.bukkit.entity.Pillager
   - org.bukkit.command.defaults.PluginsCommand
 prs: [4612]
-commits: ["6c512a082d", "5234e6e242", "6b22219cd5", "1b64536bbc", "f8eaa58556"]
+commits: ["6c512a082d", "5234e6e242", "6b22219cd5", "1b64536bbc", "f8eaa58556", "50cbb24ce8"]
 roundup: true
 ---
 
@@ -38,3 +38,7 @@ roundup: true
 
 - `/plugins` no longer prints a space before the parentheses listing a plugin's `provides`.
   (6b22219cd5)
+
+## Paper-MojangAPI and build
+
+- JUnit update in the Paper-MojangAPI module. No API change. (`50cbb24ce8`)

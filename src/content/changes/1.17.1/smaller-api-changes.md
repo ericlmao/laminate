@@ -37,8 +37,8 @@ classes:
   - io.papermc.paper.tag.EntityTags
   - com.destroystokyo.paper.entity.ai.VanillaGoal
   - co.aikar.timings.TimingsManager
-prs: [5962, 6300, 6200, 6406, 6444, 6461, 6460, 6481, 6491, 5744, 6517, 6518, 6524, 6516, 6588, 6625, 6519, 6578, 6378, 6634, 6679, 6651, 6671, 6687, 5617, 6743, 6619, 6449, 6775, 6772, 5599, 6836, 6851, 6859, 6831, 6855, 6870, 6336, 6890, 6873, 6115, 6256, 5778, 6264, 6142, 5663, 6365]
-commits: ["a67959e131", "112b6a508a", "9a125eecb8", "aae9a2351b", "18d1602724", "cf037fbd3e", "b37fbbca3d", "ba80255df9", "08f746f5f0", "159112ef41", "785bee00eb", "ba1773373c", "4597516406", "f99119eb81", "d060913a61", "0d19cd7241", "f7e397621a", "f75636b55f", "6084ac368f", "caa4780282", "9460497d71", "397349e0aa", "3e8fb21553", "2b404b0cfa", "fce79051cc", "826acafb66", "e155002b31", "6dfc0f5cad", "5344798579", "589bf2f1bf", "0a6103597b", "e5f9241d15", "9d570042ed", "55ca459515", "f47aeafe00", "eeb3dea61b", "0c351f6793", "29bb5a90ed", "124d079dd0", "22b02387c3", "5af80b0ab8", "3f17694803", "f8992ee9b5", "51b7b609f1", "351a2c38b5", "f25facb302", "2f1f1b7f0c", "7480b94720", "e4ecf6ce87", "0e978ea45e", "9b4a46f704", "37df95b189", "8c2adf8e9e"]
+prs: [5962, 6300, 6200, 6406, 6444, 6461, 6460, 6481, 6491, 5744, 6517, 6518, 6524, 6516, 6588, 6625, 6519, 6578, 6378, 6634, 6679, 6651, 6671, 6687, 5617, 6743, 6619, 6449, 6775, 6772, 5599, 6836, 6851, 6859, 6831, 6855, 6870, 6336, 6890, 6873, 6115, 6256, 5778, 6264, 6142, 5663, 6365, 6297]
+commits: ["a67959e131", "112b6a508a", "9a125eecb8", "aae9a2351b", "18d1602724", "cf037fbd3e", "b37fbbca3d", "ba80255df9", "08f746f5f0", "159112ef41", "785bee00eb", "ba1773373c", "4597516406", "f99119eb81", "d060913a61", "0d19cd7241", "f7e397621a", "f75636b55f", "6084ac368f", "caa4780282", "9460497d71", "397349e0aa", "3e8fb21553", "2b404b0cfa", "fce79051cc", "826acafb66", "e155002b31", "6dfc0f5cad", "5344798579", "589bf2f1bf", "0a6103597b", "e5f9241d15", "9d570042ed", "55ca459515", "f47aeafe00", "eeb3dea61b", "0c351f6793", "29bb5a90ed", "124d079dd0", "22b02387c3", "5af80b0ab8", "3f17694803", "f8992ee9b5", "51b7b609f1", "351a2c38b5", "f25facb302", "2f1f1b7f0c", "7480b94720", "e4ecf6ce87", "0e978ea45e", "9b4a46f704", "37df95b189", "8c2adf8e9e", "0aa3cc7228", "6625db387e"]
 ---
 
 ## Entities
@@ -148,3 +148,8 @@ Javadoc and deprecation cleanups (`e4ecf6ce87`, `37df95b189`, `d060913a61`, `f75
 and build updates (Gson 2.8.8 `589bf2f1bf`; javadoc task `eeb3dea61b`; author fields `f25facb302`;
 `.gitignore` `9b4a46f704`), a patch removal with no API change (`351a2c38b5`), and a change to legacy
 item deserialization that was reverted within the release (`0d19cd7241`, reverted by `f7e397621a`).
+
+## Paper-MojangAPI and build
+
+- Registering listeners for the Paper-MojangAPI Brigadier events no longer logs deprecation warnings. (#6297, `0aa3cc7228`)
+- The Paper-MojangAPI build resolves its dependencies from Paper's own repository instead of third-party repositories. No API change. (`6625db387e`)
