@@ -19,6 +19,8 @@ const breaking = count((c) => c.data.breaking);
     </header>
 
     <div class="layout">
+      <details class="filter-box" id="filter-box" open>
+      <summary>Filters <span class="muted" id="filter-summary"></span></summary>
       <aside class="filters stack" style="--gap:1.4rem" aria-label="Filters">
         <div class="stack" style="--gap:.5rem">
           <label for="q" class="eyebrow">Text</label>
@@ -46,6 +48,7 @@ const breaking = count((c) => c.data.breaking);
         </div>
         <button type="button" class="btn" id="reset">Clear filters</button>
       </aside>
+      </details>
 
       <section class="results">
         <p class="muted status" id="status" aria-live="polite">{changes.length} changes</p>
@@ -93,6 +96,8 @@ const breaking = count((c) => c.data.breaking);
       li.hidden = !visible;
     }
     status.textContent = `${total} change${total === 1 ? '' : 's'}${total > shown ? `, showing ${shown}` : ''}`;
+    const active = [v, ...types, ...areas, br ? 'breaking' : '', text ? `"${text}"` : ''].filter(Boolean);
+    document.getElementById('filter-summary')!.textContent = active.length ? `· ${active.join(', ')}` : '';
     empty.hidden = total > 0;
     more.hidden = total <= shown;
     if (push) {
@@ -126,16 +131,21 @@ const breaking = count((c) => c.data.breaking);
     [...typeBtns, ...areaBtns, breakingBtn].forEach((b) => b.setAttribute('aria-pressed', 'false'));
     limit = PAGE; apply();
   });
+  if (matchMedia('(max-width: 900px)').matches) (document.getElementById('filter-box') as HTMLDetailsElement).open = false;
   apply(false);
 </script>
 <style>
   .head { margin-bottom: 2rem; }
   .lede { max-width: 70ch; font-size: var(--step-1); }
   .layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 2.5rem; align-items: start; }
-  .filters { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; padding-right: 0.25rem; }
+  .filter-box { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; padding-right: 0.25rem; }
+  .filter-box > summary { display: none; }
   @media (max-width: 900px) {
     .layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-    .filters { position: static; max-height: none; }
+    .filter-box { position: static; max-height: none; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 0; }
+    .filter-box > summary { display: block; cursor: pointer; padding: 0.75rem 1rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .filter-box[open] > summary { border-bottom: 1px solid var(--line); }
+    .filters { padding: 1rem; }
   }
   .status { margin-bottom: 0.75rem; font-size: 0.9rem; }
   .more { margin-top: 1rem; }

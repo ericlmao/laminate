@@ -695,8 +695,10 @@
   "pr": null,
   "author": "dependabot[bot]",
   "repo": "Paper-archive",
-  "kind": "build",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/pom.xml"
+  ]
  },
  {
   "sha": "fabf213e918df07d3f62917a03f3514e36a9dd3d",

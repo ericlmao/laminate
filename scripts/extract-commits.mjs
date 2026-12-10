@@ -44,7 +44,7 @@ function filesFor(sha) {
   return null;
 }
 
-const API_FILE = /^(paper-api\/|paper-api-generator\/|patches\/api\/|Spigot-API-Patches\/|Paper-API\/|api\/)/;
+const API_FILE = /^(paper-api\/|Paper-MojangAPI\/|paper-api-generator\/|patches\/api\/|Spigot-API-Patches\/|Paper-API\/|api\/)/;
 const SERVER_FILE = /^(paper-server\/|patches\/server\/|Spigot-Server-Patches\/|paper-generator\/)/;
 
 function classify(message, files) {

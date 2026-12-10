@@ -3061,6 +3061,7 @@
   "repo": "Paper-archive",
   "kind": "upstream",
   "apiFiles": [
+   "Paper-MojangAPI/build.gradle.kts",
    "patches/api/0001-Convert-project-to-Gradle.patch",
    "patches/api/0004-Code-Generation.patch",
    "patches/api/0006-Adventure.patch",
@@ -3099,8 +3100,7 @@
    "patches/api/0263-Expand-world-key-API.patch",
    "patches/api/0264-Item-Rarity-API.patch",
    "patches/api/0265-Expose-protocol-version.patch",
-   "patches/api/0266-add-isDeeplySleeping-to-HumanEntity.patch",
-   "patches/api/0268-add-get-set-drop-chance-to-EntityEquipment.patch"
+   "patches/api/0266-add-isDeeplySleeping-to-HumanEntity.patch"
   ]
  },
  {

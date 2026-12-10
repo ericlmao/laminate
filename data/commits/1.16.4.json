@@ -11,6 +11,7 @@
   "repo": "Paper-archive",
   "kind": "api",
   "apiFiles": [
+   "Paper-MojangAPI/pom.xml",
    "Spigot-API-Patches/0001-POM-changes.patch"
   ]
  },

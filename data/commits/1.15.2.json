@@ -2689,6 +2689,11 @@
   "repo": "Paper-archive",
   "kind": "api",
   "apiFiles": [
+   "Paper-MojangAPI/pom.xml",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/brigadier/BukkitBrigadierCommand.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/brigadier/BukkitBrigadierCommandSource.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.java",
    "Spigot-API-Patches/0001-POM-changes.patch"
   ]
  },
@@ -2773,8 +2778,10 @@
   "pr": null,
   "author": "Aikar",
   "repo": "Paper-archive",
-  "kind": "build",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/pom.xml"
+  ]
  },
  {
   "sha": "5ab48ad9010301c4868e613b43fc38b0703796b2",
@@ -2975,8 +2982,10 @@
   "pr": null,
   "author": "Aikar",
   "repo": "Paper-archive",
-  "kind": "server",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncSendPlayerSuggestionsEvent.java"
+  ]
  },
  {
   "sha": "932e97f345fa539c0a690ff298e61cc13e3071b8",
@@ -2988,8 +2997,11 @@
   "pr": null,
   "author": "Aikar",
   "repo": "Paper-archive",
-  "kind": "server",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendSuggestionsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncSendPlayerSuggestionsEvent.java"
+  ]
  },
  {
   "sha": "9c326fceda4634cb095508eb3d82d3ed3463063f",

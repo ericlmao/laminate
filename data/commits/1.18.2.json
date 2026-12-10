@@ -1049,8 +1049,10 @@
   "pr": 7733,
   "author": "Jason",
   "repo": "Paper-archive",
-  "kind": "server",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/build.gradle.kts"
+  ]
  },
  {
   "sha": "b8fa41ecdf955cb26a6c44892de53b1154c6b94b",

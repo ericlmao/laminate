@@ -599,8 +599,10 @@
   "pr": null,
   "author": "Jason Penilla",
   "repo": "Paper-archive",
-  "kind": "build",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/build.gradle.kts"
+  ]
  },
  {
   "sha": "692283dbe2d37d81903bca61a99ab0904be8d5fe",

@@ -685,6 +685,14 @@
   "repo": "Paper-archive",
   "kind": "api",
   "apiFiles": [
+   "Paper-MojangAPI/build.gradle.kts",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/brigadier/BukkitBrigadierCommand.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/brigadier/BukkitBrigadierCommandSource.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendSuggestionsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.java",
+   "Paper-MojangAPI/src/main/java/io/papermc/paper/brigadier/PaperBrigadier.java",
+   "Paper-MojangAPI/src/main/java/io/papermc/paper/brigadier/PaperBrigadierProvider.java",
    "patches/api/0480-Brigadier-based-command-API.patch"
   ]
  },

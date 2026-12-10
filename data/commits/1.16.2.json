@@ -11,6 +11,7 @@
   "repo": "Paper-archive",
   "kind": "api",
   "apiFiles": [
+   "Paper-MojangAPI/pom.xml",
    "Spigot-API-Patches/0001-POM-changes.patch",
    "Spigot-API-Patches/0002-Add-FastUtil-to-Bukkit.patch",
    "Spigot-API-Patches/0022-Use-ASM-for-event-executors.patch",
@@ -49,8 +50,7 @@
    "Spigot-API-Patches/0158-Here-s-Johnny.patch",
    "Spigot-API-Patches/0158-Turtle-API.patch",
    "Spigot-API-Patches/0159-Implement-getters-and-setters-for-EntityItem-owner-a.patch",
-   "Spigot-API-Patches/0159-Turtle-API.patch",
-   "Spigot-API-Patches/0160-Add-spectator-target-events.patch"
+   "Spigot-API-Patches/0159-Turtle-API.patch"
   ]
  },
  {

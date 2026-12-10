@@ -3091,8 +3091,11 @@
   "pr": 5542,
   "author": "Jason",
   "repo": "Paper-archive",
-  "kind": "server",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/src/main/java/io/papermc/paper/brigadier/PaperBrigadier.java",
+   "Paper-MojangAPI/src/main/java/io/papermc/paper/brigadier/PaperBrigadierProvider.java"
+  ]
  },
  {
   "sha": "d219fd642fc9f1d67a2e81893c1288bc2eb25a44",

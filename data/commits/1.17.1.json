@@ -840,6 +840,8 @@
   "repo": "Paper-archive",
   "kind": "api",
   "apiFiles": [
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.java",
    "patches/api/0015-Add-PlayerInitialSpawnEvent.patch",
    "patches/api/0178-Fix-Spigot-annotation-mistakes.patch",
    "patches/api/0178-Flip-some-Spigot-API-null-annotations.patch",
@@ -871,8 +873,11 @@
   "pr": 6297,
   "author": "Frank van der Heijden",
   "repo": "Paper-archive",
-  "kind": "build",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.java"
+  ]
  },
  {
   "sha": "81a7559b41256a2605b7a6db29b314fd70253f19",
@@ -4729,7 +4734,9 @@
   "pr": null,
   "author": "Jason Penilla",
   "repo": "Paper-archive",
-  "kind": "server",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/build.gradle.kts"
+  ]
  }
 ]

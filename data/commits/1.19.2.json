@@ -22,8 +22,11 @@
   "pr": 8249,
   "author": "Jason",
   "repo": "Paper-archive",
-  "kind": "server",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/brigadier/BukkitBrigadierCommand.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.java"
+  ]
  },
  {
   "sha": "0118c0bd79d81b972a3399a694f44097e42ea3f6",
@@ -34,8 +37,12 @@
   "pr": 8261,
   "author": "Jason",
   "repo": "Paper-archive",
-  "kind": "build",
-  "apiFiles": []
+  "kind": "api",
+  "apiFiles": [
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendCommandsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/AsyncPlayerSendSuggestionsEvent.java",
+   "Paper-MojangAPI/src/main/java/com/destroystokyo/paper/event/brigadier/CommandRegisteredEvent.java"
+  ]
  },
  {
   "sha": "3624637a19a3d41807b1577a198e5832ffb6f4f5",

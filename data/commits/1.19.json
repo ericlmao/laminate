@@ -631,6 +631,7 @@
   "repo": "Paper-archive",
   "kind": "api",
   "apiFiles": [
+   "Paper-MojangAPI/build.gradle.kts",
    "patches/api/0002-Build-system-changes.patch"
   ]
  },
