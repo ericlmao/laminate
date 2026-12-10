@@ -106,5 +106,17 @@
     "message": "Fix advancement progress loss on updateResources (#14546)"
    }
   ]
+ },
+ {
+  "id": 59,
+  "time": "2026-12-10T21:17:04Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "53b0c42aee444fb9c26ee2584eb804277260db8a",
+    "time": "2026-12-10T21:16:46Z",
+    "message": "Replace TerminalConsoleAppender with pearl (#14579)"
+   }
+  ]
  }
 ]

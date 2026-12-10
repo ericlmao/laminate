@@ -124,5 +124,17 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "53b0c42aee444fb9c26ee2584eb804277260db8a",
+  "build": 59,
+  "channel": "ALPHA",
+  "time": "2026-12-10T21:16:46Z",
+  "title": "Replace TerminalConsoleAppender with pearl (#14579)",
+  "pr": 14579,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]
