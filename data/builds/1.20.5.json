@@ -1,0 +1,238 @@
+[
+ {
+  "id": 4,
+  "time": "2024-04-28T01:51:29.789Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f187fd696aa2bec774b1199b2e3c6937dd12937f",
+    "time": "2024-04-28T01:25:15Z",
+    "message": "Only scan `org.bukkit.craftbukkit.inventory` in `MetaHandledTagsTest`\n\nfixes tests OOMing\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2024-04-28T03:39:11.682Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a3c4dc95e3b6ac1e0069988d4abce33b642fecf5",
+    "time": "2024-04-28T03:32:11Z",
+    "message": "Fix the incorrect codec usage in the Style convert (#10465)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2024-04-28T04:11:41.537Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e16263c39fce51f4ea5a3081c24103fd6dabbaf4",
+    "time": "2024-04-28T03:57:42Z",
+    "message": "Fix firework meta NPE\n\nFixes #10466\n"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2024-04-28T12:28:57.066Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "306b203c2d06979e94eeab36d21c6a9596254d56",
+    "time": "2024-04-28T05:27:51Z",
+    "message": "more fixes for ItemMeta relating to components\n"
+   },
+   {
+    "sha": "1a03cc9b60d08da8ecf042e48bc0ca8fb24b5bfb",
+    "time": "2024-04-28T12:20:52Z",
+    "message": "Fix test compilation\n"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2024-04-28T12:36:08.872Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6e31f385e3be6226bbcaab8661c9d69ca46770a3",
+    "time": "2024-04-28T12:22:54Z",
+    "message": "Fix book meta lacking resolved tag from older versions (Fixes #10470)\n"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2024-04-28T12:55:26.587Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "37b389103208c9a1777090bde42ee661e94ed512",
+    "time": "2024-04-28T12:48:20Z",
+    "message": "Fix another missing book meta tag\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2024-04-28T15:30:02.296Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c4a1cd137a9208aaf53a66235a00e38457687d42",
+    "time": "2024-04-28T15:22:16Z",
+    "message": "Fix issue with empty lists in adventure predicates\n\nFixes #10473\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2024-04-28T15:36:53.694Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9d6e7e3df02fb98c31bdc1d68afbdffdf7a9d70e",
+    "time": "2024-04-28T15:25:44Z",
+    "message": "Don't hard fail on plugin remap error\nCloses #10474\n"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2024-04-28T16:14:15.310Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4491ac05d1e78347ad765c5be1392573bb4267a5",
+    "time": "2024-04-28T16:06:14Z",
+    "message": "respect hard list size limits in ItemMeta\n"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2024-04-28T16:32:38.649Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "aed7dcab984bd42621e5ef00e29c0f89fe3ec53c",
+    "time": "2024-04-28T16:25:32Z",
+    "message": "Fix overly strong name validation in player heads\nCloses #10477\n"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2024-04-28T16:53:52.295Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0f4d328fc1e4bfff5ceb7cce0238a9baf8b03ab3",
+    "time": "2024-04-28T16:46:33Z",
+    "message": "final missing validation for data components\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2024-04-28T17:20:04.778Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "52ff3b7382f1076dee9d3699fc38d4798e5a59b7",
+    "time": "2024-04-28T17:08:59Z",
+    "message": "Add itemName components (Resolves #10467) (#10471)\n\n* Add itemName components (Resolves ##10467)\r\n\r\n* improve javadocs and formatting\r\n\r\n* rebased\r\n\r\n---------\r\n\r\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2024-04-28T19:42:33.517Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ba673a3b788f98a7f09c4e8eb3755f513866d536",
+    "time": "2024-04-28T18:12:37Z",
+    "message": "[ci skip] Feature requests are now in GitHub Discussions (#10606)\n\n* [ci skip] feature requests are now discussions, not issues\r\n\r\n* Re-add discussion template\r\n\r\n* [ci skip] remove old feature label\r\n\r\n---------\r\n\r\nCo-authored-by: Noah van der Aa <ndvdaa@gmail.com>"
+   },
+   {
+    "sha": "0f3e324152d03fdeb11ea8762325fc600d1e7fcb",
+    "time": "2024-04-28T18:16:07Z",
+    "message": "[ci skip] Fix discussion template file name (#10607)\n\n"
+   },
+   {
+    "sha": "82a801201ee9b92568e2fc757f4ab33e03ba31b3",
+    "time": "2024-04-28T19:12:57Z",
+    "message": "[ci skip] adjust projects workflow for label changes\n"
+   },
+   {
+    "sha": "61c9c07e95d84ce6dcdf92d02968cfa9f3efe868",
+    "time": "2024-04-28T19:34:16Z",
+    "message": "Fix CraftMetaBlockState adding extra tags\n"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2024-04-28T20:21:21.519Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7f2d5315fd85fda43b5a5e7040c3a47a68a052b5",
+    "time": "2024-04-28T20:14:10Z",
+    "message": "Rewrite reflection in library loader jars (#10608)\n\n* Rewrite reflection in library loader jars\r\n\r\n* Address todos"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2024-04-28T22:02:53.624Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "05308fc2992958a695194a6ec8c5815316015deb",
+    "time": "2024-04-28T21:55:10Z",
+    "message": "Remap plugin libraries with namespace set to spigot (#10610)\n\n* Remap plugin libraries with namespace set to spigot\r\n\r\n* Remap plugin libraries with namespace set to spigot"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2024-04-29T00:23:31.800Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "69a971a35ca732ced862d91621f1682344618784",
+    "time": "2024-04-29T00:13:30Z",
+    "message": "Reset component prototype on itemtype change\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2024-04-29T00:32:17.564Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f9397e108e02ae558493d7bb63b0264af2cc7693",
+    "time": "2024-04-29T00:25:21Z",
+    "message": "Fix incorrect Commodore mapping of sweeping enchant\n"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2024-04-29T03:51:31.118Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8f7ac62905dbeeef1ad000a44c7dd035d4e115b0",
+    "time": "2024-04-29T03:43:50Z",
+    "message": "Validate manifest provided mapping namespace (#10612)\n\nWith plugins adopting paperweights mapping namespaces in their manifest\r\nfile in and after paper 1.20.5, incorrectly spelled namespaces\r\npreviously were simply implied as the spigot namespace.\r\n\r\nThis commit properly ensures plugin authors are using a known mapping\r\nnamespace in their manifest, avoiding down the line confusion on\r\nincorrect remapping behaviour.\r\n\r\nThe commit also fixes two incorrect log parameters."
+   }
+  ]
+ }
+]

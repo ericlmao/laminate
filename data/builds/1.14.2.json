@@ -1,0 +1,705 @@
+[
+ {
+  "id": 51,
+  "time": "2019-05-27T23:31:00.117Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "af021b94561f50d2962f00a4da524a9a4918ecd5",
+    "time": "2019-05-27T23:30:44Z",
+    "message": "Update to 1.14.2"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2019-05-28T11:17:52.840Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef4aa6d951e60082784b3e309dbe6355e5a1be16",
+    "time": "2019-05-28T11:15:12Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: ba575a5a SPIGOT-4992: Various villager issues due\nto broken mapping"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2019-05-28T11:51:20.806Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef4aa6d951e60082784b3e309dbe6355e5a1be16",
+    "time": "2019-05-28T11:15:12Z",
+    "message": "Updated Upstream (CraftBukkit) v2\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: ba575a5a SPIGOT-4992: Various villager issues due\nto broken mapping"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2019-05-29T00:44:44.681Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3c51fa0ac7ddde951073421fd042fd0265e49fef",
+    "time": "2019-05-29T00:35:06Z",
+    "message": "MC-114618 - Fix EntityAreaEffectCloud from going negative size"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2019-05-29T04:55:25.477Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5405793b86e1714bdbbb1e9375de70b3de678773",
+    "time": "2019-05-29T04:54:11Z",
+    "message": "Don't replace entries in the tracked player map (Fixes #2102)"
+   },
+   {
+    "sha": "c605be20c72009e0bab1b7adbaaab103f7559688",
+    "time": "2019-05-29T03:25:08Z",
+    "message": "ChunkMapDistance-CME"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2019-05-30T23:33:01.117Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "550e5f8eaf1ea35c675f149904769f1077e7469d",
+    "time": "2019-05-30T23:31:48Z",
+    "message": "Fix `null` display when no version history\nShould've been null checked since I made it nullable. String concat \nsaved us any real damage and so all we saw was \"null\" shown to users. \nQuick check and now we don't."
+   },
+   {
+    "sha": "de002d43b35cc4ffff6bdbf3e8623390669c9689",
+    "time": "2019-05-30T23:22:34Z",
+    "message": "Allow proto chunks to be saved again\nAppear to be used more extensively in 1.14. Subject to further review."
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2019-05-30T23:54:51.184Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9f01a14531949c71d662005f87a545dded68585f",
+    "time": "2019-05-30T23:54:25Z",
+    "message": "Update upstream CB/S\n--- work/CraftBukkit Submodule work/CraftBukkit ba575a5a..b7fea427:\n > SPIGOT-5010: World.getEntities returns entities in border chunks\n > Show incorrect size passed into createInventory\n--- work/Spigot Submodule work/Spigot 093165d1..01d0f046:\n > SPIGOT-4986: EntityActivationRange - Raiders\n > SPIGOT-4988: Setting \"mob-spawn-range\" in spigot.yml also effects\nrandom block ticks"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2019-05-31T03:19:22.788Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "264a3545fe479b38a339f6aafacf1c1962dc0c51",
+    "time": "2019-05-31T03:19:06Z",
+    "message": "Fix memory leak if the server is constantly overloaded (#2109)"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2019-06-02T04:13:47.323Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "87cc15d6e3306d93c94c39d54847de4063e0349a",
+    "time": "2019-05-29T03:08:59Z",
+    "message": "Add BlockSoundGroup to Block and implement"
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "time": "2019-06-03T01:21:56.437Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2cbfce7fa3699ed1eaefe4fd18e1201d342094f9",
+    "time": "2019-06-03T01:21:42Z",
+    "message": "Fix missing thread check in SimplePluginManager#callEvent (#2111)"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "time": "2019-06-03T01:25:26.448Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f210855d4c3ef9f62444a65afb89467671f59849",
+    "time": "2019-06-03T01:25:12Z",
+    "message": "Chunk debug command (#2118)\n* Chunk debug command\n Prints all chunk information to a text file into the debug\nthe root server folder.\n Will output server version and all online players to the\nWe do not log anything but the location,\nplayer.\n Also logs the value of these config values (note not all are paper's):\n- keep spawn loaded value\n- spawn radius\n- view distance\n Each chunk has the following logged:\n- Coordinate\n- Ticket level & its corresponding state\n- Whether it is queued for unload\n- Chunk status (may be unloaded)\n- All tickets on the chunk\n Example log:\nhttps://gist.github.com/Spottedleaf/203bd211020a3a04da0e574fb57dab45\n For references on certain keywords (ticket, status, etc), please see:\n \nhttps://bugs.mojang.com/browse/MC-141484?focusedCommentId=528273&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-528273\n \nhttps://bugs.mojang.com/browse/MC-141484?focusedCommentId=528577&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-528577\n\n\n* Use JSON for the chunk dump\n\n* Fix obfhelper naming\n\n* Fix incorrect JSON spec"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "time": "2019-06-03T02:27:26.634Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "da0aa69e44855eb4edc9edfe783ed7e71356567f",
+    "time": "2019-06-03T02:27:10Z",
+    "message": "Fix tabcomplete firing off-main\nAlso rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "time": "2019-06-03T03:02:41.741Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "68eec9621f8e321fc0e57f4bcdc99e78fdbc61bb",
+    "time": "2019-06-03T03:00:23Z",
+    "message": "Set connection thottle to -1 when Velocity IP forwarding is enabled\nPort of 3c6f46936e40f51c178b80a45a7a5c71fbce8d3f"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "time": "2019-06-03T03:27:03.577Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f4088faea21f886b81449915fcb78437ff2a162d",
+    "time": "2019-06-03T03:26:25Z",
+    "message": "Update upstream BD/CB/S\n--- work/BuildData Submodule work/BuildData 633897ca..f0032df4:\n > Mappings Update\n--- work/CraftBukkit Submodule work/CraftBukkit b7fea427..043d31de:\n > SPIGOT-5015: Players in spectator mode prevent block placement and\nblock projectiles\n > Make bukkitEntity private to prevent incorrect usage\n--- work/Spigot Submodule work/Spigot 01d0f046..baafee91:\n > Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "time": "2019-06-03T03:38:13.629Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "523545e80922b29b50c5c0b77659895729e3e851",
+    "time": "2019-06-03T03:36:39Z",
+    "message": "Flag GS4QueryEvent as async"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "time": "2019-06-05T11:18:33.817Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0c14711c281926c6f7d3b4fa9862d53646b8e4f8",
+    "time": "2019-06-05T11:18:17Z",
+    "message": "Make PlayerHandshakeEvent async"
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "time": "2019-06-06T05:34:17.320Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4ff5387091ac02783daf6346f820da1858ad7782",
+    "time": "2019-06-06T05:13:00Z",
+    "message": "Fix chunk ticking range"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "time": "2019-06-06T15:57:09.319Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2f782a665272984a41c2e447ac2d9f2ba11d06a4",
+    "time": "2019-06-06T15:56:51Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 17543ecf SPIGOT-5035: Error Using Virtual Merchant\nGUI 0fc6922b SPIGOT-5028: Villager#setVillagerExperience() doesn't work \nbdbdbe44 SPIGOT-5024: Fox error - Unknown target reason"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "time": "2019-06-08T20:34:49.062Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef170ee659bcc902a129cb38981e378b17dc375a",
+    "time": "2019-06-08T20:33:05Z",
+    "message": "Update upstream B/CB/S\n--- work/Bukkit Submodule work/Bukkit 6eac6d70..1ef8b9d9:\n > Add Player#openBook(ItemStack) method\n--- work/CraftBukkit Submodule work/CraftBukkit 17543ecf..649921e5:\n > Add Player#openBook(ItemStack) method\n > SPIGOT-2000: Picking up items to shield slot working inconsistently\nwhen inventory is full\n > SPIGOT-5037: Player.openMerchant does not show merchant level\n > SPIGOT-5038: Inventory.getHolder returns null for wandering traders\n--- work/Spigot Submodule work/Spigot baafee91..df0eb250:\n > SPIGOT-5043: Desync if world is changed in PlayerSpawnLocationEvent\n > Rebuild patches\nImplementation developer note: This patch adds a \"pre-source\" patch\nsystem for fixing malformed patches from upstream directly. This seems\nto keep happening so it's best we have some way to deal with them. This\nsystem brings those issues into our domain rather than needing to wait\nfor upstream to fix their malformed files."
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "time": "2019-06-08T20:39:19.076Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7d6e745d13c433b2a0a310d238424491da9eb22e",
+    "time": "2019-06-08T20:38:10Z",
+    "message": "Hey vscode, get your files outta my repo"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "time": "2019-06-09T19:48:59.268Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6f2c8a6449ab611291af948092fa692e88e75c0d",
+    "time": "2019-06-09T19:48:13Z",
+    "message": "Incremental chunk saving"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "time": "2019-06-10T00:29:50.105Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "60aa918c764d4ad8f4390ce59a298e5253b9f02d",
+    "time": "2019-06-10T00:29:19Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 0309d17d Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "time": "2019-06-10T05:47:06.055Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "eba1fb22478976b94462f92cd794f5e6abeadaf9",
+    "time": "2019-06-10T05:43:28Z",
+    "message": "Improve autosave\n- don't trip manual save warning\n- respect world#isSavingDisabled"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "time": "2019-06-10T09:36:06.763Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a0a6ab18b7519c1534e9e4e5c8c349c77fe57b50",
+    "time": "2019-06-10T08:53:10Z",
+    "message": "Catch exceptions from dispenser entity spawns"
+   },
+   {
+    "sha": "268b076ab20904075956416157b2386ebe00227b",
+    "time": "2019-06-03T02:49:14Z",
+    "message": "Backport MC-114618 - EntityAreaEffectCloud negative size fix"
+   },
+   {
+    "sha": "3c6f46936e40f51c178b80a45a7a5c71fbce8d3f",
+    "time": "2019-05-30T15:46:50Z",
+    "message": "Set connection thottle to -1 when Velocity IP forwarding is enabled"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "time": "2019-06-10T11:25:22.074Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d578467027b332705839708cadce8a24a26eb4ac",
+    "time": "2019-06-10T11:24:33Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 411609dc SPIGOT-5053: Initialize beacon with stored\nlevels where available b1c5fd68 SPIGOT-5054: Prevent issue with invalid\nhanging entities"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "time": "2019-06-10T20:46:08.793Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7a3054158d6033843f7f387979dd19db892624c1",
+    "time": "2019-06-10T20:45:22Z",
+    "message": "Only fire WorldSaveEvent on full chunk saves (Fixes #2161)"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "time": "2019-06-11T01:37:54.695Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1c68c72b1f497a0a2f19a63476022df9011ddc26",
+    "time": "2019-06-11T01:37:37Z",
+    "message": "Improve chunk loaded checks"
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "time": "2019-06-11T01:49:34.728Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "16909a3637fa779e6c5c7d59afd3784cd813a9fd",
+    "time": "2019-06-11T01:45:46Z",
+    "message": "Fix PlayerNaturallySpawnCreaturesEvent\nTrivia: Did you know that events need to be called to work?"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "time": "2019-06-11T03:18:36.309Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ec405a6bea8c730ac2bb73f65605687c51174763",
+    "time": "2019-06-11T03:17:39Z",
+    "message": "Fix async calls to getChunkAtIfLoadedImmediately"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "time": "2019-06-12T08:45:57.052Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "89182676edfd84fb114bc8b1bb97c34ddd5a3e8d",
+    "time": "2019-06-12T08:45:30Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 9e95da12 SPIGOT-5052: PlayerPortalEvent not called\nwhen nether is disabled 28ea3fd1 SPIGOT-5062: end_portal on an\nnon-default end world crashes the server 4a07dc69 SPIGOT-5058:\nClassCastException when getting InventoryHolder of lectern when it's\ndestroyed"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "time": "2019-06-13T02:34:31.217Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "68c6699ce9ea0c8bc921c8f288408c12ae05a0a8",
+    "time": "2019-06-13T02:34:18Z",
+    "message": "Stop natural spawning after limit has been reached (#2127)"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "time": "2019-06-14T02:27:55.136Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5c7081fecc7d6a2a435cf73e20849eb8b4e66f12",
+    "time": "2019-06-14T02:27:40Z",
+    "message": "Update upstream & fix some chunk related issues (#2177)\n* Updated Upstream (Bukkit/CraftBukkit)\n Upstream has released updates that appears to apply and compile\ncorrectly.\nupdate, please do your own testing\n Bukkit Changes:\ninventories\n CraftBukkit Changes:\ninventories\ninaccessible cached chunks.\n1.14 spawn eggs\n\n* Bring Chunk load checks in-line with spigot\n As of the last upstream merge spigot now checks ticket level status\nwhen returning loaded chunks for a world from api. Now our checks\nrespect that decision.\n\n* Fix spawn ticket levels\n Vanilla would keep the inner chunks of spawn available for ticking,\nhowever my changes made all chunks non-ticking. Resolve by changing\nticket levels for spawn chunks inside the border to respect this\nbehavior.\n\n\n* Make World#getChunkIfLoadedImmediately return only entity ticking\nchunks\n Mojang appears to be using chunks with level > 33 (non-ticking chunks)\nas cached chunks and not actually loaded chunks.\n\n* Bring all loaded checks in line with spigot\n Loaded chunks must be at least border  chunks, or level <= 33"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "time": "2019-06-15T04:29:06.894Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e23dceab0711ba7cbe007b8e5ca34ab92952df16",
+    "time": "2019-06-15T04:21:39Z",
+    "message": "Change format"
+   },
+   {
+    "sha": "cde2399145fd4cf9a43bee2575933b826d5de20f",
+    "time": "2019-06-14T05:51:37Z",
+    "message": "Add chunkinfo command\nUsed so that server owners can tell what types of chunks are loaded \nwithout requiring to use a tool to analyse a debug report"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "time": "2019-06-15T05:13:57.026Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3213b6b1e42f61e985efe6a69e74aea36a34e71f",
+    "time": "2019-06-15T05:06:36Z",
+    "message": "Use the entity registry id instead of translation key when posting\nPreCreatureSpawnEvent and PreSpawnerSpawnEvent"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "time": "2019-06-15T18:07:54.328Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fcb4d9ab2801a7e05f9d305e879c6455e9569c9a",
+    "time": "2019-06-15T18:07:03Z",
+    "message": "fix exception message"
+   },
+   {
+    "sha": "9a5ec7f21d903e2794b2abb3a7116da2875081b6",
+    "time": "2019-06-15T17:36:09Z",
+    "message": "Proper paper commenting"
+   },
+   {
+    "sha": "61a6d011d9807d0107f6e023c028cc648b1a85c8",
+    "time": "2019-06-15T17:30:43Z",
+    "message": "Show blockstate location if we failed to read it"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "time": "2019-06-16T10:15:54.267Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "637a5bcfecb3a72e62ff02a6af96f1287c5fc0db",
+    "time": "2019-06-16T10:15:21Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 04405534 SPIGOT-5034: FoodLevelChangeEvent add getItem\nmethod 8154c64c SPIGOT-4984: EnchantmentOffer.getCost() documentation is\nmisleading\nCraftBukkit Changes: f2757f95 SPIGOT-5071: Player loot tables not\ntriggered f4242226 Optimize getEntitiesByClasses slightly e81013d7\nSPIGOT-5072: Process phantom, cat and patrol spawning in\nCustomChunkGenerator 30a63379 SPIGOT-5010: World#getEntitiesByClass/es\nalso return entities in border chunks. 43431ba6 SPIGOT-5034:\nFoodLevelChangeEvent add getItem method"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "time": "2019-06-16T13:24:09.811Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "edaba19eb0ac95d75994737092f8d0a3c0022946",
+    "time": "2019-06-16T13:14:20Z",
+    "message": "Fix enderchests not playing close sound (#2190)"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "time": "2019-06-16T14:13:57.758Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "84d6850443283e826cffd42b3af8f9ab67877ffd",
+    "time": "2019-06-16T14:13:14Z",
+    "message": "Fix out of bounds falling block removal (#2188)"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "time": "2019-06-16T19:35:23.885Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c68235862407defb38172a375a9e4e7b8b6ad960",
+    "time": "2019-06-16T19:34:36Z",
+    "message": "Move presource patches out of work/\nI forgot we had a clean command in the paper util"
+   },
+   {
+    "sha": "8742efd44b48753c3f250302fe34bd6120430928",
+    "time": "2019-06-16T18:19:49Z",
+    "message": "Update Paperclip\n--- work/Paperclip Submodule work/Paperclip d4ceaa74..a92582a3:\n > Remove Java 6 support (#15)"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "time": "2019-06-17T03:52:50.632Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c319922ab10cb8c2251547f1873dbca3b4655921",
+    "time": "2019-06-17T03:52:34Z",
+    "message": "Fix World#isChunkGenerated calls (#2186)\n* Fix World#isChunkGenerated calls\n Optimize World#loadChunk() too\ncache on region files (note that\nstatus on DISK)\n\n* Ensure correct regionfile usage\n This also bumps the minimum region file cache to 4 files given\nreadChunkData can load potentially 4 files.\n\n* Fix closed check\n\n* Better checks for invalid regionfile usage"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "time": "2019-06-17T04:15:10.693Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "34855078f97e2861be2d7cefcf732444b4d636bc",
+    "time": "2019-06-17T04:14:52Z",
+    "message": "Update paperclip for fix"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "time": "2019-06-17T07:48:07.226Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7fc60e411aa9ab4652d394bfdf01baa184ff882e",
+    "time": "2019-06-17T07:47:51Z",
+    "message": "Fix chunks refusing to save (#2196)\nWe should only set hasBeenLoaded to false potentially after saving a\nchunk\nPlayerChunk#l(), which we were potentially calling for chunks we were\nnot saving."
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "time": "2019-06-18T19:24:15.999Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f3203b14d12fe1a0dd733fc8ec3313000fec6334",
+    "time": "2019-06-18T00:43:18Z",
+    "message": "Better format"
+   },
+   {
+    "sha": "72894a6d54ea8b691bea172c6defd3931fe6f909",
+    "time": "2019-06-18T00:41:53Z",
+    "message": "Add WorldName to blockstate location"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "time": "2019-06-19T11:55:29.131Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d9c4f8f67bbca2293d1daf7660dfa16e6d037be6",
+    "time": "2019-06-19T11:55:03Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: fd317e44 Fix javadoc mistakes in previous commit \n70e4c23d SPIGOT-5061: Add explode and ignite methods to Creeper\nCraftBukkit Changes: efd8a2b5 SPIGOT-5089: UnsupportedOperationException\non setting villager memory to null 8003ced5 SPIGOT-5061: Add explode and\nignite methods to Creeper"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "time": "2019-06-19T22:49:02.931Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "55aa29c70036dd67721adc88713d62009023e2d1",
+    "time": "2019-06-19T22:48:48Z",
+    "message": "Fix MC-154214 (#2195)\nThis should resolve unloading issues."
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "time": "2019-06-21T22:44:18.683Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e3a3cb7b9483c1a56c0acbebee6dc617cf336582",
+    "time": "2019-06-21T21:45:20Z",
+    "message": "Log other thread in DataPaletteBlock lock failure"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "time": "2019-06-22T18:00:02.217Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2715be9fef9f1c9b4196b79fa83fc302e68ea945",
+    "time": "2019-06-22T17:59:47Z",
+    "message": "Rework bed dismount mechanics (#2145)\nFixes #1726"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "time": "2019-06-22T18:11:32.255Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "729551d7e0c9c529b1126f7c7b192351f9b742ac",
+    "time": "2019-06-22T18:11:19Z",
+    "message": "Rebuild patches"
+   },
+   {
+    "sha": "fe38ae401a016370191516e8f541dc40e2349362",
+    "time": "2019-06-22T18:11:19Z",
+    "message": "Fix vanished players don't have rights patch"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "time": "2019-06-22T19:09:34.409Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "31891d19161b35b10b8acef07674775caa875792",
+    "time": "2019-06-22T19:09:20Z",
+    "message": "Rebuild patches"
+   },
+   {
+    "sha": "1a15d8213c00273f07f5e6b39eb3145638e402d5",
+    "time": "2019-06-22T19:09:20Z",
+    "message": "Add support for OpenJ9 heap dumps in /paper heap"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "time": "2019-06-22T20:04:39.583Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "693102cce733bde3ec534acf3e3414b39014cfa6",
+    "time": "2019-06-22T20:04:26Z",
+    "message": "Fix performance regression in loadChunk(x, z, false) (#2211)\nResolve a regression where calling loadChunk(x, z, false) would\npotentially double-load chunk data"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "time": "2019-06-22T20:07:53.107Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "405d146f5737fb89cc79f1b9d6ecc746c1aa232d",
+    "time": "2019-06-22T20:07:31Z",
+    "message": "Fix verified-loaded-count being off for chunk debug command (#2219)\nWe need to bypass ticket checks when counting"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "time": "2019-06-22T20:17:54.629Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "768b46ed638a64e9700195179acd172030b43d47",
+    "time": "2019-06-22T20:17:40Z",
+    "message": "Optimize protochunk saving (#2218)\nUse a chunk status cache to check if we could potentially overwrite\nlevelchunk.\noverwriting chunk data,\ncorresponding regionfile loaded"
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "time": "2019-06-23T20:40:09.308Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f63fdaeb39036707124a86b753d78e2dc83c3313",
+    "time": "2019-06-23T19:31:33Z",
+    "message": "Rework fix for MC-114618 so not break map maker's workflow. Fixes #2221"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "time": "2019-06-24T02:32:25.515Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bf1d217193bd66ed14eae3e25c7c0e051d0e6f35",
+    "time": "2019-06-24T02:32:10Z",
+    "message": "Fix tracker desync issue (#2224)"
+   }
+  ]
+ }
+]

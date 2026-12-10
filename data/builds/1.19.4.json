@@ -1,0 +1,1285 @@
+[
+ {
+  "id": 449,
+  "time": "2023-03-16T15:54:00.774Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5a1e1584aab53d52c82c1e0fd2d06efd3388d03f",
+    "time": "2023-03-16T15:28:48Z",
+    "message": "Fix text display error on spawn\nFixes #8984\n"
+   }
+  ]
+ },
+ {
+  "id": 450,
+  "time": "2023-03-16T16:12:36.358Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "646f59077944eb7a53df9c3f3584b41c9e94b4e3",
+    "time": "2023-03-16T16:06:40Z",
+    "message": "Fix changeGameModeForPlayer to use gameModeForPlayer MC-259571 (#8987)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 451,
+  "time": "2023-03-16T18:53:12.713Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "85a67dadf28ff329cc01429de84b8b62262435e6",
+    "time": "2023-03-16T18:47:05Z",
+    "message": "Fix certain inventories returning null Locations (#8985)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 452,
+  "time": "2023-03-17T18:27:48.010Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "02bc2eca34e6ad1d8ca2021f63ff67f562777e3e",
+    "time": "2023-03-17T18:23:15Z",
+    "message": "Fix reobf creating unintentional overrides (#8992)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 453,
+  "time": "2023-03-17T21:17:48.642Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "79db3a2a4bf3705fed1f04815f71493c7d00b30b",
+    "time": "2023-03-17T21:11:08Z",
+    "message": "Add Shearable API (#6796)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 454,
+  "time": "2023-03-18T17:13:01.152Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5730a9420843cc700a0d00b5b1a8c2a68fc0bb11",
+    "time": "2023-03-18T17:05:04Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#8991)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n2b4582fb SPIGOT-5916: getLastColors does not work with the rgb colors\r\n\r\nCraftBukkit Changes:\r\nf7707086d SPIGOT-7299: Fix indirect/anvil damage events and minor improvements"
+   }
+  ]
+ },
+ {
+  "id": 455,
+  "time": "2023-03-18T17:38:45.489Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "11f5158eaa3afd344632fa19bde9508e94967a4b",
+    "time": "2023-03-18T17:32:03Z",
+    "message": "Fix SpawnEggMeta#get/setSpawnedType (#8907)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 456,
+  "time": "2023-03-18T17:58:51.820Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2a024870de7ee0526eb8a2d1bff9e628e53a7367",
+    "time": "2023-03-18T17:52:24Z",
+    "message": "Fix setItem with air on chiseled bookshelves\n"
+   }
+  ]
+ },
+ {
+  "id": 457,
+  "time": "2023-03-18T19:11:09.221Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "055f7228f05a11f6117b57ebebce4e7aac1f4e7f",
+    "time": "2023-03-18T19:03:42Z",
+    "message": "Add back optimize hoppers (#8999)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 458,
+  "time": "2023-03-19T14:57:09.566Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "510082222b6a6e3103b2276f816456cf54ec9a5f",
+    "time": "2023-03-19T14:50:13Z",
+    "message": "Re-enable multi-release plugin JARs (#9001)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 459,
+  "time": "2023-03-19T17:33:07.879Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 460,
+  "time": "2023-03-19T18:31:13.880Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "662b85e00e607b26bb24b7852add8ee1d29c4d3d",
+    "time": "2023-03-19T18:25:45Z",
+    "message": "Use random UUIDs instead of incrementing long for click callback ids (#9007)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 461,
+  "time": "2023-03-19T19:04:24.340Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "eb0950290d55e43ea8f59d02d43e619c00e9d920",
+    "time": "2023-03-19T18:58:34Z",
+    "message": "Fix entity damage event triggers (#8995)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 462,
+  "time": "2023-03-19T19:35:28.695Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "83948f6f5901edf27e83d8aa5bdca10f1eff63d8",
+    "time": "2023-03-19T19:28:28Z",
+    "message": "Fire reload event after everything has been reloaded (#9003)\n\nThis event is going to be more important very shortly (hopefully)"
+   }
+  ]
+ },
+ {
+  "id": 463,
+  "time": "2023-03-20T05:24:04.427Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7929540ba36d01f0a3888aa9c21e4fd28ed8b8d0",
+    "time": "2023-03-20T05:18:33Z",
+    "message": "update paperclip to 3.0.3\n"
+   }
+  ]
+ },
+ {
+  "id": 464,
+  "time": "2023-03-20T08:24:49.617Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ff603cb76d01221330ae9b92e148b29f1294e1b0",
+    "time": "2023-03-20T08:18:06Z",
+    "message": "adventure: make calls with generic component lists more usable (#9008)\n\nThis should allow the usage of ItemStack#lore and other methods with a List<TextComponent>"
+   }
+  ]
+ },
+ {
+  "id": 465,
+  "time": "2023-03-20T08:30:27.989Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c7520ec49d302b71196fcd44a561720731e44d78",
+    "time": "2023-03-20T08:23:52Z",
+    "message": "Use class loggers without the fqn for non-debug logging (#9012)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 466,
+  "time": "2023-03-20T08:54:41.245Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7af4cd3647c9c89f25d13ce9e041814e2baca50d",
+    "time": "2023-03-20T08:47:10Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#9013)\n\n* Updated Upstream (Bukkit/CraftBukkit)\r\n\r\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n150a2861 PR-827: Add BlockData#getPlacementMaterial\r\n58c9c8ce SPIGOT-7301: Prevent creating non-openable inventories\r\n3741079b PR-824: Expand upon PotionEffect API to better accommodate infinite durations\r\n\r\nCraftBukkit Changes:\r\ne5a7921f0 PR-1149: Add BlockData#getPlacementMaterial\r\n58504fa61 SPIGOT-7302: Fix more issues with EntityDamageByEntity - Fix Projectile damage by dispenser - Fix cases where only exists a direct entity damager\r\n48394703d Increase outdated build delay\r\n\r\n* Improve docs for BlockData#getPlacementMaterial"
+   }
+  ]
+ },
+ {
+  "id": 467,
+  "time": "2023-03-23T13:44:13.976Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e8b82590d0c3dd57ac1728b236117d2fcd531c4f",
+    "time": "2023-03-20T09:11:23Z",
+    "message": "[ci skip] Properly document firing of Entity/BlockExplodeEvent (#9014)\n\n"
+   },
+   {
+    "sha": "92f872c14668b8969ad0728e6fe138499df7e712",
+    "time": "2023-03-23T13:35:17Z",
+    "message": "Fix bad diff in wandering trader spawn rate patch from .4 update\n"
+   }
+  ]
+ },
+ {
+  "id": 468,
+  "time": "2023-03-23T18:12:40.420Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9087a644a3bd2940c07fea50b1600a2938d2dce0",
+    "time": "2023-03-23T17:51:08Z",
+    "message": "chore: cleanup annotations in api adventure patch\n"
+   }
+  ]
+ },
+ {
+  "id": 469,
+  "time": "2023-03-24T20:26:01.587Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "23b0ef524af83cdfc7d392bf558cba69b1e53757",
+    "time": "2023-03-23T21:57:03Z",
+    "message": "[ci skip] rebuild patches\n"
+   },
+   {
+    "sha": "a0f548f5ec716395d0e5f98e52b6e79bf8de0826",
+    "time": "2023-03-24T20:19:17Z",
+    "message": "Don't warn for deprecated PrepareGrindstoneEvent (#9036)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 470,
+  "time": "2023-03-24T20:46:56.153Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "38be4f873bdb218149d4d1165e771b69f4213abd",
+    "time": "2023-03-24T20:38:40Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#9018)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n2c64d8c4 SPIGOT-7309: Add API for jukebox inventories\r\na6d7e4ca PR-826: Add Sniffer API\r\n\r\nCraftBukkit Changes:\r\n93813509b SPIGOT-7309: Add API for jukebox inventories\r\n2d5209e8d PR-1153: Handle teleport reason in spreadplayers command\r\nf5b61387e SPIGOT-7308: Fix NullPointerException when calling Jukebox#setRecord()\r\n388d458a6 SPIGOT-7306: Fix reset of coords in default teleportTo in EntityPlayer\r\n40b87e1af PR-1150: Add Sniffer API and handle EntityItemDropEvent\r\n\r\nSpigot Changes:\r\n6ad4b93c SPIGOT-7298: Fix debug stick always permission left click toggle"
+   }
+  ]
+ },
+ {
+  "id": 471,
+  "time": "2023-03-25T06:37:59.552Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d5abb94e69ceed6e73116c13e7634b57b5ad84cf",
+    "time": "2023-03-25T06:30:48Z",
+    "message": "Expose Path to jar file in PluginProviderContext (#9030)\n\n* Expose Path to jar file in PluginProviderContext\r\n\r\n* rename accessor, reword jd"
+   }
+  ]
+ },
+ {
+  "id": 472,
+  "time": "2023-03-26T19:15:20.603Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a622ebacd41d0f0f355a28e2b3bc88f564f1aea4",
+    "time": "2023-03-26T19:07:32Z",
+    "message": "Fix beehives generating from using bonemeal (#9052)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 473,
+  "time": "2023-03-26T20:36:20.593Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fbf74ba0ac016c408bbec28e7da317b68a81e2e1",
+    "time": "2023-03-26T20:29:41Z",
+    "message": "Updated Upstream (CraftBukkit) (#9053)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nCraftBukkit Changes:\r\nf92c94517 SPIGOT-7310: PlayerToggleSneakEvent is not called when a player sneaks while riding an entity\r\nb5714184d SPIGOT-7316: Cancelling EntityUnmountEvent does not stop the all effects of the unmounting\r\ne237f8c88 SPIGOT-7312: Entity#setVisibleByDefault on player causes skin reset on this player client"
+   }
+  ]
+ },
+ {
+  "id": 474,
+  "time": "2023-03-27T17:25:38.943Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bd62f2c2dd5ddb3d988f6c5bf227e02b655ca41c",
+    "time": "2023-03-27T17:19:23Z",
+    "message": "Fix chat messages being logged without formatting to console (#9058)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 475,
+  "time": "2023-03-28T03:06:55.644Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ce2a36dbd657a2db5a52f690e0c9f5d192558022",
+    "time": "2023-03-28T02:56:09Z",
+    "message": "Fix PluginMeta#getDisplayName (#9038)\n\n* fix plugin versioning\r\n\r\n* fix properly\r\n\r\n* fix version command\r\n\r\n* ngl idk where my logic was behind this"
+   }
+  ]
+ },
+ {
+  "id": 476,
+  "time": "2023-03-28T03:12:45.577Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9940019ff828d8e77e427db0ce1555a24d2d5034",
+    "time": "2023-03-28T02:58:46Z",
+    "message": "Deprecate public Timings classes for removal (#8949)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 477,
+  "time": "2023-03-28T03:29:34.205Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5c78e77da522c8a12a2720e10c47a071615780b5",
+    "time": "2023-03-28T03:23:34Z",
+    "message": "Fix api checking banned ips (#9026)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 478,
+  "time": "2023-03-29T19:39:16.859Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "32875b429a0ad9d0b9c8de63f424d2f0fde545e5",
+    "time": "2023-03-29T19:30:37Z",
+    "message": "8948: Nag when timings is enabled or a plugin creates a new Timing\n"
+   }
+  ]
+ },
+ {
+  "id": 479,
+  "time": "2023-03-30T02:26:36.108Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a13759afccf8c863443f619b8491bf4e2b033997",
+    "time": "2023-03-30T02:15:21Z",
+    "message": "Turn deprecation message into a `Component` to be used in the command at a later date\n"
+   }
+  ]
+ },
+ {
+  "id": 480,
+  "time": "2023-03-30T02:35:59.250Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef5fa909321a2837c6923d0a50d34eb939a05a1e",
+    "time": "2023-03-30T02:29:38Z",
+    "message": "Fix crash relating to bad recipes in furnace-like tile entities (#9011)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 481,
+  "time": "2023-03-30T02:43:22.702Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cbcdfd03e7d4042a8812d70d3e20fc216bdc5e02",
+    "time": "2023-03-30T02:35:26Z",
+    "message": "Make other link in deprecation message clickable too\n"
+   }
+  ]
+ },
+ {
+  "id": 482,
+  "time": "2023-03-30T13:51:11.852Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bf92f3e4db44d17dab7411b0a5474a6b2fabc3b5",
+    "time": "2023-03-30T13:40:15Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n9153f77e PR-841: Remove incorrect ClickType.CONTROL_DROP from ClickType#isShiftClick\nbceda6ab PR-840: Adjust annotations in Display entity interface\na6b85ac3 PR-835: Add Jukebox#hasRecord() and #startPlaying(), clarify #setRecord()\n\nCraftBukkit Changes:\ne142fb9fd SPIGOT-7188: ChunkSnapshot biome y coordinate doesn't match chunk biome y coord\neff1743b9 SPIGOT-7313: More accurately edit data on Jukeboxes\n"
+   }
+  ]
+ },
+ {
+  "id": 483,
+  "time": "2023-03-31T04:56:08.029Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "06fdc02537c39f2c69a3e7edbd5172bc83e17b6f",
+    "time": "2023-03-31T04:09:13Z",
+    "message": "[ci skip] Correct upstream/paper javadoc (#8286)\n\n"
+   },
+   {
+    "sha": "11ab383e4fb546c8e35b634daa51cfda520b5e70",
+    "time": "2023-03-31T04:47:59Z",
+    "message": "Don't use plugin-profiling to enable timings\n\nThe paper config has taken precidence over this for a long time\nwith 0 complaints, and now it's tripping the deprecation warning,\neven if timings is disabled in the paper config.\n"
+   }
+  ]
+ },
+ {
+  "id": 484,
+  "time": "2023-03-31T11:24:30.031Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7a96bf2095c72b6346efd8b784440747af396314",
+    "time": "2023-03-31T11:17:57Z",
+    "message": "Make debug dump file names consistent (#9075)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 485,
+  "time": "2023-04-02T17:59:59.615Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1704bf782e876e079ec6bb9573d3416389a05572",
+    "time": "2023-03-31T16:25:50Z",
+    "message": "[ci skip] Edit Paper download link in README (#9077)\n\n"
+   },
+   {
+    "sha": "5fb3ab0109adf040c7b510ec93f11a0e17cf6196",
+    "time": "2023-04-02T17:53:11Z",
+    "message": "Allow non player entities in scoreboards by default (#9082)\n\nThis in general caused much more confusion than needed, and in general, made rather negligible performance gains on collision."
+   }
+  ]
+ },
+ {
+  "id": 486,
+  "time": "2023-04-02T18:11:47.235Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dc08c74cb31cbbadce998e0c10429980967b1f51",
+    "time": "2023-04-02T18:05:30Z",
+    "message": "Remove duplicate animate packet for records (#8600)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 487,
+  "time": "2023-04-02T18:27:09.677Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "50e683de14c7f9488e791ffca790907d014f718b",
+    "time": "2023-04-02T18:21:13Z",
+    "message": "Added a config option for ticking markers (#9034)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 488,
+  "time": "2023-04-02T18:45:51.647Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1d2fe64da8d2c6b63f9aa210209a13ee8bdca06b",
+    "time": "2023-04-02T18:37:53Z",
+    "message": "fix: null SpawnReason for new player (#9015)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 489,
+  "time": "2023-04-02T19:01:38.745Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9893e2b73438034246f79e57e7efb29757e9661e",
+    "time": "2023-04-02T18:53:29Z",
+    "message": "Deprecate ChatColor (#9069)\n\nAll API that uses it is deprecated"
+   }
+  ]
+ },
+ {
+  "id": 490,
+  "time": "2023-04-03T09:53:35.636Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "08491449aede1e3d7bcb4ead25f374411ed88cb2",
+    "time": "2023-04-03T09:45:02Z",
+    "message": "Do not send expired keys to players on login (#9090)\n\nThis patch will prevent sending expired keys to players when logging into a server, while the client does have some grace period to prevent issues, if a key has expired beyond the grace period, connecting clients will be disconnected from the server upon join. The client should update keys before this key even expires, and a new key will be broadcasted out if we somehow actually get one."
+   }
+  ]
+ },
+ {
+  "id": 491,
+  "time": "2023-04-04T09:53:05.850Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "641dafd0a85badcfc5da7f53a99e5f7eac4ec015",
+    "time": "2023-04-04T09:47:16Z",
+    "message": "Cleanup some patches (#9093)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 492,
+  "time": "2023-04-04T21:47:45.349Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "497b91939cf2972bac5337487f9f71770044fbc8",
+    "time": "2023-04-04T21:40:31Z",
+    "message": "Fix ignoreCancelled having no effect on events registered by direct EventExecutor (#9099)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 493,
+  "time": "2023-04-06T11:52:55.652Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e6ef1bae88ffd617f32e91cc1496aa9b6803a626",
+    "time": "2023-04-05T00:06:59Z",
+    "message": "[ci skip] Update download urls (#9100)\n\n"
+   },
+   {
+    "sha": "9367e6e6b37a0ac9a9cb298fbe0b0730ba954c6c",
+    "time": "2023-04-06T11:42:10Z",
+    "message": "Prevent GameEvents being fired from unloaded chunks\n"
+   }
+  ]
+ },
+ {
+  "id": 494,
+  "time": "2023-04-06T12:25:02.099Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9b77660f070a0ea2c0d82293d731ff19f60e9787",
+    "time": "2023-04-06T12:18:45Z",
+    "message": "Port airplane's use array for gamerule storage patch (#9087)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 495,
+  "time": "2023-04-06T22:45:28.049Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dab4864a11b9abbe5620414c0f0051be1d1ef7e5",
+    "time": "2023-04-06T21:19:06Z",
+    "message": "[ci skip] add workflow for auto-managing issue board (#8958)\n\n* add workflow for auto-managing issue board\r\n\r\n* make concurrency depend on the issue number\r\n\r\n* generate token in the action"
+   },
+   {
+    "sha": "3c8c22323fd7022e275465dca8088dcb632a2b89",
+    "time": "2023-04-06T22:39:32Z",
+    "message": "Fix some broken block place logic (#9094)\n\n- The dispensed shulker will not play the place sound (due to its logic been removed)\r\n- The hanging sign text editor cannot be cancelled using the BlockPlaceEvent (not consistent with the other regular signs)\r\n- The jukebox logic hasn't been synced with the RecordItem"
+   }
+  ]
+ },
+ {
+  "id": 496,
+  "time": "2023-04-06T23:15:02.157Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f5677aa4726df0c3f690737a7c9ab8add7f3bf6e",
+    "time": "2023-04-06T23:08:44Z",
+    "message": "Fix TPS command output (#9091)\n\n* Fix TPS command output\r\n\r\n* Cleanup + rebase\r\n\r\n---------\r\n\r\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 497,
+  "time": "2023-04-06T23:27:54.405Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e9f6e7ae8a40eab7de56a0825aa346ad87389807",
+    "time": "2023-04-06T23:21:33Z",
+    "message": "Properly resync player on Player#setPlayerProfile (#9080)\n\nCurrently breaking are potion effects and the XP bar, both are now being resent to make the client know about them again."
+   }
+  ]
+ },
+ {
+  "id": 498,
+  "time": "2023-04-07T00:33:25.513Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ad6c14c62ea4756c6a5a7f9752131a3b90a5cd96",
+    "time": "2023-04-07T00:27:41Z",
+    "message": "Fix unknown cmd msg for mc namespaced cmds (#9059)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 499,
+  "time": "2023-04-07T18:49:33.117Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "29b17a892d11697dce9ee35d8eab593bb4748fb1",
+    "time": "2023-04-07T18:39:13Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#9088)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n5efeb7bd Also update compiler version\r\nc13b867a Update some Maven plugin versions\r\ndeb28d9f PR-837: Add more bell API\r\ne938d62a PR-819: Allow Player#sendBlockDamage() to specify a source entity\r\n0e75532c PR-818: Add more Guardian API, particularly for its laser\r\na10155aa PR-839: Add BlockData#rotate and BlockData#mirror\r\n77e690b4 PR-836: Add missing API for explosive minecarts\r\n60722059 PR-832: Allow getting chunks without generating them and optimize chunk data request for ungenerated chunks\r\n0a2c4b4b PR-834: Add Player#sendHurtAnimation()\r\n\r\nCraftBukkit Changes:\r\nbe8682aa8 Also update compiler version\r\n08e305f5b Update some Maven plugin versions\r\n187bdd463 PR-1160: Add more bell API\r\n2f8e5bc7c PR-1145: Allow Player#sendBlockDamage() to specify a source entity\r\nbcbb61b36 PR-1144: Add more Guardian API, particularly for its laser\r\n722ddff6d PR-1162: Add BlockData#rotate and BlockData#mirror\r\n80998277c PR-1159: Add missing API for explosive minecarts\r\n1fddefce1 PR-1155: Allow getting chunks without generating them and optimize chunk data request for ungenerated chunks\r\n20e8a486f PR-1157: Add Player#sendHurtAnimation()\r\n\r\nSpigot Changes:\r\nb31949f2 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 500,
+  "time": "2023-04-09T00:09:28.079Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b5ce6e3dc5ea6ff13d8593ebd9a2ef021ab9f24e",
+    "time": "2023-04-09T00:00:50Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#9104)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\neb4b416d PR-822: Add experimental armor trim API\r\n33498e1d PR-831: Add a standard of annotations for Minecraft experimental things and API\r\n\r\nCraftBukkit Changes:\r\n19de3550d SPIGOT-7315: Bed placement duplicates crops if cancelled\r\n1eb88374e PR-1147: Add experimental armor trim API\r\nc4c0bb0e9 Show clean error for invalidly configured server.properties options\r\n3ae90697f Fix UUID not being updated when changing world of MapView\r\ne43000601 PR-1164, MC-227255, MC-253819: Fix rotation of beehives and bells\r\n\r\nSpigot Changes:\r\nd2fdfe39 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 501,
+  "time": "2023-04-09T00:20:59.217Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9cda28480e9f21357c8bb473f069c8c853e5cb66",
+    "time": "2023-04-09T00:13:38Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\naeb62aa3 Remove obsolete documentation from ArmorMeta#setTrim\n\nCraftBukkit Changes:\ncb6f3c028 PR-1173: Change CraftMinecartTNT to public for consistency\n"
+   }
+  ]
+ },
+ {
+  "id": 502,
+  "time": "2023-04-09T18:44:58.780Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8c01122e69ce1f7681e6bc2b8e280ce807167df",
+    "time": "2023-04-09T07:00:43Z",
+    "message": "[ci skip] add missing labels to project status map (#9106)\n\n"
+   },
+   {
+    "sha": "6a7fef0e4a83d2f5a9bddab98325e9fc59a330b0",
+    "time": "2023-04-09T18:38:32Z",
+    "message": "Allow entity effect changes off the main thread for worldgen (#8942)\n\n* Allow entity effect modification off the main thread for worldgen\r\n\r\n* squash all async catcher patches"
+   }
+  ]
+ },
+ {
+  "id": 503,
+  "time": "2023-04-09T22:34:36.641Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8d2f823db43761a1f1ca47c04331021f5fa3e5c",
+    "time": "2023-04-09T22:28:30Z",
+    "message": "Resolve Plugin Dependency Issues, Improve PluginLoading Compat, Small Loading Issues (#9068)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 504,
+  "time": "2023-04-09T22:45:47.977Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b626528da09609b41a0a523f4a4e968d1fe0bcf6",
+    "time": "2023-04-09T22:38:03Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\nde5ba402 PR-848: Mark get/setCatType methods deprecated in addition to the enum\n\nCraftBukkit Changes:\n50ee87fbc SPIGOT-7333: Correctly handle null in ColorableArmorMeta#setColor()\n790be710b SPIGOT-7332: Persistent Data Container of Chunk not saving on stop or restart.\n"
+   }
+  ]
+ },
+ {
+  "id": 505,
+  "time": "2023-04-10T08:13:18.506Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "058d7c1aa37bab025bb8baf98d8a3029e9acd5b6",
+    "time": "2023-04-10T08:03:36Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n13eb4146 SPIGOT-5217, SPIGOT-6183: Add RespawnReason to PlayerRespawnEvent\n\nCraftBukkit Changes:\n5ee3419b7 SPIGOT-5217, SPIGOT-6183: Add RespawnReason to PlayerRespawnEvent\n\nSpigot Changes:\n514cf03a Rebuild patches and add RespawnReason.PLUGIN to Player#respawn\n"
+   },
+   {
+    "sha": "ab72b123eceba693a6c0eefadf14bf57f88dca9d",
+    "time": "2023-04-10T08:06:38Z",
+    "message": "Update Adventure to 4.13.1 (#9113)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 506,
+  "time": "2023-04-10T08:19:09.067Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8be7a60b76213fcfa21bc8f6c4aba9d2d92cbee0",
+    "time": "2023-04-10T08:06:49Z",
+    "message": "Fix getBrightness and getRawBrightness throwing exception in BlockStateListPopulator (#9111)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 507,
+  "time": "2023-04-10T10:35:13.838Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e811927394ffbccd7f63cde0d9063b3a2fe6bb98",
+    "time": "2023-04-10T10:25:04Z",
+    "message": "Revert \"Resolve Plugin Dependency Issues, Improve PluginLoading Compat, Small Loading Issues (#9068)\"\n\nThis reverts commit f8d2f823db43761a1f1ca47c04331021f5fa3e5c.\n"
+   }
+  ]
+ },
+ {
+  "id": 508,
+  "time": "2023-04-10T22:18:34.013Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5ffdff88220ef310abbf3f190aee9225ce367de4",
+    "time": "2023-04-10T22:12:22Z",
+    "message": "Fix a couple of bed bugs (#9112)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 509,
+  "time": "2023-04-11T13:42:11.970Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e338793603e7b57ab439a1b925e3092cb623f616",
+    "time": "2023-04-11T13:35:54Z",
+    "message": "Optimize hoppers by not trying to merge full items. (#9110)\n\nThis can skip many very expensive call to ItemStack.tagMatches.\r\nMakes canMergeItems return false for merging into ItemStacks that are already full."
+   }
+  ]
+ },
+ {
+  "id": 510,
+  "time": "2023-04-12T01:03:29.426Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bd35d605e843b58c7c07c5508a5ef463d385575d",
+    "time": "2023-04-12T00:57:56Z",
+    "message": "[ci-skip] Fix missing closing quote (#9126)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 511,
+  "time": "2023-04-14T00:00:58.453Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8d040fad9b4ddcc49a7b70c15b80b63c479eac95",
+    "time": "2023-04-13T23:52:42Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n465c4964 PR-843: Add damage methods to FallingBlock\n46ba7c9f SPIGOT-7335: Fix typo in TextDisplay#TextAlignment enum name\n\nCraftBukkit Changes:\n818582f40 PR-1169: Add damage methods to FallingBlock\n15a3eac66 SPIGOT-7335: Fix typo in TextDisplay#TextAlignment enum name\nf01fb4979 SPIGOT-7336: Fix typo in internal method name\n"
+   }
+  ]
+ },
+ {
+  "id": 512,
+  "time": "2023-04-15T23:37:47.446Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "23a443eeaa150fe86a84711e871827453faa89a2",
+    "time": "2023-04-15T23:30:23Z",
+    "message": "Fix demo flag not enabling demo mode (#9103)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 513,
+  "time": "2023-04-16T01:20:13.979Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6d2121efdeb15c5585f8fc0ce3841eb414a1eac6",
+    "time": "2023-04-16T01:13:59Z",
+    "message": "Removes some references to deprecated methods/types (#9043)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 514,
+  "time": "2023-04-16T16:55:59.497Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dd216c1f0942718927def86b756038c54c0430dc",
+    "time": "2023-04-16T16:49:13Z",
+    "message": "Fix Inconsistencies with Paper Plugin Names (#9098)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 515,
+  "time": "2023-04-19T15:53:19.852Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "beed22d336433dfbc859d909541df89ad9ac53bd",
+    "time": "2023-04-19T15:46:09Z",
+    "message": "Undo making JavaPlugin#logger field public (#9125)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 516,
+  "time": "2023-04-20T07:12:24.322Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f7717c3712265fd480d6ff0ad808c430b9972004",
+    "time": "2023-04-20T07:05:41Z",
+    "message": "Fix server ignoring fallback for translatable components (#9134)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 517,
+  "time": "2023-04-22T17:52:33.357Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8e3009e0db089f977e28d7f4c1f779c5a504da71",
+    "time": "2023-04-22T17:44:40Z",
+    "message": "Resolve Plugin Dependency Issues, Improve PluginLoading Compat, Small Loading Issues (#9129)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 518,
+  "time": "2023-04-23T02:02:19.846Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5c4671a9bff23ba53311679315dcbaf567276470",
+    "time": "2023-04-23T01:55:10Z",
+    "message": "Fix LegacyPluginLoader dependency registration (#9165)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 519,
+  "time": "2023-04-24T01:31:57.394Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "936205beae24652acf56c6e765072bc6a0156ed3",
+    "time": "2023-04-24T01:24:12Z",
+    "message": "Disable allowListing before received from client (#9167)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 520,
+  "time": "2023-04-27T19:01:11.258Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2cccbbe1f42b9893fae9e72ad77ca15dc59a6d9b",
+    "time": "2023-04-26T17:07:13Z",
+    "message": "[ci skip] Update Gradle plugins and wrapper (#9140)\n\n"
+   },
+   {
+    "sha": "f4ce997a4290a311d5df4d34758145a6943cc7a8",
+    "time": "2023-04-27T18:49:19Z",
+    "message": "Add Mob Experience reward API (#9122)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 521,
+  "time": "2023-04-27T19:07:47.937Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bcec5b11e6728f3eb3078aa4fcc8e87f3d545ec2",
+    "time": "2023-04-27T18:50:14Z",
+    "message": "Fixed large packet handling (#9147)\n\nCo-authored-by: Shane Freeder <theboyetronic@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 522,
+  "time": "2023-05-02T01:56:40.868Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4f9575eed827007f31ce17da471820fe8bc14573",
+    "time": "2023-05-02T01:32:30Z",
+    "message": "Break redstone on top of trap doors early\n\nThis logic hooks into the neighbour update which should be invoked\nas a result of redstone powering the trap door.\n"
+   }
+  ]
+ },
+ {
+  "id": 523,
+  "time": "2023-05-03T10:57:06.106Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "83da4b6101c403792ba1cc8c71b58dea6e9ddd16",
+    "time": "2023-05-03T10:50:59Z",
+    "message": "Fix DamageSource for Falling Blocks (#9175)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 524,
+  "time": "2023-05-03T11:15:05.301Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9846d0d89e7598fc28a8c8534d80d4c5dc42021c",
+    "time": "2023-05-03T11:07:51Z",
+    "message": "Fix some NPE for EntityCompostItemEvent (#9169)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 525,
+  "time": "2023-05-06T15:21:54.609Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "813d0399f9880c4ee5ccd3e60d9e20b358b70df2",
+    "time": "2023-05-06T15:10:22Z",
+    "message": "Make sure the player didn't disconnect when processing commands\n"
+   }
+  ]
+ },
+ {
+  "id": 526,
+  "time": "2023-05-07T12:23:11.804Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1d4c7806ffd09cc9ff3372793a60418ee6a869f0",
+    "time": "2023-05-07T12:14:34Z",
+    "message": "Fix BlockPosition#offset(double,double,double) (#9190)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 527,
+  "time": "2023-05-08T14:23:45.828Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "688409279f45ec4e88b7c1f91dc62ce377a71caf",
+    "time": "2023-05-08T14:17:00Z",
+    "message": "Fix lightning being able to hit spectators (#9193)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 528,
+  "time": "2023-05-12T11:19:57.835Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "efd47e3a68da889e88eeb2615cd5b651a27ef07e",
+    "time": "2023-05-12T11:10:08Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#9188)\n\n* Updated Upstream (Bukkit/CraftBukkit/Spigot)\r\n\r\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n2fcba9b2 SPIGOT-7347: Add missing documentation and details to ShapedRecipe\r\nc278419d PR-854: Move getHighestBlockYAt methods from World to RegionAccessor\r\n201399fb PR-853: Add API for directly setting Display transformation matrices\r\necfa559a PR-849: Add InventoryView#setTitle\r\n653d7edb SPIGOT-519: Add TNTPrimeEvent\r\n22fccc09 PR-846: Add method to get chunk load level\r\na070a52c PR-844: Add methods to convert Vector to and from JOML vectors\r\ncc7111fe PR-276: Add accessors to Wither's invulnerability ticks\r\n777d24e9 SPIGOT-7209: Accessors and events for player's exp cooldown\r\nccb2d01b SPIGOT-6308: Deprecate the location name property of map items\r\ncd04a31b PR-780: Add PlayerSpawnChangeEvent\r\n7d1f5b64 SPIGOT-6780: Improve documentation for World#spawnFallingBlock\r\n5696668a SPIGOT-6885: Add test and easier to debug code for reference in yaml configuration comments\r\n2e13cff7 PR-589: Expand the FishHook API\r\n2c7d3da5 PR-279: Minor edits to various Javadocs\r\n\r\nCraftBukkit Changes:\r\n01b2e1af4 SPIGOT-7346: Disallow players from executing commands after disconnecting\r\n7fe5ee022 PR-1186: Move getHighestBlockYAt methods from World to RegionAccessor\r\nbcc85ef67 PR-1185: Add API for directly setting Display transformation matrices\r\na7cfc778f PR-1176: Add InventoryView#setTitle\r\n563d42226 SPIGOT-519: Add TNTPrimeEvent\r\nccbc6abca Add test for Chunk.LoadLevel mirroring\r\n2926e0513 PR-1171: Add method to get chunk load level\r\n63cad7f84 PR-375: Add accessors to Wither's invulnerability ticks\r\nbfd8b1ac8 SPIGOT-7209: Accessors and events for player's exp cooldown\r\nf92a41c39 PR-1181: Consolidate Location conversion code\r\n10f866759 SPIGOT-6308: Deprecate the location name property of map items\r\n82f7b658a PR-1095: Add PlayerSpawnChangeEvent\r\nb421af7e4 PR-808: Expand the FishHook API\r\n598ad7b3f Increase outdated build delay\r\n\r\nSpigot Changes:\r\nd1bd3bd2 Rebuild patches\r\ne4265cc8 SPIGOT-7297: Entity Tracking Range option for Display entities\r\n\r\n* Work around javac bug\r\n\r\n* Call PlayerSpawnChangeEvent\r\n\r\n* Updated Upstream (Bukkit/CraftBukkit/Spigot)\r\n\r\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n2fcba9b2 SPIGOT-7347: Add missing documentation and details to ShapedRecipe\r\nc278419d PR-854: Move getHighestBlockYAt methods from World to RegionAccessor\r\n201399fb PR-853: Add API for directly setting Display transformation matrices\r\n\r\nCraftBukkit Changes:\r\n01b2e1af4 SPIGOT-7346: Disallow players from executing commands after disconnecting\r\n7fe5ee022 PR-1186: Move getHighestBlockYAt methods from World to RegionAccessor\r\nbcc85ef67 PR-1185: Add API for directly setting Display transformation matrices\r\n\r\nSpigot Changes:\r\n7da74dae Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 529,
+  "time": "2023-05-12T20:14:03.220Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1edfefdef86ebd90edbf88d77ef4623de432b670",
+    "time": "2023-05-12T20:07:24Z",
+    "message": "Add option to flush region files on save (#9149)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 530,
+  "time": "2023-05-12T20:31:27.661Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9daa019d6c0b03f18c57a995f6ca24aaa32f5a5a",
+    "time": "2023-05-12T20:24:50Z",
+    "message": "Added wither vanilla invulnerability API (#9124)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 531,
+  "time": "2023-05-14T23:29:03.561Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ab7bc3fb34214ca2e950fd6d6311a87897df0ad7",
+    "time": "2023-05-14T23:20:43Z",
+    "message": "Remove javadoc that doesn't apply to Paper (#9206)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 532,
+  "time": "2023-05-15T00:30:29.266Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "57fdc668fa448af98260f950dfef654710f84bff",
+    "time": "2023-05-15T00:23:57Z",
+    "message": "Undeprecate Server#getMap (#9185)\n\nThe only way to get a map is via its id, which is not a magic value. This implementation isn't going to be changing anytime soon, so it should be undeprecated."
+   }
+  ]
+ },
+ {
+  "id": 533,
+  "time": "2023-05-15T00:52:58.892Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8603a46a81ee2f973728e8a9f7631f683fdc6dc",
+    "time": "2023-05-15T00:46:17Z",
+    "message": "Avoid Lazy Initialization for Enum Fields (#9210)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 534,
+  "time": "2023-05-15T11:02:57.803Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5b66d33a777ab9c44cd0828b5b35843d9aa2c6de",
+    "time": "2023-05-15T10:56:12Z",
+    "message": "Call EntityChangeBlockEvent for frogs egg (#9213)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 535,
+  "time": "2023-05-15T15:30:12.570Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4ba5aacc377ea4a7bd3384694effe3020d57a252",
+    "time": "2023-05-15T15:21:57Z",
+    "message": "More accurate isInOpenWater impl (#9194)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 536,
+  "time": "2023-05-15T15:39:30.055Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a61b4845f29e439042f2d9569f1437b74149b5a5",
+    "time": "2023-05-15T15:33:15Z",
+    "message": "Fix MC-224454 (#9195)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 537,
+  "time": "2023-05-15T17:39:21.275Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b6817605ce3a49ecba30297cac401a90a27168d0",
+    "time": "2023-05-15T17:32:26Z",
+    "message": "Fix note block sound property on player heads (#9158)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 538,
+  "time": "2023-05-15T18:31:48.343Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bcd8dc2c1189293c4fc0b57048f0f0668c1b7e60",
+    "time": "2023-05-15T18:25:38Z",
+    "message": "Use the spigot config for mangrove propagule / torchflower growth (#8597)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 539,
+  "time": "2023-05-27T18:23:43.193Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "90a0835f43f23aeddf5e2013b3f25d5e4490c8f8",
+    "time": "2023-05-27T18:14:04Z",
+    "message": "Fix incremental player saving patch\n"
+   }
+  ]
+ },
+ {
+  "id": 540,
+  "time": "2023-05-27T18:43:27.218Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f9f90791e43f396ed12be5e0e8867691fc87dbe7",
+    "time": "2023-05-27T18:34:33Z",
+    "message": "Pull a few Folia patches\n"
+   }
+  ]
+ },
+ {
+  "id": 541,
+  "time": "2023-05-31T01:14:52.546Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0f91091ccc063e69acf3eb79d13818257e63fdc2",
+    "time": "2023-05-31T01:07:04Z",
+    "message": "Re-implement the compost events (#9192)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 542,
+  "time": "2023-05-31T01:42:47.216Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fa8fa1ce083521e7328dec8af97751d4bd9cebe6",
+    "time": "2023-05-31T01:36:16Z",
+    "message": "Fix playing adventure sounds on World/Server (#8077)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 543,
+  "time": "2023-05-31T23:45:19.586Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ea0b63992c307cf5425ba7876d6b853ef3173b88",
+    "time": "2023-05-31T23:36:57Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#9228)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n4727d326 Don't let Sign extend SignSide, mark API as experimental\r\n9b29bdcc PR-845: Add preliminary support for multi sided signs\r\n\r\nCraftBukkit Changes:\r\nb346a5f6d PR-1170: Add preliminary support for multi sided signs\r\n86c816189 Update SQLite version\r\nd9324b4bc Fix addition of custom smithing trim / transform recipes\r\n\r\nSpigot Changes:\r\n7d7b241e Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 544,
+  "time": "2023-06-01T00:04:55.458Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2eda177116e93a1ef5b2c7c4e88f76e6e7a16ce8",
+    "time": "2023-05-31T23:58:25Z",
+    "message": "Expand PlayerItemMendEvent (#7382)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 545,
+  "time": "2023-06-01T02:50:16.029Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bacbf86ed272f73f8b2979106589d80d8d70b83b",
+    "time": "2023-06-01T02:43:51Z",
+    "message": "Fixes and additions to projectile API (#9237)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 546,
+  "time": "2023-06-05T17:24:00.829Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8a18fc55abdb592b9b9f0948ceb4b8490db515a3",
+    "time": "2023-06-03T17:43:38Z",
+    "message": "[ci skip] add 'needs triage' label to invalid on issue close (#9252)\n\n"
+   },
+   {
+    "sha": "d8d3bd70b03f47f081d19860391e4c8b0963a5ef",
+    "time": "2023-06-03T18:09:43Z",
+    "message": "[ci skip] Add missing deprecations for legacy MaterialData api (#9253)\n\n"
+   },
+   {
+    "sha": "956062a5d51bc4735e280c0a48e37f2fddb73c34",
+    "time": "2023-06-05T17:15:18Z",
+    "message": "Add transient modifiers (#9244)\n\nThis allows adding modifiers as transient. Transient modifiers don't get saved with the NBT data.\r\nVanilla itself uses transient modifiers for speed modifications like sprinting or powder snow. This just exposes it in the API."
+   }
+  ]
+ },
+ {
+  "id": 547,
+  "time": "2023-06-06T09:17:36.058Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d8e07590e30e81b855312c6d00b34e8155da0920",
+    "time": "2023-06-06T09:09:19Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n5dbedae1 PR-864: Fix Registry#match() failing namespaced inputs\r\n49256865 PR-863: Fix boolean PersistentDataType\r\n9f15450b SPIGOT-7195, SPIGOT-7197: Add DataPack API\r\nebef5b6a Disable InterfaceIsType Checkstyle check\r\n01d577f5 Slight tweak to boolean PersistentDataType javadoc\r\nd2b99e56 PR-857: Add boolean PersistentDataType\r\n\r\nCraftBukkit Changes:\r\n2270366cd PR-1196: Test Registry instances more thoroughly\r\n863dacb7a PR-1191: Do not start on pre-release Java 17\r\n1f2dd8e12 SPIGOT-7362: Properly handle null in CraftBlock#blockFaceToNotch()\r\ndbc70bed5 SPIGOT-7195, SPIGOT-7197: Add DataPack API"
+   }
+  ]
+ },
+ {
+  "id": 548,
+  "time": "2023-06-07T13:56:56.897Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "14cfd64d2d39d172ef7936b2797b18d8bea6e621",
+    "time": "2023-06-07T13:47:32Z",
+    "message": "Schedule several things for removal in 1.21 (#9041)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 549,
+  "time": "2023-06-07T15:47:50.813Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "175a774247f316b97df7ba0072c456de6c301951",
+    "time": "2023-06-07T15:29:28Z",
+    "message": "[ci skip] Use a separate interface for bootstrapping (#9267)\n\n"
+   },
+   {
+    "sha": "bc4a6647c99ae98c52c1c81597834be8fec6aa0d",
+    "time": "2023-06-07T15:41:25Z",
+    "message": "Paper Plugins Dependency Format Update (#9160)\n\n* Rework dependency management (WIP)\r\n\r\n* Revert \"Rework dependency management (WIP)\"\r\n\r\nThis reverts commit e046cd59c68743dc00303b1ab42317bf474abd6a.\r\n\r\n* Correctly add soft dependencies to the dependency tree for classloading resolution\r\n\r\n* Add support for new dependency config format\r\n\r\n* Rebase\r\n\r\n* swap load order meaning\r\n\r\n* Dependencies should be required by default"
+   }
+  ]
+ },
+ {
+  "id": 550,
+  "time": "2023-06-08T20:10:57.161Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "38b2754b2872c5b2fce13624ddd996336351a327",
+    "time": "2023-06-08T13:44:29Z",
+    "message": "[ci skip] Update test plugin\n"
+   },
+   {
+    "sha": "483368e480eb2ec060d8e68b30e14ec96aba6c4e",
+    "time": "2023-06-08T14:08:58Z",
+    "message": "correct default to join-classpath: true for dependencies (#9279)\n\n"
+   }
+  ]
+ }
+]

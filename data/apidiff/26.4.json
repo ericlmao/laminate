@@ -1,0 +1,1514 @@
+{
+ "from": "26.3",
+ "to": "26.4",
+ "fromArtifact": "26.3.build.273-stable",
+ "toArtifact": "26.4.build.58-alpha",
+ "stats": {
+  "classesAdded": 33,
+  "classesRemoved": 2,
+  "classesChanged": 101,
+  "membersAdded": 400,
+  "membersRemoved": 28,
+  "deprecations": 91,
+  "breaking": 35
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.block.BlockSoundGroup",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 5
+  },
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "RANGED_ZOMBIE_RANGED_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "ZOMBIE_RANGED_ZOMBIE_MELEE_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.event.server.PaperServerListPingEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(com.destroystokyo.paper.network.StatusClient, net.kyori.adventure.text.Component, int, int, java.lang.String, int, org.bukkit.util.CachedServerIcon, java.lang.String)"
+   ],
+   "removed": [
+    "<init>(com.destroystokyo.paper.network.StatusClient, net.kyori.adventure.text.Component, int, int, java.lang.String, int, org.bukkit.util.CachedServerIcon)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.block.pot.PotPatternType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.Commands",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hasPermission(java.lang.String): java.util.function.Predicate"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BlocksAttacks",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "blockSound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)",
+    "disableSound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BlocksAttacks$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "blockSound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.BlocksAttacks$Builder",
+    "disableSound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.BlocksAttacks$Builder"
+   ],
+   "removed": [
+    "blockSound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.BlocksAttacks$Builder",
+    "disableSound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.BlocksAttacks$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Consumable",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "sound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "playSoundConsumeEffect(org.bukkit.Sound): io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$PlaySound"
+   ],
+   "removed": [
+    "playSoundConsumeEffect(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$PlaySound"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$PlaySound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "sound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Consumable$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "sound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.Consumable$Builder"
+   ],
+   "removed": [
+    "sound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.Consumable$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Equippable",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "equipSound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)",
+    "shearSound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Equippable$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "equipSound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.Equippable$Builder",
+    "shearSound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.Equippable$Builder"
+   ],
+   "removed": [
+    "equipSound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.Equippable$Builder",
+    "shearSound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.Equippable$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.KineticWeapon",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "hitSound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)",
+    "sound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.KineticWeapon$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hitSound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.KineticWeapon$Builder",
+    "sound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.KineticWeapon$Builder"
+   ],
+   "removed": [
+    "hitSound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.KineticWeapon$Builder",
+    "sound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.KineticWeapon$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PiercingWeapon",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "hitSound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)",
+    "sound(): org.bukkit.Sound (return net.kyori.adventure.key.Key → org.bukkit.Sound)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PiercingWeapon$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hitSound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.PiercingWeapon$Builder",
+    "sound(org.bukkit.Sound): io.papermc.paper.datacomponent.item.PiercingWeapon$Builder"
+   ],
+   "removed": [
+    "hitSound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.PiercingWeapon$Builder",
+    "sound(net.kyori.adventure.key.Key): io.papermc.paper.datacomponent.item.PiercingWeapon$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.TooltipDisplay",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "splitLines(): boolean"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.TooltipDisplay$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hiddenComponents(io.papermc.paper.registry.set.RegistryKeySet): io.papermc.paper.datacomponent.item.TooltipDisplay$Builder",
+    "splitLines(boolean): io.papermc.paper.datacomponent.item.TooltipDisplay$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.entity.poi.PoiType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.inventory.TradeResultUpdateEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.InternalAPIBridge",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hasPermission(java.lang.String): java.util.function.Predicate"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.loot.LootContextKey",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.loot.LootContextKey$NonValued",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.loot.LootContextKey$Valued",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.loot.LootContextKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 15
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CatSoundVariantRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CatSoundVariantRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CatSoundVariantRegistryEntry$SoundSet",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 11
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ChickenSoundVariantRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ChickenSoundVariantRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ChickenSoundVariantRegistryEntry$SoundSet",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CowSoundVariantRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CowSoundVariantRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.DialogRegistryEntry$Builder",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "registryValueSet(): io.papermc.paper.registry.set.RegistryValueSetBuilder [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.InlinedRegistryBuilderProvider",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.registry.data.PigSoundVariantRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.PigSoundVariantRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.PigSoundVariantRegistryEntry$SoundSet",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.registry.data.RegistryBuilderProvider",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.SulfurCubeArchetypeRegistryEntry$SoundSettings",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "of(io.papermc.paper.registry.holder.RegistryHolder, io.papermc.paper.registry.holder.RegistryHolder, float, float): io.papermc.paper.registry.data.SulfurCubeArchetypeRegistryEntry$SoundSettings"
+   ],
+   "changed": [
+    "hitSound(): io.papermc.paper.registry.holder.RegistryHolder (return io.papermc.paper.registry.TypedKey → io.papermc.paper.registry.holder.RegistryHolder)",
+    "pushSound(): io.papermc.paper.registry.holder.RegistryHolder (return io.papermc.paper.registry.TypedKey → io.papermc.paper.registry.holder.RegistryHolder)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.WolfSoundVariantRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.WolfSoundVariantRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.WolfSoundVariantRegistryEntry$SoundSet",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryComposeEvent",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "factory(): io.papermc.paper.registry.event.RegistryFactory"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEntryAddEvent",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "factory(): io.papermc.paper.registry.event.RegistryFactory"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEventProvider",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_GENERIC_TEMPLATE_CHANGED",
+    "CLASS_GENERIC_TEMPLATE_GENERICS_CHANGED"
+   ],
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEvents",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "compose(io.papermc.paper.registry.RegistryKey): io.papermc.paper.plugin.lifecycle.event.types.LifecycleEventType$Prioritizable",
+    "entryAdd(io.papermc.paper.registry.RegistryKey): io.papermc.paper.registry.event.type.RegistryEntryAddEventType"
+   ],
+   "deprecated": [
+    "BANNER_PATTERN: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "CAT_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "CHICKEN_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "COW_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "DAMAGE_TYPE: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "DECORATED_POT_PATTERN: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "DIALOG: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "ENCHANTMENT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "FROG_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "GAME_EVENT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "INSTRUMENT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "JUKEBOX_SONG: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "PAINTING_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "PIG_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "SULFUR_CUBE_ARCHETYPE: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "TIMELINE: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "TRIM_MATERIAL: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "TRIM_PATTERN: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "WOLF_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "WORLD_CLOCK: io.papermc.paper.registry.event.RegistryEventProvider [for removal]",
+    "ZOMBIE_NAUTILUS_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryFactory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.holder.RegistryHolder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_GENERIC_TEMPLATE_CHANGED",
+    "CLASS_GENERIC_TEMPLATE_GENERICS_CHANGED"
+   ],
+   "added": [
+    "entry(): java.lang.Object",
+    "registryKey(): io.papermc.paper.registry.RegistryKey",
+    "value(): io.papermc.paper.registry.RegistryElement$Buildable"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BiomeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ICE_CAVES: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BlockTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BRITTLE_ICE: io.papermc.paper.registry.TypedKey",
+    "CALCITE_PILLAR: io.papermc.paper.registry.TypedKey",
+    "CALCITE_SLAB: io.papermc.paper.registry.TypedKey",
+    "CALCITE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "CALCITE_WALL: io.papermc.paper.registry.TypedKey",
+    "CHISELED_PACKED_ICE: io.papermc.paper.registry.TypedKey",
+    "CHISELED_SOULSHALE: io.papermc.paper.registry.TypedKey",
+    "ICE_CRYSTAL: io.papermc.paper.registry.TypedKey",
+    "ICICLE: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICKS: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICK_SLAB: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICK_WALL: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICKS: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICK_SLAB: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICK_WALL: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_SLAB: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_WALL: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICKS: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICK_SLAB: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICK_WALL: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DataComponentTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DISPENSE_BEHAVIOR: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.FluidKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "FLOWING_LAVA: io.papermc.paper.registry.TypedKey",
+    "FLOWING_WATER: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ItemTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BRITTLE_ICE: io.papermc.paper.registry.TypedKey",
+    "CALCITE_PILLAR: io.papermc.paper.registry.TypedKey",
+    "CALCITE_SLAB: io.papermc.paper.registry.TypedKey",
+    "CALCITE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "CALCITE_WALL: io.papermc.paper.registry.TypedKey",
+    "CHISELED_PACKED_ICE: io.papermc.paper.registry.TypedKey",
+    "CHISELED_SOULSHALE: io.papermc.paper.registry.TypedKey",
+    "FROSTBITE_SPAWN_EGG: io.papermc.paper.registry.TypedKey",
+    "ICE_BALL: io.papermc.paper.registry.TypedKey",
+    "ICE_CRYSTAL: io.papermc.paper.registry.TypedKey",
+    "ICICLE: io.papermc.paper.registry.TypedKey",
+    "MUSIC_DISC_FLURRY: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICKS: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICK_SLAB: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PACKED_ICE_BRICK_WALL: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICKS: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICK_SLAB: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_BRICK_WALL: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_SLAB: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "POLISHED_CALCITE_WALL: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICKS: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICK_SLAB: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "SNOW_BRICK_WALL: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.JukeboxSongKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "FLURRY: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.MenuTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "JUKEBOX: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.MobEffectKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "FREEZING: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SoundEventKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLOCK_BLUE_ICE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BLUE_ICE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BLUE_ICE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BLUE_ICE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BLUE_ICE_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BRITTLE_ICE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BRITTLE_ICE_CRACK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BRITTLE_ICE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BRITTLE_ICE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BRITTLE_ICE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_BRITTLE_ICE_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_CHISELED_SOULSHALE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_CHISELED_SOULSHALE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_CHISELED_SOULSHALE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_CHISELED_SOULSHALE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_CHISELED_SOULSHALE_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_FROSTED_ICE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_FROSTED_ICE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_FROSTED_ICE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_FROSTED_ICE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_FROSTED_ICE_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_CRYSTAL_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_CRYSTAL_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_CRYSTAL_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_CRYSTAL_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_CRYSTAL_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_CRYSTAL_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICE_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICICLE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICICLE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICICLE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICICLE_LAND: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICICLE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_ICICLE_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_PACKED_ICE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_PACKED_ICE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_PACKED_ICE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_PACKED_ICE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_PACKED_ICE_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CHICKEN_PICKY_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_DROWNED_CONVERTED_TO_ZOMBIE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_FROSTBITE_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_FROSTBITE_CONVERTED_TO_ZOMBIE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_FROSTBITE_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_FROSTBITE_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_FROSTBITE_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_FROSTBITE_THROW: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ICE_BALL_BREAK: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ICE_BALL_THROW: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARROT_IMITATE_FROSTBITE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_CONVERTED_TO_FROSTBITE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_RIDING: io.papermc.paper.registry.TypedKey",
+    "EVENT_MOB_EFFECT_FREEZING: io.papermc.paper.registry.TypedKey",
+    "MUSIC_DISC_FLURRY: io.papermc.paper.registry.TypedKey"
+   ],
+   "removed": [
+    "INTENTIONALLY_EMPTY: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SulfurCubeArchetypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "COLD: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BiomeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "GENERATED_IN_BELOW_ZERO_RETROGEN: io.papermc.paper.registry.tag.TagKey",
+    "IS_CAVE: io.papermc.paper.registry.tag.TagKey",
+    "SPAWNS_COLD_VARIANTS_UNDERGROUND: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BlockTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "FACE_OCCLUDING_ICE_BLOCKS: io.papermc.paper.registry.tag.TagKey",
+    "ICE_CAVE_ORE_REPLACEABLES: io.papermc.paper.registry.tag.TagKey",
+    "ICE_CREVASSE_REPLACEABLES: io.papermc.paper.registry.tag.TagKey",
+    "JUKEBOX_CONTAINERS: io.papermc.paper.registry.tag.TagKey",
+    "LARGE_ICICLE_REPLACEABLE: io.papermc.paper.registry.tag.TagKey",
+    "MELTS_ICICLE_ABOVE: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_AVOID_IN_AIR: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_DAMAGE_CAUTIOUS: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_DAMAGING: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_DROP_DOWN: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_LEAVES: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_OPEN: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_POWDER_SNOW: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_RAILS: io.papermc.paper.registry.tag.TagKey",
+    "PATHFINDING_STICKY: io.papermc.paper.registry.tag.TagKey",
+    "TRIGGERS_AMBIENT_ICE_BLOCK_SOUNDS: io.papermc.paper.registry.tag.TagKey",
+    "TRIGGERS_AMBIENT_ICE_CRYSTAL_SOUNDS: io.papermc.paper.registry.tag.TagKey",
+    "WALL_SIDE_SHAPE_OVERRIDE: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.DamageTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CANNOT_HURT_PERCHING_ENDER_DRAGON: io.papermc.paper.registry.tag.TagKey",
+    "NO_HURT_SOUND: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.EntityTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DOES_NOT_BREAK_BRITTLE_ICE: io.papermc.paper.registry.tag.TagKey",
+    "IMMUNE_TO_FREEZING: io.papermc.paper.registry.tag.TagKey",
+    "IMMUNE_TO_POISON: io.papermc.paper.registry.tag.TagKey",
+    "IMMUNE_TO_REGENERATION: io.papermc.paper.registry.tag.TagKey",
+    "IMMUNE_TO_WEAKNESS: io.papermc.paper.registry.tag.TagKey",
+    "IMMUNE_TO_WITHER: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "FREEZE_IMMUNE_ENTITY_TYPES: io.papermc.paper.registry.tag.TagKey",
+    "IGNORES_POISON_AND_REGEN: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.FluidTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "SWIMMABLE: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.ItemTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "FROSTBITE_PREFERRED_WEAPONS: io.papermc.paper.registry.tag.TagKey",
+    "JUKEBOX_CONTAINERS: io.papermc.paper.registry.tag.TagKey",
+    "KNOCKS_BACK_PLAYERS_EVEN_WITH_ZERO_DAMAGE: io.papermc.paper.registry.tag.TagKey",
+    "SHEEP_WOOL_DYES: io.papermc.paper.registry.tag.TagKey",
+    "SULFUR_CUBE_ARCHETYPE_COLD: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryElement",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryElement$Buildable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryElement$Inlineable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryElement$Modifiable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistryHolderSet",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistryHolderSetBuilder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistryKeySet",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "resolve(): java.util.Collection"
+   ],
+   "deprecated": [
+    "resolve(org.bukkit.Registry): java.util.Collection [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistrySet",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "holderSetBuilder(io.papermc.paper.registry.RegistryKey): io.papermc.paper.registry.set.RegistryHolderSetBuilder",
+    "keySet(io.papermc.paper.registry.TypedKey, io.papermc.paper.registry.TypedKey[]): io.papermc.paper.registry.set.RegistryKeySet"
+   ],
+   "deprecated": [
+    "valueSet(io.papermc.paper.registry.RegistryKey, java.lang.Iterable): io.papermc.paper.registry.set.RegistryValueSet [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistrySetProvider",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistryValueSet",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistryValueSetBuilder",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "io.papermc.paper.world.Timeline",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.world.WorldClock",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.Art",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.banner.PatternType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Biome",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ICE_CAVES: org.bukkit.block.Biome"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "getSoundGroup(): com.destroystokyo.paper.block.BlockSoundGroup"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.BlockType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BRITTLE_ICE: org.bukkit.block.BlockType$Typed",
+    "CALCITE_PILLAR: org.bukkit.block.BlockType$Typed",
+    "CALCITE_SLAB: org.bukkit.block.BlockType$Typed",
+    "CALCITE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "CALCITE_WALL: org.bukkit.block.BlockType$Typed",
+    "CHISELED_PACKED_ICE: org.bukkit.block.BlockType$Typed",
+    "CHISELED_SOULSHALE: org.bukkit.block.BlockType$Typed",
+    "ICE_CRYSTAL: org.bukkit.block.BlockType$Typed",
+    "ICICLE: org.bukkit.block.BlockType$Typed",
+    "PACKED_ICE_BRICKS: org.bukkit.block.BlockType$Typed",
+    "PACKED_ICE_BRICK_SLAB: org.bukkit.block.BlockType$Typed",
+    "PACKED_ICE_BRICK_STAIRS: org.bukkit.block.BlockType$Typed",
+    "PACKED_ICE_BRICK_WALL: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE_BRICKS: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE_BRICK_SLAB: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE_BRICK_STAIRS: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE_BRICK_WALL: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE_SLAB: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "POLISHED_CALCITE_WALL: org.bukkit.block.BlockType$Typed",
+    "SNOW_BRICKS: org.bukkit.block.BlockType$Typed",
+    "SNOW_BRICK_SLAB: org.bukkit.block.BlockType$Typed",
+    "SNOW_BRICK_STAIRS: org.bukkit.block.BlockType$Typed",
+    "SNOW_BRICK_WALL: org.bukkit.block.BlockType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.type.IceCrystal",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.Icicle",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.Jukebox",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isPlaylistMode(): boolean",
+    "setPlaylistMode(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "getSpawnLimit(org.bukkit.entity.SpawnCategory): int [for removal]",
+    "getTicksPerSpawns(org.bukkit.entity.SpawnCategory): int [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.damage.DamageType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.Effect",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "DROWNED_TO_ZOMBIE: org.bukkit.Effect",
+    "FROSTBITE_TO_ZOMBIE: org.bukkit.Effect",
+    "ICICLE_LAND: org.bukkit.Effect",
+    "ZOMBIE_TO_FROSTBITE: org.bukkit.Effect"
+   ],
+   "deprecated": [
+    "DISPENSER_PROJECTILE_LAUNCH: org.bukkit.Effect [for removal]",
+    "FIREWORK_SHOOT: org.bukkit.Effect [for removal]",
+    "WIND_CHARGE_SHOOT: org.bukkit.Effect [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Cat$SoundVariant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Cat$Type",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Chicken$SoundVariant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Chicken$Variant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Cow$SoundVariant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Cow$Variant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "FROSTBITE: org.bukkit.entity.EntityType",
+    "ICE_BALL: org.bukkit.entity.EntityType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Frog$Variant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Frostbite",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.IceBall",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Pig$SoundVariant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Pig$Variant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.SulfurCube$Archetype",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ],
+   "added": [
+    "COLD: org.bukkit.entity.SulfurCube$Archetype"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Villager$Type",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Wolf$SoundVariant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Wolf$Variant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.ZombieNautilus$Variant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.server.ServerListPingEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.String, java.net.SocketAddress, net.kyori.adventure.text.Component, int, int, java.lang.String)",
+    "<init>(java.lang.String, java.net.SocketAddress, net.kyori.adventure.text.Component, int, java.lang.String)",
+    "getContact(): java.lang.String",
+    "setContact(java.lang.String)"
+   ],
+   "removed": [
+    "<init>(java.lang.String, java.net.SocketAddress, net.kyori.adventure.text.Component, int)",
+    "<init>(java.lang.String, java.net.SocketAddress, net.kyori.adventure.text.Component, int, int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Fluid",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ],
+   "removed": [
+    "FLOWING_LAVA: org.bukkit.Fluid",
+    "FLOWING_WATER: org.bukkit.Fluid"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.structure.Structure",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.structure.StructureType",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ItemType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BRITTLE_ICE: org.bukkit.inventory.ItemType$Typed",
+    "CALCITE_PILLAR: org.bukkit.inventory.ItemType$Typed",
+    "CALCITE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "CALCITE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "CALCITE_WALL: org.bukkit.inventory.ItemType$Typed",
+    "CHISELED_PACKED_ICE: org.bukkit.inventory.ItemType$Typed",
+    "CHISELED_SOULSHALE: org.bukkit.inventory.ItemType$Typed",
+    "FROSTBITE_SPAWN_EGG: org.bukkit.inventory.ItemType$Typed",
+    "ICE_BALL: org.bukkit.inventory.ItemType$Typed",
+    "ICE_CRYSTAL: org.bukkit.inventory.ItemType$Typed",
+    "ICICLE: org.bukkit.inventory.ItemType$Typed",
+    "MUSIC_DISC_FLURRY: org.bukkit.inventory.ItemType$Typed",
+    "PACKED_ICE_BRICKS: org.bukkit.inventory.ItemType$Typed",
+    "PACKED_ICE_BRICK_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "PACKED_ICE_BRICK_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "PACKED_ICE_BRICK_WALL: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE_BRICKS: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE_BRICK_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE_BRICK_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE_BRICK_WALL: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "POLISHED_CALCITE_WALL: org.bukkit.inventory.ItemType$Typed",
+    "SNOW_BRICKS: org.bukkit.inventory.ItemType$Typed",
+    "SNOW_BRICK_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "SNOW_BRICK_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "SNOW_BRICK_WALL: org.bukkit.inventory.ItemType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.MenuType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ],
+   "added": [
+    "JUKEBOX: org.bukkit.inventory.MenuType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.trim.TrimMaterial",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.trim.TrimPattern",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.view.builder.InventoryViewBuilder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "validator(java.util.function.Predicate): org.bukkit.inventory.view.builder.InventoryViewBuilder"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.view.builder.LocationInventoryViewBuilder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "validator(java.util.function.Predicate): org.bukkit.inventory.view.builder.LocationInventoryViewBuilder"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.view.builder.MerchantInventoryViewBuilder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "validator(java.util.function.Predicate): org.bukkit.inventory.view.builder.MerchantInventoryViewBuilder"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.view.JukeboxView",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.JukeboxSong",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ],
+   "added": [
+    "FLURRY: org.bukkit.JukeboxSong"
+   ]
+  },
+  {
+   "name": "org.bukkit.loot.LootContext",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "builder(org.bukkit.World): org.bukkit.loot.LootContext$Builder",
+    "get(io.papermc.paper.loot.LootContextKey$Valued): java.lang.Object",
+    "getOrThrow(io.papermc.paper.loot.LootContextKey$Valued): java.lang.Object",
+    "getRandom(): java.util.Random",
+    "getWorld(): org.bukkit.World",
+    "has(io.papermc.paper.loot.LootContextKey): boolean",
+    "keySet(): java.util.Set",
+    "toBuilder(): org.bukkit.loot.LootContext$Builder"
+   ],
+   "deprecated": [
+    "DEFAULT_LOOT_MODIFIER: int",
+    "getKiller(): org.bukkit.entity.HumanEntity",
+    "getLocation(): org.bukkit.Location",
+    "getLootedEntity(): org.bukkit.entity.Entity"
+   ]
+  },
+  {
+   "name": "org.bukkit.loot.LootContext$Builder",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "with(io.papermc.paper.loot.LootContextKey$NonValued): org.bukkit.loot.LootContext$Builder",
+    "with(io.papermc.paper.loot.LootContextKey$Valued, java.lang.Object): org.bukkit.loot.LootContext$Builder",
+    "withRandom(java.util.Random): org.bukkit.loot.LootContext$Builder",
+    "without(io.papermc.paper.loot.LootContextKey): org.bukkit.loot.LootContext$Builder"
+   ],
+   "deprecated": [
+    "<init>(org.bukkit.Location)",
+    "killer(org.bukkit.entity.HumanEntity): org.bukkit.loot.LootContext$Builder",
+    "lootedEntity(org.bukkit.entity.Entity): org.bukkit.loot.LootContext$Builder"
+   ]
+  },
+  {
+   "name": "org.bukkit.loot.LootTable",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "allowedContextKeys(): java.util.Set",
+    "fillInventory(org.bukkit.inventory.Inventory, org.bukkit.loot.LootContext)",
+    "isValidContext(org.bukkit.loot.LootContext$Builder): boolean",
+    "isValidContext(org.bukkit.loot.LootContext): boolean",
+    "populateLoot(org.bukkit.loot.LootContext): java.util.Collection",
+    "requiredContextKeys(): java.util.Set"
+   ],
+   "deprecated": [
+    "fillInventory(org.bukkit.inventory.Inventory, java.util.Random, org.bukkit.loot.LootContext)",
+    "populateLoot(java.util.Random, org.bukkit.loot.LootContext): java.util.Collection"
+   ]
+  },
+  {
+   "name": "org.bukkit.map.MapCursor$Type",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BRITTLE_ICE: org.bukkit.Material",
+    "CALCITE_PILLAR: org.bukkit.Material",
+    "CALCITE_SLAB: org.bukkit.Material",
+    "CALCITE_STAIRS: org.bukkit.Material",
+    "CALCITE_WALL: org.bukkit.Material",
+    "CHISELED_PACKED_ICE: org.bukkit.Material",
+    "CHISELED_SOULSHALE: org.bukkit.Material",
+    "FROSTBITE_SPAWN_EGG: org.bukkit.Material",
+    "ICE_BALL: org.bukkit.Material",
+    "ICE_CRYSTAL: org.bukkit.Material",
+    "ICICLE: org.bukkit.Material",
+    "MUSIC_DISC_FLURRY: org.bukkit.Material",
+    "PACKED_ICE_BRICKS: org.bukkit.Material",
+    "PACKED_ICE_BRICK_SLAB: org.bukkit.Material",
+    "PACKED_ICE_BRICK_STAIRS: org.bukkit.Material",
+    "PACKED_ICE_BRICK_WALL: org.bukkit.Material",
+    "POLISHED_CALCITE: org.bukkit.Material",
+    "POLISHED_CALCITE_BRICKS: org.bukkit.Material",
+    "POLISHED_CALCITE_BRICK_SLAB: org.bukkit.Material",
+    "POLISHED_CALCITE_BRICK_STAIRS: org.bukkit.Material",
+    "POLISHED_CALCITE_BRICK_WALL: org.bukkit.Material",
+    "POLISHED_CALCITE_SLAB: org.bukkit.Material",
+    "POLISHED_CALCITE_STAIRS: org.bukkit.Material",
+    "POLISHED_CALCITE_WALL: org.bukkit.Material",
+    "SNOW_BRICKS: org.bukkit.Material",
+    "SNOW_BRICK_SLAB: org.bukkit.Material",
+    "SNOW_BRICK_STAIRS: org.bukkit.Material",
+    "SNOW_BRICK_WALL: org.bukkit.Material"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "FREEZING: org.bukkit.Particle"
+   ],
+   "removed": [
+    "ITEM_SNOWBALL: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectType",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "FREEZING: org.bukkit.potion.PotionEffectType"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "FREEZING: org.bukkit.potion.PotionType",
+    "LONG_FREEZING: org.bukkit.potion.PotionType"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "getTagValues(io.papermc.paper.registry.tag.TagKey): java.util.Collection [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getContact(): java.lang.String"
+   ],
+   "deprecated": [
+    "getSpawnLimit(org.bukkit.entity.SpawnCategory): int [for removal]",
+    "getTicksPerSpawns(org.bukkit.entity.SpawnCategory): int [for removal]",
+    "reloadPermissions() [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server$Spigot",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getBukkitConfig(): org.bukkit.configuration.file.YamlConfiguration",
+    "getConfig(): org.bukkit.configuration.file.YamlConfiguration",
+    "getPaperConfig(): org.bukkit.configuration.file.YamlConfiguration",
+    "getSpigotConfig(): org.bukkit.configuration.file.YamlConfiguration"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BLOCK_BLUE_ICE_BREAK: org.bukkit.Sound",
+    "BLOCK_BLUE_ICE_FALL: org.bukkit.Sound",
+    "BLOCK_BLUE_ICE_HIT: org.bukkit.Sound",
+    "BLOCK_BLUE_ICE_PLACE: org.bukkit.Sound",
+    "BLOCK_BLUE_ICE_STEP: org.bukkit.Sound",
+    "BLOCK_BRITTLE_ICE_BREAK: org.bukkit.Sound",
+    "BLOCK_BRITTLE_ICE_CRACK: org.bukkit.Sound",
+    "BLOCK_BRITTLE_ICE_FALL: org.bukkit.Sound",
+    "BLOCK_BRITTLE_ICE_HIT: org.bukkit.Sound",
+    "BLOCK_BRITTLE_ICE_PLACE: org.bukkit.Sound",
+    "BLOCK_BRITTLE_ICE_STEP: org.bukkit.Sound",
+    "BLOCK_CHISELED_SOULSHALE_BREAK: org.bukkit.Sound",
+    "BLOCK_CHISELED_SOULSHALE_FALL: org.bukkit.Sound",
+    "BLOCK_CHISELED_SOULSHALE_HIT: org.bukkit.Sound",
+    "BLOCK_CHISELED_SOULSHALE_PLACE: org.bukkit.Sound",
+    "BLOCK_CHISELED_SOULSHALE_STEP: org.bukkit.Sound",
+    "BLOCK_FROSTED_ICE_BREAK: org.bukkit.Sound",
+    "BLOCK_FROSTED_ICE_FALL: org.bukkit.Sound",
+    "BLOCK_FROSTED_ICE_HIT: org.bukkit.Sound",
+    "BLOCK_FROSTED_ICE_PLACE: org.bukkit.Sound",
+    "BLOCK_FROSTED_ICE_STEP: org.bukkit.Sound",
+    "BLOCK_ICE_AMBIENT: org.bukkit.Sound",
+    "BLOCK_ICE_BREAK: org.bukkit.Sound",
+    "BLOCK_ICE_CRYSTAL_AMBIENT: org.bukkit.Sound",
+    "BLOCK_ICE_CRYSTAL_BREAK: org.bukkit.Sound",
+    "BLOCK_ICE_CRYSTAL_FALL: org.bukkit.Sound",
+    "BLOCK_ICE_CRYSTAL_HIT: org.bukkit.Sound",
+    "BLOCK_ICE_CRYSTAL_PLACE: org.bukkit.Sound",
+    "BLOCK_ICE_CRYSTAL_STEP: org.bukkit.Sound",
+    "BLOCK_ICE_FALL: org.bukkit.Sound",
+    "BLOCK_ICE_HIT: org.bukkit.Sound",
+    "BLOCK_ICE_PLACE: org.bukkit.Sound",
+    "BLOCK_ICE_STEP: org.bukkit.Sound",
+    "BLOCK_ICICLE_BREAK: org.bukkit.Sound",
+    "BLOCK_ICICLE_FALL: org.bukkit.Sound",
+    "BLOCK_ICICLE_HIT: org.bukkit.Sound",
+    "BLOCK_ICICLE_LAND: org.bukkit.Sound",
+    "BLOCK_ICICLE_PLACE: org.bukkit.Sound",
+    "BLOCK_ICICLE_STEP: org.bukkit.Sound",
+    "BLOCK_PACKED_ICE_BREAK: org.bukkit.Sound",
+    "BLOCK_PACKED_ICE_FALL: org.bukkit.Sound",
+    "BLOCK_PACKED_ICE_HIT: org.bukkit.Sound",
+    "BLOCK_PACKED_ICE_PLACE: org.bukkit.Sound",
+    "BLOCK_PACKED_ICE_STEP: org.bukkit.Sound",
+    "ENTITY_CHICKEN_PICKY_STEP: org.bukkit.Sound",
+    "ENTITY_DROWNED_CONVERTED_TO_ZOMBIE: org.bukkit.Sound",
+    "ENTITY_FROSTBITE_AMBIENT: org.bukkit.Sound",
+    "ENTITY_FROSTBITE_CONVERTED_TO_ZOMBIE: org.bukkit.Sound",
+    "ENTITY_FROSTBITE_DEATH: org.bukkit.Sound",
+    "ENTITY_FROSTBITE_HURT: org.bukkit.Sound",
+    "ENTITY_FROSTBITE_STEP: org.bukkit.Sound",
+    "ENTITY_FROSTBITE_THROW: org.bukkit.Sound",
+    "ENTITY_ICE_BALL_BREAK: org.bukkit.Sound",
+    "ENTITY_ICE_BALL_THROW: org.bukkit.Sound",
+    "ENTITY_PARROT_IMITATE_FROSTBITE: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_CONVERTED_TO_FROSTBITE: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_RIDING: org.bukkit.Sound",
+    "EVENT_MOB_EFFECT_FREEZING: org.bukkit.Sound",
+    "MUSIC_DISC_FLURRY: org.bukkit.Sound",
+    "create(java.util.function.Consumer): org.bukkit.Sound",
+    "create(net.kyori.adventure.key.Key, java.lang.Float): org.bukkit.Sound",
+    "getFixedRange(): java.lang.Float",
+    "location(): net.kyori.adventure.key.Key"
+   ],
+   "removed": [
+    "INTENTIONALLY_EMPTY: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ENTITY_TYPES_DOES_NOT_BREAK_BRITTLE_ICE: org.bukkit.Tag",
+    "ENTITY_TYPES_IMMUNE_TO_FREEZING: org.bukkit.Tag",
+    "ENTITY_TYPES_IMMUNE_TO_POISON: org.bukkit.Tag",
+    "ENTITY_TYPES_IMMUNE_TO_REGENERATION: org.bukkit.Tag",
+    "ENTITY_TYPES_IMMUNE_TO_WEAKNESS: org.bukkit.Tag",
+    "ENTITY_TYPES_IMMUNE_TO_WITHER: org.bukkit.Tag",
+    "FACE_OCCLUDING_ICE_BLOCKS: org.bukkit.Tag",
+    "FLUIDS_SWIMMABLE: org.bukkit.Tag",
+    "ICE_CAVE_ORE_REPLACEABLES: org.bukkit.Tag",
+    "ICE_CREVASSE_REPLACEABLES: org.bukkit.Tag",
+    "ITEMS_FROSTBITE_PREFERRED_WEAPONS: org.bukkit.Tag",
+    "ITEMS_JUKEBOX_CONTAINERS: org.bukkit.Tag",
+    "ITEMS_KNOCKS_BACK_PLAYERS_EVEN_WITH_ZERO_DAMAGE: org.bukkit.Tag",
+    "ITEMS_SHEEP_WOOL_DYES: org.bukkit.Tag",
+    "ITEMS_SULFUR_CUBE_ARCHETYPE_COLD: org.bukkit.Tag",
+    "JUKEBOX_CONTAINERS: org.bukkit.Tag",
+    "LARGE_ICICLE_REPLACEABLE: org.bukkit.Tag",
+    "MELTS_ICICLE_ABOVE: org.bukkit.Tag",
+    "PATHFINDING_AVOID_IN_AIR: org.bukkit.Tag",
+    "PATHFINDING_DAMAGE_CAUTIOUS: org.bukkit.Tag",
+    "PATHFINDING_DAMAGING: org.bukkit.Tag",
+    "PATHFINDING_DROP_DOWN: org.bukkit.Tag",
+    "PATHFINDING_LEAVES: org.bukkit.Tag",
+    "PATHFINDING_OPEN: org.bukkit.Tag",
+    "PATHFINDING_POWDER_SNOW: org.bukkit.Tag",
+    "PATHFINDING_RAILS: org.bukkit.Tag",
+    "PATHFINDING_STICKY: org.bukkit.Tag",
+    "TRIGGERS_AMBIENT_ICE_BLOCK_SOUNDS: org.bukkit.Tag",
+    "TRIGGERS_AMBIENT_ICE_CRYSTAL_SOUNDS: org.bukkit.Tag",
+    "WALL_SIDE_SHAPE_OVERRIDE: org.bukkit.Tag"
+   ],
+   "removed": [
+    "ENTITY_TYPES_IGNORES_POISON_AND_REGEN: org.bukkit.Tag"
+   ],
+   "deprecated": [
+    "ENTITY_TYPES_FREEZE_IMMUNE_ENTITY_TYPES: org.bukkit.Tag [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.tag.DamageTypeTags",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CANNOT_HURT_PERCHING_ENDER_DRAGON: org.bukkit.Tag",
+    "NO_HURT_SOUND: org.bukkit.Tag"
+   ]
+  }
+ ]
+}

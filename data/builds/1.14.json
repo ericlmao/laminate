@@ -1,0 +1,211 @@
+[
+ {
+  "id": 2,
+  "time": "2019-05-07T15:39:08.336Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 3,
+  "time": "2019-05-07T15:46:13.666Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "521276836f911f4988ea5e8f6c36804f48f5f2d9",
+    "time": "2019-05-07T15:45:01Z",
+    "message": "make version command track the correct version"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2019-05-07T17:14:38.645Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "389c72c62e771678e13a024b0aaec5795ad2a6a9",
+    "time": "2019-05-07T17:13:52Z",
+    "message": "Fix TimingsExport throwing an IAE due to legacy API usage"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "1970-01-01T00:00:00Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 6,
+  "time": "2019-05-07T17:31:44.760Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 7,
+  "time": "2019-05-07T18:57:24.763Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "427078900ebedd41124893de595dca2e5ff9d2d8",
+    "time": "2019-05-07T18:56:32Z",
+    "message": "Fix a ClassCastException from shooting fireworks"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2019-05-08T01:54:16.635Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8191255cfa496035082bff9d16b109636443e26c",
+    "time": "2019-05-08T01:49:41Z",
+    "message": "Use WorldServer#entitesById for entity iteration\nWorldServer#globalEntityList is not the actual list of entities in a\nworld"
+   },
+   {
+    "sha": "240098ffc9872561ddd61c108e9d92588d499e66",
+    "time": "2019-05-08T01:43:07Z",
+    "message": "Fix legacy checks for plugins"
+   },
+   {
+    "sha": "4ebd1808aa11ee5206e8c797198ebfc9ec59b26f",
+    "time": "2019-05-08T01:13:24Z",
+    "message": "Actually write to the tracker field on entity\nperhaps we can also look into removing this modification altogether"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2019-05-09T07:24:36.767Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7f9b65035a52f6cf96590e42af99c36150897c75",
+    "time": "2019-05-09T07:20:01Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: fe0cadf0 Add BlockShearEntityEvent for Dispensers\nshearing Sheep 90e5cca3 SPIGOT-4892: Allow to set the currently viewed\npage of a book on a lectern inventory a30337f7 SPIGOT-4887: Villager\nlevel minimum is 1 d88d828c SPIGOT-4886: Villager type SNOWY should be\nnamed SNOW\nCraftBukkit Changes: 6ceffb0d SPIGOT-4895: Bed doesn't explode in Nether\nand The End ee881847 SPIGOT-4888: setSleepingIgnored resets the night\neven when there is no one in a bed 15e02b40 SPIGOT-4890:\nEntityDeathEvent fires twice when breaking an armor stand in survival\nmode b38a3c33 Add BlockShearEntityEvent for Dispensers shearing Sheep \n70ebefca SPIGOT-4891: LecternInventory.getType() should return\nInventoryType.LECTERN 0036d1b7 SPIGOT-4887: Villager level minimum is 1"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2019-05-09T14:24:17.970Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a72509fbe1aa4077776d504dc7337af36c055646",
+    "time": "2019-05-09T14:23:52Z",
+    "message": "Fix accidental reversion of patches, oops"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2019-05-09T14:37:28.006Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e0d8e0dde576d400eb5f1c19e05dfbfdac2362cd",
+    "time": "2019-05-09T14:36:43Z",
+    "message": "fix missing reversion of api patch\n(Let's pretend you didn't see this)"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2019-05-10T15:49:12.053Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "994679a0c9f9cd302b51d362f7b44f29baa04077",
+    "time": "2019-05-10T15:48:58Z",
+    "message": "Fix patch \"Faster redstone torch rapid clock removal\" (#2014)\nTux pointed out the patch still has O(n^2) time complexity since\nsublist class in arraylist does not override clear() from\nwhich uses a forward moving iterator to clear\n Resolved by using a peek and poll from ArrayDeque.\n This patch also removes the useless WeakHashMap which holds\n(it mapped world->list) and replaces it with a"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2019-05-10T17:45:32.479Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "026210202b3730578439228482f15e2140abd978",
+    "time": "2019-05-10T17:42:33Z",
+    "message": "Fix MCUtils and other calls to postTaskOnMain\nMethod changed changed it's role to providing a TickTask object which \nisn't automatically scheduled onto the server"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2019-05-10T18:12:02.559Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "150fb7cda883a13de88948590afdb5954e10143d",
+    "time": "2019-05-10T18:11:17Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 7d29eb5e SPIGOT-4899: Horse inventory title not set"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2019-05-10T19:07:39.114Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1183f1aa1e46e3e688e80932adb69e60eb96854e",
+    "time": "2019-04-27T19:05:20Z",
+    "message": "Fix itemframe sound on change"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2019-05-13T03:58:06.974Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4f47cbdb77c537042a2ce2874f94ce0304359c3d",
+    "time": "2019-05-13T03:57:49Z",
+    "message": "Fix MC-151674 Close RegionFiles when they get evicted from cache\nhttps://bugs.mojang.com/browse/MC-151674"
+   },
+   {
+    "sha": "da850bab55116dca172943b0a962671c768b6e74",
+    "time": "2019-05-13T03:57:49Z",
+    "message": "Review EntityPathfindEvent\nAdd missing target forward"
+   },
+   {
+    "sha": "a2db4c09a20fbce4bc95d99163fd342adc68539f",
+    "time": "2019-05-13T03:57:49Z",
+    "message": "Remove TODO on Add more Zombie API\nTesting in game verified the zombie's arms raise and fall correctly when\nusing the API. Renamed the OBFHELPER since the method is placed on\nEntityInsentient\n(since we want to conflict on changes)."
+   },
+   {
+    "sha": "a22dfd8c16e98add6d75369d76e4bc09a48e058e",
+    "time": "2019-05-13T03:57:49Z",
+    "message": "Remove TODO on Add ray tracing methods to LivingEntity\nNote: The entity parameter stays 'this' since we want the block the \nentity is targetting. This can change based on the block the player has\nin their hand (see scaffholding). With a scaffhold in hand, the \nscaffhold blocks in the world become solid 1x1x1 cubes, and without they \nfollow their model's shape."
+   },
+   {
+    "sha": "dc97f7d40182b7533f4cb037ceac55164a08ff04",
+    "time": "2019-05-13T03:57:49Z",
+    "message": "Fix TODOs in Optional TNT doesn't move in water\nTurns out the doWaterMovement method was never called. Moved the tracker\nupdates into tick() and delete doWaterMovement"
+   },
+   {
+    "sha": "5a44b38dc59e0153563e1604719cd32500fb2753",
+    "time": "2019-05-13T03:57:49Z",
+    "message": "Resolve TODO on PlayerNaturallySpawnCreaturesEvent\n- Add missing isCancelled check\nWe don't need to worry about going out of range of int since the value\nis clamped to view distance, and view distance is clamped to 33"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2019-05-13T04:07:57.110Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5e7cfaf718b47be02eefa15589f9b081d3245054",
+    "time": "2019-05-13T04:06:28Z",
+    "message": "Add comment to MC-151674 fix\n[11:00 PM] kashike: <snip> missed // Paper - MC-151674 comment here"
+   }
+  ]
+ }
+]

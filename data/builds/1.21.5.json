@@ -1,0 +1,1432 @@
+[
+ {
+  "id": 1,
+  "time": "2025-04-12T15:39:32.527Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f00727c57e564f3a8cb875183a54142feb693db7",
+    "time": "2025-04-12T15:27:00Z",
+    "message": "1.21.5\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: MiniDigger | Martin <admin@minidigger.dev>\nCo-authored-by: Nassim Jahnke <nassim@njahnke.dev>\nCo-authored-by: Noah van der Aa <ndvdaa@gmail.com>\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>\nCo-authored-by: Shane Freeder <theboyetronic@gmail.com>\nCo-authored-by: Spottedleaf <Spottedleaf@users.noreply.github.com>\nCo-authored-by: Tamion <70228790+notTamion@users.noreply.github.com>\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>\n"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "time": "2025-04-12T17:05:45.074Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8eede4bb8a394f5c1d20f4f1a47232db6321b987",
+    "time": "2025-04-12T16:59:52Z",
+    "message": "Fix AbstractHorse get/setSaddle\nFixes #12412\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2025-04-12T17:19:34.166Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "93b6829e834cb375781ed62e8bd8ce2b6a77db70",
+    "time": "2025-04-12T17:14:13Z",
+    "message": "Also fix AbstractHorse getSize and isEmpty\n"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2025-04-12T17:51:14.726Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f517267c0cde36a82419ebe04038d77424779acc",
+    "time": "2025-04-12T17:44:48Z",
+    "message": "Add passthrough for air serialization\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2025-04-13T09:56:29.043Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4511edb84951d8b7251f288bfa2c6c3f90d47c68",
+    "time": "2025-04-13T09:28:03Z",
+    "message": "[ci skip] Don't promote checking enchantment by legacy lore (#12421)\n\n"
+   },
+   {
+    "sha": "8f62e0fb3158817d412ee7f6aa901c00b0966623",
+    "time": "2025-04-13T09:41:59Z",
+    "message": "Correctly order getArmorContents\n\nMojangs EQUIPMENT_SLOT_MAPPING uses an Int2ObjectArrayMap and hence\ntechnically does provide iteration stability, however it is filled from\na MapN, which destroys the well order of the entries.\nTo iterate from smallest to largest inventory index correctly, this\ncommit introduces a sorted array based on the EQUIPMENT_SLOT_MAPPING.\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2025-04-14T07:07:24.011Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "652cea57e8eb4238287f0e091cda3ec2370711a4",
+    "time": "2025-04-14T07:00:24Z",
+    "message": "Allow `getAsString()`-ing non-persistent entities (#12424)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2025-04-14T07:25:37.362Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "de64e70458ee05f6a34c9c9e2129176a4b360f9a",
+    "time": "2025-04-14T07:19:47Z",
+    "message": "Update spark\n"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2025-04-14T08:25:05.151Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1b889688a5861b7770970b75c6b7183ba7f22164",
+    "time": "2025-04-14T08:12:48Z",
+    "message": "Add Entity#isTrackedBy (#12332)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2025-04-14T09:37:19.962Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8ff94c63443cdc61f4b3e8ae8ea29a05a827b73d",
+    "time": "2025-04-14T08:16:12Z",
+    "message": "Update a bunch of dependencies\nEither to match Vanilla or to update our own\n"
+   },
+   {
+    "sha": "79036210c185eb685da2deddd8200982226bded0",
+    "time": "2025-04-14T08:24:42Z",
+    "message": "Remove json-simple imports from API, keep it as implementation in server\n"
+   },
+   {
+    "sha": "dcb755acc6a22a1476fe472cd749f6c20c91bc6c",
+    "time": "2025-04-14T09:28:43Z",
+    "message": "Update log4j jd link\nNo longer available on javadoc.io apparently after 2.20.0\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2025-04-14T09:55:12.900Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "91bfb6fb7e7106fe6bd02b7131d5b5adcb476846",
+    "time": "2025-04-14T09:47:27Z",
+    "message": "Fix freeze locked (#12434)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2025-04-14T11:27:45.114Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "121a7bf4ebd42beb9285a694039c2868b4148b07",
+    "time": "2025-04-14T11:21:14Z",
+    "message": "Make GameRule a FeatureDependant (#12429)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2025-04-14T11:35:34.600Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7d5695d7745ef05b4cad5e089d54b8d217b000f7",
+    "time": "2025-04-14T11:23:39Z",
+    "message": "Improve ItemMeta#hasCustomModelData compatibility (#12414)\n\nPorts the follow commits from spigot to paper.\nAll credits to go the respective commit authors listed below.\n\nBukkit: 47480cd07c0957a94b220f3087b851594b063e54\nCraftBukkit: c6c8165aa0d5679b9b015b209c1645a222f8c3a6\nCraftBukkit: d275d3b96e041f6421f3bb7de1e6022ea8be5456\n\nBy: md_5 <git@md-5.net>\nBy: Doc <nachito94@msn.com>"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2025-04-14T15:10:51.453Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "de410d13ef18d429d98549924be5431e6ce14b26",
+    "time": "2025-04-14T15:05:01Z",
+    "message": "Fix reobf mappings regression in GameRules.Type (#12437)\n\nThe recent commit 121a7bf4ebd42beb9285a694039c2868b4148b07 added\nthe interface FeatureElement to the GameRules.Type class to expose the\nstored feature flags of gamerules.\nThis however messed with the reobf mappings spigot uses, as the now\noverridden method requiredFeatures needs to be mapped to the same\nobfuscated name as FeatureElement#requiredFeatures.\n\nTo avoid having this in the mappings patch, the commit removes the\ninheritance again and instead exposes a wrapper method."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2025-04-14T15:31:00.312Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "33e8928f537678ec963c89b4ea7d05f0fa08cd8a",
+    "time": "2025-04-14T15:24:19Z",
+    "message": "Add support for bonus chest configuration in WorldCreator (#12344)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2025-04-14T15:37:33.626Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "723b511fe1fdd74e5bbf73d8fadbfe2734591cfd",
+    "time": "2025-04-14T15:28:29Z",
+    "message": "Clone exit location passed to teleport event (#12354)\n\nThe exit location passed to PlayerTeleportEvent/PlayerTeleportEndGatewayEvent in ServerPlayer#teleport(TeleportTransition) needs to be cloned, as it is later compared in case it was changed. Not cloning it results in the ability for plugins to mutate it but such changes will be ignored, as the instance of the Location being the same results in a successful equality check.\n\nIt is not necessary to clone the location in other instantiations of the event (or subclasses) as those are not compared afterwards to change the outcome."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2025-04-14T16:37:44.288Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ed322043d00290213ebfefd0bd022ce28a9538cc",
+    "time": "2025-04-14T16:31:39Z",
+    "message": "Clone blockpos in InsideBlockEffectApplier record\n"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2025-04-14T17:49:24.961Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6b4ad082593ab8e0e52501badacc38df58dbab92",
+    "time": "2025-04-14T17:43:19Z",
+    "message": "Add PlayerRespawnEvent#isMissingRespawnBlock (#12422)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2025-04-14T20:17:29.600Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c0bd5688b53672eeeb63ed19ec76af2e2dc629b9",
+    "time": "2025-04-14T20:12:09Z",
+    "message": "Add logic for Human canUseEquipmentSlot (#12433)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2025-04-15T08:37:57.391Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a55345f9911da8674139f1705641027ea97fa9b3",
+    "time": "2025-04-15T08:30:44Z",
+    "message": "Add support for deserializing manually deserialized items, also add caller note\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2025-04-15T15:01:08.680Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2948eb296d2b47e89cdf9a61b079e71251991eae",
+    "time": "2025-04-15T14:54:10Z",
+    "message": "Mitigate an issue when loading a spigot config with null spam exclusion entries\n"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2025-04-16T18:35:05Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6c2b0378fe8c105dd9636ca8b4fa6b09b8dfa244",
+    "time": "2025-04-16T18:26:53Z",
+    "message": "Use correct saved data key for maps\n"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2025-04-19T19:59:07.690Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "89cdcba5730ae2197b32788f8c3bf1aa9f472531",
+    "time": "2025-04-17T17:27:57Z",
+    "message": "[ci skip] Replace wiki mention for BlockType#isOccluding (#12446)\n\n"
+   },
+   {
+    "sha": "5f0b82925e06c90400b4069631b15c8f2c47c76d",
+    "time": "2025-04-19T19:40:59Z",
+    "message": "Re-add chunk position check to regionfile recalculation patch\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2025-04-21T18:32:52.887Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "04b91129a5c41083901caef5a55677bdb8406065",
+    "time": "2025-04-21T18:28:15Z",
+    "message": "Update projects dependents GitHub Action (#12436)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2025-04-21T18:44:24.427Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "def0532ffcd44bb08dc87c89af505d460403658d",
+    "time": "2025-04-21T18:38:07Z",
+    "message": "Fix writing headers and update to be more papery (#12459)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2025-04-22T09:36:40.076Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d22644aadac02cf7aab1c755788180ef151b69fd",
+    "time": "2025-04-22T09:30:00Z",
+    "message": "Expand cooldown API (#12435)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2025-04-22T09:51:21.128Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "df429932caf97447417ef92695ee55db63c0f5ea",
+    "time": "2025-04-22T09:44:55Z",
+    "message": "Fix floating warning log when the kick event is canceled (#12374)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2025-04-22T20:14:27.435Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a820bdaeb9923ebeeab42259fcb071b65e72ee58",
+    "time": "2025-04-22T11:55:41Z",
+    "message": "[ci skip] Some javadoc fixes\n\n"
+   },
+   {
+    "sha": "55f20209262cb196976e18d155551fb13c3d1554",
+    "time": "2025-04-22T20:08:29Z",
+    "message": "Fix CCE in LingeringPotionSplashEvent (#12463)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2025-04-24T12:07:49.093Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1410a22bb205c0868d03e305242799b4bd791225",
+    "time": "2025-04-24T11:59:28Z",
+    "message": "Fix passengers sending when riding players\nFixes #12468\n"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2025-04-24T15:02:51.646Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "767868ddbf7667f2c8c587f1947d5110dccb22e3",
+    "time": "2025-04-24T14:57:20Z",
+    "message": "Fix some components (#12457)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2025-04-24T16:15:11.911Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9cddf136d78aa9293b3a7fbc426922785a42bfa8",
+    "time": "2025-04-24T16:10:13Z",
+    "message": "Fix portal create event block list (#12373)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2025-04-24T20:45:09.661Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a112d370253a47b53721f290dcc74a28ce2d6d2e",
+    "time": "2025-04-24T20:39:33Z",
+    "message": "Fix horse_variant and tropical_fish_pattern (#12472)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2025-04-25T08:52:39.097Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a211ac2ec5cdbcdff98d6aa46eb95a87c2ca3475",
+    "time": "2025-04-25T08:46:06Z",
+    "message": "Remove unused warning (#12478)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2025-04-25T08:59:57.146Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ae512811db82f5bfdab33cd96aefb66150d9015e",
+    "time": "2025-04-25T08:48:24Z",
+    "message": "Add isSuffocating to Block and BlockState (#12445)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2025-04-25T09:30:25.303Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3409e2d73fdb2ef5f1c6d7896a38f77919bfc6eb",
+    "time": "2025-04-25T09:25:05Z",
+    "message": "Mace was not included in the ENCHANTABLE MaterialSetTag (#12476)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2025-04-25T12:33:23.277Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1cfc96bcf7bcce7c0215c9d0064d9b1d526fd9b0",
+    "time": "2025-04-25T12:26:56Z",
+    "message": "Add keyStream() API to registries (#12479)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "time": "2025-04-26T14:42:27.013Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3222985e438261bd13d0b74e81d0e37158e083f1",
+    "time": "2025-04-25T18:06:10Z",
+    "message": "[ci skip] Rebuild patches\n"
+   },
+   {
+    "sha": "deaccd2c42a42ad6e47fd9597a78e9511496c949",
+    "time": "2025-04-26T14:01:06Z",
+    "message": "[ci skip] Add file reference url to help.yml (#12481)\n\n"
+   },
+   {
+    "sha": "f86b4352282d753a4f6bde405f5a242ec5b0ec95",
+    "time": "2025-04-26T14:34:12Z",
+    "message": "Add vault change state event (#12069)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2025-04-26T21:33:18.639Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3e3b42cdf5bbc99aa25080e60644c702e63c77f1",
+    "time": "2025-04-26T21:26:20Z",
+    "message": "Update player chat session sync (#12382)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2025-04-27T12:18:53.490Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f8fa4f6f5edb299d4769e475496154ea1221a3e1",
+    "time": "2025-04-27T12:12:01Z",
+    "message": "Add method to retrieve FishHook (#12310)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2025-04-27T12:25:41.634Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b9d3147d3be6d8a35fc7fbf1fab922ec73a74636",
+    "time": "2025-04-27T12:19:42Z",
+    "message": "Use correct placed block position for sound (#12410)\n\nPreviously the server attempted to compute the block placed by using the\nBlockPlaceContext. This approach however fails on replacable blocks, as\nthe BlockPlaceContext computes this during its construction, which\nhappened after the actual world modification.\n\nThe commit reworks this approach and now stores metadata in the\nInteractionResult which can later be read.\nThe diff is structured to allow for easy future expansion of the tracked\nmetadata."
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2025-04-28T15:43:28.903Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "952338b33eaaebcc164f54a08c67aeb6b20ceb5e",
+    "time": "2025-04-28T13:00:02Z",
+    "message": "[ci skip] Add missing exception docs to Player#listPlayer (#12488)\n\n"
+   },
+   {
+    "sha": "1db3785307e7e6e3cd64b69a4dca3c9a11a847aa",
+    "time": "2025-04-28T15:22:05Z",
+    "message": "[ci skip] improve javadoc for off-hand swaps through getHotbarButton (#12489)\n\n"
+   },
+   {
+    "sha": "d1810f241cb8e7b24e7eb1d018f97d5af15ea9ea",
+    "time": "2025-04-28T15:36:46Z",
+    "message": "Allow Server#getDefaultGameMode before worlds are initialized (#12490)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2025-04-28T19:29:11.188Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "02d20ff7eb62ceae608ff8d0ed5f75516828e787",
+    "time": "2025-04-28T19:22:33Z",
+    "message": "Fix NPE in Server#getMap before worlds are loaded (#12492)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2025-04-29T13:04:00.578Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9e873f50d3b1d7f81596b1ec01fa9248276e77c2",
+    "time": "2025-04-29T12:57:36Z",
+    "message": "Fix inconsistencies between offline/online spawn position getter (#11960)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2025-04-29T13:44:22.417Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "fc0c3717610e90ea72e38c6fb1ee92e8331b4cc0",
+    "time": "2025-04-29T13:38:11Z",
+    "message": "Fix handling of resultant crafting container from craftItemResult (#12307)\n\nThe result object of overhanging items is based upon a derived view\nof the provided crafting slots, meaning that we need to consider this\nwhen handing back the resultant slots."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2025-04-29T13:50:11.253Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a7a76c8fc7a585c74fde3adac703259ff69254d6",
+    "time": "2025-04-29T13:44:37Z",
+    "message": "Add methods for Armadillo (#12031)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2025-04-30T09:43:56.675Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a74400d92c11ba2c9d117fc475afdc51c1c6f422",
+    "time": "2025-04-30T09:36:52Z",
+    "message": "Update adventure to 4.21.0 (#12499)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2025-04-30T15:56:43.352Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1e930763d226ea771151d67ae8cacc85e92ad085",
+    "time": "2025-04-30T15:50:18Z",
+    "message": "Fix ipv6 loopback addresses being able to get connection throttled (#12155)\n\n"
+   },
+   {
+    "sha": "646b80ca535684620300117636e5cd5ae78e2da1",
+    "time": "2025-04-30T15:51:13Z",
+    "message": "Fix unnecessary map data saves (#12296)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2025-04-30T17:30:57.757Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e663f9998200bada01bea7b82316f120b8cc5e62",
+    "time": "2025-04-30T17:24:33Z",
+    "message": "Add combat tracker API (#11853)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2025-04-30T17:59:48.709Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "cd4fe5b7d06a6b2b08e462318534c8951d22ae43",
+    "time": "2025-04-30T17:30:45Z",
+    "message": "[ci skip] Drop non-applicable ATs (#12498)\n\n"
+   },
+   {
+    "sha": "5acfdd6af4b4da901a32dc845b881985028fdce2",
+    "time": "2025-04-30T17:53:32Z",
+    "message": "Fix save/load NaN Entity Motion (#12269)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2025-04-30T18:08:54.708Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2754d7c3b92e8fe5b04fde42fc62fc44c7737bff",
+    "time": "2025-04-30T18:03:40Z",
+    "message": "Add Throw EntityChangeBlockEvent for BrushableBlockEntity#brush (#12133)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2025-04-30T18:15:14.039Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "567f63ae3451d8232fe4c76a12cce0c0cb139d80",
+    "time": "2025-04-30T18:04:24Z",
+    "message": "Parity for respawn events (#11792)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2025-05-01T01:26:58.920Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "bc3d946fdfaaff540118b98f0b35dadaacfade00",
+    "time": "2025-05-01T01:21:04Z",
+    "message": "Normalizes CraftEntity#toString/getHandle (#12170)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2025-05-01T01:33:38.442Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0e9b94d533f195cb0654ab2b5a9746713769467e",
+    "time": "2025-05-01T01:24:49Z",
+    "message": "Fix ItemStack amount issues with Chat Components (#12216)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2025-05-01T01:49:41.632Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "835b9559134bb6e05cc61a917c7a4c0ebe00ffab",
+    "time": "2025-05-01T01:43:51Z",
+    "message": "Add a method on InventoryView to get the MenuType (#12193)\n\nSince there is a new (better) way to create views for players using MenuType, it would be nice to also be able to get it back from InventoryView after creating."
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2025-05-01T14:07:13.767Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c9411bfb83075d92fbdb74b794e937b59f198716",
+    "time": "2025-05-01T14:00:23Z",
+    "message": "Fix min ItemStack amount check for asHoverEvent (#12505)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2025-05-01T14:14:57.387Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1acf3b3837327b658b3c70a2c4e346c4dc1de2e5",
+    "time": "2025-05-01T14:08:41Z",
+    "message": "Infer block entity data in brigadier blockstate argument (#12197)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2025-05-02T00:18:17.749Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b9b3cd652e1b106fd7feddc1429725a26f6c8252",
+    "time": "2025-05-02T00:11:25Z",
+    "message": "Use components instead of ChatColor in more places  (#12507)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2025-05-02T05:45:12.071Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ec421715edd5b3d9590fe6c48ecebb62971598b5",
+    "time": "2025-05-02T05:39:46Z",
+    "message": "Add missing spaces back (#12508)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2025-05-02T17:02:29.977Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "51345a1cc84f21af20c80a79906905d73ba1b385",
+    "time": "2025-05-02T16:57:18Z",
+    "message": "Correct nullable fall location type\n"
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "time": "2025-05-02T18:50:45.681Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "93246a07308c73630db4708780c244e3558b819f",
+    "time": "2025-05-02T18:43:06Z",
+    "message": "Fix errors when loading raid files without a PDC\n"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "time": "2025-05-02T19:12:31.864Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "cb3ffd0b4ae8228ed34f300f8b0c0dc910e365f9",
+    "time": "2025-05-02T19:02:34Z",
+    "message": "Don't store empty PDCs on raids\n"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "time": "2025-05-02T19:21:28.287Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d637ae85ddd21978a934b2ecdcce142cbccc8f46",
+    "time": "2025-05-02T19:15:58Z",
+    "message": "Fix NoSuchElementException in EntityTransformEvent for slimes (#12510)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "time": "2025-05-02T20:11:55.791Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1074237311360e6145e69e47797657ff079bc9bf",
+    "time": "2025-05-02T20:05:50Z",
+    "message": "Pass correct draw strength for EntityShootBowEvent (#12308)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "time": "2025-05-02T20:20:34.382Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "825685f82ffbb34feee68c0f79ecfa5deed56c3f",
+    "time": "2025-05-02T20:14:27Z",
+    "message": "Add PlayerPickBlockEvent and PlayerPickEntityEvent (#12425)\n\nExtensions of the existing PlayerPickItemEvent that allow more fine grained access to relevant context, like the picked block or the entity."
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "time": "2025-05-02T20:38:04.023Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2bd84f6f0e14bd6ef4ae136655888f877412875d",
+    "time": "2025-05-02T20:31:39Z",
+    "message": "Expand PotionMeta Api to allow getting effective potion colour and effects (#12390)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "time": "2025-05-02T21:24:41.500Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6f1f5b67e044b151feec164e4fad13ce282417c1",
+    "time": "2025-05-02T21:19:15Z",
+    "message": "Fix ArmorStand items for canceled EntityDeathEvent (#12288)\n\nCo-authored-by: Tamion <70228790+notTamion@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "time": "2025-05-03T18:56:50.713Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "88a3a87015f84bcc46ce8b558e9f3b2823eb9107",
+    "time": "2025-05-03T18:51:19Z",
+    "message": "Configurable xp orb merge group count (#12503)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "time": "2025-05-03T19:02:53.055Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "53d1d04ec59b608d212494008ea7c8d55544200d",
+    "time": "2025-05-03T18:52:33Z",
+    "message": "Disable Item Obfuscation for entity related stacks (#12297)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "time": "2025-05-03T20:40:33.449Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c98cd65802fcecfd3db613819e6053e2b8cbdf4f",
+    "time": "2025-05-03T20:33:25Z",
+    "message": "Add configuration interface to expose certain config values (#12273)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "time": "2025-05-06T20:13:19.959Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "42a2a6c2b5f59251b002c40657d56a97a08938bc",
+    "time": "2025-05-06T20:05:00Z",
+    "message": "Supports the ability for commands to be registered internally (#12520)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "time": "2025-05-06T20:50:35.452Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "753cff7c8a47bf52b3ecbeaa0ead7fb712cf0530",
+    "time": "2025-05-06T20:45:17Z",
+    "message": "Improvements for Dump paper commands (#12512)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "time": "2025-05-06T21:19:30.239Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e2da5d2f0a06158bb18eeb943a8f69e3853704f4",
+    "time": "2025-05-06T21:13:00Z",
+    "message": "Registry API for supported Mob Variants (#12417)\n\n---------\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "time": "2025-05-07T00:21:04.264Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ab0253fecd971ad36082e997a6224ab12f269fbb",
+    "time": "2025-05-07T00:14:58Z",
+    "message": "Expand PlayerDeathEvent API (#12221)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "time": "2025-05-07T21:41:03.637Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "cbcf75a57cbfbbb047f096b64fb0fdac5e3baa7d",
+    "time": "2025-05-07T21:33:41Z",
+    "message": "Update visual fire handling with TriState support (#12303)\n\nReplaced the Boolean-based visual fire system with TriState for improved clarity and flexibility, enabling three distinct states: TRUE, FALSE, and NOT_SET. Deprecated older methods in favor of new ones and updated internal handling to reflect these changes. Adjusted serialization and deserialization logic to accommodate the new TriState implementation."
+   },
+   {
+    "sha": "6c3964d2f56ee1f91c1edda5b690f632b6f6800c",
+    "time": "2025-05-07T21:34:58Z",
+    "message": "Properly save level data async (#12530)\n\nPreviously we added a parameter allowing for level data to be saved asynchronously which was then overriden by a vanilla parameter which does the opposite.\n\nThis reverts back to the previous behavior that we were doing before.\n\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "time": "2025-05-08T01:40:13.443Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d2ad2e668d2fdd0bd3f49362b244f37e1f5744f3",
+    "time": "2025-05-08T01:31:25Z",
+    "message": "Add missing EntityLookup#getAllMapped from Moonrise\n\nNot used but the sources should remain synced.\n"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "time": "2025-05-09T15:40:37.837Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "358e72ec0d353fddce4ac99944d668cbee3e8b6c",
+    "time": "2025-05-09T12:47:24Z",
+    "message": "Remove simplify remote item matching stuff for now\nTwas broken for some time and I haven't had time to address it, this may be revisited later in a different way\n"
+   },
+   {
+    "sha": "04ffca0b6ba65b0c711ffc3ac592c2302a48c0a9",
+    "time": "2025-05-09T12:55:41Z",
+    "message": "Also remove CraftPlayer methods\n"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "time": "2025-05-11T20:36:29.064Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a25258190b600c170334dd5071c4cbd6d203ec3c",
+    "time": "2025-05-11T20:28:25Z",
+    "message": "Update mache\n"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "time": "2025-05-15T18:27:02.382Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d683970d40e3da4eb9d44ac0b32a2c1af91bfa41",
+    "time": "2025-05-15T18:17:32Z",
+    "message": "Add FishHookStateChangeEvent (#12165)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "time": "2025-05-17T11:50:54.422Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "369ad1706be1e70229c41e8c88cba9f18abf880a",
+    "time": "2025-05-17T11:42:51Z",
+    "message": "Cached tag parser for itemstack reading (#12547)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "time": "2025-05-17T14:19:54.304Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "841d63423076b815500380a896f45fbb9c1cb19d",
+    "time": "2025-05-17T14:13:08Z",
+    "message": "Fix ItemStack#addUnsafeEnchantment ignored for missing enchantment component (#12549)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "time": "2025-05-18T07:19:06.612Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c000b352ad5edddbfbb9fd85cfe4574b5db44576",
+    "time": "2025-05-18T07:12:59Z",
+    "message": "fix(bukkit-brig-forwarding-map): Invert isEmpty method (#12555)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "time": "2025-05-18T14:18:35.646Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "28d7df75acf8512c36850d5920fe0a5cce18b5dd",
+    "time": "2025-05-18T14:13:19Z",
+    "message": "Backport HeroesOfTheVillage datafixer fix\nFixes #12515\n"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "time": "2025-05-18T14:37:29.058Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f1dbed072cc5bf0f3b4f37980c1bd4f6599bdacb",
+    "time": "2025-05-18T14:31:34Z",
+    "message": "Implement BlocksAttack DamageReduction and ItemDamage (#12538)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "time": "2025-05-18T14:44:20.442Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "cc38032beef26a124ad672e0ef8507414db8a5c1",
+    "time": "2025-05-18T14:33:21Z",
+    "message": "Deprecate TeleportCause CHORUS_FRUIT for CONSUMABLE_EFFECT (#12546)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "time": "2025-05-18T18:49:29.769Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "358786774c448e51e65f180fc2da872f7d4243ff",
+    "time": "2025-05-18T17:23:52Z",
+    "message": "[ci skip] Fix format and mentions for ItemDamageFunction (#12560)\n\n"
+   },
+   {
+    "sha": "7171d299856a5cf62bbc286362b13c7dc8f2f7b2",
+    "time": "2025-05-18T17:49:57Z",
+    "message": "[ci skip] Mention CAN_PLACE/CAN_BREAK component in ItemMeta (#12559)\n\n"
+   },
+   {
+    "sha": "6f73e62ecdee4e0e2bf0bee138a36afc404401b5",
+    "time": "2025-05-18T18:42:14Z",
+    "message": "Add getPickItemStack (#12552)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "time": "2025-05-18T20:29:58.585Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ce0fa4c4383e5dff3923a648cdf48ca1214b8868",
+    "time": "2025-05-18T20:24:02Z",
+    "message": "Replace old version command with brigadier equivalent (#12502)\n\n---------\n\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "time": "2025-05-18T22:37:41.804Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "fa360aa83657d15e8e803ce55800986f6bff8f70",
+    "time": "2025-05-18T22:31:49Z",
+    "message": "Add some missing annotations and an incorrect one (#12204)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "time": "2025-05-20T00:47:57.296Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "113b18ee08720cacc90fe98605fbab1cbf8ab9d6",
+    "time": "2025-05-20T00:34:49Z",
+    "message": "Update paperweight and Gradle wrapper (#12573)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "time": "2025-05-20T10:24:55.278Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 90,
+  "time": "2025-05-20T10:39:00.094Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "113b18ee08720cacc90fe98605fbab1cbf8ab9d6",
+    "time": "2025-05-20T00:34:49Z",
+    "message": "Update paperweight and Gradle wrapper (#12573)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "time": "2025-05-20T10:54:48.996Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 92,
+  "time": "2025-05-20T11:01:37.922Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "113b18ee08720cacc90fe98605fbab1cbf8ab9d6",
+    "time": "2025-05-20T00:34:49Z",
+    "message": "Update paperweight and Gradle wrapper (#12573)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "time": "2025-05-21T16:30:16.425Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f303a076bcebe31848b7a2a7240b86ef929849fe",
+    "time": "2025-05-21T16:19:00Z",
+    "message": "fix: Don't hardcode checks for translation registries (#12571)\n\nDevs can register custom Translator instances, and we can use the new `#canTranslate` method to avoid having to iterate through the whole set of sources."
+   },
+   {
+    "sha": "87349c317f0aa060e8c877e65dc27bb50dda3183",
+    "time": "2025-05-21T16:19:08Z",
+    "message": "Fix CombatTracker stale on death (#12562)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "time": "2025-05-23T19:37:59.354Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b70bca6b698cfc172891d7bfa149649160d08ba2",
+    "time": "2025-05-23T19:29:51Z",
+    "message": "Revert \"fix: Don't hardcode checks for translation registries (#12571)\"\n\nThis reverts commit f303a076bcebe31848b7a2a7240b86ef929849fe.\n"
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "time": "2025-05-24T19:26:38.738Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3efaf477c4aa4012e10a8a1943ddc0ca89e36dae",
+    "time": "2025-05-24T19:16:23Z",
+    "message": "Add API for client-side signs (#11903)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "time": "2025-05-24T19:35:24.387Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a3909f548672d8acdcf4e81cc8960231983f0360",
+    "time": "2025-05-24T19:17:16Z",
+    "message": "[ci skip] Fix bad format for jd @link (#12581)\n\n"
+   },
+   {
+    "sha": "7774243d110bd90f7583b0627a0a06d8c9251fb5",
+    "time": "2025-05-24T19:18:41Z",
+    "message": "Add plugin details to zip file errors (#12580)\n\nHelps debug classloading across plugin boundaries. Zip file errors\ncan be thrown for multiple reasons, and they are capable of\naffecting other plugins' classloading."
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "time": "2025-05-24T20:00:47.674Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "220b57add4fa5849f89a058467094f773e6c1be4",
+    "time": "2025-05-24T19:53:02Z",
+    "message": "Fixs and Improvements for EndermanEscapeEvent (#12570)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "time": "2025-05-24T20:24:45.676Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b8fe22c9cdbaf3f42e64d050f035604236168a35",
+    "time": "2025-05-24T20:17:42Z",
+    "message": "Do not call EntityRemoveEvent during worldgen (#12588)\n\nPorts the follow commits from spigot to paper.\nAll credits to go the respective commit authors listed below.\n\nCraftBukkit: 3b4fd5b321f4440a2b3a67f3945739b45e6e687f\n\nBy: md_5 <git@md-5.net>"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "time": "2025-05-24T20:52:00.549Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ee3b405316c3a083c2e551a25045b2368c47adbc",
+    "time": "2025-05-24T20:43:48Z",
+    "message": "Replace spigot check with generation check\n"
+   },
+   {
+    "sha": "84ee4249c9626a89d505d6524ac24c55f2c7e67b",
+    "time": "2025-05-24T20:45:32Z",
+    "message": "Add Map filled event (#12574)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "time": "2025-05-24T21:23:36.494Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b9d6ba243c579435be9fde87e718cfbb3f281280",
+    "time": "2025-05-24T21:16:54Z",
+    "message": "Expose more data for MusicInstrument (#12415)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "time": "2025-05-25T07:33:41.598Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a033e3b9ef78cfe85be807ac3fd1dd956274d4db",
+    "time": "2025-05-25T07:24:49Z",
+    "message": "Fix ancient player custom name converter\nWho knows for how long it's been broken, but it only came up now given DataConverter isn't applied\nFixes #12565\nSupersedes #12568\n"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "time": "2025-05-28T19:43:15.123Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "47650100837178e2852bdb50d8c9c6f0cc0bb2e0",
+    "time": "2025-05-28T19:33:25Z",
+    "message": "Improve error messages when PluginRemapper fails to initialize (#12598)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "time": "2025-05-29T12:17:18.810Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6f315356b6662b87ca6f684d57a641bd2671b309",
+    "time": "2025-05-29T11:58:00Z",
+    "message": "Add MCUtil#toLocation from Folia\n\nHelper methods to convert NMS world/position to Bukkit Location\n"
+   },
+   {
+    "sha": "2ba1675c7506cadd8a540ea452e5dafb79ae8947",
+    "time": "2025-05-29T11:59:52Z",
+    "message": "Replace deprecated Thread#getId usage with Thread#threadId\n"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "time": "2025-06-06T18:30:49.677Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4eda045b151dfdbae35f531ee62d694a9860ae16",
+    "time": "2025-06-06T18:05:30Z",
+    "message": "Backport fix for MC-296337 (Fixes #12617) (#12619)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "time": "2025-06-07T02:49:14.112Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7ebc94c2a6436199e0c33bde43b7e9d50f55605b",
+    "time": "2025-06-07T01:23:02Z",
+    "message": "Add Registry#getTagValues (#12603)\n\n"
+   },
+   {
+    "sha": "e87320d5f2c5ef7b784b2680835e0e9c101b9e30",
+    "time": "2025-06-07T01:51:42Z",
+    "message": "Fix UOE when using generateTree with pale oak (#12616)\n\n"
+   },
+   {
+    "sha": "94f2903584945d71012050bcef830da4271fdb90",
+    "time": "2025-06-07T02:37:52Z",
+    "message": "Do not blow up accessing unregistered memories from API (Fixes #12618) (#12639)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "time": "2025-06-07T10:33:34.331Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "03efecf0d32b67393a2435699ed1d17ef4b3bc64",
+    "time": "2025-06-07T10:22:48Z",
+    "message": "Do not fire PlayerDropItemEvent for /give command\n\n"
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "time": "2025-06-07T10:54:20.901Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3527ccdf2efc9d456b763736473f9851e94c1036",
+    "time": "2025-06-07T10:42:11Z",
+    "message": "feat: expose updateDemand and restock on Villager (#12608)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "time": "2025-06-07T21:34:06.063Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "320f25cb04f183c18c16595100897622c88ce073",
+    "time": "2025-06-07T21:28:37Z",
+    "message": "fix sponge-absorb deleting chest content (#12647)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "time": "2025-06-09T01:44:11.571Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "95565e0f4f99767805b70c408020369fb7d777c7",
+    "time": "2025-06-09T01:33:24Z",
+    "message": "Add missing attribute serialization updater\n"
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "time": "2025-06-09T09:55:56.473Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "519e4224b1ba73a99c58c8fc53aab003eb6af37a",
+    "time": "2025-06-09T09:46:34Z",
+    "message": "Fix infinite loop in RegionFile IO\n\nIf an exception is thrown during decompress then the read process\nwould be started again, which of course would eventually throw in\nthe decompress process.\n"
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "time": "2025-06-10T23:36:39.336Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ba7fb23ddd2376079951d1e22f9204d1ed691585",
+    "time": "2025-06-10T23:29:10Z",
+    "message": "Finish moving over to Holderable (#12646)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "time": "2025-06-18T11:03:41.500Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "39203a65e017bf83d83924d8e79c0af4a69232d5",
+    "time": "2025-06-17T00:35:54Z",
+    "message": "[ci skip] Publish PR API and dev bundles (#12672)\n\n* Setup PR publishing\n\nalso remove the JDK matrix, it's pointless with one value and other parts of the workflow depend on a single value...\n\n* Use PaperMC action\n\n* Change base PR maven url\n\n* Update action\n\n* Update action\n\n* Update action\n\n* Update action\n\n* Update action\n\n* Re-enable javadoc...?\n\n* Delete PR comment workflow\n\n* Rename publish tag\n\n* comment broken jd link\n\n* update bot name"
+   },
+   {
+    "sha": "a1b30587d9d5a5d9bf1530f7d1e289f2e29991b6",
+    "time": "2025-06-18T10:07:22Z",
+    "message": "Provide env environment variable and copy spigots sys prop for overriding default repository\n"
+   }
+  ]
+ }
+]

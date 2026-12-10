@@ -1,0 +1,27 @@
+[
+ {
+  "sha": "ec0ad8b907cc2b31c05dc392eded1a8f88d9f8b1",
+  "build": 14,
+  "channel": "ALPHA",
+  "time": "2025-12-03T16:49:33Z",
+  "title": "Update to 1.21.11-pre5",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "ffce96cf3e9231b5efe1d93aa0df4e25ab309dd8",
+  "build": 16,
+  "channel": "ALPHA",
+  "time": "2025-12-03T17:47:56Z",
+  "title": "Fix wrong translation key in /give command (#13364)",
+  "body": "See: MC-151857",
+  "pr": 13364,
+  "author": "brickmonster",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ }
+]

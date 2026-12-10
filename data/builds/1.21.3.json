@@ -1,0 +1,1096 @@
+[
+ {
+  "id": 1,
+  "time": "2024-10-31T17:34:34.923Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f273e6e6c1c2b9abdf7d9eb6c3301a869acf79ca",
+    "time": "2024-10-31T17:07:14Z",
+    "message": "Set updatingMinecraft to false\n"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "time": "2024-10-31T21:39:37.083Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c5c125079c47f35c6b91d8c989964cd86293ef86",
+    "time": "2024-10-31T20:59:35Z",
+    "message": "[ci skip] Remove leftover todo file (#11540)\n\n"
+   },
+   {
+    "sha": "7ee48350744b09adea3beb75249d971d31d47779",
+    "time": "2024-10-31T21:30:18Z",
+    "message": "Correctly clear  explosion density cache(#11541)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2024-10-31T22:55:38.367Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "52a05907c7a84583c26b8d0b9d5fdf8a5825c8d0",
+    "time": "2024-10-31T22:44:34Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#11543)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n97c59261 PR-1073: Make Biome an interface\r\na38581aa Fix further javadoc errors\r\n8271c490 Fix javadoc error\r\n8a9ecf29 PR-1072: Fix bad naming for Vault State methods\r\n6dd58108 PR-1071: Make Fluid an interface and add missing entry\r\ned2cdfc3 PR-1070: Make Attribute an interface and align names with the new minecraft ones\r\n63472efb PR-1069: Add missing winter drop experimental annotation to pale boats\r\n\r\nCraftBukkit Changes:\r\n7235ad7b0 PR-1501: Make Biome an interface\r\n602904003 PR-1500: Rename implementation for Vault State methods\r\n75f26f79f PR-1499: Make Fluid an interface and add missing entry\r\n4cfd87adc PR-1498: Make Attribute an interface and align names with the new minecraft ones\r\n6bb0db5cb SPIGOT-7928: ExactChoice acts as MaterialChoice\r\n3eaf3a13c SPIGOT-7929: Error when setting EquippableComponent\r\nabbf57bac SPIGOT-7930: Fix spawning entities with SummonEntityEffect\r\n92d6ab6cf PR-1497: Move boat field rename entries to below key renaming, so that keys are also renamed\r\nabfe292aa PR-1496: Use correct Fluid class on Tags type check\r\nc7aab7fa7 SPIGOT-7923: Fix Dispenser logic to avoid firing empty projectiles"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2024-11-01T02:45:24.737Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5c0930dfadcba923086772e8eeb18d5606d16769",
+    "time": "2024-11-01T02:34:10Z",
+    "message": "Fix fix recipe iterator patch\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2024-11-01T03:00:06.517Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1de01302d4014430384f2887b2af56fa655c1734",
+    "time": "2024-11-01T02:51:36Z",
+    "message": "re-add a dispense fix patch\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2024-11-01T03:42:20.197Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "16d7d73bd590d4c0e99124feae8a46225222a541",
+    "time": "2024-11-01T03:35:06Z",
+    "message": "bunch more general fixes\n"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2024-11-01T10:37:55.787Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a5d742637ad2137744d1d28fb5f8bd3fe7f739ad",
+    "time": "2024-11-01T10:30:40Z",
+    "message": "Correctly support RecipeChoice.empty (#11550)\n\nThe previous implementation was based off of spigots logic in\r\nCraftRecipe#toIngredient, which is completely incorrect as\r\nnms.Ingredient.of() is a throwing call.\r\n\r\nCorrectly insert handling for the empty() choice in the toNMSOptional\r\nlogic."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2024-11-01T15:03:58.436Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "85c870e9c7c97ff9f698dc1137586ee4cd54dda7",
+    "time": "2024-11-01T14:57:23Z",
+    "message": "Correct update cursor (#11554)\n\nSpigot uses a no longer valid ClientboundContainerSetSlotPacket with the\r\nslot -1, which would update the carried stack in versions <=1.21.1 but\r\nnow leads to an IOOB.\r\n1.21.2 instead introduced the ClientboundSetCursorItemPacket, which this\r\npatch uses instead."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2024-11-01T20:44:41.476Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d19be64b155c80c5da99747da249171a23ea77ec",
+    "time": "2024-11-01T20:37:45Z",
+    "message": "Fix NPE with spark when CraftServer is not init yet (#11558)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2024-11-01T21:32:03.133Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "92131adaf2687f350b2f8dc7cd1213ab833d1831",
+    "time": "2024-11-01T21:25:31Z",
+    "message": "Decrease dead entity teleport warning (#11559)\n\nDecreases the warning back to its 1.21.1 level where only teleports of\r\ndead/invalid entities across dimensions were logged."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2024-11-02T23:40:27.488Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a6df4c8cdcce6586ee53f6fdf6239b7bd77c03be",
+    "time": "2024-11-02T23:33:08Z",
+    "message": "Handle corrupt light data gracefully\n\nFirst, if the light data is not marked as correct, we should not be\nparsing it in the first place. This will eliminate errors from\nparsing possibly different versioned light data.\n\nSecondly, if parsing the light data throws an exception (from\nthe SWMRNibbleArray constructor), then we can simply mark\nthe returned chunk as having incorrect light data - rather than\npropagating the exception and causing the chunk to be re-generated.\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2024-11-04T17:54:06.789Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ce0a0419476d1072ca739a0e8f22d8a358c1c1a2",
+    "time": "2024-11-02T23:37:14Z",
+    "message": "[ci skip] Rebuild patches\n"
+   },
+   {
+    "sha": "c6aa61ee18f0b3db83a4ef4bb25dc6b1761f2e3b",
+    "time": "2024-11-04T17:42:38Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#11561)\n\nUpdated Upstream (Bukkit/CraftBukkit/Spigot)\r\n\r\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\nb9df8e9f SPIGOT-7933: Improve custom Minecart max speed\r\nfc496179 Fix InstrumentTest\r\n7c0ec598 PR-1075: Make Art an interface\r\nc389f5a4 PR-1074: Make Sound an interface\r\n\r\nCraftBukkit Changes:\r\ndf1efc0bb SPIGOT-7945: `Bukkit#dispatchCommand` throws `UnsupportedOperationException`\r\n285df6e85 SPIGOT-7933: Improve custom Minecart max speed\r\na0f3d4e50 SPIGOT-7940: Recipe book errors after reload\r\n9e0618ec2 SPIGOT-7937: Cannot spawn minecart during world generation with minecart_improvements enabled\r\n1eb4d28da SPIGOT-7941: Fix resistance over 4 amplify causing issues in damage\r\n52b99158a PR-1504: Make Art an interface\r\ne18ae35f1 PR-1502: Make Sound an interface\r\n\r\nSpigot Changes:\r\ne65d67a7 SPIGOT-7934: Item entities start \"bouncing\" under certain conditions"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2024-11-05T10:02:22.772Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "93b435dbab92d071bd685c6d8dda9fd32c4c2990",
+    "time": "2024-11-04T17:43:26Z",
+    "message": "[ci skip] better instructions for patch apply conflict (#11568)\n\n"
+   },
+   {
+    "sha": "42a1901d3b318d276b625555831970a7813c39bc",
+    "time": "2024-11-05T09:52:18Z",
+    "message": "Correctly adopt upstream item EAR fix (#11582)\n\nEAR 2 evaluates the entities activity on the already incremented entity\r\ntick. This diverges from spigots behaviour and hence needed adoption for\r\ntheir item ear fix."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2024-11-06T10:09:08.613Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "fcb6c72bc95ff62b9cd78dec457f485dafcc70a4",
+    "time": "2024-11-06T10:00:10Z",
+    "message": "Correctly pass velocity native compressor (#11509)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2024-11-08T11:36:56.017Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "99f4bb29ba77964304a37e51b7f1824a4a6032af",
+    "time": "2024-11-08T11:29:40Z",
+    "message": "Fix infinite fireworks (#11592) (#11594)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2024-11-09T14:49:27.048Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "00ef8bdcb0611c86b4a731b5b309cd380f4e9894",
+    "time": "2024-11-09T14:41:26Z",
+    "message": "Fix Entity#isTicking and update Paper entity command (#11590)\n\nfixes #10299"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2024-11-09T16:14:06.874Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6483ecb8a2b22ecc53cd2c7f48b7d9d22a687b3e",
+    "time": "2024-11-09T16:01:35Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\na6aba46f PR-1078: Improve Javadocs of Player#loadData() and Player#saveData()\n1e2e6a18 SPIGOT-7946: API for server pause when empty seconds\n54a36938 SPIGOT-7944, PR-1077: Allow nullable fields in DamageTypeTags\n\nCraftBukkit Changes:\n2702c5c8e SPIGOT-7946: API for server pause when empty seconds\n485f910fc SPIGOT-7947: addPassenger doesn't work if the vehicle is a player\necf3dff0e SPIGOT-7949: Registering a new scoreboard objective with an empty display name throws a NPE\n9b048cc84 SPIGOT-7948: `Bukkit#dispatchCommand` uses the wrong `CommandListenerWrapper` for Players\n7b44d4640 SPIGOT-7931: Fix sync in Anvil View when result item is taken\n"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2024-11-09T20:25:16.718Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "17dbf74ccfa7f306174d6ec9ab8c31b47aed45a5",
+    "time": "2024-11-09T20:17:42Z",
+    "message": "Improve CraftEntity and CraftPlayer equals\n"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2024-11-09T21:45:49.982Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0af4e84eff5e8f2819c12cd656d04b64664abb3c",
+    "time": "2024-11-09T20:44:55Z",
+    "message": "[ci skip] Add identifying line to some larger/optimization patches\n"
+   },
+   {
+    "sha": "bcbd10804f46bf9bd6fd99eea65ac4383cef2313",
+    "time": "2024-11-09T21:35:58Z",
+    "message": "Call CraftPlayer#onEntityRemove for all online players (#11598)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2024-11-09T21:57:45.255Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e47f79acd9e7709e3a32bfc2414f702b7a43cf94",
+    "time": "2024-11-09T21:49:07Z",
+    "message": "Configure mockito agent (#11560)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2024-11-09T22:09:22.752Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "94ea770212041a19240394ed3121d869baeb1ec4",
+    "time": "2024-11-09T21:53:53Z",
+    "message": "Re-add exact choice shapeless support (#11546)\n\n* Re-add exact choice shapeless support\r\n\r\n* don't re-create maps every shapeless match\r\n\r\n* add missing paper comment with last patch"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2024-11-09T22:30:46.483Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2e6eafb7e87497f3823098a16365518ce629cca3",
+    "time": "2024-11-09T22:22:01Z",
+    "message": "Improve Minecart#getMinecartMaterial (#11544)\n\nRemoves the hardcoded lookup in favour of calling the\r\nAbstractVehicle getItemDrop method."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2024-11-09T22:40:37.312Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9d1c91d08332c1b56d50b00632aff82e5e3bbecb",
+    "time": "2024-11-09T22:24:56Z",
+    "message": "[ci skip] Fix UseCooldownComponent jd (#11565)\n\n"
+   },
+   {
+    "sha": "59b79c8bbb1f518676d52156d36bda66f84c7fea",
+    "time": "2024-11-09T22:26:01Z",
+    "message": "Fix NPE with enchantable (#11557)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2024-11-10T00:06:42.297Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6da7b9e888a7a4b1f6d5806202e08d1be8d239e6",
+    "time": "2024-11-09T23:52:51Z",
+    "message": "Update Eigencraft patch to 1.21.3 (#11553)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2024-11-10T00:32:31.070Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1ef4c0e7ff4cdbce7939804918c8d492f1e8ce1c",
+    "time": "2024-11-10T00:26:05Z",
+    "message": "Improve performance of RecipeMap#removeRecipe (#11547)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2024-11-11T17:14:28.710Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "52fb26524e3ca62b2fef5f57d3c0d34af55698f0",
+    "time": "2024-11-11T17:04:22Z",
+    "message": "Optimize custom map rendering (#11000)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2024-11-11T19:24:49.807Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "661839e0334b68600bfcf58507c932f5743b7d90",
+    "time": "2024-11-11T19:17:36Z",
+    "message": "Fix and optimize getChunkCount (#11610)\n\nIt was returning ticking chunk count instead of the intended full chunk count.\r\nWe can also directly use the size of the fullChunks collection instead of iterating all chunks."
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2024-11-15T05:12:30.795Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c60af44a9438437208b3da94c2ef88bd2637506b",
+    "time": "2024-11-15T05:01:04Z",
+    "message": "Fix experimental minecart collisions on sloped rails\n\nWe are supposed to ignore some collisions on the sloped\nrail.\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2024-11-15T09:09:36.732Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "13f48d832071fe20f7fa1292001d88757a64c659",
+    "time": "2024-11-15T08:41:04Z",
+    "message": "[ci skip] Rebuild patches\n"
+   },
+   {
+    "sha": "be886cf4e7ba906a3e79d9d38835d35abf60a0ce",
+    "time": "2024-11-15T09:00:33Z",
+    "message": "Fix Naming issue inside Add PlayerArmorChangeEvent (#11614)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2024-11-17T16:03:23.652Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7b13d936de17be61f6fd65e49f9e2cb8182a0f2f",
+    "time": "2024-11-17T15:52:44Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#11626)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n36b11391 Fix copy pasting in UseCooldownComponent\r\n\r\nCraftBukkit Changes:\r\na71a7e1f5 SPIGOT-7957: Fix setTarget method for Breeze\r\n5bc0a094b SPIGOT-7955: Failure teleporting players between worlds using Player#teleport() when player has attribute modifiers\r\n2e09c7a36 SPIGOT-7953: Item cooldown must be greater than 0\r\n8ef9079fa Increase outdated build delay"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2024-11-17T18:32:20.232Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4e2291e20610f2a4e5ec71f1d0cd3c56ecb1b37d",
+    "time": "2024-11-17T18:27:17Z",
+    "message": "chore: refactor issue templates\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2024-11-18T09:38:37.230Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "bc4a705ce426e29f91ef9438936df21c325866a2",
+    "time": "2024-11-17T18:46:43Z",
+    "message": "[ci skip] chore: change paste.gg links to mclo.gs (#11629)\n\n"
+   },
+   {
+    "sha": "34804890e878e46235eba830148300901d4b672b",
+    "time": "2024-11-18T09:29:51Z",
+    "message": "Update Alternate Current patch to 1.21.3 (#11602)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2024-11-18T11:36:00.037Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "575c1c4f89bf0ad17d9d2607fa355c5a898caca0",
+    "time": "2024-11-18T11:24:37Z",
+    "message": "Update disableGameRuleLimits casing\n"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2024-11-18T12:16:48.773Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "11d708d831c1c217e9985d84037d255be2e10d05",
+    "time": "2024-11-18T11:31:36Z",
+    "message": "[ci skip] Add missing feature patch identifiers\n"
+   },
+   {
+    "sha": "daf31133b56030cb5d117992d386f83a05e72f12",
+    "time": "2024-11-18T12:06:15Z",
+    "message": "Make logs less annoying\n"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2024-11-18T12:53:43.117Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4e01ede95097518c1050215def2e6f44e9fb7369",
+    "time": "2024-11-18T12:46:13Z",
+    "message": "Fix inverted global skip check\n"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2024-11-18T16:15:49.520Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d8b66dd93d760fcbbc295bfd9b1abfdf8239f2f5",
+    "time": "2024-11-18T16:01:08Z",
+    "message": "fix: move to jline-terminal-ffm on java 22+ and fall back to jni on 21, fixes #10405\n\nffm requires 1) native access allowed (the jdk cracks down on undocumented native access in 22) and 2) reverting the default console back to java.base, so the internal jline doesnt take over\n"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "time": "2024-11-18T19:58:05.680Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6735c60738ae1723edafb37d705550fe4b11cc6a",
+    "time": "2024-11-18T19:47:52Z",
+    "message": "Fix enderchest opening animation (#11635)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2024-11-18T20:21:03.243Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "de6173b06181cff5bc1909f8e019f61792ea953b",
+    "time": "2024-11-18T20:09:44Z",
+    "message": "Item DataComponent API (#10845)\n\n\r\n\r\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>\r\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\r\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2024-11-19T07:13:42.332Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8c5b837e0530ffd7881336be1ed77a5cd2e591e1",
+    "time": "2024-11-19T07:00:59Z",
+    "message": "Rework async chunk api implementation\n\nFirstly, the old methods all routed to the CompletableFuture method.\nHowever, the CF method could not guarantee that if the caller\nwas off-main that the future would be \"completed\" on-main. Since\nthe callback methods used the CF one, this meant that the callback\nmethods did not guarantee that the callbacks were to be called on\nthe main thread.\n\nNow, all methods route to getChunkAtAsync(x, z, gen, urgent, cb)\nso that the methods with the callback are guaranteed to invoke\nthe callback on the main thread. The CF behavior remains unchanged;\nit may still appear to complete on main if invoked off-main.\n\nSecondly, remove the scheduleOnMain invocation in the async\nchunk completion. This unnecessarily delays the callback\nby 1 tick.\n\nThirdly, add getChunksAtAsync(minX, minZ, maxX, maxZ, ...) which\nwill load chunks within an area. This method is provided as a helper\nas keeping all chunks loaded within an area can be complicated to\nimplement for plugins (due to the lacking ticket API), and is\nalready implemented internally anyways.\n\nFourthly, remove the ticket addition that occured with getChunkAt\nand getChunkAtAsync. The ticket addition may delay the unloading\nof the chunk unnecessarily. It also fixes a very rare timing bug\nwhere the future/callback would be completed after the chunk\nunloads.\n"
+   },
+   {
+    "sha": "37b9630f6a891489cf27353518cc701c1acfd288",
+    "time": "2024-11-19T07:02:17Z",
+    "message": "Do not create unneccessary callback in ChunkTaskScheduler#scheduleChunkLoad\n\nIf the parameter has addTicket = false and onComplete = null,\nthen the loadCallback would do no work and as a result does\nnot need to be created.\n"
+   },
+   {
+    "sha": "878da16a6b74425cbe537aa33276473716eb191a",
+    "time": "2024-11-19T07:02:17Z",
+    "message": "Fix non block ticking chunks not sending block/light updates\n\nNeeded to redirect the getTickingChunk call in\nbroadcastChangedChunks to use the chunk to send method.\n"
+   },
+   {
+    "sha": "fdef6d392b22cffc0cf6385ea6d9d34bb2feb32b",
+    "time": "2024-11-19T07:02:17Z",
+    "message": "Add missing NotNull annotation for getChunksAtAsync cb param\n"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2024-11-19T10:15:19.441Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "01dd50fb3af6aa879b28fbf513299d19bd5c0a08",
+    "time": "2024-11-19T08:59:20Z",
+    "message": "[ci skip] Rebuild patches\n"
+   },
+   {
+    "sha": "f9f964d4d2265512bbdd4edab5e471d30d9aa995",
+    "time": "2024-11-19T10:05:54Z",
+    "message": "Fix drops for shearing bogged (#11628)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2024-11-19T10:27:06.864Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "21cc763352a5436390e05496c9baae093caac22f",
+    "time": "2024-11-19T10:14:19Z",
+    "message": "Fix drops for shearing mushroom cow (#11632)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2024-11-19T10:42:08.605Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "57eab3e3122fbbb4ce6d31880a35cb64ef4281f5",
+    "time": "2024-11-19T10:33:06Z",
+    "message": "Add PlayerItemGroupCooldownEvent (#11625)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2024-11-19T11:03:39.457Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d0dcd7d2511e60f08ba7de6a5b67124febfe84d0",
+    "time": "2024-11-19T10:54:58Z",
+    "message": "Fix incorrect invulnerability damage reduction (#11599)\n\nFixes incorrect spigot handling of the invulnerability damage\r\nreduction applied when an already invulnerable entity is damaged with a\r\nlarger damage amount than the initial damage.\r\nVanilla still damages entities even if invulnerable if the damage to be\r\napplied is larger than the previous damage taken. In that case, vanilla\r\napplies the difference between the previous damage taken and the\r\nproposed damage.\r\n\r\nSpigot's damage modifier API takes over the computation of damage\r\nreducing effects, however spigot invokes this handling with the initial\r\ndamage before computing the difference to the previous damage amount.\r\nThis leads to the reduction values to generally be larger than expected,\r\nas they are computed on the not-yet-reduced value.\r\nSpigot applies these reductions after calling the EntityDamageEvent and\r\n*then* subtracts the previous damage point, leading to the final damage\r\namount being smaller than expected.\r\n\r\nThis patch cannot simply call the EntityDamageEvent with the reduced\r\ndamage, as that would lead to EntityDamageEvent#getDamage() returning\r\nthe already reduced damage, which breaks its method contract.\r\nInstead, this patch makes use of the DamageModifier API, implementing\r\nthe last-damage-reduction as a DamageModifier."
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2024-11-19T11:29:17.157Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "85bfdc09bce7c4fc8eb4ac75c7f0a963c6e31e70",
+    "time": "2024-11-19T11:21:31Z",
+    "message": "Fix NPE when EntityResurrectEvent is uncancelled (#11636)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2024-11-21T09:51:39.801Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c28d89d625c60243c52857e0c7e6398b73602156",
+    "time": "2024-11-21T09:43:07Z",
+    "message": "Update spark\n"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2024-11-21T17:45:20.887Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "55475f05d59bcaf5fd3ff64a6a29c0f913c7f712",
+    "time": "2024-11-21T16:57:18Z",
+    "message": "[ci skip] Fix typos\n"
+   },
+   {
+    "sha": "f8e2a671eb46eb9acaa6b563a9813cb2d235088a",
+    "time": "2024-11-21T17:37:49Z",
+    "message": "Check for AbstractBoat instead of Boat in EAR ignore list\n"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2024-11-22T11:33:13.381Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8dc42fadfa85c772ab06e23f21573e8e56d147b1",
+    "time": "2024-11-22T11:22:20Z",
+    "message": "Add API to check if the server is sleeping (#11605)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2024-11-22T12:04:24.312Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "817550c5204f752e0a5dc05ff26320560058a911",
+    "time": "2024-11-22T11:53:01Z",
+    "message": "Add API to allow/disallow tick sleeping (#11611)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2024-11-23T19:03:08.013Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "915637df5cac63362bdea1db8613068b4983de88",
+    "time": "2024-11-23T18:52:00Z",
+    "message": "Run 'freeze' listeners before tag events (#11606)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2024-11-23T19:20:07.229Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "751e9bd125ef85704351f92b0a3781f6e6d5918f",
+    "time": "2024-11-23T19:09:34Z",
+    "message": "Fix jukebox component (#11642)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2024-11-23T19:31:00.249Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f2412609a1bead30a09ce7ad0af17b91bd4e4e39",
+    "time": "2024-11-23T19:21:24Z",
+    "message": "Make TypedKey an actual Key (#11641)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2024-11-23T19:42:07.463Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "860d948731a20deac8724fc065ee1a058cf83b48",
+    "time": "2024-11-23T19:26:51Z",
+    "message": "Support tags for more SimpleRegistry (#11607)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2024-11-23T19:51:02.525Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "aee6f7abe161976fb6cb0558aeda5aef49845787",
+    "time": "2024-11-23T19:37:38Z",
+    "message": "Correctly mirror vanilla non-exact ingredients (#11651)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2024-11-23T21:37:32.604Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "eef40b78c278df085b3c852be21e68a59680def4",
+    "time": "2024-11-23T21:27:37Z",
+    "message": "Configurable Entity Despawn Time (#11454)\n\n* Configurable Entity Despawn Time\n\nCo-authored-by: Kevin Raneri <kevin.raneri@gmail.com>\n\n* Rebase\n\n* Rebase\n\n* rebase\n\n* throw exceptions for this map\n\n---------\n\nCo-authored-by: Kevin Raneri <kevin.raneri@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2024-11-23T22:14:44.284Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "edabff8a35f60642e680c7e9d61689a58bd84103",
+    "time": "2024-11-23T22:05:54Z",
+    "message": "Correctly damage tick wolf after armor block (#11653)\n\nSpigot incorrectly returns false in Wolf#actuallyHurt if the armor\r\nabsorbed the damage causing the entity to not get damage invuln ticks.\r\nResolve this by correctly reverting to the \"always true\" return value as\r\nthe event is not cancelled."
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2024-11-23T22:25:13.695Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6051dac82bbd12d2f4b2a331f2eb553604dfa18c",
+    "time": "2024-11-23T22:10:54Z",
+    "message": "Painting variant registry modification API (#11648)\n\n"
+   },
+   {
+    "sha": "bb32b054986f808204941388152fd2051b2f536c",
+    "time": "2024-11-23T22:13:10Z",
+    "message": "Call ProjectileHitEvent for entity hits (#11652)\n\nA simple bugfix replacing a new vanilla call to\r\nProjectile#hitTargetOrDeflectSelf with the bukkit replacement to call\r\nthe event."
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2024-11-24T17:28:04.034Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bf8405fcdd851aab3e01768845f5111064bfcc99",
+    "time": "2024-11-24T06:48:48Z",
+    "message": "[ci skip] Rebuild patches\n"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2024-11-24T19:23:04.792Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9bc147178d62a722fb74b9157e9545a4aea72d4b",
+    "time": "2024-11-24T19:12:08Z",
+    "message": "Fix painting variant builder (#11660)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "time": "2024-11-24T21:41:51.058Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cf956ac8d29c20858248019049c5c73ecacc0857",
+    "time": "2024-11-24T21:32:52Z",
+    "message": "Add all missing TagKey constants files (#11661)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "time": "2024-11-25T16:13:13.343Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5b53cb404dd798b4346593cf4b65b41b7762ce7e",
+    "time": "2024-11-25T03:26:32Z",
+    "message": "[ci skip] use more jspecify in server\n"
+   },
+   {
+    "sha": "a63013cf48e46e2ec056c7ace60e018ec9be208e",
+    "time": "2024-11-25T10:18:05Z",
+    "message": "[ci skip] fix compile issues caused by 5b53cb4 (#11664)\n\n"
+   },
+   {
+    "sha": "cd9e697b52574c418e1bf5f08db88d87f1ae5bef",
+    "time": "2024-11-25T16:03:18Z",
+    "message": "Bump dawidd6/action-download-artifact from 3 to 6 in /.github/workflows (#11666)\n\nBumps [dawidd6/action-download-artifact](https://github.com/dawidd6/action-download-artifact) from 3 to 6.\r\n- [Release notes](https://github.com/dawidd6/action-download-artifact/releases)\r\n- [Commits](https://github.com/dawidd6/action-download-artifact/compare/v3...v6)\r\n\r\n---\r\nupdated-dependencies:\r\n- dependency-name: dawidd6/action-download-artifact\r\n  dependency-type: direct:production\r\n...\r\n\r\nSigned-off-by: dependabot[bot] <support@github.com>\r\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "time": "2024-11-25T18:24:23.818Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "280b49778389310dc2b6836ddf6aa84406168aea",
+    "time": "2024-11-25T18:13:34Z",
+    "message": "Change MinecraftServer#pluginsBlockingSleep to be Set\n\nA plugin should not be allowed to be added twice or more, as this\nwould require two or more remove calls to unset the pause block.\n"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "time": "2024-11-25T19:01:39.262Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4190ee7439204c958e0fb9d013a34233e92fd870",
+    "time": "2024-11-25T18:43:28Z",
+    "message": "Add Server#isGlobalTickThread\n\nThis method should be present in Paper, not just in Folia, given\nthat the GlobalRegionScheduler is present.\n\nAdditonally, add Server#isOwnedByCurrentRegion(World, int, int, int, int)\nfor checking of a rectangle of chunks is owned by the current region.\n"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "time": "2024-11-26T17:56:40.542Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5f0932b6c8ac9a3c900075fc40f77b506c63ed82",
+    "time": "2024-11-25T19:19:50Z",
+    "message": "[ci skip] leaf\n"
+   },
+   {
+    "sha": "f4741f22e813e0909a3f5ceacbadeac4f2b03f3b",
+    "time": "2024-11-26T17:46:12Z",
+    "message": "Expose particle status client option (#11573)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "time": "2024-11-26T19:13:25.846Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7e789e8376b855e0c25fbbf23cf957daf24aa577",
+    "time": "2024-11-26T19:05:52Z",
+    "message": "Prevent duplicate/superfluous BlockPhysicsEvent (#11609)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "time": "2024-11-27T14:32:28.468Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "afb5b13056ebbcdd3ae834c039046ecad4fa89eb",
+    "time": "2024-11-27T14:16:27Z",
+    "message": "Replace SimpleRandom with (Simple)ThreadUnsafeRandom\n\nThreadUnsafeRandom is a random implementation that is\nidentical to LegacyRandomSource behaviourally, but\nwithout the thread checks.\n\nSimpleThreadUnsafeRandom is ThreadUnsafeRandom except with\nits nextInt(int) function replaced with a faster\nbut more biased implementation when bound is very large.\n\nAdditionally, replace Level/Entity randoms with ThreadUnsafeRandom.\nThis avoids the expensive CAS logic at the expense of losing the\nthread check.\n"
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "time": "2024-11-27T20:31:18.028Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d38624bdd8757f167552a278e6a355289aec7c48",
+    "time": "2024-11-27T20:19:39Z",
+    "message": "Do not call modifyEntityTrackingRange on own range\n\nThe range is already modified, so this call will not do anything.\n"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "time": "2024-11-28T17:27:21.025Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cb2ab7d22509cf06b6086af2df8b469323183212",
+    "time": "2024-11-28T17:17:57Z",
+    "message": "Remove string dupe exploit setting (#11670)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "time": "2024-11-28T22:01:16.918Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5f6a79668c98f9b3feffc83705a462766536b238",
+    "time": "2024-11-28T21:51:48Z",
+    "message": "deprecate adventure key() methods where applicable\n"
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "time": "2024-11-28T22:11:46.585Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "78fd8f931baed7ccc42b283f583282d60b9a9378",
+    "time": "2024-11-28T22:02:35Z",
+    "message": "Copy items when constructing ClientboundSetCursorItemPacket\n\nUnlike ClientboundContainerSetSlotPacket, the constructor\nitself does not copy the item. Thus, we need to pass a copy of\nthe item to the constructor.\n"
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "time": "2024-11-28T22:31:51.863Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0cc7bd485760dd0abd387f64d193ffef7aa019ee",
+    "time": "2024-11-28T22:23:38Z",
+    "message": "Use Player view distance for PlayerNaturallySpawnCreaturesEvent\n\nThe spigot view distance may not be correct, as the player may\nhave a specific view distance configured.\n"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "time": "2024-11-29T02:48:28.457Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "da9d110d5bf8ffb090d63cd6a443b22ef1ab9d64",
+    "time": "2024-11-29T02:27:59Z",
+    "message": "Remove chunk save reattempt patch\n\nThis patch does not appear to be doing anything useful, and may\nhide errors.\n\nCurrently, the save logic does not run through this path either\nso it did not do anything.\n\nAdditionally, properly implement support for handling\nRegionFileSizeException in Moonrise.\n"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "time": "2024-11-29T16:17:47.197Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9953384d89548c0c53a57e2a60abace9ad19b177",
+    "time": "2024-11-29T08:44:19Z",
+    "message": "[ci skip] leaf\n"
+   },
+   {
+    "sha": "64828f3a60d3efbe2e77665e0530d687a8408f56",
+    "time": "2024-11-29T16:07:35Z",
+    "message": "Clean up thread pool usage (#11681)\n\nUsing an unbound LinkedBlockingQueue means you *have* to set core and max core thread pool size the same, as they will never go above the minimum pool size by just passing them through. So this fixes the async command executor pool to actually use 2 threads, and also cleans up other usage to be explicitly \"fixed\" thread pool sizes, and splits off one more in Minecraft's Util class"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "time": "2024-11-29T16:28:20.570Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5ab678947fb620ff123865fc249831f68ff4d35d",
+    "time": "2024-11-29T16:07:54Z",
+    "message": "Copy dispatcher root children before passing it into async tree building\n"
+   },
+   {
+    "sha": "47f207135044e8835c529561d0d0029f0ae3fba8",
+    "time": "2024-11-29T16:12:17Z",
+    "message": "Deprecate ChatVisibility#UNKNOWN (#11683)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "time": "2024-11-30T09:54:28.761Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9039c3923c1210f82c7246cc686949ee1c037be8",
+    "time": "2024-11-30T09:44:57Z",
+    "message": "Add back discard policy\n"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "time": "2024-11-30T10:09:57.549Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "27e4ddcd067d4825eb01cb05d6975c46252eeafa",
+    "time": "2024-11-30T09:56:37Z",
+    "message": "Fix item_model adapter, rename internal classes\nFixes #11688\n"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "time": "2024-12-01T15:54:46.399Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1e035f374b43286670f23d10f71cebb81c58bc09",
+    "time": "2024-12-01T15:44:03Z",
+    "message": "Only attempt to find spawn position if there isn't a fixed spawn position set (#11682)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "time": "2024-12-01T21:57:47.039Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0f90942b1a59d36dffb57325066744b840decef1",
+    "time": "2024-12-01T21:43:37Z",
+    "message": "Fix non-null initialisation of context collision shape\n\nForce LazyEntityCollisionContext#getEntity() to delegate\n\n- By delegating when the entity is retrieved, we can correctly catch\n  cases where the collision method is inspecting some entity state.\n\nAdjust constant collision shape determination\n\n- Our previous hack did not actually catch every case. For now,\n  it will only assume a constant collision shape of EMPTY for\n  air blocks.\n\nFixes https://github.com/PaperMC/Paper/issues/11697\n"
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "time": "2024-12-01T22:18:10.510Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4bc80b8a44f3d7aa3bf44f265f0959b4e801790e",
+    "time": "2024-12-01T21:53:04Z",
+    "message": "Do not break when PlayerNaturallySpawnCreaturesEvent is cancelled\n\nIf there is a player nearby which had its event not cancelled,\nthen that should take precedence.\n"
+   },
+   {
+    "sha": "ae80a251fc75abee4082981ac1ee59ccb2c9d96b",
+    "time": "2024-12-01T22:07:46Z",
+    "message": "Properly handle large values of spawnChunkRadius\n\nThe chunk system does not allow ticket levels below 0, so we need\nto add tickets for each individual chunk instead.\n"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "time": "2024-12-01T23:57:42.157Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c2294d7067959d264eb8ad275557f194a3e2656f",
+    "time": "2024-12-01T23:43:56Z",
+    "message": "Fix several off-by-one errors in view distance calculations\n\n1. For NearbyPlayers, we need to be using the view distance, and\n   not the load distance (which is +1 of the view distance).\n2. Correctly clamp tick distance to view distance. Since\n   load distance is +1 of view distance, we need to subtract\n   one from the load distance when clamping.\n\nAdditionally, add checks inside ViewDistances to ensure that\nthe inputs are in range to catch future errors.\n\nAlso, clamp simulation distance, as values < 0 or above\nMAX_VIEW_DISTANCE do not make sense to configure.\n"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "time": "2024-12-03T15:00:28.745Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "da7138233f6392e791d790d1c3407414c855f9c2",
+    "time": "2024-12-03T14:47:48Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#11702)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\ned0ec489 SPIGOT-7965: Unknown TransformReason for Hoglins\n9db03457 SPIGOT-7964: Fix typo in Deprecation annotation\nd14119af PR-1082: Add \"since\" to Deprecation annotations\ne8a318d4 PR-1067: Add method to get Advancement requirements\n\nCraftBukkit Changes:\n40dd796db SPIGOT-7971: NotSerializableException on serialize CraftUseCooldownComponent\nfa85c5e0a SPIGOT-7968: ProjectileHitEvent not trigerred when arrow hits entity\nb75b792ec SPIGOT-7970: World#getMaxHeight() returning incorrect value\n2b9a094bb SPIGOT-7965: Unknown TransformReason for Hoglins\nfd3f5a380 SPIGOT-7966: Some trees do not generate with #generateTree\nf2822317c PR-1515: Add a Class reader and Class node argument provider\n07abf6852 PR-1514: Add a test case for ClassTraverser\na7577cb24 Fix Inventory#addItem not respecting max stack size\n066a74e74 PR-1490: Add method to get Advancement requirements\n4a1df30e4 PR-1512: Test Art class based on specific values instead of the implementation, to better catch implementation changes\n53254c56f PR-1503: Simplify CAS loop to getAndSet\ne9447dc5e Make BlockDataMeta#setBlockData hide unspecified states\ndd08a7120 SPIGOT-7960: Fix inconsistency between natural item drop coordinates\ne9e8ed753 SPIGOT-7960: Improve natural item drop methods\n\nSpigot Changes:\n60c9969b Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "time": "2024-12-23T19:12:41.666Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9bef908ae02c47abce63bab93980f18e2c15e663",
+    "time": "2024-12-22T19:34:19Z",
+    "message": "[ci skip] Add script to save PR source diffs\n"
+   },
+   {
+    "sha": "46f9735b238eb70eeb71379459f267cb88f25a7f",
+    "time": "2024-12-22T20:19:15Z",
+    "message": "[ci skip] Only clean up at the end\n"
+   },
+   {
+    "sha": "5a60ffb8b1cc88c1480a4c5f5c221291be97527f",
+    "time": "2024-12-23T18:57:18Z",
+    "message": "Make custom potion names not conflict with item custom names\n"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "time": "2025-03-28T15:59:22.645Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d6c81daebcec6c595dda004bdc13f3cfb305c9ed",
+    "time": "2025-03-28T15:38:00Z",
+    "message": "Add flag to simplify remote matching logic\nUseful for custom clients or proxies that can't calculate the item hash in 1.21.5+\n"
+   }
+  ]
+ }
+]

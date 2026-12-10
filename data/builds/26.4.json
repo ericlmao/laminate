@@ -1,0 +1,110 @@
+[
+ {
+  "id": 50,
+  "time": "2026-12-08T16:08:59Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8e3e4c95a16a56368d7c466a7225ca67d4e40a97",
+    "time": "2026-12-08T16:06:18Z",
+    "message": "26.4\n"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2026-12-08T17:41:26Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c3abe94033752365c5fab47b26b11fc5ec619d51",
+    "time": "2026-12-08T17:40:56Z",
+    "message": "Fix SoundGroup Commodore handling\n\nFixes #14547\n"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2026-12-08T19:29:02Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "508c74eeb2a35e04b2d99ac121168576e0658bac",
+    "time": "2026-12-08T19:28:43Z",
+    "message": "Fix commands packet default requirement\n"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2026-12-08T20:29:56Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e19204b11f08d5f3d88638dba37fe7fa3f7e8b0b",
+    "time": "2026-12-08T20:29:36Z",
+    "message": "Update Moonrise (#14550)"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2026-12-09T12:38:08Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b17adf15951081b0f622469703ec75980a93a29c",
+    "time": "2026-12-09T12:37:51Z",
+    "message": "Add InventoryViewBuilder#validator (#14526)"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2026-12-09T13:13:23Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2ce32de6d04d067fe4e61ba127aa6e21b806dc9f",
+    "time": "2026-12-09T13:13:07Z",
+    "message": "Add TradeResultUpdateEvent (#14527)"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2026-12-09T13:24:28Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a2acc6350fe59f70108d09da393a08a823e8b6ae",
+    "time": "2026-12-09T13:24:13Z",
+    "message": "Improvement LootContext API (#12778)\n\nCo-authored-by: Doc <git@mrdoc.dev>"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2026-12-09T13:47:03Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d4dd350f66a5873a8105dacbf086fcec0021d44c",
+    "time": "2026-12-09T13:46:45Z",
+    "message": "Apply config for disable explosion knockback (#14548)"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2026-12-10T00:15:03Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7996df60fb97528cfc4ead66e5798306c4208019",
+    "time": "2026-12-10T00:14:41Z",
+    "message": "Fix advancement progress loss on updateResources (#14546)"
+   }
+  ]
+ }
+]

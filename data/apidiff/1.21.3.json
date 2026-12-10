@@ -1,0 +1,1955 @@
+{
+ "from": "1.21.1",
+ "to": "1.21.3",
+ "fromArtifact": "1.21.1-R0.1-20250328.161643-128",
+ "toArtifact": "1.21.3-R0.1-20250328.155925-87",
+ "stats": {
+  "classesAdded": 145,
+  "classesRemoved": 1,
+  "classesChanged": 62,
+  "membersAdded": 446,
+  "membersRemoved": 61,
+  "deprecations": 57,
+  "breaking": 8
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.ClientOption",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "PARTICLE_VISIBILITY: com.destroystokyo.paper.ClientOption"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.ClientOption$ChatVisibility",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": [
+    "UNKNOWN: com.destroystokyo.paper.ClientOption$ChatVisibility [for removal]"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.ClientOption$ParticleVisibility",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "VALIDATE_FLOWER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "VALIDATE_HIVE: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.event.player.PlayerClientOptionsChangeEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getParticleVisibility(): com.destroystokyo.paper.ClientOption$ParticleVisibility",
+    "hasParticleVisibilityChanged(): boolean"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.block.BlockPredicate",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.block.BlockPredicate$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.BuildableDataComponent",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentBuilder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentType$NonValued",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentType$Valued",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentTypes",
+   "status": "NEW",
+   "kind": "class",
+   "members": 59
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BannerPatternLayers",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BannerPatternLayers$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BlockItemDataProperties",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BlockItemDataProperties$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BundleContents",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BundleContents$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ChargedProjectiles",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ChargedProjectiles$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Consumable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$ApplyStatusEffects",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$ClearAllStatusEffects",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$PlaySound",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$RemoveStatusEffects",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$TeleportRandomly",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ItemUseAnimation",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 12
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Consumable$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.CustomModelData",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.DamageResistant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.DeathProtection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.DeathProtection$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.DyedItemColor",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.DyedItemColor$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Enchantable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Equippable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Equippable$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Fireworks",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Fireworks$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.FoodProperties",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.FoodProperties$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemAdventurePredicate",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemAdventurePredicate$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemArmorTrim",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemArmorTrim$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemAttributeModifiers",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemAttributeModifiers$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemAttributeModifiers$Entry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemContainerContents",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemContainerContents$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemEnchantments",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemEnchantments$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemLore",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ItemLore$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.JukeboxPlayable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.JukeboxPlayable$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.LodestoneTracker",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.LodestoneTracker$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapDecorations",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapDecorations$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapDecorations$DecorationEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapId",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapItemColor",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapItemColor$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.OminousBottleAmplifier",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PotDecorations",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PotDecorations$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PotionContents",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PotionContents$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Repairable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ResolvableProfile",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ResolvableProfile$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SeededContainerLoot",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SeededContainerLoot$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ShownInTooltip",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ShownInTooltip$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SuspiciousStewEffects",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SuspiciousStewEffects$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Tool",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Tool$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Tool$Rule",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Unbreakable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Unbreakable$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.UseCooldown",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.UseCooldown$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.UseRemainder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.WritableBookContent",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.WritableBookContent$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.WrittenBookContent",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.WrittenBookContent$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.entity.TeleportFlag$Relative",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "VELOCITY_ROTATION: io.papermc.paper.entity.TeleportFlag$Relative",
+    "VELOCITY_X: io.papermc.paper.entity.TeleportFlag$Relative",
+    "VELOCITY_Y: io.papermc.paper.entity.TeleportFlag$Relative",
+    "VELOCITY_Z: io.papermc.paper.entity.TeleportFlag$Relative"
+   ],
+   "deprecated": [
+    "PITCH: io.papermc.paper.entity.TeleportFlag$Relative [for removal]",
+    "X: io.papermc.paper.entity.TeleportFlag$Relative [for removal]",
+    "Y: io.papermc.paper.entity.TeleportFlag$Relative [for removal]",
+    "YAW: io.papermc.paper.entity.TeleportFlag$Relative [for removal]",
+    "Z: io.papermc.paper.entity.TeleportFlag$Relative [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerItemCooldownEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.Material, org.bukkit.NamespacedKey, int)"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.Material, int)",
+    "getCooldown(): int",
+    "getHandlerList(): org.bukkit.event.HandlerList",
+    "getHandlers(): org.bukkit.event.HandlerList",
+    "isCancelled(): boolean",
+    "setCancelled(boolean)",
+    "setCooldown(int)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerItemGroupCooldownEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.item.MapPostProcessing",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.PaintingVariantRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.registry.data.PaintingVariantRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEvents",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "PAINTING_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.AttributeKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 32
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BiomeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "PALE_GARDEN: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BlockTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CREAKING_HEART: io.papermc.paper.registry.TypedKey",
+    "PALE_HANGING_MOSS: io.papermc.paper.registry.TypedKey",
+    "PALE_MOSS_BLOCK: io.papermc.paper.registry.TypedKey",
+    "PALE_MOSS_CARPET: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_BUTTON: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_DOOR: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_FENCE: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_FENCE_GATE: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_HANGING_SIGN: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_LEAVES: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_LOG: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_PLANKS: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_PRESSURE_PLATE: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SAPLING: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SIGN: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SLAB: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_TRAPDOOR: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_WALL_HANGING_SIGN: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_WALL_SIGN: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_WOOD: io.papermc.paper.registry.TypedKey",
+    "POTTED_PALE_OAK_SAPLING: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_PALE_OAK_LOG: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_PALE_OAK_WOOD: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DamageTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ENDER_PEARL: io.papermc.paper.registry.TypedKey",
+    "MACE_SMASH: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.EnchantmentKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "changed": [
+    "create(net.kyori.adventure.key.Key): io.papermc.paper.registry.TypedKey (modified)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.FluidKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.GameEventKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "changed": [
+    "create(net.kyori.adventure.key.Key): io.papermc.paper.registry.TypedKey (modified)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.InstrumentKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "changed": [
+    "create(net.kyori.adventure.key.Key): io.papermc.paper.registry.TypedKey (modified)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ItemTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLACK_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "BLUE_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "BORDURE_INDENTED_BANNER_PATTERN: io.papermc.paper.registry.TypedKey",
+    "BROWN_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "CREAKING_HEART: io.papermc.paper.registry.TypedKey",
+    "CREAKING_SPAWN_EGG: io.papermc.paper.registry.TypedKey",
+    "CYAN_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "FIELD_MASONED_BANNER_PATTERN: io.papermc.paper.registry.TypedKey",
+    "GRAY_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "GREEN_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "LIME_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "ORANGE_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "PALE_HANGING_MOSS: io.papermc.paper.registry.TypedKey",
+    "PALE_MOSS_BLOCK: io.papermc.paper.registry.TypedKey",
+    "PALE_MOSS_CARPET: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_BOAT: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_BUTTON: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_CHEST_BOAT: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_DOOR: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_FENCE: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_FENCE_GATE: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_HANGING_SIGN: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_LEAVES: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_LOG: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_PLANKS: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_PRESSURE_PLATE: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SAPLING: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SIGN: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SLAB: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_TRAPDOOR: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_WOOD: io.papermc.paper.registry.TypedKey",
+    "PINK_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "PURPLE_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "RED_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_PALE_OAK_LOG: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_PALE_OAK_WOOD: io.papermc.paper.registry.TypedKey",
+    "WHITE_BUNDLE: io.papermc.paper.registry.TypedKey",
+    "YELLOW_BUNDLE: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.PaintingVariantKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 51
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SoundEventKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 1636
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BannerPatternTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 12
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BiomeTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 71
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BlockTypeTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 187
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.CatVariantTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.DamageTypeTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 34
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.FluidTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.GameEventTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.InstrumentTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.ItemTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BREWING_FUEL: io.papermc.paper.registry.tag.TagKey",
+    "BUNDLES: io.papermc.paper.registry.tag.TagKey",
+    "DIAMOND_TOOL_MATERIALS: io.papermc.paper.registry.tag.TagKey",
+    "DUPLICATES_ALLAYS: io.papermc.paper.registry.tag.TagKey",
+    "FURNACE_MINECART_FUEL: io.papermc.paper.registry.tag.TagKey",
+    "GAZE_DISGUISE_EQUIPMENT: io.papermc.paper.registry.tag.TagKey",
+    "GOLD_TOOL_MATERIALS: io.papermc.paper.registry.tag.TagKey",
+    "IRON_TOOL_MATERIALS: io.papermc.paper.registry.tag.TagKey",
+    "MAP_INVISIBILITY_EQUIPMENT: io.papermc.paper.registry.tag.TagKey",
+    "NETHERITE_TOOL_MATERIALS: io.papermc.paper.registry.tag.TagKey",
+    "PALE_OAK_LOGS: io.papermc.paper.registry.tag.TagKey",
+    "PANDA_EATS_FROM_GROUND: io.papermc.paper.registry.tag.TagKey",
+    "PIGLIN_SAFE_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_CHAIN_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_DIAMOND_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_GOLD_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_IRON_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_LEATHER_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_NETHERITE_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_TURTLE_HELMET: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_WOLF_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "SHULKER_BOXES: io.papermc.paper.registry.tag.TagKey",
+    "VILLAGER_PICKS_UP: io.papermc.paper.registry.tag.TagKey",
+    "WOODEN_TOOL_MATERIALS: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.PaintingVariantTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.StructureTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 21
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryKey",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "DATA_COMPONENT_TYPE: io.papermc.paper.registry.RegistryKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.text.Filtered",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.advancement.Advancement",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getRequirements(): org.bukkit.advancement.AdvancementRequirements"
+   ]
+  },
+  {
+   "name": "org.bukkit.advancement.AdvancementRequirement",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.advancement.AdvancementRequirements",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.Art",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT",
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE",
+    "CLASS_TYPE_CHANGED"
+   ],
+   "added": [
+    "assetId(): net.kyori.adventure.key.Key",
+    "author(): net.kyori.adventure.text.Component",
+    "key(): net.kyori.adventure.key.Key",
+    "title(): net.kyori.adventure.text.Component"
+   ],
+   "changed": [
+    "getBlockHeight(): int (modified)",
+    "getBlockWidth(): int (modified)",
+    "getKey(): org.bukkit.NamespacedKey (modified)"
+   ],
+   "deprecated": [
+    "getById(int): org.bukkit.Art",
+    "getByName(java.lang.String): org.bukkit.Art",
+    "getId(): int",
+    "valueOf(java.lang.String): org.bukkit.Art [for removal]",
+    "values(): org.bukkit.Art[] [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.attribute.Attribute",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT",
+    "CLASS_TYPE_CHANGED"
+   ],
+   "added": [
+    "ARMOR: org.bukkit.attribute.Attribute",
+    "ARMOR_TOUGHNESS: org.bukkit.attribute.Attribute",
+    "ATTACK_DAMAGE: org.bukkit.attribute.Attribute",
+    "ATTACK_KNOCKBACK: org.bukkit.attribute.Attribute",
+    "ATTACK_SPEED: org.bukkit.attribute.Attribute",
+    "BLOCK_BREAK_SPEED: org.bukkit.attribute.Attribute",
+    "BLOCK_INTERACTION_RANGE: org.bukkit.attribute.Attribute",
+    "BURNING_TIME: org.bukkit.attribute.Attribute",
+    "ENTITY_INTERACTION_RANGE: org.bukkit.attribute.Attribute",
+    "EXPLOSION_KNOCKBACK_RESISTANCE: org.bukkit.attribute.Attribute",
+    "FALL_DAMAGE_MULTIPLIER: org.bukkit.attribute.Attribute",
+    "FLYING_SPEED: org.bukkit.attribute.Attribute",
+    "FOLLOW_RANGE: org.bukkit.attribute.Attribute",
+    "GRAVITY: org.bukkit.attribute.Attribute",
+    "JUMP_STRENGTH: org.bukkit.attribute.Attribute",
+    "KNOCKBACK_RESISTANCE: org.bukkit.attribute.Attribute",
+    "LUCK: org.bukkit.attribute.Attribute",
+    "MAX_ABSORPTION: org.bukkit.attribute.Attribute",
+    "MAX_HEALTH: org.bukkit.attribute.Attribute",
+    "MINING_EFFICIENCY: org.bukkit.attribute.Attribute",
+    "MOVEMENT_EFFICIENCY: org.bukkit.attribute.Attribute",
+    "MOVEMENT_SPEED: org.bukkit.attribute.Attribute",
+    "OXYGEN_BONUS: org.bukkit.attribute.Attribute",
+    "SAFE_FALL_DISTANCE: org.bukkit.attribute.Attribute",
+    "SCALE: org.bukkit.attribute.Attribute",
+    "SNEAKING_SPEED: org.bukkit.attribute.Attribute",
+    "SPAWN_REINFORCEMENTS: org.bukkit.attribute.Attribute",
+    "STEP_HEIGHT: org.bukkit.attribute.Attribute",
+    "SUBMERGED_MINING_SPEED: org.bukkit.attribute.Attribute",
+    "SWEEPING_DAMAGE_RATIO: org.bukkit.attribute.Attribute",
+    "TEMPT_RANGE: org.bukkit.attribute.Attribute",
+    "WATER_MOVEMENT_EFFICIENCY: org.bukkit.attribute.Attribute"
+   ],
+   "removed": [
+    "GENERIC_ARMOR: org.bukkit.attribute.Attribute",
+    "GENERIC_ARMOR_TOUGHNESS: org.bukkit.attribute.Attribute",
+    "GENERIC_ATTACK_DAMAGE: org.bukkit.attribute.Attribute",
+    "GENERIC_ATTACK_KNOCKBACK: org.bukkit.attribute.Attribute",
+    "GENERIC_ATTACK_SPEED: org.bukkit.attribute.Attribute",
+    "GENERIC_BURNING_TIME: org.bukkit.attribute.Attribute",
+    "GENERIC_EXPLOSION_KNOCKBACK_RESISTANCE: org.bukkit.attribute.Attribute",
+    "GENERIC_FALL_DAMAGE_MULTIPLIER: org.bukkit.attribute.Attribute",
+    "GENERIC_FLYING_SPEED: org.bukkit.attribute.Attribute",
+    "GENERIC_FOLLOW_RANGE: org.bukkit.attribute.Attribute",
+    "GENERIC_GRAVITY: org.bukkit.attribute.Attribute",
+    "GENERIC_JUMP_STRENGTH: org.bukkit.attribute.Attribute",
+    "GENERIC_KNOCKBACK_RESISTANCE: org.bukkit.attribute.Attribute",
+    "GENERIC_LUCK: org.bukkit.attribute.Attribute",
+    "GENERIC_MAX_ABSORPTION: org.bukkit.attribute.Attribute",
+    "GENERIC_MAX_HEALTH: org.bukkit.attribute.Attribute",
+    "GENERIC_MOVEMENT_EFFICIENCY: org.bukkit.attribute.Attribute",
+    "GENERIC_MOVEMENT_SPEED: org.bukkit.attribute.Attribute",
+    "GENERIC_OXYGEN_BONUS: org.bukkit.attribute.Attribute",
+    "GENERIC_SAFE_FALL_DISTANCE: org.bukkit.attribute.Attribute",
+    "GENERIC_SCALE: org.bukkit.attribute.Attribute",
+    "GENERIC_STEP_HEIGHT: org.bukkit.attribute.Attribute",
+    "GENERIC_WATER_MOVEMENT_EFFICIENCY: org.bukkit.attribute.Attribute",
+    "PLAYER_BLOCK_BREAK_SPEED: org.bukkit.attribute.Attribute",
+    "PLAYER_BLOCK_INTERACTION_RANGE: org.bukkit.attribute.Attribute",
+    "PLAYER_ENTITY_INTERACTION_RANGE: org.bukkit.attribute.Attribute",
+    "PLAYER_MINING_EFFICIENCY: org.bukkit.attribute.Attribute",
+    "PLAYER_SNEAKING_SPEED: org.bukkit.attribute.Attribute",
+    "PLAYER_SUBMERGED_MINING_SPEED: org.bukkit.attribute.Attribute",
+    "PLAYER_SWEEPING_DAMAGE_RATIO: org.bukkit.attribute.Attribute",
+    "ZOMBIE_SPAWN_REINFORCEMENTS: org.bukkit.attribute.Attribute",
+    "getKey(): org.bukkit.NamespacedKey",
+    "getTranslationKey(): java.lang.String",
+    "translationKey(): java.lang.String"
+   ],
+   "deprecated": [
+    "valueOf(java.lang.String): org.bukkit.attribute.Attribute [for removal]",
+    "values(): org.bukkit.attribute.Attribute[] [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.banner.PatternType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "key(): net.kyori.adventure.key.Key"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Biome",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT",
+    "CLASS_TYPE_CHANGED"
+   ],
+   "added": [
+    "PALE_GARDEN: org.bukkit.block.Biome"
+   ],
+   "removed": [
+    "getKey(): org.bukkit.NamespacedKey"
+   ],
+   "deprecated": [
+    "CUSTOM: org.bukkit.block.Biome [for removal]",
+    "valueOf(java.lang.String): org.bukkit.block.Biome [for removal]",
+    "values(): org.bukkit.block.Biome[] [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.BlockType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "CREAKING_HEART: org.bukkit.block.BlockType$Typed",
+    "PALE_HANGING_MOSS: org.bukkit.block.BlockType$Typed",
+    "PALE_MOSS_BLOCK: org.bukkit.block.BlockType$Typed",
+    "PALE_MOSS_CARPET: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_BUTTON: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_DOOR: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_FENCE: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_FENCE_GATE: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_HANGING_SIGN: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_LEAVES: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_LOG: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_PLANKS: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_PRESSURE_PLATE: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_SAPLING: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_SIGN: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_SLAB: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_STAIRS: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_TRAPDOOR: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_WALL_HANGING_SIGN: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_WALL_SIGN: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_WOOD: org.bukkit.block.BlockType$Typed",
+    "POTTED_PALE_OAK_SAPLING: org.bukkit.block.BlockType$Typed",
+    "STRIPPED_PALE_OAK_LOG: org.bukkit.block.BlockType$Typed",
+    "STRIPPED_PALE_OAK_WOOD: org.bukkit.block.BlockType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.CreakingHeart",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.CreakingHeart",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.data.type.CreakingHeart$Creaking",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.block.data.type.HangingMoss",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.data.type.MossyCarpet",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.block.data.type.MossyCarpet$Height",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.block.data.type.Vault",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getVaultState(): org.bukkit.block.data.type.Vault$State",
+    "setVaultState(org.bukkit.block.data.type.Vault$State)"
+   ],
+   "deprecated": [
+    "getTrialSpawnerState(): org.bukkit.block.data.type.Vault$State [for removal]",
+    "setTrialSpawnerState(org.bukkit.block.data.type.Vault$State) [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Lockable",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "setLockItem(org.bukkit.inventory.ItemStack)"
+   ],
+   "deprecated": [
+    "getLock(): java.lang.String",
+    "setLock(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getPauseWhenEmptyTime(): int",
+    "isGlobalTickThread(): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, int, int, int, int): boolean",
+    "setPauseWhenEmptyTime(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.damage.DamageType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ENDER_PEARL: org.bukkit.damage.DamageType",
+    "MACE_SMASH: org.bukkit.damage.DamageType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Boat",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "getBoatType(): org.bukkit.entity.Boat$Type",
+    "setBoatType(org.bukkit.entity.Boat$Type)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.boat.AcaciaBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.AcaciaChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.BambooChestRaft",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.BambooRaft",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.BirchBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.BirchChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.CherryBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.CherryChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.DarkOakBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.DarkOakChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.JungleBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.JungleChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.MangroveBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.MangroveChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.OakBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.OakChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.PaleOakBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.PaleOakChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.SpruceBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.SpruceChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Boat$Type",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.entity.Creaking",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.CreakingTransient",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Dolphin",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ACACIA_BOAT: org.bukkit.entity.EntityType",
+    "ACACIA_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "BAMBOO_CHEST_RAFT: org.bukkit.entity.EntityType",
+    "BAMBOO_RAFT: org.bukkit.entity.EntityType",
+    "BIRCH_BOAT: org.bukkit.entity.EntityType",
+    "BIRCH_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "CHERRY_BOAT: org.bukkit.entity.EntityType",
+    "CHERRY_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "CREAKING: org.bukkit.entity.EntityType",
+    "CREAKING_TRANSIENT: org.bukkit.entity.EntityType",
+    "DARK_OAK_BOAT: org.bukkit.entity.EntityType",
+    "DARK_OAK_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "JUNGLE_BOAT: org.bukkit.entity.EntityType",
+    "JUNGLE_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "MANGROVE_BOAT: org.bukkit.entity.EntityType",
+    "MANGROVE_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "OAK_BOAT: org.bukkit.entity.EntityType",
+    "OAK_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "PALE_OAK_BOAT: org.bukkit.entity.EntityType",
+    "PALE_OAK_CHEST_BOAT: org.bukkit.entity.EntityType",
+    "SPRUCE_BOAT: org.bukkit.entity.EntityType",
+    "SPRUCE_CHEST_BOAT: org.bukkit.entity.EntityType"
+   ],
+   "removed": [
+    "BOAT: org.bukkit.entity.EntityType",
+    "CHEST_BOAT: org.bukkit.entity.EntityType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.HumanEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getCooldown(org.bukkit.inventory.ItemStack): int",
+    "hasCooldown(org.bukkit.inventory.ItemStack): boolean",
+    "setCooldown(org.bukkit.inventory.ItemStack, int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getCurrentInput(): org.bukkit.Input",
+    "getEnderPearls(): java.util.Collection",
+    "getPlayerListOrder(): int",
+    "setPlayerListOrder(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Salmon",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getVariant(): org.bukkit.entity.Salmon$Variant",
+    "setVariant(org.bukkit.entity.Salmon$Variant)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Salmon$Variant",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.entity.Squid",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Zombie",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "supportsBreakingDoors(): boolean [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.EntityEffect",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "SHAKE: org.bukkit.EntityEffect"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityDamageEvent$DamageModifier",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "INVULNERABILITY_REDUCTION: org.bukkit.event.entity.EntityDamageEvent$DamageModifier"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerInputEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.FeatureFlag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "MINECART_IMPROVEMENTS: org.bukkit.FeatureFlag",
+    "REDSTONE_EXPERIMENTS: org.bukkit.FeatureFlag",
+    "WINTER_DROP: org.bukkit.FeatureFlag"
+   ],
+   "deprecated": [
+    "BUNDLE: org.bukkit.FeatureFlag"
+   ]
+  },
+  {
+   "name": "org.bukkit.Fluid",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT",
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE",
+    "CLASS_TYPE_CHANGED"
+   ],
+   "removed": [
+    "getKey(): org.bukkit.NamespacedKey"
+   ],
+   "deprecated": [
+    "valueOf(java.lang.String): org.bukkit.Fluid [for removal]",
+    "values(): org.bukkit.Fluid[] [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameRule",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DISABLE_PLAYER_MOVEMENT_CHECK: org.bukkit.GameRule",
+    "MINECART_MAX_SPEED: org.bukkit.GameRule"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.structure.Structure",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "key(): net.kyori.adventure.key.Key"
+   ]
+  },
+  {
+   "name": "org.bukkit.Input",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.inventory.ItemStack",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getData(io.papermc.paper.datacomponent.DataComponentType$Valued): java.lang.Object",
+    "getDataOrDefault(io.papermc.paper.datacomponent.DataComponentType$Valued, java.lang.Object): java.lang.Object",
+    "getDataTypes(): java.util.Set",
+    "hasData(io.papermc.paper.datacomponent.DataComponentType): boolean",
+    "isDataOverridden(io.papermc.paper.datacomponent.DataComponentType): boolean",
+    "matchesWithoutData(org.bukkit.inventory.ItemStack, java.util.Set): boolean",
+    "matchesWithoutData(org.bukkit.inventory.ItemStack, java.util.Set, boolean): boolean",
+    "resetData(io.papermc.paper.datacomponent.DataComponentType)",
+    "setData(io.papermc.paper.datacomponent.DataComponentType$NonValued)",
+    "setData(io.papermc.paper.datacomponent.DataComponentType$Valued, io.papermc.paper.datacomponent.DataComponentBuilder)",
+    "setData(io.papermc.paper.datacomponent.DataComponentType$Valued, java.lang.Object)",
+    "unsetData(io.papermc.paper.datacomponent.DataComponentType)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ItemType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BLACK_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "BLUE_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "BORDURE_INDENTED_BANNER_PATTERN: org.bukkit.inventory.ItemType$Typed",
+    "BROWN_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "CREAKING_HEART: org.bukkit.inventory.ItemType$Typed",
+    "CREAKING_SPAWN_EGG: org.bukkit.inventory.ItemType$Typed",
+    "CYAN_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "FIELD_MASONED_BANNER_PATTERN: org.bukkit.inventory.ItemType$Typed",
+    "GRAY_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "GREEN_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_BLUE_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_GRAY_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "LIME_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "MAGENTA_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "ORANGE_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "PALE_HANGING_MOSS: org.bukkit.inventory.ItemType$Typed",
+    "PALE_MOSS_BLOCK: org.bukkit.inventory.ItemType$Typed",
+    "PALE_MOSS_CARPET: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_BOAT: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_BUTTON: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_CHEST_BOAT: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_DOOR: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_FENCE: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_FENCE_GATE: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_HANGING_SIGN: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_LEAVES: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_LOG: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_PLANKS: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_PRESSURE_PLATE: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_SAPLING: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_SIGN: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_TRAPDOOR: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_WOOD: org.bukkit.inventory.ItemType$Typed",
+    "PINK_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "PURPLE_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "RED_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "STRIPPED_PALE_OAK_LOG: org.bukkit.inventory.ItemType$Typed",
+    "STRIPPED_PALE_OAK_WOOD: org.bukkit.inventory.ItemType$Typed",
+    "WHITE_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "YELLOW_BUNDLE: org.bukkit.inventory.ItemType$Typed",
+    "getDefaultData(io.papermc.paper.datacomponent.DataComponentType$Valued): java.lang.Object",
+    "getDefaultDataTypes(): java.util.Set",
+    "hasDefaultData(io.papermc.paper.datacomponent.DataComponentType): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.components.EquippableComponent",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 18
+  },
+  {
+   "name": "org.bukkit.inventory.meta.components.FoodComponent",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "addEffect(org.bukkit.potion.PotionEffect, float): org.bukkit.inventory.meta.components.FoodComponent$FoodEffect",
+    "getEatSeconds(): float",
+    "getEffects(): java.util.List",
+    "getUsingConvertsTo(): org.bukkit.inventory.ItemStack",
+    "setEatSeconds(float)",
+    "setEffects(java.util.List)",
+    "setUsingConvertsTo(org.bukkit.inventory.ItemStack)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.components.FoodComponent$FoodEffect",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.inventory.meta.components.UseCooldownComponent",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.inventory.meta.ItemMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getDamageResistant(): org.bukkit.Tag",
+    "getEnchantable(): int",
+    "getEquippable(): org.bukkit.inventory.meta.components.EquippableComponent",
+    "getItemModel(): org.bukkit.NamespacedKey",
+    "getTooltipStyle(): org.bukkit.NamespacedKey",
+    "getUseCooldown(): org.bukkit.inventory.meta.components.UseCooldownComponent",
+    "getUseRemainder(): org.bukkit.inventory.ItemStack",
+    "hasDamageResistant(): boolean",
+    "hasEnchantable(): boolean",
+    "hasEquippable(): boolean",
+    "hasItemModel(): boolean",
+    "hasTooltipStyle(): boolean",
+    "hasUseCooldown(): boolean",
+    "hasUseRemainder(): boolean",
+    "isGlider(): boolean",
+    "setDamageResistant(org.bukkit.Tag)",
+    "setEnchantable(java.lang.Integer)",
+    "setEquippable(org.bukkit.inventory.meta.components.EquippableComponent)",
+    "setGlider(boolean)",
+    "setItemModel(org.bukkit.NamespacedKey)",
+    "setTooltipStyle(org.bukkit.NamespacedKey)",
+    "setUseCooldown(org.bukkit.inventory.meta.components.UseCooldownComponent)",
+    "setUseRemainder(org.bukkit.inventory.ItemStack)"
+   ],
+   "deprecated": [
+    "isFireResistant(): boolean",
+    "setFireResistant(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.PotionMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getCustomName(): java.lang.String",
+    "getCustomPotionName(): java.lang.String",
+    "hasCustomName(): boolean",
+    "hasCustomPotionName(): boolean",
+    "setCustomName(java.lang.String)",
+    "setCustomPotionName(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.trim.TrimMaterial",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "key(): net.kyori.adventure.key.Key"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.trim.TrimPattern",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "key(): net.kyori.adventure.key.Key"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.TransmuteRecipe",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.loot.LootTables",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ARMADILLO_SHED: org.bukkit.loot.LootTables",
+    "BABY_VILLAGER_GIFT: org.bukkit.loot.LootTables",
+    "CHICKEN_LAY: org.bukkit.loot.LootTables",
+    "SHEARING_MOOSHROOM: org.bukkit.loot.LootTables",
+    "SHEARING_MOOSHROOM_BROWN: org.bukkit.loot.LootTables",
+    "SHEARING_MOOSHROOM_RED: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_BLACK: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_BLUE: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_BROWN: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_CYAN: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_GRAY: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_GREEN: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_LIGHT_BLUE: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_LIGHT_GRAY: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_LIME: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_MAGENTA: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_ORANGE: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_PINK: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_PURPLE: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_RED: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_WHITE: org.bukkit.loot.LootTables",
+    "SHEARING_SHEEP_YELLOW: org.bukkit.loot.LootTables",
+    "SHEARING_SNOW_GOLEM: org.bukkit.loot.LootTables",
+    "UNEMPLOYED_GIFT: org.bukkit.loot.LootTables"
+   ],
+   "removed": [
+    "EMPTY: org.bukkit.loot.LootTables"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLACK_BUNDLE: org.bukkit.Material",
+    "BLUE_BUNDLE: org.bukkit.Material",
+    "BORDURE_INDENTED_BANNER_PATTERN: org.bukkit.Material",
+    "BROWN_BUNDLE: org.bukkit.Material",
+    "CREAKING_HEART: org.bukkit.Material",
+    "CREAKING_SPAWN_EGG: org.bukkit.Material",
+    "CYAN_BUNDLE: org.bukkit.Material",
+    "FIELD_MASONED_BANNER_PATTERN: org.bukkit.Material",
+    "GRAY_BUNDLE: org.bukkit.Material",
+    "GREEN_BUNDLE: org.bukkit.Material",
+    "LIGHT_BLUE_BUNDLE: org.bukkit.Material",
+    "LIGHT_GRAY_BUNDLE: org.bukkit.Material",
+    "LIME_BUNDLE: org.bukkit.Material",
+    "MAGENTA_BUNDLE: org.bukkit.Material",
+    "ORANGE_BUNDLE: org.bukkit.Material",
+    "PALE_HANGING_MOSS: org.bukkit.Material",
+    "PALE_MOSS_BLOCK: org.bukkit.Material",
+    "PALE_MOSS_CARPET: org.bukkit.Material",
+    "PALE_OAK_BOAT: org.bukkit.Material",
+    "PALE_OAK_BUTTON: org.bukkit.Material",
+    "PALE_OAK_CHEST_BOAT: org.bukkit.Material",
+    "PALE_OAK_DOOR: org.bukkit.Material",
+    "PALE_OAK_FENCE: org.bukkit.Material",
+    "PALE_OAK_FENCE_GATE: org.bukkit.Material",
+    "PALE_OAK_HANGING_SIGN: org.bukkit.Material",
+    "PALE_OAK_LEAVES: org.bukkit.Material",
+    "PALE_OAK_LOG: org.bukkit.Material",
+    "PALE_OAK_PLANKS: org.bukkit.Material",
+    "PALE_OAK_PRESSURE_PLATE: org.bukkit.Material",
+    "PALE_OAK_SAPLING: org.bukkit.Material",
+    "PALE_OAK_SIGN: org.bukkit.Material",
+    "PALE_OAK_SLAB: org.bukkit.Material",
+    "PALE_OAK_STAIRS: org.bukkit.Material",
+    "PALE_OAK_TRAPDOOR: org.bukkit.Material",
+    "PALE_OAK_WALL_HANGING_SIGN: org.bukkit.Material",
+    "PALE_OAK_WALL_SIGN: org.bukkit.Material",
+    "PALE_OAK_WOOD: org.bukkit.Material",
+    "PINK_BUNDLE: org.bukkit.Material",
+    "POTTED_PALE_OAK_SAPLING: org.bukkit.Material",
+    "PURPLE_BUNDLE: org.bukkit.Material",
+    "RED_BUNDLE: org.bukkit.Material",
+    "STRIPPED_PALE_OAK_LOG: org.bukkit.Material",
+    "STRIPPED_PALE_OAK_WOOD: org.bukkit.Material",
+    "WHITE_BUNDLE: org.bukkit.Material",
+    "YELLOW_BUNDLE: org.bukkit.Material",
+    "getDefaultData(io.papermc.paper.datacomponent.DataComponentType$Valued): java.lang.Object",
+    "getDefaultDataTypes(): java.util.Set",
+    "hasDefaultData(io.papermc.paper.datacomponent.DataComponentType): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.MinecraftExperimental$Requires",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "MINECART_IMPROVEMENTS: org.bukkit.MinecraftExperimental$Requires",
+    "REDSTONE_EXPERIMENTS: org.bukkit.MinecraftExperimental$Requires",
+    "WINTER_DROP: org.bukkit.MinecraftExperimental$Requires"
+   ],
+   "removed": [
+    "BUNDLE: org.bukkit.MinecraftExperimental$Requires"
+   ]
+  },
+  {
+   "name": "org.bukkit.MusicInstrument",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "key(): net.kyori.adventure.key.Key"
+   ],
+   "deprecated": [
+    "translationKey(): java.lang.String [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLOCK_CRUMBLE: org.bukkit.Particle",
+    "TRAIL: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle$TargetColor",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.plugin.SimplePluginManager",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "useTimings(boolean) [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "DATA_COMPONENT_TYPE: org.bukkit.Registry"
+   ],
+   "deprecated": [
+    "ART: org.bukkit.Registry",
+    "BIOME: org.bukkit.Registry",
+    "INSTRUMENT: org.bukkit.Registry"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry$SimpleRegistry",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getTag(io.papermc.paper.registry.tag.TagKey): io.papermc.paper.registry.tag.Tag",
+    "hasTag(io.papermc.paper.registry.tag.TagKey): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "allowPausing(org.bukkit.plugin.Plugin, boolean)",
+    "getPauseWhenEmptyTime(): int",
+    "isGlobalTickThread(): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, int, int, int, int): boolean",
+    "isPaused(): boolean",
+    "setPauseWhenEmptyTime(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT",
+    "CLASS_TYPE_CHANGED"
+   ],
+   "added": [
+    "BLOCK_CREAKING_HEART_BREAK: org.bukkit.Sound",
+    "BLOCK_CREAKING_HEART_FALL: org.bukkit.Sound",
+    "BLOCK_CREAKING_HEART_HIT: org.bukkit.Sound",
+    "BLOCK_CREAKING_HEART_HURT: org.bukkit.Sound",
+    "BLOCK_CREAKING_HEART_IDLE: org.bukkit.Sound",
+    "BLOCK_CREAKING_HEART_PLACE: org.bukkit.Sound",
+    "BLOCK_CREAKING_HEART_SPAWN: org.bukkit.Sound",
+    "BLOCK_CREAKING_HEART_STEP: org.bukkit.Sound",
+    "BLOCK_PALE_HANGING_MOSS_IDLE: org.bukkit.Sound",
+    "BLOCK_SPAWNER_BREAK: org.bukkit.Sound",
+    "BLOCK_SPAWNER_FALL: org.bukkit.Sound",
+    "BLOCK_SPAWNER_HIT: org.bukkit.Sound",
+    "BLOCK_SPAWNER_PLACE: org.bukkit.Sound",
+    "BLOCK_SPAWNER_STEP: org.bukkit.Sound",
+    "ENTITY_CREAKING_ACTIVATE: org.bukkit.Sound",
+    "ENTITY_CREAKING_AMBIENT: org.bukkit.Sound",
+    "ENTITY_CREAKING_ATTACK: org.bukkit.Sound",
+    "ENTITY_CREAKING_DEACTIVATE: org.bukkit.Sound",
+    "ENTITY_CREAKING_DEATH: org.bukkit.Sound",
+    "ENTITY_CREAKING_FREEZE: org.bukkit.Sound",
+    "ENTITY_CREAKING_SPAWN: org.bukkit.Sound",
+    "ENTITY_CREAKING_STEP: org.bukkit.Sound",
+    "ENTITY_CREAKING_SWAY: org.bukkit.Sound",
+    "ENTITY_CREAKING_UNFREEZE: org.bukkit.Sound",
+    "ENTITY_PARROT_IMITATE_CREAKING: org.bukkit.Sound",
+    "ITEM_BUNDLE_INSERT_FAIL: org.bukkit.Sound",
+    "UI_HUD_BUBBLE_POP: org.bukkit.Sound"
+   ],
+   "removed": [
+    "ENTITY_GOAT_SCREAMING_HORN_BREAK: org.bukkit.Sound",
+    "ITEM_GOAT_HORN_PLAY: org.bukkit.Sound"
+   ],
+   "changed": [
+    "getKey(): org.bukkit.NamespacedKey (modified)"
+   ],
+   "deprecated": [
+    "key(): net.kyori.adventure.key.Key [for removal]",
+    "valueOf(java.lang.String): org.bukkit.Sound",
+    "values(): org.bukkit.Sound[]"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BATS_SPAWNABLE_ON: org.bukkit.Tag",
+    "ITEMS_BREWING_FUEL: org.bukkit.Tag",
+    "ITEMS_BUNDLES: org.bukkit.Tag",
+    "ITEMS_DIAMOND_TOOL_MATERIALS: org.bukkit.Tag",
+    "ITEMS_DUPLICATES_ALLAYS: org.bukkit.Tag",
+    "ITEMS_FURNACE_MINECART_FUEL: org.bukkit.Tag",
+    "ITEMS_GAZE_DISGUISE_EQUIPMENT: org.bukkit.Tag",
+    "ITEMS_GOLD_TOOL_MATERIALS: org.bukkit.Tag",
+    "ITEMS_IRON_TOOL_MATERIALS: org.bukkit.Tag",
+    "ITEMS_MAP_INVISIBILITY_EQUIPMENT: org.bukkit.Tag",
+    "ITEMS_NETHERITE_TOOL_MATERIALS: org.bukkit.Tag",
+    "ITEMS_PANDA_EATS_FROM_GROUND: org.bukkit.Tag",
+    "ITEMS_PIGLIN_SAFE_ARMOR: org.bukkit.Tag",
+    "ITEMS_REPAIRS_CHAIN_ARMOR: org.bukkit.Tag",
+    "ITEMS_REPAIRS_DIAMOND_ARMOR: org.bukkit.Tag",
+    "ITEMS_REPAIRS_GOLD_ARMOR: org.bukkit.Tag",
+    "ITEMS_REPAIRS_IRON_ARMOR: org.bukkit.Tag",
+    "ITEMS_REPAIRS_LEATHER_ARMOR: org.bukkit.Tag",
+    "ITEMS_REPAIRS_NETHERITE_ARMOR: org.bukkit.Tag",
+    "ITEMS_REPAIRS_TURTLE_HELMET: org.bukkit.Tag",
+    "ITEMS_REPAIRS_WOLF_ARMOR: org.bukkit.Tag",
+    "ITEMS_VILLAGER_PICKS_UP: org.bukkit.Tag",
+    "ITEMS_WOODEN_TOOL_MATERIALS: org.bukkit.Tag",
+    "PALE_OAK_LOGS: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.tag.DamageTypeTags",
+   "status": "NEW",
+   "kind": "class",
+   "members": 35
+  },
+  {
+   "name": "org.bukkit.TreeType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "PALE_OAK: org.bukkit.TreeType",
+    "PALE_OAK_CREAKING: org.bukkit.TreeType"
+   ]
+  },
+  {
+   "name": "org.bukkit.UnsafeValues",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getCustomBiome(): org.bukkit.block.Biome"
+   ],
+   "removed": [
+    "getTag(io.papermc.paper.registry.tag.TagKey): io.papermc.paper.registry.tag.Tag",
+    "getTimingsServerName(): java.lang.String",
+    "reportTimings()"
+   ],
+   "deprecated": [
+    "getBiomeKey(org.bukkit.RegionAccessor, int, int, int): org.bukkit.NamespacedKey [for removal]",
+    "getTranslationKey(org.bukkit.attribute.Attribute): java.lang.String [for removal]",
+    "setBiomeKey(org.bukkit.RegionAccessor, int, int, int, org.bukkit.NamespacedKey) [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getChunkAtAsync(int, int, boolean, boolean, java.util.function.Consumer)",
+    "getChunksAtAsync(int, int, int, int, boolean, java.lang.Runnable)"
+   ],
+   "changed": [
+    "getChunkAtAsync(int, int, boolean, boolean): java.util.concurrent.CompletableFuture (modified)"
+   ]
+  }
+ ]
+}

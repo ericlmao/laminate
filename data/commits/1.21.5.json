@@ -1,0 +1,1806 @@
+[
+ {
+  "sha": "f00727c57e564f3a8cb875183a54142feb693db7",
+  "build": 1,
+  "channel": "ALPHA",
+  "time": "2025-04-12T15:27:00Z",
+  "title": "1.21.5",
+  "body": "Co-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: MiniDigger | Martin <admin@minidigger.dev>\nCo-authored-by: Nassim Jahnke <nassim@njahnke.dev>\nCo-authored-by: Noah van der Aa <ndvdaa@gmail.com>\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>\nCo-authored-by: Shane Freeder <theboyetronic@gmail.com>\nCo-authored-by: Spottedleaf <Spottedleaf@users.noreply.github.com>\nCo-authored-by: Tamion <70228790+notTamion@users.noreply.github.com>\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api-generator/build.gradle.kts",
+   "paper-api-generator/src/main/java/io/papermc/generator/Generators.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/Main.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/types/GeneratedKeyType.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/types/GeneratedTagKeyType.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/types/SimpleGenerator.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/types/SourceGenerator.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/types/goal/MobGoalGenerator.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/types/goal/MobGoalNames.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/utils/Annotations.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/utils/CollectingContext.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/utils/Formatting.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/utils/Javadocs.java",
+   "paper-api-generator/src/main/java/io/papermc/generator/utils/TagCollector.java",
+   "paper-api-generator/src/test/java/io/papermc/generator/MobGoalConverterTest.java",
+   "paper-api-generator/wideners.at",
+   "paper-api/build.gradle.kts",
+   "paper-api/src/generated/java/com/destroystokyo/paper/entity/ai/VanillaGoal.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/AttributeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/BannerPatternKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/BiomeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/BlockTypeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/CatVariantKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/ChickenVariantKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/CowVariantKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/DamageTypeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/DataComponentTypeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/EnchantmentKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/FluidKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/FrogVariantKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/GameEventKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/InstrumentKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/ItemTypeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/JukeboxSongKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/MapDecorationTypeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/MenuTypeKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/MobEffectKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/PaintingVariantKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/PigVariantKeys.java",
+   "paper-api/src/generated/java/io/papermc/paper/registry/keys/SoundEventKeys.java"
+  ]
+ },
+ {
+  "sha": "8eede4bb8a394f5c1d20f4f1a47232db6321b987",
+  "build": 2,
+  "channel": "ALPHA",
+  "time": "2025-04-12T16:59:52Z",
+  "title": "Fix AbstractHorse get/setSaddle",
+  "body": "Fixes #12412",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "93b6829e834cb375781ed62e8bd8ce2b6a77db70",
+  "build": 3,
+  "channel": "ALPHA",
+  "time": "2025-04-12T17:14:13Z",
+  "title": "Also fix AbstractHorse getSize and isEmpty",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "f517267c0cde36a82419ebe04038d77424779acc",
+  "build": 4,
+  "channel": "ALPHA",
+  "time": "2025-04-12T17:44:48Z",
+  "title": "Add passthrough for air serialization",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "4511edb84951d8b7251f288bfa2c6c3f90d47c68",
+  "build": 5,
+  "channel": "ALPHA",
+  "time": "2025-04-13T09:28:03Z",
+  "title": "[ci skip] Don't promote checking enchantment by legacy lore (#12421)",
+  "pr": 12421,
+  "author": "masmc05",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/entity/PlayerDeathEvent.java"
+  ]
+ },
+ {
+  "sha": "8f62e0fb3158817d412ee7f6aa901c00b0966623",
+  "build": 5,
+  "channel": "ALPHA",
+  "time": "2025-04-13T09:41:59Z",
+  "title": "Correctly order getArmorContents",
+  "body": "Mojangs EQUIPMENT_SLOT_MAPPING uses an Int2ObjectArrayMap and hence\ntechnically does provide iteration stability, however it is filled from\na MapN, which destroys the well order of the entries.\nTo iterate from smallest to largest inventory index correctly, this\ncommit introduces a sorted array based on the EQUIPMENT_SLOT_MAPPING.",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "652cea57e8eb4238287f0e091cda3ec2370711a4",
+  "build": 6,
+  "channel": "ALPHA",
+  "time": "2025-04-14T07:00:24Z",
+  "title": "Allow `getAsString()`-ing non-persistent entities (#12424)",
+  "pr": 12424,
+  "author": "Illia Bondar",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "de64e70458ee05f6a34c9c9e2129176a4b360f9a",
+  "build": 7,
+  "channel": "ALPHA",
+  "time": "2025-04-14T07:19:47Z",
+  "title": "Update spark",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "1b889688a5861b7770970b75c6b7183ba7f22164",
+  "build": 8,
+  "channel": "ALPHA",
+  "time": "2025-04-14T08:12:48Z",
+  "title": "Add Entity#isTrackedBy (#12332)",
+  "pr": 12332,
+  "author": "TonytheMacaroni",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/Entity.java"
+  ]
+ },
+ {
+  "sha": "8ff94c63443cdc61f4b3e8ae8ea29a05a827b73d",
+  "build": 10,
+  "channel": "ALPHA",
+  "time": "2025-04-14T08:16:12Z",
+  "title": "Update a bunch of dependencies",
+  "body": "Either to match Vanilla or to update our own",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/build.gradle.kts"
+  ]
+ },
+ {
+  "sha": "79036210c185eb685da2deddd8200982226bded0",
+  "build": 10,
+  "channel": "ALPHA",
+  "time": "2025-04-14T08:24:42Z",
+  "title": "Remove json-simple imports from API, keep it as implementation in server",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/co/aikar/util/JSONUtil.java"
+  ]
+ },
+ {
+  "sha": "dcb755acc6a22a1476fe472cd749f6c20c91bc6c",
+  "build": 10,
+  "channel": "ALPHA",
+  "time": "2025-04-14T09:28:43Z",
+  "title": "Update log4j jd link",
+  "body": "No longer available on javadoc.io apparently after 2.20.0",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/build.gradle.kts"
+  ]
+ },
+ {
+  "sha": "91bfb6fb7e7106fe6bd02b7131d5b5adcb476846",
+  "build": 11,
+  "channel": "ALPHA",
+  "time": "2025-04-14T09:47:27Z",
+  "title": "Fix freeze locked (#12434)",
+  "pr": 12434,
+  "author": "KioProject",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "121a7bf4ebd42beb9285a694039c2868b4148b07",
+  "build": 12,
+  "channel": "ALPHA",
+  "time": "2025-04-14T11:21:14Z",
+  "title": "Make GameRule a FeatureDependant (#12429)",
+  "pr": 12429,
+  "author": "DerEchtePilz",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/GameRule.java"
+  ]
+ },
+ {
+  "sha": "7d5695d7745ef05b4cad5e089d54b8d217b000f7",
+  "build": 13,
+  "channel": "ALPHA",
+  "time": "2025-04-14T11:23:39Z",
+  "title": "Improve ItemMeta#hasCustomModelData compatibility (#12414)",
+  "body": "Ports the follow commits from spigot to paper.\nAll credits to go the respective commit authors listed below.\n\nBukkit: 47480cd07c0957a94b220f3087b851594b063e54\nCraftBukkit: c6c8165aa0d5679b9b015b209c1645a222f8c3a6\nCraftBukkit: d275d3b96e041f6421f3bb7de1e6022ea8be5456\n\nBy: md_5 <git@md-5.net>\nBy: Doc <nachito94@msn.com>",
+  "pr": 12414,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/inventory/meta/ItemMeta.java",
+   "paper-api/src/main/java/org/bukkit/inventory/meta/components/CustomModelDataComponent.java"
+  ]
+ },
+ {
+  "sha": "de410d13ef18d429d98549924be5431e6ce14b26",
+  "build": 14,
+  "channel": "ALPHA",
+  "time": "2025-04-14T15:05:01Z",
+  "title": "Fix reobf mappings regression in GameRules.Type (#12437)",
+  "body": "The recent commit 121a7bf4ebd42beb9285a694039c2868b4148b07 added\nthe interface FeatureElement to the GameRules.Type class to expose the\nstored feature flags of gamerules.\nThis however messed with the reobf mappings spigot uses, as the now\noverridden method requiredFeatures needs to be mapped to the same\nobfuscated name as FeatureElement#requiredFeatures.\n\nTo avoid having this in the mappings patch, the commit removes the\ninheritance again and instead exposes a wrapper method.",
+  "pr": 12437,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "33e8928f537678ec963c89b4ea7d05f0fa08cd8a",
+  "build": 15,
+  "channel": "ALPHA",
+  "time": "2025-04-14T15:24:19Z",
+  "title": "Add support for bonus chest configuration in WorldCreator (#12344)",
+  "pr": 12344,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/World.java",
+   "paper-api/src/main/java/org/bukkit/WorldCreator.java"
+  ]
+ },
+ {
+  "sha": "723b511fe1fdd74e5bbf73d8fadbfe2734591cfd",
+  "build": 16,
+  "channel": "ALPHA",
+  "time": "2025-04-14T15:28:29Z",
+  "title": "Clone exit location passed to teleport event (#12354)",
+  "body": "The exit location passed to PlayerTeleportEvent/PlayerTeleportEndGatewayEvent in ServerPlayer#teleport(TeleportTransition) needs to be cloned, as it is later compared in case it was changed. Not cloning it results in the ability for plugins to mutate it but such changes will be ignored, as the instance of the Location being the same results in a successful equality check.\n\nIt is not necessary to clone the location in other instantiations of the event (or subclasses) as those are not compared afterwards to change the outcome.",
+  "pr": 12354,
+  "author": "Emily",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "ed322043d00290213ebfefd0bd022ce28a9538cc",
+  "build": 17,
+  "channel": "ALPHA",
+  "time": "2025-04-14T16:31:39Z",
+  "title": "Clone blockpos in InsideBlockEffectApplier record",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "6b4ad082593ab8e0e52501badacc38df58dbab92",
+  "build": 18,
+  "channel": "ALPHA",
+  "time": "2025-04-14T17:43:19Z",
+  "title": "Add PlayerRespawnEvent#isMissingRespawnBlock (#12422)",
+  "pr": 12422,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/player/PlayerRespawnEvent.java"
+  ]
+ },
+ {
+  "sha": "c0bd5688b53672eeeb63ed19ec76af2e2dc629b9",
+  "build": 19,
+  "channel": "ALPHA",
+  "time": "2025-04-14T20:12:09Z",
+  "title": "Add logic for Human canUseEquipmentSlot (#12433)",
+  "pr": 12433,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "a55345f9911da8674139f1705641027ea97fa9b3",
+  "build": 20,
+  "channel": "ALPHA",
+  "time": "2025-04-15T08:30:44Z",
+  "title": "Add support for deserializing manually deserialized items, also add caller note",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/configuration/serialization/ConfigurationSerializable.java"
+  ]
+ },
+ {
+  "sha": "2948eb296d2b47e89cdf9a61b079e71251991eae",
+  "build": 21,
+  "channel": "ALPHA",
+  "time": "2025-04-15T14:54:10Z",
+  "title": "Mitigate an issue when loading a spigot config with null spam exclusion entries",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "6c2b0378fe8c105dd9636ca8b4fa6b09b8dfa244",
+  "build": 22,
+  "channel": "ALPHA",
+  "time": "2025-04-16T18:26:53Z",
+  "title": "Use correct saved data key for maps",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "89cdcba5730ae2197b32788f8c3bf1aa9f472531",
+  "build": 23,
+  "channel": "ALPHA",
+  "time": "2025-04-17T17:27:57Z",
+  "title": "[ci skip] Replace wiki mention for BlockType#isOccluding (#12446)",
+  "pr": 12446,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/block/BlockType.java"
+  ]
+ },
+ {
+  "sha": "5f0b82925e06c90400b4069631b15c8f2c47c76d",
+  "build": 23,
+  "channel": "ALPHA",
+  "time": "2025-04-19T19:40:59Z",
+  "title": "Re-add chunk position check to regionfile recalculation patch",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "04b91129a5c41083901caef5a55677bdb8406065",
+  "build": 24,
+  "channel": "ALPHA",
+  "time": "2025-04-21T18:28:15Z",
+  "title": "Update projects dependents GitHub Action (#12436)",
+  "pr": 12436,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "meta",
+  "apiFiles": []
+ },
+ {
+  "sha": "def0532ffcd44bb08dc87c89af505d460403658d",
+  "build": 25,
+  "channel": "ALPHA",
+  "time": "2025-04-21T18:38:07Z",
+  "title": "Fix writing headers and update to be more papery (#12459)",
+  "pr": 12459,
+  "author": "Isaac - The456",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "d22644aadac02cf7aab1c755788180ef151b69fd",
+  "build": 26,
+  "channel": "ALPHA",
+  "time": "2025-04-22T09:30:00Z",
+  "title": "Expand cooldown API (#12435)",
+  "pr": 12435,
+  "author": "Jakub Zacek",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/HumanEntity.java"
+  ]
+ },
+ {
+  "sha": "df429932caf97447417ef92695ee55db63c0f5ea",
+  "build": 27,
+  "channel": "ALPHA",
+  "time": "2025-04-22T09:44:55Z",
+  "title": "Fix floating warning log when the kick event is canceled (#12374)",
+  "pr": 12374,
+  "author": "Pedro Aguiar",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "a820bdaeb9923ebeeab42259fcb071b65e72ee58",
+  "build": 28,
+  "channel": "ALPHA",
+  "time": "2025-04-22T11:55:41Z",
+  "title": "[ci skip] Some javadoc fixes",
+  "pr": null,
+  "author": "Illia Bondar",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/Tool.java",
+   "paper-api/src/main/java/org/bukkit/entity/AbstractArrow.java",
+   "paper-api/src/main/java/org/bukkit/entity/Entity.java"
+  ]
+ },
+ {
+  "sha": "55f20209262cb196976e18d155551fb13c3d1554",
+  "build": 28,
+  "channel": "ALPHA",
+  "time": "2025-04-22T20:08:29Z",
+  "title": "Fix CCE in LingeringPotionSplashEvent (#12463)",
+  "pr": 12463,
+  "author": "wizjany",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/entity/LingeringPotionSplashEvent.java"
+  ]
+ },
+ {
+  "sha": "1410a22bb205c0868d03e305242799b4bd791225",
+  "build": 29,
+  "channel": "ALPHA",
+  "time": "2025-04-24T11:59:28Z",
+  "title": "Fix passengers sending when riding players",
+  "body": "Fixes #12468",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "767868ddbf7667f2c8c587f1947d5110dccb22e3",
+  "build": 30,
+  "channel": "ALPHA",
+  "time": "2025-04-24T14:57:20Z",
+  "title": "Fix some components (#12457)",
+  "pr": 12457,
+  "author": "Lulu13022002",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "9cddf136d78aa9293b3a7fbc426922785a42bfa8",
+  "build": 31,
+  "channel": "ALPHA",
+  "time": "2025-04-24T16:10:13Z",
+  "title": "Fix portal create event block list (#12373)",
+  "pr": 12373,
+  "author": "gecko10000",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "a112d370253a47b53721f290dcc74a28ce2d6d2e",
+  "build": 32,
+  "channel": "ALPHA",
+  "time": "2025-04-24T20:39:33Z",
+  "title": "Fix horse_variant and tropical_fish_pattern (#12472)",
+  "pr": 12472,
+  "author": "Lulu13022002",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/DataComponentTypes.java"
+  ]
+ },
+ {
+  "sha": "a211ac2ec5cdbcdff98d6aa46eb95a87c2ca3475",
+  "build": 33,
+  "channel": "ALPHA",
+  "time": "2025-04-25T08:46:06Z",
+  "title": "Remove unused warning (#12478)",
+  "pr": 12478,
+  "author": "SpigotRCE",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "ae512811db82f5bfdab33cd96aefb66150d9015e",
+  "build": 34,
+  "channel": "ALPHA",
+  "time": "2025-04-25T08:48:24Z",
+  "title": "Add isSuffocating to Block and BlockState (#12445)",
+  "pr": 12445,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/block/Block.java",
+   "paper-api/src/main/java/org/bukkit/block/BlockState.java",
+   "paper-api/src/main/java/org/bukkit/block/BlockType.java"
+  ]
+ },
+ {
+  "sha": "3409e2d73fdb2ef5f1c6d7896a38f77919bfc6eb",
+  "build": 35,
+  "channel": "ALPHA",
+  "time": "2025-04-25T09:25:05Z",
+  "title": "Mace was not included in the ENCHANTABLE MaterialSetTag (#12476)",
+  "pr": 12476,
+  "author": "Blue Bandit",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/com/destroystokyo/paper/MaterialTags.java"
+  ]
+ },
+ {
+  "sha": "1cfc96bcf7bcce7c0215c9d0064d9b1d526fd9b0",
+  "build": 36,
+  "channel": "ALPHA",
+  "time": "2025-04-25T12:26:56Z",
+  "title": "Add keyStream() API to registries (#12479)",
+  "pr": 12479,
+  "author": "Maddy Miller",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/Registry.java"
+  ]
+ },
+ {
+  "sha": "3222985e438261bd13d0b74e81d0e37158e083f1",
+  "build": 37,
+  "channel": "ALPHA",
+  "time": "2025-04-25T18:06:10Z",
+  "title": "[ci skip] Rebuild patches",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "deaccd2c42a42ad6e47fd9597a78e9511496c949",
+  "build": 37,
+  "channel": "ALPHA",
+  "time": "2025-04-26T14:01:06Z",
+  "title": "[ci skip] Add file reference url to help.yml (#12481)",
+  "pr": 12481,
+  "author": "Isaac - The456",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "f86b4352282d753a4f6bde405f5a242ec5b0ec95",
+  "build": 37,
+  "channel": "ALPHA",
+  "time": "2025-04-26T14:34:12Z",
+  "title": "Add vault change state event (#12069)",
+  "pr": 12069,
+  "author": "Warrior",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/event/block/VaultChangeStateEvent.java"
+  ]
+ },
+ {
+  "sha": "3e3b42cdf5bbc99aa25080e60644c702e63c77f1",
+  "build": 38,
+  "channel": "ALPHA",
+  "time": "2025-04-26T21:26:20Z",
+  "title": "Update player chat session sync (#12382)",
+  "pr": 12382,
+  "author": "Gero",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "f8fa4f6f5edb299d4769e475496154ea1221a3e1",
+  "build": 39,
+  "channel": "ALPHA",
+  "time": "2025-04-27T12:12:01Z",
+  "title": "Add method to retrieve FishHook (#12310)",
+  "pr": 12310,
+  "author": "Shane Bee",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/FishHook.java"
+  ]
+ },
+ {
+  "sha": "b9d3147d3be6d8a35fc7fbf1fab922ec73a74636",
+  "build": 40,
+  "channel": "ALPHA",
+  "time": "2025-04-27T12:19:42Z",
+  "title": "Use correct placed block position for sound (#12410)",
+  "body": "Previously the server attempted to compute the block placed by using the\nBlockPlaceContext. This approach however fails on replacable blocks, as\nthe BlockPlaceContext computes this during its construction, which\nhappened after the actual world modification.\n\nThe commit reworks this approach and now stores metadata in the\nInteractionResult which can later be read.\nThe diff is structured to allow for easy future expansion of the tracked\nmetadata.",
+  "pr": 12410,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "952338b33eaaebcc164f54a08c67aeb6b20ceb5e",
+  "build": 41,
+  "channel": "ALPHA",
+  "time": "2025-04-28T13:00:02Z",
+  "title": "[ci skip] Add missing exception docs to Player#listPlayer (#12488)",
+  "pr": 12488,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/Player.java"
+  ]
+ },
+ {
+  "sha": "1db3785307e7e6e3cd64b69a4dca3c9a11a847aa",
+  "build": 41,
+  "channel": "ALPHA",
+  "time": "2025-04-28T15:22:05Z",
+  "title": "[ci skip] improve javadoc for off-hand swaps through getHotbarButton (#12489)",
+  "pr": 12489,
+  "author": "Oleksandr Semenishchev",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/inventory/InventoryClickEvent.java"
+  ]
+ },
+ {
+  "sha": "d1810f241cb8e7b24e7eb1d018f97d5af15ea9ea",
+  "build": 41,
+  "channel": "ALPHA",
+  "time": "2025-04-28T15:36:46Z",
+  "title": "Allow Server#getDefaultGameMode before worlds are initialized (#12490)",
+  "pr": 12490,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "02d20ff7eb62ceae608ff8d0ed5f75516828e787",
+  "build": 42,
+  "channel": "ALPHA",
+  "time": "2025-04-28T19:22:33Z",
+  "title": "Fix NPE in Server#getMap before worlds are loaded (#12492)",
+  "pr": 12492,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/Server.java"
+  ]
+ },
+ {
+  "sha": "9e873f50d3b1d7f81596b1ec01fa9248276e77c2",
+  "build": 43,
+  "channel": "ALPHA",
+  "time": "2025-04-29T12:57:36Z",
+  "title": "Fix inconsistencies between offline/online spawn position getter (#11960)",
+  "pr": 11960,
+  "author": "Lulu13022002",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/OfflinePlayer.java",
+   "paper-api/src/main/java/org/bukkit/entity/HumanEntity.java",
+   "paper-api/src/main/java/org/bukkit/entity/Player.java"
+  ]
+ },
+ {
+  "sha": "fc0c3717610e90ea72e38c6fb1ee92e8331b4cc0",
+  "build": 44,
+  "channel": "ALPHA",
+  "time": "2025-04-29T13:38:11Z",
+  "title": "Fix handling of resultant crafting container from craftItemResult (#12307)",
+  "body": "The result object of overhanging items is based upon a derived view\nof the provided crafting slots, meaning that we need to consider this\nwhen handing back the resultant slots.",
+  "pr": 12307,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "a7a76c8fc7a585c74fde3adac703259ff69254d6",
+  "build": 45,
+  "channel": "ALPHA",
+  "time": "2025-04-29T13:44:37Z",
+  "title": "Add methods for Armadillo (#12031)",
+  "pr": 12031,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/Armadillo.java"
+  ]
+ },
+ {
+  "sha": "a74400d92c11ba2c9d117fc475afdc51c1c6f422",
+  "build": 46,
+  "channel": "ALPHA",
+  "time": "2025-04-30T09:36:52Z",
+  "title": "Update adventure to 4.21.0 (#12499)",
+  "pr": 12499,
+  "author": "Epic",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/build.gradle.kts"
+  ]
+ },
+ {
+  "sha": "1e930763d226ea771151d67ae8cacc85e92ad085",
+  "build": 47,
+  "channel": "ALPHA",
+  "time": "2025-04-30T15:50:18Z",
+  "title": "Fix ipv6 loopback addresses being able to get connection throttled (#12155)",
+  "pr": 12155,
+  "author": "Warrior",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "646b80ca535684620300117636e5cd5ae78e2da1",
+  "build": 47,
+  "channel": "ALPHA",
+  "time": "2025-04-30T15:51:13Z",
+  "title": "Fix unnecessary map data saves (#12296)",
+  "pr": 12296,
+  "author": "Dqu1J",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "e663f9998200bada01bea7b82316f120b8cc5e62",
+  "build": 48,
+  "channel": "ALPHA",
+  "time": "2025-04-30T17:24:33Z",
+  "title": "Add combat tracker API (#11853)",
+  "pr": 11853,
+  "author": "Illia Bondar",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/InternalAPIBridge.java",
+   "paper-api/src/main/java/io/papermc/paper/world/damagesource/CombatEntry.java",
+   "paper-api/src/main/java/io/papermc/paper/world/damagesource/CombatTracker.java",
+   "paper-api/src/main/java/io/papermc/paper/world/damagesource/FallLocationType.java",
+   "paper-api/src/main/java/io/papermc/paper/world/damagesource/FallLocationTypeImpl.java",
+   "paper-api/src/main/java/org/bukkit/entity/LivingEntity.java"
+  ]
+ },
+ {
+  "sha": "cd4fe5b7d06a6b2b08e462318534c8951d22ae43",
+  "build": 49,
+  "channel": "ALPHA",
+  "time": "2025-04-30T17:30:45Z",
+  "title": "[ci skip] Drop non-applicable ATs (#12498)",
+  "pr": 12498,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "build",
+  "apiFiles": []
+ },
+ {
+  "sha": "5acfdd6af4b4da901a32dc845b881985028fdce2",
+  "build": 49,
+  "channel": "ALPHA",
+  "time": "2025-04-30T17:53:32Z",
+  "title": "Fix save/load NaN Entity Motion (#12269)",
+  "pr": 12269,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "2754d7c3b92e8fe5b04fde42fc62fc44c7737bff",
+  "build": 50,
+  "channel": "ALPHA",
+  "time": "2025-04-30T18:03:40Z",
+  "title": "Add Throw EntityChangeBlockEvent for BrushableBlockEntity#brush (#12133)",
+  "pr": 12133,
+  "author": "Miles",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "567f63ae3451d8232fe4c76a12cce0c0cb139d80",
+  "build": 51,
+  "channel": "ALPHA",
+  "time": "2025-04-30T18:04:24Z",
+  "title": "Parity for respawn events (#11792)",
+  "pr": 11792,
+  "author": "Lulu13022002",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/com/destroystokyo/paper/event/player/PlayerPostRespawnEvent.java",
+   "paper-api/src/main/java/io/papermc/paper/event/player/AbstractRespawnEvent.java",
+   "paper-api/src/main/java/org/bukkit/event/player/PlayerRespawnEvent.java"
+  ]
+ },
+ {
+  "sha": "bc3d946fdfaaff540118b98f0b35dadaacfade00",
+  "build": 52,
+  "channel": "ALPHA",
+  "time": "2025-05-01T01:21:04Z",
+  "title": "Normalizes CraftEntity#toString/getHandle (#12170)",
+  "pr": 12170,
+  "author": "Lulu13022002",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/entity/LingeringPotionSplashEvent.java"
+  ]
+ },
+ {
+  "sha": "0e9b94d533f195cb0654ab2b5a9746713769467e",
+  "build": 53,
+  "channel": "ALPHA",
+  "time": "2025-05-01T01:24:49Z",
+  "title": "Fix ItemStack amount issues with Chat Components (#12216)",
+  "pr": 12216,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/inventory/ItemFactory.java",
+   "paper-api/src/main/java/org/bukkit/inventory/ItemStack.java"
+  ]
+ },
+ {
+  "sha": "835b9559134bb6e05cc61a917c7a4c0ebe00ffab",
+  "build": 54,
+  "channel": "ALPHA",
+  "time": "2025-05-01T01:43:51Z",
+  "title": "Add a method on InventoryView to get the MenuType (#12193)",
+  "body": "Since there is a new (better) way to create views for players using MenuType, it would be nice to also be able to get it back from InventoryView after creating.",
+  "pr": 12193,
+  "author": "Glicz",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/inventory/InventoryView.java"
+  ]
+ },
+ {
+  "sha": "c9411bfb83075d92fbdb74b794e937b59f198716",
+  "build": 55,
+  "channel": "ALPHA",
+  "time": "2025-05-01T14:00:23Z",
+  "title": "Fix min ItemStack amount check for asHoverEvent (#12505)",
+  "pr": 12505,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "1acf3b3837327b658b3c70a2c4e346c4dc1de2e5",
+  "build": 56,
+  "channel": "ALPHA",
+  "time": "2025-05-01T14:08:41Z",
+  "title": "Infer block entity data in brigadier blockstate argument (#12197)",
+  "pr": 12197,
+  "author": "Epic",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "b9b3cd652e1b106fd7feddc1429725a26f6c8252",
+  "build": 57,
+  "channel": "ALPHA",
+  "time": "2025-05-02T00:11:25Z",
+  "title": "Use components instead of ChatColor in more places  (#12507)",
+  "pr": 12507,
+  "author": "Epic",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/command/Command.java",
+   "paper-api/src/main/java/org/bukkit/command/FormattedCommandAlias.java",
+   "paper-api/src/main/java/org/bukkit/command/defaults/HelpCommand.java"
+  ]
+ },
+ {
+  "sha": "ec421715edd5b3d9590fe6c48ecebb62971598b5",
+  "build": 58,
+  "channel": "ALPHA",
+  "time": "2025-05-02T05:39:46Z",
+  "title": "Add missing spaces back (#12508)",
+  "pr": 12508,
+  "author": "Owen",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/command/defaults/HelpCommand.java"
+  ]
+ },
+ {
+  "sha": "51345a1cc84f21af20c80a79906905d73ba1b385",
+  "build": 59,
+  "channel": "ALPHA",
+  "time": "2025-05-02T16:57:18Z",
+  "title": "Correct nullable fall location type",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "93246a07308c73630db4708780c244e3558b819f",
+  "build": 60,
+  "channel": "ALPHA",
+  "time": "2025-05-02T18:43:06Z",
+  "title": "Fix errors when loading raid files without a PDC",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "cb3ffd0b4ae8228ed34f300f8b0c0dc910e365f9",
+  "build": 61,
+  "channel": "ALPHA",
+  "time": "2025-05-02T19:02:34Z",
+  "title": "Don't store empty PDCs on raids",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "d637ae85ddd21978a934b2ecdcce142cbccc8f46",
+  "build": 62,
+  "channel": "ALPHA",
+  "time": "2025-05-02T19:15:58Z",
+  "title": "Fix NoSuchElementException in EntityTransformEvent for slimes (#12510)",
+  "pr": 12510,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/entity/EntityTransformEvent.java"
+  ]
+ },
+ {
+  "sha": "1074237311360e6145e69e47797657ff079bc9bf",
+  "build": 63,
+  "channel": "ALPHA",
+  "time": "2025-05-02T20:05:50Z",
+  "title": "Pass correct draw strength for EntityShootBowEvent (#12308)",
+  "pr": 12308,
+  "author": "TonytheMacaroni",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "825685f82ffbb34feee68c0f79ecfa5deed56c3f",
+  "build": 64,
+  "channel": "ALPHA",
+  "time": "2025-05-02T20:14:27Z",
+  "title": "Add PlayerPickBlockEvent and PlayerPickEntityEvent (#12425)",
+  "body": "Extensions of the existing PlayerPickItemEvent that allow more fine grained access to relevant context, like the picked block or the entity.",
+  "pr": 12425,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/event/player/PlayerPickBlockEvent.java",
+   "paper-api/src/main/java/io/papermc/paper/event/player/PlayerPickEntityEvent.java",
+   "paper-api/src/main/java/io/papermc/paper/event/player/PlayerPickItemEvent.java"
+  ]
+ },
+ {
+  "sha": "2bd84f6f0e14bd6ef4ae136655888f877412875d",
+  "build": 65,
+  "channel": "ALPHA",
+  "time": "2025-05-02T20:31:39Z",
+  "title": "Expand PotionMeta Api to allow getting effective potion colour and effects (#12390)",
+  "pr": 12390,
+  "author": "Isaac - The456",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/PotionContents.java",
+   "paper-api/src/main/java/org/bukkit/inventory/meta/PotionMeta.java"
+  ]
+ },
+ {
+  "sha": "6f1f5b67e044b151feec164e4fad13ce282417c1",
+  "build": 66,
+  "channel": "ALPHA",
+  "time": "2025-05-02T21:19:15Z",
+  "title": "Fix ArmorStand items for canceled EntityDeathEvent (#12288)",
+  "body": "Co-authored-by: Tamion <70228790+notTamion@users.noreply.github.com>",
+  "pr": 12288,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "88a3a87015f84bcc46ce8b558e9f3b2823eb9107",
+  "build": 67,
+  "channel": "ALPHA",
+  "time": "2025-05-03T18:51:19Z",
+  "title": "Configurable xp orb merge group count (#12503)",
+  "pr": 12503,
+  "author": "Mart",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "53d1d04ec59b608d212494008ea7c8d55544200d",
+  "build": 68,
+  "channel": "ALPHA",
+  "time": "2025-05-03T18:52:33Z",
+  "title": "Disable Item Obfuscation for entity related stacks (#12297)",
+  "pr": 12297,
+  "author": "Tamion",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c98cd65802fcecfd3db613819e6053e2b8cbdf4f",
+  "build": 69,
+  "channel": "ALPHA",
+  "time": "2025-05-03T20:33:25Z",
+  "title": "Add configuration interface to expose certain config values (#12273)",
+  "pr": 12273,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/configuration/ServerConfiguration.java",
+   "paper-api/src/main/java/org/bukkit/Bukkit.java",
+   "paper-api/src/main/java/org/bukkit/Server.java"
+  ]
+ },
+ {
+  "sha": "42a2a6c2b5f59251b002c40657d56a97a08938bc",
+  "build": 70,
+  "channel": "ALPHA",
+  "time": "2025-05-06T20:05:00Z",
+  "title": "Supports the ability for commands to be registered internally (#12520)",
+  "pr": 12520,
+  "author": "Owen",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/command/brigadier/CommandRegistrationFlag.java"
+  ]
+ },
+ {
+  "sha": "753cff7c8a47bf52b3ecbeaa0ead7fb712cf0530",
+  "build": 71,
+  "channel": "ALPHA",
+  "time": "2025-05-06T20:45:17Z",
+  "title": "Improvements for Dump paper commands (#12512)",
+  "pr": 12512,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "e2da5d2f0a06158bb18eeb943a8f69e3853704f4",
+  "build": 72,
+  "channel": "ALPHA",
+  "time": "2025-05-06T21:13:00Z",
+  "title": "Registry API for supported Mob Variants (#12417)",
+  "body": "---------\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>",
+  "pr": 12417,
+  "author": "Bert Towne",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/registry/data/CatTypeRegistryEntry.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/data/ChickenVariantRegistryEntry.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/data/CowVariantRegistryEntry.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/data/FrogVariantRegistryEntry.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/data/PigVariantRegistryEntry.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/data/WolfVariantRegistryEntry.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/data/client/ClientTextureAsset.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/data/client/ClientTextureAssetImpl.java",
+   "paper-api/src/main/java/io/papermc/paper/registry/event/RegistryEvents.java",
+   "paper-api/src/main/java/org/bukkit/entity/Wolf.java"
+  ]
+ },
+ {
+  "sha": "ab0253fecd971ad36082e997a6224ab12f269fbb",
+  "build": 73,
+  "channel": "ALPHA",
+  "time": "2025-05-07T00:14:58Z",
+  "title": "Expand PlayerDeathEvent API (#12221)",
+  "pr": 12221,
+  "author": "Jakub Zacek",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/entity/PlayerDeathEvent.java"
+  ]
+ },
+ {
+  "sha": "cbcf75a57cbfbbb047f096b64fb0fdac5e3baa7d",
+  "build": 74,
+  "channel": "ALPHA",
+  "time": "2025-05-07T21:33:41Z",
+  "title": "Update visual fire handling with TriState support (#12303)",
+  "body": "Replaced the Boolean-based visual fire system with TriState for improved clarity and flexibility, enabling three distinct states: TRUE, FALSE, and NOT_SET. Deprecated older methods in favor of new ones and updated internal handling to reflect these changes. Adjusted serialization and deserialization logic to accommodate the new TriState implementation.",
+  "pr": 12303,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/Entity.java"
+  ]
+ },
+ {
+  "sha": "6c3964d2f56ee1f91c1edda5b690f632b6f6800c",
+  "build": 74,
+  "channel": "ALPHA",
+  "time": "2025-05-07T21:34:58Z",
+  "title": "Properly save level data async (#12530)",
+  "body": "Previously we added a parameter allowing for level data to be saved asynchronously which was then overriden by a vanilla parameter which does the opposite.\n\nThis reverts back to the previous behavior that we were doing before.\n\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>",
+  "pr": 12530,
+  "author": "Owen",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "d2ad2e668d2fdd0bd3f49362b244f37e1f5744f3",
+  "build": 75,
+  "channel": "ALPHA",
+  "time": "2025-05-08T01:31:25Z",
+  "title": "Add missing EntityLookup#getAllMapped from Moonrise",
+  "body": "Not used but the sources should remain synced.",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "358e72ec0d353fddce4ac99944d668cbee3e8b6c",
+  "build": 76,
+  "channel": "ALPHA",
+  "time": "2025-05-09T12:47:24Z",
+  "title": "Remove simplify remote item matching stuff for now",
+  "body": "Twas broken for some time and I haven't had time to address it, this may be revisited later in a different way",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "04ffca0b6ba65b0c711ffc3ac592c2302a48c0a9",
+  "build": 76,
+  "channel": "ALPHA",
+  "time": "2025-05-09T12:55:41Z",
+  "title": "Also remove CraftPlayer methods",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "a25258190b600c170334dd5071c4cbd6d203ec3c",
+  "build": 77,
+  "channel": "ALPHA",
+  "time": "2025-05-11T20:28:25Z",
+  "title": "Update mache",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "d683970d40e3da4eb9d44ac0b32a2c1af91bfa41",
+  "build": 78,
+  "channel": "ALPHA",
+  "time": "2025-05-15T18:17:32Z",
+  "title": "Add FishHookStateChangeEvent (#12165)",
+  "pr": 12165,
+  "author": "Namiu/うにたろう",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/event/entity/FishHookStateChangeEvent.java",
+   "paper-api/src/main/java/org/bukkit/entity/FishHook.java",
+   "paper-api/src/main/java/org/bukkit/event/player/PlayerFishEvent.java"
+  ]
+ },
+ {
+  "sha": "369ad1706be1e70229c41e8c88cba9f18abf880a",
+  "build": 79,
+  "channel": "ALPHA",
+  "time": "2025-05-17T11:42:51Z",
+  "title": "Cached tag parser for itemstack reading (#12547)",
+  "pr": 12547,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "841d63423076b815500380a896f45fbb9c1cb19d",
+  "build": 80,
+  "channel": "ALPHA",
+  "time": "2025-05-17T14:13:08Z",
+  "title": "Fix ItemStack#addUnsafeEnchantment ignored for missing enchantment component (#12549)",
+  "pr": 12549,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c000b352ad5edddbfbb9fd85cfe4574b5db44576",
+  "build": 81,
+  "channel": "ALPHA",
+  "time": "2025-05-18T07:12:59Z",
+  "title": "fix(bukkit-brig-forwarding-map): Invert isEmpty method (#12555)",
+  "pr": 12555,
+  "author": "Hjalmar Gunnarsson",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "28d7df75acf8512c36850d5920fe0a5cce18b5dd",
+  "build": 82,
+  "channel": "ALPHA",
+  "time": "2025-05-18T14:13:19Z",
+  "title": "Backport HeroesOfTheVillage datafixer fix",
+  "body": "Fixes #12515",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "f1dbed072cc5bf0f3b4f37980c1bd4f6599bdacb",
+  "build": 83,
+  "channel": "ALPHA",
+  "time": "2025-05-18T14:31:34Z",
+  "title": "Implement BlocksAttack DamageReduction and ItemDamage (#12538)",
+  "pr": 12538,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/BlocksAttacks.java",
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/blocksattacks/BlocksAttacksBridge.java",
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/blocksattacks/DamageReduction.java",
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/blocksattacks/ItemDamageFunction.java"
+  ]
+ },
+ {
+  "sha": "cc38032beef26a124ad672e0ef8507414db8a5c1",
+  "build": 84,
+  "channel": "ALPHA",
+  "time": "2025-05-18T14:33:21Z",
+  "title": "Deprecate TeleportCause CHORUS_FRUIT for CONSUMABLE_EFFECT (#12546)",
+  "pr": 12546,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/player/PlayerTeleportEvent.java"
+  ]
+ },
+ {
+  "sha": "358786774c448e51e65f180fc2da872f7d4243ff",
+  "build": 85,
+  "channel": "ALPHA",
+  "time": "2025-05-18T17:23:52Z",
+  "title": "[ci skip] Fix format and mentions for ItemDamageFunction (#12560)",
+  "pr": 12560,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/blocksattacks/ItemDamageFunction.java"
+  ]
+ },
+ {
+  "sha": "7171d299856a5cf62bbc286362b13c7dc8f2f7b2",
+  "build": 85,
+  "channel": "ALPHA",
+  "time": "2025-05-18T17:49:57Z",
+  "title": "[ci skip] Mention CAN_PLACE/CAN_BREAK component in ItemMeta (#12559)",
+  "pr": 12559,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/inventory/meta/ItemMeta.java"
+  ]
+ },
+ {
+  "sha": "6f73e62ecdee4e0e2bf0bee138a36afc404401b5",
+  "build": 85,
+  "channel": "ALPHA",
+  "time": "2025-05-18T18:42:14Z",
+  "title": "Add getPickItemStack (#12552)",
+  "pr": 12552,
+  "author": "Reason",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/Entity.java"
+  ]
+ },
+ {
+  "sha": "ce0fa4c4383e5dff3923a648cdf48ca1214b8868",
+  "build": 86,
+  "channel": "ALPHA",
+  "time": "2025-05-18T20:24:02Z",
+  "title": "Replace old version command with brigadier equivalent (#12502)",
+  "body": "---------\n\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>",
+  "pr": 12502,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/com/destroystokyo/paper/util/VersionFetcher.java",
+   "paper-api/src/main/java/org/bukkit/command/SimpleCommandMap.java",
+   "paper-api/src/main/java/org/bukkit/command/defaults/VersionCommand.java"
+  ]
+ },
+ {
+  "sha": "fa360aa83657d15e8e803ce55800986f6bff8f70",
+  "build": 87,
+  "channel": "ALPHA",
+  "time": "2025-05-18T22:31:49Z",
+  "title": "Add some missing annotations and an incorrect one (#12204)",
+  "pr": 12204,
+  "author": "brickmonster",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/Player.java"
+  ]
+ },
+ {
+  "sha": "113b18ee08720cacc90fe98605fbab1cbf8ab9d6",
+  "build": 88,
+  "channel": "ALPHA",
+  "time": "2025-05-20T00:34:49Z",
+  "title": "Update paperweight and Gradle wrapper (#12573)",
+  "pr": 12573,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "build",
+  "apiFiles": []
+ },
+ {
+  "sha": "113b18ee08720cacc90fe98605fbab1cbf8ab9d6",
+  "build": 90,
+  "channel": "ALPHA",
+  "time": "2025-05-20T00:34:49Z",
+  "title": "Update paperweight and Gradle wrapper (#12573)",
+  "pr": 12573,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "build",
+  "apiFiles": []
+ },
+ {
+  "sha": "113b18ee08720cacc90fe98605fbab1cbf8ab9d6",
+  "build": 92,
+  "channel": "ALPHA",
+  "time": "2025-05-20T00:34:49Z",
+  "title": "Update paperweight and Gradle wrapper (#12573)",
+  "pr": 12573,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "build",
+  "apiFiles": []
+ },
+ {
+  "sha": "f303a076bcebe31848b7a2a7240b86ef929849fe",
+  "build": 93,
+  "channel": "ALPHA",
+  "time": "2025-05-21T16:19:00Z",
+  "title": "fix: Don't hardcode checks for translation registries (#12571)",
+  "body": "Devs can register custom Translator instances, and we can use the new `#canTranslate` method to avoid having to iterate through the whole set of sources.",
+  "pr": 12571,
+  "author": "Kezz",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "87349c317f0aa060e8c877e65dc27bb50dda3183",
+  "build": 93,
+  "channel": "ALPHA",
+  "time": "2025-05-21T16:19:08Z",
+  "title": "Fix CombatTracker stale on death (#12562)",
+  "pr": 12562,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "b70bca6b698cfc172891d7bfa149649160d08ba2",
+  "build": 94,
+  "channel": "ALPHA",
+  "time": "2025-05-23T19:29:51Z",
+  "title": "Revert \"fix: Don't hardcode checks for translation registries (#12571)\"",
+  "body": "This reverts commit f303a076bcebe31848b7a2a7240b86ef929849fe.",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "3efaf477c4aa4012e10a8a1943ddc0ca89e36dae",
+  "build": 95,
+  "channel": "ALPHA",
+  "time": "2025-05-24T19:16:23Z",
+  "title": "Add API for client-side signs (#11903)",
+  "pr": 11903,
+  "author": "Md5Lukas",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/event/packet/UncheckedSignChangeEvent.java",
+   "paper-api/src/main/java/org/bukkit/entity/Player.java"
+  ]
+ },
+ {
+  "sha": "a3909f548672d8acdcf4e81cc8960231983f0360",
+  "build": 96,
+  "channel": "ALPHA",
+  "time": "2025-05-24T19:17:16Z",
+  "title": "[ci skip] Fix bad format for jd @link (#12581)",
+  "pr": 12581,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/com/destroystokyo/paper/event/server/AsyncTabCompleteEvent.java",
+   "paper-api/src/main/java/org/bukkit/Location.java",
+   "paper-api/src/main/java/org/bukkit/entity/Zombie.java",
+   "paper-api/src/main/java/org/bukkit/event/server/TabCompleteEvent.java"
+  ]
+ },
+ {
+  "sha": "7774243d110bd90f7583b0627a0a06d8c9251fb5",
+  "build": 96,
+  "channel": "ALPHA",
+  "time": "2025-05-24T19:18:41Z",
+  "title": "Add plugin details to zip file errors (#12580)",
+  "body": "Helps debug classloading across plugin boundaries. Zip file errors\ncan be thrown for multiple reasons, and they are capable of\naffecting other plugins' classloading.",
+  "pr": 12580,
+  "author": "A248 🇵🇸🇪🇭",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/plugin/java/PluginClassLoader.java"
+  ]
+ },
+ {
+  "sha": "220b57add4fa5849f89a058467094f773e6c1be4",
+  "build": 97,
+  "channel": "ALPHA",
+  "time": "2025-05-24T19:53:02Z",
+  "title": "Fixs and Improvements for EndermanEscapeEvent (#12570)",
+  "pr": 12570,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/com/destroystokyo/paper/event/entity/EndermanEscapeEvent.java"
+  ]
+ },
+ {
+  "sha": "b8fe22c9cdbaf3f42e64d050f035604236168a35",
+  "build": 98,
+  "channel": "ALPHA",
+  "time": "2025-05-24T20:17:42Z",
+  "title": "Do not call EntityRemoveEvent during worldgen (#12588)",
+  "body": "Ports the follow commits from spigot to paper.\nAll credits to go the respective commit authors listed below.\n\nCraftBukkit: 3b4fd5b321f4440a2b3a67f3945739b45e6e687f\n\nBy: md_5 <git@md-5.net>",
+  "pr": 12588,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "ee3b405316c3a083c2e551a25045b2368c47adbc",
+  "build": 99,
+  "channel": "ALPHA",
+  "time": "2025-05-24T20:43:48Z",
+  "title": "Replace spigot check with generation check",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "84ee4249c9626a89d505d6524ac24c55f2c7e67b",
+  "build": 99,
+  "channel": "ALPHA",
+  "time": "2025-05-24T20:45:32Z",
+  "title": "Add Map filled event (#12574)",
+  "pr": 12574,
+  "author": "Newwind",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/event/player/PlayerMapFilledEvent.java"
+  ]
+ },
+ {
+  "sha": "b9d6ba243c579435be9fde87e718cfbb3f281280",
+  "build": 100,
+  "channel": "ALPHA",
+  "time": "2025-05-24T21:16:54Z",
+  "title": "Expose more data for MusicInstrument (#12415)",
+  "pr": 12415,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/MusicInstrument.java"
+  ]
+ },
+ {
+  "sha": "a033e3b9ef78cfe85be807ac3fd1dd956274d4db",
+  "build": 101,
+  "channel": "ALPHA",
+  "time": "2025-05-25T07:24:49Z",
+  "title": "Fix ancient player custom name converter",
+  "body": "Who knows for how long it's been broken, but it only came up now given DataConverter isn't applied\nFixes #12565\nSupersedes #12568",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "47650100837178e2852bdb50d8c9c6f0cc0bb2e0",
+  "build": 102,
+  "channel": "ALPHA",
+  "time": "2025-05-28T19:33:25Z",
+  "title": "Improve error messages when PluginRemapper fails to initialize (#12598)",
+  "pr": 12598,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "6f315356b6662b87ca6f684d57a641bd2671b309",
+  "build": 103,
+  "channel": "ALPHA",
+  "time": "2025-05-29T11:58:00Z",
+  "title": "Add MCUtil#toLocation from Folia",
+  "body": "Helper methods to convert NMS world/position to Bukkit Location",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "2ba1675c7506cadd8a540ea452e5dafb79ae8947",
+  "build": 103,
+  "channel": "ALPHA",
+  "time": "2025-05-29T11:59:52Z",
+  "title": "Replace deprecated Thread#getId usage with Thread#threadId",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "4eda045b151dfdbae35f531ee62d694a9860ae16",
+  "build": 104,
+  "channel": "ALPHA",
+  "time": "2025-06-06T18:05:30Z",
+  "title": "Backport fix for MC-296337 (Fixes #12617) (#12619)",
+  "pr": 12619,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "7ebc94c2a6436199e0c33bde43b7e9d50f55605b",
+  "build": 107,
+  "channel": "ALPHA",
+  "time": "2025-06-07T01:23:02Z",
+  "title": "Add Registry#getTagValues (#12603)",
+  "pr": 12603,
+  "author": "Strokkur24",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/registry/set/RegistryKeySet.java",
+   "paper-api/src/main/java/org/bukkit/Registry.java"
+  ]
+ },
+ {
+  "sha": "e87320d5f2c5ef7b784b2680835e0e9c101b9e30",
+  "build": 107,
+  "channel": "ALPHA",
+  "time": "2025-06-07T01:51:42Z",
+  "title": "Fix UOE when using generateTree with pale oak (#12616)",
+  "pr": 12616,
+  "author": "Warrior",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "94f2903584945d71012050bcef830da4271fdb90",
+  "build": 107,
+  "channel": "ALPHA",
+  "time": "2025-06-07T02:37:52Z",
+  "title": "Do not blow up accessing unregistered memories from API (Fixes #12618) (#12639)",
+  "pr": 12639,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "03efecf0d32b67393a2435699ed1d17ef4b3bc64",
+  "build": 108,
+  "channel": "ALPHA",
+  "time": "2025-06-07T10:22:48Z",
+  "title": "Do not fire PlayerDropItemEvent for /give command",
+  "pr": null,
+  "author": "David Polt",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "3527ccdf2efc9d456b763736473f9851e94c1036",
+  "build": 109,
+  "channel": "ALPHA",
+  "time": "2025-06-07T10:42:11Z",
+  "title": "feat: expose updateDemand and restock on Villager (#12608)",
+  "pr": 12608,
+  "author": "Mart",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/entity/Villager.java"
+  ]
+ },
+ {
+  "sha": "320f25cb04f183c18c16595100897622c88ce073",
+  "build": 110,
+  "channel": "ALPHA",
+  "time": "2025-06-07T21:28:37Z",
+  "title": "fix sponge-absorb deleting chest content (#12647)",
+  "pr": 12647,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "95565e0f4f99767805b70c408020369fb7d777c7",
+  "build": 111,
+  "channel": "ALPHA",
+  "time": "2025-06-09T01:33:24Z",
+  "title": "Add missing attribute serialization updater",
+  "pr": null,
+  "author": "Jake Potrebic",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "519e4224b1ba73a99c58c8fc53aab003eb6af37a",
+  "build": 112,
+  "channel": "ALPHA",
+  "time": "2025-06-09T09:46:34Z",
+  "title": "Fix infinite loop in RegionFile IO",
+  "body": "If an exception is thrown during decompress then the read process\nwould be started again, which of course would eventually throw in\nthe decompress process.",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "ba7fb23ddd2376079951d1e22f9204d1ed691585",
+  "build": 113,
+  "channel": "ALPHA",
+  "time": "2025-06-10T23:29:10Z",
+  "title": "Finish moving over to Holderable (#12646)",
+  "pr": 12646,
+  "author": "Jake Potrebic",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "39203a65e017bf83d83924d8e79c0af4a69232d5",
+  "build": 114,
+  "channel": "ALPHA",
+  "time": "2025-06-17T00:35:54Z",
+  "title": "[ci skip] Publish PR API and dev bundles (#12672)",
+  "body": "* Setup PR publishing\n\nalso remove the JDK matrix, it's pointless with one value and other parts of the workflow depend on a single value...\n\n* Use PaperMC action\n\n* Change base PR maven url\n\n* Update action\n\n* Update action\n\n* Update action\n\n* Update action\n\n* Update action\n\n* Re-enable javadoc...?\n\n* Delete PR comment workflow\n\n* Rename publish tag\n\n* comment broken jd link\n\n* update bot name",
+  "pr": 12672,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/build.gradle.kts"
+  ]
+ },
+ {
+  "sha": "a1b30587d9d5a5d9bf1530f7d1e289f2e29991b6",
+  "build": 114,
+  "channel": "ALPHA",
+  "time": "2025-06-18T10:07:22Z",
+  "title": "Provide env environment variable and copy spigots sys prop for overriding default repository",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/plugin/java/LibraryLoader.java"
+  ]
+ }
+]

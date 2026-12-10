@@ -1,0 +1,559 @@
+{
+ "from": "1.21.6",
+ "to": "1.21.7",
+ "fromArtifact": "1.21.6-R0.1-20250630.094942-50",
+ "toArtifact": "1.21.7-R0.1-20250716.201120-28",
+ "stats": {
+  "classesAdded": 56,
+  "classesRemoved": 0,
+  "classesChanged": 24,
+  "membersAdded": 27,
+  "membersRemoved": 2,
+  "deprecations": 5,
+  "breaking": 0
+ },
+ "classes": [
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.ArgumentTypes",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "hexColor(): com.mojang.brigadier.arguments.ArgumentType"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.connection.PlayerCommonConnection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.connection.PlayerConfigurationConnection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.connection.PlayerConnection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.connection.PlayerGameConnection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.connection.PlayerLoginConnection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.connection.ReadablePlayerCookieConnection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.connection.WritablePlayerCookieConnection",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.dialog.Dialog",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.dialog.DialogResponseView",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.event.connection.configuration.AsyncPlayerConnectionConfigureEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.event.connection.configuration.PlayerConnectionInitialConfigureEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.event.connection.configuration.PlayerConnectionReconfigureEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.event.connection.PlayerConnectionValidateLoginEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerCustomClickEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerServerFullCheckEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.action.DialogAction",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.action.DialogAction$CommandTemplateAction",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.action.DialogAction$CustomClickAction",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.action.DialogAction$StaticAction",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.action.DialogActionCallback",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.ActionButton",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.ActionButton$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.body.DialogBody",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.body.ItemDialogBody",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.body.ItemDialogBody$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.body.PlainMessageDialogBody",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.DialogBase",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.DialogBase$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.DialogBase$DialogAfterAction",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.DialogInstancesProvider",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 22
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.DialogRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.DialogRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.BooleanDialogInput",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.BooleanDialogInput$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.DialogInput",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.NumberRangeDialogInput",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.NumberRangeDialogInput$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.SingleOptionDialogInput",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.SingleOptionDialogInput$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.SingleOptionDialogInput$OptionEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.TextDialogInput",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.TextDialogInput$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.input.TextDialogInput$MultilineOptions",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.ConfirmationType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.DialogListType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.DialogListType$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.DialogType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.MultiActionType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.MultiActionType$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.NoticeType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.registry.data.dialog.type.ServerLinksType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.InlinedRegistryBuilderProvider",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "createDialog(java.util.function.Consumer): io.papermc.paper.dialog.Dialog",
+    "createInstrument(java.util.function.Consumer): org.bukkit.MusicInstrument"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.InstrumentRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.InstrumentRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEvents",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DIALOG: io.papermc.paper.registry.event.RegistryEventProvider",
+    "INSTRUMENT: io.papermc.paper.registry.event.RegistryEventProvider"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DialogKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ItemTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "MUSIC_DISC_LAVA_CHICKEN: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.JukeboxSongKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "LAVA_CHICKEN: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.PaintingVariantKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DENNIS: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SoundEventKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "MUSIC_DISC_LAVA_CHICKEN: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.DialogTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryKey",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "DIALOG: io.papermc.paper.registry.RegistryKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistrySet",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "valueSet(io.papermc.paper.registry.RegistryKey, java.lang.Iterable): io.papermc.paper.registry.set.RegistryValueSet"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.set.RegistryValueSetBuilder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.Art",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "DENNIS: org.bukkit.Art"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getConnection(): io.papermc.paper.connection.PlayerGameConnection"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.CreatureSpawnEvent$SpawnReason",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "REHYDRATION: org.bukkit.event.entity.CreatureSpawnEvent$SpawnReason"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.AsyncPlayerPreLoginEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.String, java.net.InetAddress, java.net.InetAddress, java.util.UUID, boolean, com.destroystokyo.paper.profile.PlayerProfile, java.lang.String, io.papermc.paper.connection.PlayerLoginConnection)",
+    "getConnection(): io.papermc.paper.connection.PlayerLoginConnection"
+   ],
+   "removed": [
+    "<init>(java.lang.String, java.net.InetAddress, java.net.InetAddress, java.util.UUID, boolean, com.destroystokyo.paper.profile.PlayerProfile, java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerLinksSendEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(io.papermc.paper.connection.PlayerConfigurationConnection, org.bukkit.ServerLinks)",
+    "getConnection(): io.papermc.paper.connection.PlayerCommonConnection"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.ServerLinks)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerLoginEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.inventory.ItemType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "MUSIC_DISC_LAVA_CHICKEN: org.bukkit.inventory.ItemType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.JukeboxSong",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "LAVA_CHICKEN: org.bukkit.JukeboxSong"
+   ]
+  },
+  {
+   "name": "org.bukkit.Location",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getRotation(): io.papermc.paper.math.Rotation"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "MUSIC_DISC_LAVA_CHICKEN: org.bukkit.Material"
+   ]
+  },
+  {
+   "name": "org.bukkit.MusicInstrument",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "create(java.util.function.Consumer): org.bukkit.MusicInstrument"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.messaging.Messenger",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "dispatchIncomingMessage(io.papermc.paper.connection.PlayerConnection, java.lang.String, byte[])"
+   ],
+   "deprecated": [
+    "dispatchIncomingMessage(org.bukkit.entity.Player, java.lang.String, byte[])"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.messaging.PluginMessageListener",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "onPluginMessageReceived(java.lang.String, io.papermc.paper.connection.PlayerConnection, byte[])"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.messaging.StandardMessenger",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "dispatchIncomingMessage(io.papermc.paper.connection.PlayerConnection, java.lang.String, byte[])"
+   ],
+   "deprecated": [
+    "dispatchIncomingMessage(org.bukkit.entity.Player, java.lang.String, byte[])"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "MUSIC_DISC_LAVA_CHICKEN: org.bukkit.Sound"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3361 @@
+[
+ {
+  "id": 387,
+  "time": "2018-10-22T23:17:28.058Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1387cff4e86d0dda2be99a8257ff7e9715f7e81d",
+    "time": "2018-10-22T23:16:21Z",
+    "message": "Update for Minecraft 1.13.2"
+   }
+  ]
+ },
+ {
+  "id": 388,
+  "time": "2018-10-23T09:41:29.810Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d5357c3fd96c77c6ccf3fa508ca5a8d3d65876d3",
+    "time": "2018-10-23T09:40:18Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 3359cb19 MC-137353: Don't go crazy on amount of\nbootstrap threads needed"
+   }
+  ]
+ },
+ {
+  "id": 389,
+  "time": "2018-10-24T00:59:32.414Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "042ccbb9b23712738a860fa759bbee38a2150644",
+    "time": "2018-10-24T00:59:08Z",
+    "message": "Strip private area unicode characters from signs\nIt is not immediately clear how these characters ended up on signs in \nprevious versions. It is clear, however, that they now render as empty \nunicode boxes in 1.13, whereas previously they rendered as invisible \ncharacters.\nWhen these signs are loaded in versions after this commit, these \ncharacters from the private use area of the Unicode block will be \nstripped. The sign will then be marked to ensure this conversion only \nruns once.\nThere is a flag -DPaper.keepInvalidUnicode=true that can be used if you \ndo not want us to strip these characters from your signs, though I can \nthink of no reason to use it.\nFixes GH-1571"
+   }
+  ]
+ },
+ {
+  "id": 390,
+  "time": "2018-10-24T01:14:57.458Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e9305f96a3296ad0833c6257db2845bfbefc2a52",
+    "time": "2018-10-24T01:14:11Z",
+    "message": "Don't sleep after profile lookups if not needed\nMojang was sleeping even if we had no more requests to go after the\ncurrent one finished, resulting in 100ms lost per profile lookup"
+   },
+   {
+    "sha": "eb38e51ee0edf9ceaa6bcfbf5adb381aba9ce577",
+    "time": "2018-10-24T01:13:58Z",
+    "message": "Fix \"prevent players from moving into unloaded chunks\"\nit used public method instead of private, and moved to world config\nalso improved the implementation to not use obfuscated stuff\nAlso removed the Fix Double chest conversion patch since its fixed in\nother ways in vanilla"
+   }
+  ]
+ },
+ {
+  "id": 391,
+  "time": "2018-10-24T03:55:32.974Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5f7c6d0d2a932cd347c20c8e7fc2683a25b555d6",
+    "time": "2018-10-24T03:53:13Z",
+    "message": "Improve default thread counts for DataFix BootStrap\nSpigot capped it to 2 threads. This bumps it back up to do maxcores -2\nwith a max cap of 6.\nA typical 4C8T system can use 6 threads and be done in 6 seconds.\nServer owners can use system property to override, but this improves the\ndefault."
+   },
+   {
+    "sha": "d07f7197f2cc1cd88356ae16a750920bf82411b8",
+    "time": "2018-10-24T03:50:51Z",
+    "message": "Use Last Access Cache for isLoaded calls\nthis should provide a pretty good across-the-board performance \nimprovement for the entire server, as it's very common for code to check\nif (isLoaded(x, z)) { then do something on that chunk }\nPreviously, containsKey would not read or set the last access cache\nBy making it do get() != null, we gain the benefits of last access and\nalso improves thread safey for async isLoaded checks\nThis exact usage scenario is used in Entity movement, so that alone \nsaves us up to 5%~ of CPU time for Entity movement."
+   }
+  ]
+ },
+ {
+  "id": 392,
+  "time": "2018-10-24T12:39:24.535Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9e795dfe7fc28cb8ef4b77e0a2b230f5657e5ce5",
+    "time": "2018-10-24T12:38:34Z",
+    "message": "Fix unloaded chunks movement setting"
+   },
+   {
+    "sha": "d1ebaaf82be7edc3688bfc3b7ed241f98bb662cf",
+    "time": "2018-10-24T05:24:17Z",
+    "message": "[CI-SKIP] use cross platform strategy for sed -i\nBSD sed can DIAF."
+   },
+   {
+    "sha": "9212632516c535dc3764329761aff82551334644",
+    "time": "2018-10-24T04:53:08Z",
+    "message": "[CI-SKIP] make rebuildPatches support BSD sed\nbecause the world can't be a nice place where all seds are equal"
+   }
+  ]
+ },
+ {
+  "id": 393,
+  "time": "2018-10-24T16:37:00.191Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "97960c6f28aa8119b5ad0ec337a977c35e5590cb",
+    "time": "2018-10-24T16:36:37Z",
+    "message": "Try and make zsh complain less\nMy turn to make \"this cant possibly break\" changes to the scripts."
+   },
+   {
+    "sha": "b26af23d2d116675f7185e0cbbd64a2d53db1ca4",
+    "time": "2018-10-24T15:05:10Z",
+    "message": "[CI-SKIP] Fix \"grep: repetition-operator operand invalid\" (#1612)\nSome flavours of grep don't like '?' in their expressions (also `.*?`\nmeans \"match zero or more times or maybe do not match at all\" as far as\nI know)."
+   }
+  ]
+ },
+ {
+  "id": 394,
+  "time": "2018-10-24T18:49:20.577Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4b457013722d335cb6b2d53b4915077ffcbfbbfd",
+    "time": "2018-10-24T18:41:04Z",
+    "message": "Always write dimension NBT, even if we ignore it\nDataPacks can use the dimension field for various things, so we should \nstill write this field to NBT, even if we ignore reading it ourselves."
+   }
+  ]
+ },
+ {
+  "id": 395,
+  "time": "2018-10-24T19:07:10.628Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "838a12b72ba547f90128b25ac9d75de410408a1a",
+    "time": "2018-10-24T19:06:44Z",
+    "message": "\\u0020"
+   },
+   {
+    "sha": "719dae959554b8fb98cee0d8b180a609d3a13bca",
+    "time": "2018-10-24T19:01:17Z",
+    "message": "Add version to watchdog early warning system\nBECAUSE VERSIONING INFO"
+   }
+  ]
+ },
+ {
+  "id": 396,
+  "time": "2018-10-24T20:26:15.826Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "db9e33489bc378f3e3ba1f8de5a27fb584a534f6",
+    "time": "2018-10-24T20:26:00Z",
+    "message": "Use EntityTypes for living entities (#1533)"
+   },
+   {
+    "sha": "c6f7877de605b649ef10a8b3b7cb0613164ffad4",
+    "time": "2018-10-24T19:27:31Z",
+    "message": "[CI-SKIP] Don't run animal sniffer by default\nChanges upstream moved this to a profile a while back, however, when\nupdating (for some unknown reason) I kept it enabled by default, \nhowever, leaving this enabled breaks building the server in newer \nversions of java, which while this wasn't a concern before, is now an\nissue for users."
+   }
+  ]
+ },
+ {
+  "id": 397,
+  "time": "2018-10-25T09:43:03.230Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "238e5a2d1ffcb791e51d9784fa114a5d6ea592a3",
+    "time": "2018-10-25T09:41:45Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: bc9c12c0 SPIGOT-4439: Allow minecraft:brand channel for\nuse by plugins."
+   },
+   {
+    "sha": "6e7d90282b081c795b33306b9f1a3060d2f3379b",
+    "time": "2018-10-24T20:26:47Z",
+    "message": "[CI-SKIP] Have travis ensure openjdk11 builds run"
+   }
+  ]
+ },
+ {
+  "id": 398,
+  "time": "2018-10-25T10:02:48.290Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "80b689479837c693f4d3f9369f6f2eea3625f6d0",
+    "time": "2018-10-25T10:01:38Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 162807b3 Remove some draft API designations"
+   }
+  ]
+ },
+ {
+  "id": 399,
+  "time": "2018-10-25T13:39:53.885Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4424130177f7b14c33df71da3983460bdd786a1c",
+    "time": "2018-10-25T13:38:19Z",
+    "message": "Fix javadoc issues"
+   }
+  ]
+ },
+ {
+  "id": 400,
+  "time": "2018-10-25T16:09:29.314Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0696c672be13a2ac4bc1262ba6adfd4d40b46675",
+    "time": "2018-10-25T16:07:54Z",
+    "message": "Revert field order changes in AxisAlignedBB"
+   }
+  ]
+ },
+ {
+  "id": 401,
+  "time": "2018-10-25T20:32:25.243Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "34ee08f2407f89cbeb9711b23b93491fc3251f0b",
+    "time": "2018-10-25T20:27:54Z",
+    "message": "fix \"avoid hopper searches\" and make it use an obfhelper"
+   }
+  ]
+ },
+ {
+  "id": 402,
+  "time": "2018-10-26T03:47:11.471Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6230d632e3b6ab84198d2a6dafe4a6379c820bb8",
+    "time": "2018-10-26T03:26:29Z",
+    "message": "give EAR immunity to piston pushed entities\nhelps keep vanilla behavior with piston elevators"
+   }
+  ]
+ },
+ {
+  "id": 403,
+  "time": "2018-10-26T08:42:57.403Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c187ef94c069e7a9b482885cd9641e2c3a74646f",
+    "time": "2018-10-26T08:41:47Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: e6583aca SPIGOT-4443: Scoreboard RenderType API\nCraftBukkit Changes: a835b035 SPIGOT-4443: Scoreboard RenderType API"
+   }
+  ]
+ },
+ {
+  "id": 404,
+  "time": "2018-10-27T04:03:10.675Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "259d44fb4c537633e8362a28d2eda6dadb7e1fb3",
+    "time": "2018-10-27T04:02:22Z",
+    "message": "Update upstream B/CB/S"
+   },
+   {
+    "sha": "b1ab9ad45242770c7c512f020614b9ff21dd43c3",
+    "time": "2018-10-27T03:58:58Z",
+    "message": "[CI-SKIP] Stop trying to standardize commit hashes\nThis appears to be creating more problems than its actually solving. Oh\nand put my echo back in here just because I want it there."
+   }
+  ]
+ },
+ {
+  "id": 405,
+  "time": "2018-10-27T04:09:11.105Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c4865a6445478233036325659d5ed97d3fbb431d",
+    "time": "2018-10-27T04:07:20Z",
+    "message": "Update upstream B/CB/S"
+   }
+  ]
+ },
+ {
+  "id": 406,
+  "time": "2018-10-28T14:40:47.561Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e6473fc52055bd50a5686a1c71af87cebaf12de2",
+    "time": "2018-10-28T14:40:30Z",
+    "message": "Process chunks blocking main urgently (#1627)\nA chunk load on the main thread will be added to the high priority\nqueue, however, due to existing work on this queue, there was no\nguarantee that the load would occur within a reasonable amount of time,\npotentially causing a server to crash while waiting for a chunk in the\nqueue\n In order to counteract this, a new urgent priority has been added,\nallowing us to prioritize these tasks over standard chunk gen/loading\n\n(#1625 #1615 #1575 #1558 (and probably more))"
+   }
+  ]
+ },
+ {
+  "id": 407,
+  "time": "2018-10-28T22:08:28.894Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ece0b19c59c98df5dda540e612b71fcc1c688f66",
+    "time": "2018-10-28T22:08:08Z",
+    "message": "Update upstream B/CB/S"
+   }
+  ]
+ },
+ {
+  "id": 408,
+  "time": "2018-10-29T01:08:04.508Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d6033a37e53959850585a2757370b065bab93d85",
+    "time": "2018-10-29T01:07:17Z",
+    "message": "Log system info and remove paperclip java 9 warn\nRemoves the paperclip Java 9+ warning and replaces it with general JVM\nand Host OS information that will be more useful in finding issues for\nend users and ourselves.\nAlso removes the \"for development only\" 1.13 warning that everyone has \nbeen ignoring completely anyway."
+   }
+  ]
+ },
+ {
+  "id": 409,
+  "time": "2018-10-29T13:04:56.699Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fc68e73647d8990a51837cdb6aa1d9baeee77ef0",
+    "time": "2018-10-29T13:02:56Z",
+    "message": "Fix resource pack api (Fixes #1634)"
+   }
+  ]
+ },
+ {
+  "id": 410,
+  "time": "2018-10-31T09:03:33.906Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "acd334793f2da8541daca9126420127cc8aaccbf",
+    "time": "2018-10-31T09:01:59Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 98d3f031 SPIGOT-4376: Add draft BlockDropItemEvent\nCraftBukkit Changes: 1057710a SPIGOT-4376: Add draft BlockDropItemEvent"
+   },
+   {
+    "sha": "f840af3e2baf485ea16209d11f23f1adc421a0b7",
+    "time": "2018-10-29T23:55:36Z",
+    "message": "[CI-SKIP] Update download link to website"
+   }
+  ]
+ },
+ {
+  "id": 411,
+  "time": "2018-10-31T09:22:38.981Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bbfef2d293ffbf4d071571dce44874262f6853ff",
+    "time": "2018-10-31T09:21:34Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: aed3aecb Make natural item dropping mimic Vanilla"
+   }
+  ]
+ },
+ {
+  "id": 413,
+  "time": "2018-11-01T05:17:24.948Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dc555f847818b5ca5dbb6e6f9d52a36a08058868",
+    "time": "2018-11-01T04:00:21Z",
+    "message": "Many major improvements to Async Chunk Loading\nFixes some bugs with urgent priority, improves priority all around to\noptimize blocking chunk requests as much as possible.\nfixes casing on the -Dpaper.maxchunkthreads to now be\n-Dpaper.maxChunkThreads\nadds -Dpaper.genThreadPriority=3 -Dpaper.loadThreadPriority=4\nlowering thread priorities will help ensure main has more priority over\nchunk threads"
+   }
+  ]
+ },
+ {
+  "id": 415,
+  "time": "2018-11-02T00:16:56.896Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0d2b71039e917fcc3703bb019786dc9e818212b9",
+    "time": "2018-11-02T00:16:12Z",
+    "message": "Fix compile"
+   }
+  ]
+ },
+ {
+  "id": 416,
+  "time": "2018-11-02T13:59:29.324Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0b3a5c26693dd048b53390b1f79dcd57dd2cd45d",
+    "time": "2018-11-02T13:58:16Z",
+    "message": "Revert \"Many major improvements to Async Chunk Loading\"\nThis reverts commit dc555f847818b5ca5dbb6e6f9d52a36a08058868."
+   }
+  ]
+ },
+ {
+  "id": 417,
+  "time": "2018-11-02T14:09:39.355Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6c2709118f8900ed869a7bd417285f176e28e22e",
+    "time": "2018-11-02T14:08:57Z",
+    "message": "Fix enttiy move merge issues - fixes #1637"
+   }
+  ]
+ },
+ {
+  "id": 418,
+  "time": "2018-11-03T00:31:26.650Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1e39773b5340e39aa49cafae057409bd28cdea22",
+    "time": "2018-11-03T00:29:57Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 9d0221aa API to get client side view distance. 9be7f0ea\nSPIGOT-4395: Additions to PlayerBedEnterEvent. 01e534c6 Minor cosmetic\ncleanups to imports etc\nCraftBukkit Changes: 96c461b3 API to get client side view distance. \ne2785f4e Remove note about development build a8000588 SPIGOT-4395:\nAdditions to PlayerBedEnterEvent.\nSpigot Changes: 117d4f7e Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 419,
+  "time": "2018-11-03T03:21:07.115Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "450ed0d75c7d58d666afd30f5a4c853fb0445a2f",
+    "time": "2018-11-03T03:20:22Z",
+    "message": "Keep players pitch/yaw on vehicle updates - fixes #1628"
+   },
+   {
+    "sha": "70e091b7d4ffdf79304d64d396733a926306193a",
+    "time": "2018-11-03T03:14:53Z",
+    "message": "Optimize World Time Updates\nSplits time updates into incremental updates as well as does the updates\nper world, so that we can re-use the same packet object for every player\nunless they have per-player time enabled."
+   },
+   {
+    "sha": "81e5978088bb8d24321fbe1b93591bea61cb5cdd",
+    "time": "2018-11-03T03:14:09Z",
+    "message": "Many major improvements to Async Chunk Loading\nFixes some bugs with urgent priority, improves priority all around to\noptimize blocking chunk requests as much as possible.\nfixes casing on the -Dpaper.maxchunkthreads to now be\n-Dpaper.maxChunkThreads\nadds -Dpaper.genThreadPriority=3 -Dpaper.loadThreadPriority=4\nlowering thread priorities will help ensure main has more priority over\nchunk threads"
+   }
+  ]
+ },
+ {
+  "id": 420,
+  "time": "2018-11-03T04:18:57.291Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "00a41bca428163d87c7ac33bfc37d0d83d264913",
+    "time": "2018-11-03T04:18:10Z",
+    "message": "Don't merge player movements (fixes block breaking issues)\nFixes #1640"
+   }
+  ]
+ },
+ {
+  "id": 421,
+  "time": "2018-11-03T08:52:03.204Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b4baf9ce4dfa8decd2bc666dddd9a125eed680b4",
+    "time": "2018-11-03T08:50:42Z",
+    "message": "Use empty itemstack, not null in PlayerInteractManager\nIntroduced in 00a41bca428163d87c7ac33bfc37d0d83d264913 Fixes GH-1642"
+   }
+  ]
+ },
+ {
+  "id": 422,
+  "time": "2018-11-03T09:32:33.326Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aaefc4fbbe7f87fdc6c44b99ca45379fb150b792",
+    "time": "2018-11-03T09:31:30Z",
+    "message": "[Auto] Updated Upstream (Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nSpigot Changes: 2474d93d SPIGOT-4462: Catch async chunk regenerate"
+   }
+  ]
+ },
+ {
+  "id": 423,
+  "time": "2018-11-03T09:52:28.388Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e59b331e958e0ce9070d49089e98f1641f81a387",
+    "time": "2018-11-03T09:51:30Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: bc4de176 SPIGOT-4460: Update documentation of\nWolf#setAngry"
+   }
+  ]
+ },
+ {
+  "id": 424,
+  "time": "2018-11-03T10:12:33.451Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a0ecaaedd89c71c6e7443aeab33988da9456e745",
+    "time": "2018-11-03T10:11:32Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 6924311b SPIGOT-4438: Add choice API to furnace recipes\nCraftBukkit Changes: f0398e44 SPIGOT-4438: Add choice API to furnace\nrecipes"
+   }
+  ]
+ },
+ {
+  "id": 425,
+  "time": "2018-11-03T15:07:49.287Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1357b23994d7d1d2f41d95f8ef3f37edc2994fe6",
+    "time": "2018-11-03T15:07:24Z",
+    "message": "Drop Optimize Small Entity Movements patch\nCausing too many issues\nFixes #1643"
+   }
+  ]
+ },
+ {
+  "id": 426,
+  "time": "2018-11-04T01:23:35.908Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "88baad143861d5817c6d7ea6b4a4dfb3ea9ca581",
+    "time": "2018-11-04T01:23:08Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: e693496c SPIGOT-4467: Improve ExpiringMap"
+   }
+  ]
+ },
+ {
+  "id": 427,
+  "time": "2018-11-05T04:58:01.068Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f50977c5c4348d2a17b6a7ba016cc7f1c59e7e26",
+    "time": "2018-11-05T04:57:31Z",
+    "message": "Restore custom InventoryHolder support\nUpstream removed the ability to consistently use a custom\nInventoryHolder, However, the implementation does not use an\nInventoryHolder in any form outside of custom inventories.\nWe can take that knowledge and apply some expected behavior, if we're\ngiven an inventory holder, we should use it and return a custom\ninventory with the holder, otherwise, create an inventory backed by the\nintended inventory, as per upstream behavior.\nThis provides a \"best of both worlds\" scenario: plugins with\nInventoryHolder's will always work as intended in the past, those\nwithout will create implementation based inventories."
+   }
+  ]
+ },
+ {
+  "id": 428,
+  "time": "2018-11-05T23:06:19.578Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0f455f00edd7d90cc42333129e7c175b117d2236",
+    "time": "2018-11-05T22:25:08Z",
+    "message": "Use at minimum 2 threads for Data fixers\nPer MC-138093 comments, ForkJoinPool uses unlimited threads if \nparallelism is ever 1. A 2 core machine will end up with 1 with the\nchange I had previously made, so bumped the min to 2 so we will never\ntrigger the unlimited thread situation.\nThis aligns the min back with Spigot, but allows use of more threads on\nsystems with more cores."
+   }
+  ]
+ },
+ {
+  "id": 429,
+  "time": "2018-11-07T01:20:34.643Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "335ab110bc4b00a883745e7802fa69f3a0644412",
+    "time": "2018-11-07T01:20:11Z",
+    "message": "Update upstream B/CB"
+   },
+   {
+    "sha": "38479436a7a788fc2a911d999eeeba2b83fc5484",
+    "time": "2018-11-06T14:24:32Z",
+    "message": "[CI-SKIP] Update artifact information in readme (#1652)"
+   }
+  ]
+ },
+ {
+  "id": 430,
+  "time": "2018-11-08T02:32:49.518Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "db6d9b052234a932e34e354dec8a1fb8a3055e17",
+    "time": "2018-11-08T02:27:41Z",
+    "message": "Update armorstand pose and equipment w/ no tick option\nThis change allows ArmorStands with ticking disabled to visually update \ntheir equipment and pose properly.\nGiven the wide range of usage of ArmorStands, I have not changed their\ntick loop when their tick is enabled as usual. Doing so may likely gains\nin the future, though additional testing would be needed to ensure\nnothing breaks.\nFixes GH-1593"
+   }
+  ]
+ },
+ {
+  "id": 431,
+  "time": "2018-11-08T04:24:12.465Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "24d5672770374f302a020557312a61effdb4fe9c",
+    "time": "2018-11-08T04:23:53Z",
+    "message": "Fix typo in last commit\nWoops. db6d9b052234a932e34e354dec8a1fb8a3055e17"
+   }
+  ]
+ },
+ {
+  "id": 432,
+  "time": "2018-11-08T05:46:13.765Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c6effafca83abf30b1dc0d4ac56adcbd8ef5aa83",
+    "time": "2018-11-08T05:45:39Z",
+    "message": "Extend BlockStateListPopulator\nextends BlockStateListPopulator to suppport checking block types in the \nphysical world it's representing, allowing for blocks making\nmodifications to the world to maintain proper state."
+   }
+  ]
+ },
+ {
+  "id": 433,
+  "time": "2018-11-08T19:33:21.690Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "83e2208266b5173ca83672b71c3e16e2c27ce322",
+    "time": "2018-11-08T19:33:19Z",
+    "message": "Fix PreFillProfileEvent (#1661)"
+   }
+  ]
+ },
+ {
+  "id": 434,
+  "time": "2018-11-08T23:50:40.522Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "16a6e7ee8b768db08499968a6e7c9495283ca899",
+    "time": "2018-11-08T23:50:17Z",
+    "message": "[CI-SKIP] merge profile fill fix into base patch"
+   }
+  ]
+ },
+ {
+  "id": 435,
+  "time": "2018-11-09T03:45:44.986Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2b9a7d9475f2ffe87722976e2f4369e61efb1aa6",
+    "time": "2018-11-09T03:43:38Z",
+    "message": "Improve Activation Range by running target rules\nThis restores monster aggression range back to normal when Activation\nRange is less than the monsters aggression range.\nThis allows an entity to try to acquire targets still during inactive\nticks, which will also then let it go into immunity stage."
+   },
+   {
+    "sha": "de3b813dcf91b46fa976445e6c035a59d7baee34",
+    "time": "2018-11-09T02:35:00Z",
+    "message": "Use Vanilla Minecart Speeds\nCraftBukkit changed the values on flying speed, restore back to vanilla\nMight help #1658"
+   }
+  ]
+ },
+ {
+  "id": 436,
+  "time": "2018-11-09T18:29:33.301Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7e59b6e18eb362606bdb1dee01f660adc736ef40",
+    "time": "2018-11-09T18:11:32Z",
+    "message": "Further extend BlockStateListPopulator\nUpon \"real world testing\", there was needed and unimplemented methods on\nBlockStateListPopulator; This commit (which should fix #1663) aims to\nimprove the coverage of this class.\nWe should aim to look into expanding this class down the line, or aim to \nimprove the servers ability to capture these changes"
+   }
+  ]
+ },
+ {
+  "id": 437,
+  "time": "2018-11-09T21:48:34.739Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cf772531f4fa25281b9cf17f362e465862234b78",
+    "time": "2018-11-09T21:46:12Z",
+    "message": "Cleanup after plugins which don't sucessfully enable\nThis change closes the plugin via the plugin manager, which disables the\nplugin, as intended, but also cleans up after the plugin, preventing any\nfurther errors or issues caused by tasks scheduled by the plugin before \nit failed."
+   }
+  ]
+ },
+ {
+  "id": 438,
+  "time": "2018-11-10T05:32:36.699Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8b8e15fb636acf08111a220a79056123e05e577b",
+    "time": "2018-11-10T05:29:46Z",
+    "message": "Drop extended BlockStateListPopulator and fix SpongeAbsorbEvent \nhandling\nThis patch, while would have been nice, would just take too much in\norder to re-implement it to retain and handle all of the state changes\npossible, and complicates retaining state properly\nFix SpongeAbsortEvent handling\nOnly process drops when the block is actually going to be removed"
+   }
+  ]
+ },
+ {
+  "id": 439,
+  "time": "2018-11-11T05:38:13.232Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dcebe229b5a7be3701e15965002dc067bbcb8038",
+    "time": "2018-11-11T05:37:59Z",
+    "message": "Update upstream B/CB/S\n--- work/Bukkit Submodule work/Bukkit 1627782b..67e91ef7:\n > Fix some incorrectly handled JavaDoc\n > SPIGOT-4478: Update PlayerLoginEvent docs\n > Add API to manipulate boss bar of entities and those created by\ncommands\n--- work/CraftBukkit Submodule work/CraftBukkit ca22de36..3a911828:\n > SPIGOT-4477: Arrows only firing direction of boat\n > SPIGOT-4478: NPE during PlayerLoginEvent recipe manipulation\n > Add API to manipulate boss bar of entities and those created by\ncommands\n--- work/Spigot Submodule work/Spigot 2474d93d..947a8e7f:\n > Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 440,
+  "time": "2018-11-11T21:18:04.844Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "64c6597d795bc9d2aad18dab73c6dffcc193357c",
+    "time": "2018-11-11T21:10:37Z",
+    "message": "Don't allow digging into unloaded chunks"
+   }
+  ]
+ },
+ {
+  "id": 441,
+  "time": "2018-11-12T07:47:53.918Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5a310cdcdd9c7086f9b0f807f2642acbbea35b3d",
+    "time": "2018-11-12T07:46:43Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 3aee9dbd Add Material BlockData to JavaDocs"
+   }
+  ]
+ },
+ {
+  "id": 442,
+  "time": "2018-11-12T18:23:47.824Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7c8937d0c6009a560f0791aec5f9194ba0221921",
+    "time": "2018-11-12T18:23:24Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 17ff1e04 SPIGOT-4483: Missing EntityInteractEvent\ncall for zombies on eggs"
+   }
+  ]
+ },
+ {
+  "id": 443,
+  "time": "2018-11-14T04:36:34.313Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0ae3b1c14e547712f830d2d17567d104093640bc",
+    "time": "2018-11-14T04:35:43Z",
+    "message": "Update upstream B/CB/S\n--- work/Bukkit Submodule work/Bukkit 3aee9dbd0..0828ce366:\n > Add SpawnReason.SHEARING\n > SPIGOT-4339: Add EntityTransformEvent\n--- work/CraftBukkit Submodule work/CraftBukkit 17ff1e046..c2035aa1d:\n > Add some missing CreatureSpawnEvent.SpawnReason calls\n > SPIGOT-4339: Add EntityTransformEvent\n--- work/Spigot Submodule work/Spigot 947a8e7fd..5696c83c1:\n > Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 444,
+  "time": "2018-11-14T04:41:50.200Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4cd3e8173c5af82af8790fa8f9b7138d6fbe995a",
+    "time": "2018-11-14T04:41:46Z",
+    "message": "[CI-SKIP] [Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   }
+  ]
+ },
+ {
+  "id": 445,
+  "time": "2018-11-15T00:12:42.506Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "eb21b540d5150a0293187b037912dc8f8cecdba2",
+    "time": "2018-11-15T00:11:53Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 7631ed33 Clarify what \"return false\" in onCommand does."
+   }
+  ]
+ },
+ {
+  "id": 446,
+  "time": "2018-11-15T03:09:38.961Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0b9983dfbc2846499759f8d7b74fb03d5f43e0d8",
+    "time": "2018-11-15T03:09:37Z",
+    "message": "Optimize redstone algorithm (#1494)"
+   }
+  ]
+ },
+ {
+  "id": 447,
+  "time": "2018-11-15T14:29:52.057Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a16e1a2fe7c5487307e1448072e4964ddb5b345c",
+    "time": "2018-11-15T14:29:04Z",
+    "message": "force entity dismount during teleportation\nEntities must be dismounted before teleportation in order to avoid \nmultiple issues in the server with regards to teleportation, while we\nnow lose the ability for plugins to monitor this specific case of entity\ndismount, the alternative is that we allow a cancellable event, but\nsilently ignore the cancelled status, which might cause further issues\nfor plugins tracking state\nGiven that nobody can be relying on the Cancellable state of those \nevents during teleportation due to the issues that arise from this, this\nis a small trade off"
+   }
+  ]
+ },
+ {
+  "id": 448,
+  "time": "2018-11-16T04:22:26.255Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a939b01116c03bdf7334392f1b8a0df777ab48e7",
+    "time": "2018-11-16T04:21:38Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: b1d149cf SPIGOT-4489: NOTE_BLOCK incorrectly has\nBlockStateMeta"
+   }
+  ]
+ },
+ {
+  "id": 449,
+  "time": "2018-11-17T04:24:21.169Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "38b6799b58144b78993f3d1cd3e641ac7b06a22b",
+    "time": "2018-11-17T04:23:55Z",
+    "message": "Book Size Limits\nPuts some limits on the size of books."
+   }
+  ]
+ },
+ {
+  "id": 450,
+  "time": "2018-11-17T05:35:30.530Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d5408369acb75e1983de7e3ae3ed19df600d73b2",
+    "time": "2018-11-17T05:34:58Z",
+    "message": "Improvements to Book Size checks\nIf you downloaded the build before this, delete the settings.book-size \nsection in paper.yml to get new values."
+   }
+  ]
+ },
+ {
+  "id": 451,
+  "time": "2018-11-17T05:38:52.516Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aae0c12d3994b2eeebbdf48ffdcfdd511b15e013",
+    "time": "2018-11-17T05:38:35Z",
+    "message": "Specify charset explicitly on getBytes"
+   }
+  ]
+ },
+ {
+  "id": 452,
+  "time": "2018-11-18T16:55:35.276Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b710cc2e82f0aa5b5a47d85456d040b17656b19b",
+    "time": "2018-11-18T16:52:49Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 689f1565 SPIGOT-4487: Clarify PlayerInteractEvent docs \n01ffd1c7 Add Player to BlockCanBuildEvent\nCraftBukkit Changes: 1cac9d4f Add Player to BlockCanBuildEvent"
+   }
+  ]
+ },
+ {
+  "id": 453,
+  "time": "2018-11-18T20:08:00.909Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "975491cb8b36e34a4e3b74801f62cf98d06d3d2d",
+    "time": "2018-11-18T19:54:38Z",
+    "message": "Make the default permission message configurable"
+   }
+  ]
+ },
+ {
+  "id": 454,
+  "time": "2018-11-19T10:02:38.312Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8cd849c64d44d6f2aa3ab45dfbc4e6ae30c75aec",
+    "time": "2018-11-19T10:01:41Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: e4183e70 SPIGOT-4491: Fix InventoryMoveItemEvent\ncausing repeated events"
+   }
+  ]
+ },
+ {
+  "id": 455,
+  "time": "2018-11-19T11:07:18.496Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1f11218c805abc9c7589614b0499332142342bfd",
+    "time": "2018-11-19T11:06:34Z",
+    "message": "[Auto] Updated Upstream (Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nSpigot Changes: 9b4b0a21 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 456,
+  "time": "2018-11-20T22:45:43.942Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "65cc6ba7c465059ae7d6506b67882dd258f3cfe6",
+    "time": "2018-11-20T22:39:54Z",
+    "message": "Fire entity dismount/vehicle events (but supress their cancellation) for\nplayer teleportation\nEntities must be dismounted before teleportation in order to avoid \nmultiple issues in the server with regards to teleportation, shamefully, \ntoo many plugins rely on the events firing, which means that not firing \nthese events caues more issues than it solves;\nIn order to counteract this, Entity dismount/exit vehicle events have \nbeen modified to supress cancellation (and has a method to allow plugins \nto check if this has been set), noting that cancellation will be\nsilently surpressed given that plugins are not expecting this event to\nnot be cancellable.\nThis is a far from ideal scenario, however: given the current state of\nthis event and other alternatives causing issues elsewhere, I believe\nthat this is going to be the best soultion all around.\nImprovements/suggestions welcome!"
+   }
+  ]
+ },
+ {
+  "id": 457,
+  "time": "2018-11-22T02:56:59.891Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aac051e35b2fcdab24f5a1dffc864b3241010dcb",
+    "time": "2018-11-22T02:56:52Z",
+    "message": "Redo API for vanilla CanPlace and CanDestroy NBT\nNow properly serializes and deserializes, is factored into hashcodes and \nequality checks, etc\nDeprecates the old Material based system and replaces it with a new one \nbased around NamespacedKeys and NamespacedTags. This allows the API to \nextend beyond vanilla and Material enum based properties to datapack \nbased tags and elements.\nFixes GH-1635"
+   },
+   {
+    "sha": "23a0b8c7bbf0c8e0bf16298f233dcc9527caedf6",
+    "time": "2018-11-22T02:49:47Z",
+    "message": "Update upstream CB\n--- work/CraftBukkit Submodule work/CraftBukkit e4183e70..f489f0f7:\n > SPIGOT-4494: Remove fix for SPIGOT-3864, better handled by\nSPIGOT-3879 fix"
+   }
+  ]
+ },
+ {
+  "id": 458,
+  "time": "2018-11-22T03:26:56.412Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e6d31d59ddf47af6b0dfc57f7e314120a34e17d8",
+    "time": "2018-11-22T03:26:18Z",
+    "message": "No generics in javadocs, what are you doin"
+   }
+  ]
+ },
+ {
+  "id": 459,
+  "time": "2018-11-23T07:23:55.126Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e73ace252e1104424673938eb66d3dd187413dd0",
+    "time": "2018-11-23T07:23:50Z",
+    "message": "Fix thunder sounds not playing properly"
+   }
+  ]
+ },
+ {
+  "id": 460,
+  "time": "2018-11-24T05:43:18.839Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "29a01de126bf9bdb061a382849de7a7f60aa50da",
+    "time": "2018-11-24T05:28:04Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 9a793cce Remove no longer applicable caveats to\nsetPlayerListName 7137829e SPIGOT-4496: Undeprecate MapView.getId and\nmake int de33ade0 Remove some draft API designations a35fa838\nSPIGOT-4472: Add Consumer scheduler methods\nCraftBukkit Changes: 8cd538e6 SPIGOT-4498: Crash on startup b4ee04ba\nSPIGOT-4496: Undeprecate MapView.getId and make int ec937d0e\nSPIGOT-4472: Add Consumer scheduler methods\nSpigot Changes: a1f2566f Use monotonic time for watchdog bc4adcbf\nSPIGOT-4498: Crash on startup bb387e6c Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 461,
+  "time": "2018-11-24T16:34:31.612Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "34c1e42aa02911a9470ee7d3898ac3e84f3308da",
+    "time": "2018-11-24T16:34:17Z",
+    "message": "Update upstream CB\n--- work/CraftBukkit Submodule work/CraftBukkit 8cd538e66..97b0057ad:\n > SPIGOT-4500: callSyncMethod broken"
+   }
+  ]
+ },
+ {
+  "id": 462,
+  "time": "2018-11-25T17:16:30.161Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dce9007a093f72c5d22f5c87fda63c75832d8379",
+    "time": "2018-11-25T17:16:01Z",
+    "message": "Fix vanilla scoreboard team color support for black\nFixes GH-1703"
+   }
+  ]
+ },
+ {
+  "id": 463,
+  "time": "2018-11-25T17:51:12.681Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3aa59b3c99724c9706086f31877563581053738c",
+    "time": "2018-11-25T17:51:11Z",
+    "message": "Add more Zombie API (#1547)"
+   }
+  ]
+ },
+ {
+  "id": 464,
+  "time": "2018-11-26T13:24:18.593Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b5184575e626f22f33da722d4e266f96ce4ef38c",
+    "time": "2018-11-26T13:23:49Z",
+    "message": "limit the range at which we'll consider an attackable target\nThis patch aims to ensure that MCP World#getNearestAttackablePlayer will\nnot trigger chunk loads due to PathfinderGoalNearestAttackableTarget \nperforming a ray trace operation by pre-checking the maximum limit;\nGiven that the implementation shows that the limit should only ever \ndecrease when set, allowing us to skip further checks earlier on when\nlooking for an attackable entity"
+   }
+  ]
+ },
+ {
+  "id": 465,
+  "time": "2018-11-27T00:42:39.405Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cbac5b0524f7e90693e42a9f60698d1d271a6cf6",
+    "time": "2018-11-27T00:41:33Z",
+    "message": "Prevent rayTrace from loading chunks - Fixes #1706\nray tracing into an unloaded chunk should be treated as a miss this\nsaves a ton of lag for when AI tries to raytrace near unloaded chunks."
+   }
+  ]
+ },
+ {
+  "id": 466,
+  "time": "2018-11-27T23:15:26.040Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6c38478e655e0cd86d49e7c470747478a493538e",
+    "time": "2018-11-27T23:14:57Z",
+    "message": "Persist ArmorStand canTick API value across restarts"
+   }
+  ]
+ },
+ {
+  "id": 467,
+  "time": "2018-11-28T01:56:57.120Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cdba821b4e5e8d682a67eb3aae2f22bae18d9cf8",
+    "time": "2018-11-28T01:36:53Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: ee6684bb SPIGOT-4507: BlockRedstoneEvent current\nflipped for levers"
+   }
+  ]
+ },
+ {
+  "id": 468,
+  "time": "2018-11-28T02:44:35.090Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0d7513c4a4187bb0bd8dd7c202036cbfdd9ab42b",
+    "time": "2018-11-28T02:43:25Z",
+    "message": "Handle Large Packets disconnecting client\nIf a players inventory is too big to send in a single packet, split the\ninventory set into multiple packets instead."
+   }
+  ]
+ },
+ {
+  "id": 469,
+  "time": "2018-11-28T04:21:22.918Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b2dbcca4c937dfab7ee7b073d204f0b80e7ac0aa",
+    "time": "2018-11-28T04:19:01Z",
+    "message": "Ensure stopRiding override follows all super calls\nFixes GH-1702"
+   }
+  ]
+ },
+ {
+  "id": 470,
+  "time": "2018-11-30T00:32:54.709Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1c8d620e6e8858fd90c0c0f13731d9c6444802ef",
+    "time": "2018-11-30T00:32:23Z",
+    "message": "Don't fill list with items on startup"
+   }
+  ]
+ },
+ {
+  "id": 471,
+  "time": "2018-11-30T15:19:47.054Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7d25c57f43182a73959074e5b8eb61481b41dcdb",
+    "time": "2018-11-30T15:15:07Z",
+    "message": "Use Item from PlayerPickupItemEvent when fired (fixes #1717)"
+   }
+  ]
+ },
+ {
+  "id": 472,
+  "time": "2018-11-30T15:41:19.581Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3ef68e5f204d4cfe24ed5b5e2b7674c054d62d21",
+    "time": "2018-11-30T15:40:47Z",
+    "message": "nevermind then"
+   }
+  ]
+ },
+ {
+  "id": 473,
+  "time": "2018-12-01T00:08:33.224Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0c74d4575c8cba06f84e99aa281daa4bd319bbe0",
+    "time": "2018-12-01T00:08:31Z",
+    "message": "Change the reserved channel check to be sensible (#1610)"
+   }
+  ]
+ },
+ {
+  "id": 474,
+  "time": "2018-12-02T23:31:22.121Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "684bd2adbcbfbfdc14cfca5cdf5aa39cadbb4a7c",
+    "time": "2018-12-02T23:31:09Z",
+    "message": "Upstate upstream B/CB\n--- work/Bukkit Submodule work/Bukkit 9a793cce8..0c1d258bb:\n > Make PigZapEvent extend EntityTransformEvent\n--- work/CraftBukkit Submodule work/CraftBukkit ee6684bba..6a398ac44:\n > SPIGOT-4511: Trident doesn't lose durability\n > Tweak outdated windows"
+   }
+  ]
+ },
+ {
+  "id": 475,
+  "time": "2018-12-08T10:12:23.180Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a2ad49b22fed8c6e3fb078de52a404460b7ea776",
+    "time": "2018-12-08T10:09:55Z",
+    "message": "Update upstream BD/B/CB/S\nNote to other developers: This commit may require you to wipe your \nworkspace as a result of the changes to BD.\n--- work/BuildData Submodule work/BuildData f527a8ff..d56672db:\n > Mappings Update\n--- work/Bukkit Submodule work/Bukkit 0c1d258bb..db06c80d7:\n > Add list of entities to EntityTransformEvent\n > SPIGOT-4347: Add API to allow storing arbitrary values on ItemStacks\n---work/CraftBukkit Submodule work/CraftBukkit 6a398ac44..068dab5be:\n > Enable optional source JAR shading via profile shadeSourcesJar\n > Use ImmutableList rather than AbstractList for CraftMetaBook\n > Fix setRecipes(List) not setting Knowledge Book recipes.\n > Mappings Update\n > Add list of entities to EntityTransformEvent & move die calls\n > SPIGOT-4347: Add API to allow storing arbitrary values on ItemStacks\n > Add Vanilla help to default permissions\n--- work/Spigot Submodule work/Spigot a1f2566f6..e769fe4d9:\n > Mappings Update\n > Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 476,
+  "time": "2018-12-10T13:28:59.063Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "299d6d296f86ad0d7b849b98c3a43dcfcde73c47",
+    "time": "2018-12-10T13:27:06Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 72520b78 Add PlayerSpawned API for Endermites\nCraftBukkit Changes: 7fa173e6 Remove unnecessary line in BlockMushroom \ncc1e3497 Add PlayerSpawned API for Endermites\nSpigot Changes: 078a7f52 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 477,
+  "time": "2018-12-12T03:33:48.717Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7b4fe255d80327fad408d7da888d63ab7e8e8c3b",
+    "time": "2018-12-12T03:32:39Z",
+    "message": "Lazy init world storage in CraftOfflinePlayer\nAllows access to some offline player properties even when there are no\nworlds loaded. This is typically a rare occurrence but probably one that\nshould be covered as best we can.\nFixes GH-1701"
+   }
+  ]
+ },
+ {
+  "id": 478,
+  "time": "2018-12-13T00:45:32.366Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "19b4f78b55aeaeec67ed142b3932d14eae3e3f51",
+    "time": "2018-12-13T00:41:37Z",
+    "message": "Modified Configurable Chunk Inhabited Timer Patch\nReplaces the \"use-chunk-inhabited-timer\" config option with the options\n\"use-fixed-chunk-inhabited-time\" and \"fixed-chunk-inhabited-time\".\nWhen using \"use-fixed-chunk-inhabited-time=false\" everything will be the \nsame like it was with \"use-chunk-inhabited-timer=true\".\nWhen using \"use-fixed-chunk-inhabited-time=true\" and\n\"fixed-chunk-inhabited-time=0\" everything will be the same like it was \nwith \"use-chunk-inhabited-timer=false\".\nInstead of just using 0 when all chunks should be treated equally this \nallows to fine-tune vanilla gameplay."
+   }
+  ]
+ },
+ {
+  "id": 479,
+  "time": "2018-12-13T01:17:40.609Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9cf4eeda470643bdbaa4946e4bb98a12f07feb0d",
+    "time": "2018-12-13T01:17:38Z",
+    "message": "Add PlayerConnectionCloseEvent (#1552)\n* Add PlayerConnectionCloseEvent\n This event is invoked when a player has disconnected. It is guaranteed\nthat,\nusername have been\n The event is invoked for players who have not yet logged into the\nworld, whereas\nlogged into the world.\n The event is invoked for players who have already logged into the\nworld,\ntime of\na Player object\nis guaranteed that this\nplayer has already logged into\n This event is guaranteed to never fire unless AsyncPlayerPreLoginEvent\nhas\nparallel with\n Cancelling the AsyncPlayerPreLoginEvent guarantees the corresponding\nPlayerConnectionCloseEvent is never called.\n The event may be invoked asynchronously or synchronously. As it stands,\n it is never invoked asynchronously. However, plugins should check\nEvent#isAsynchronous to be future-proof.\n On purpose, the deprecated PlayerPreLoginEvent event is left out of the\n API spec for this event. Plugins should not be using that event, and\nhow PlayerPreLoginEvent interacts with PlayerConnectionCloseEvent\nundefined."
+   }
+  ]
+ },
+ {
+  "id": 480,
+  "time": "2018-12-13T01:41:13.390Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fa35d5a102a9fe45e39279ff8402ceb63550e6c5",
+    "time": "2018-12-13T01:41:11Z",
+    "message": "Disable watchdog early timeout for CraftServer#reload() invocations\n(#1718)\nFixes GH-1381"
+   }
+  ]
+ },
+ {
+  "id": 481,
+  "time": "2018-12-15T01:21:15.173Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8ed2992da98d1fca8839190fa75f6a585d3836e7",
+    "time": "2018-12-15T01:17:27Z",
+    "message": "Make scan-for-legacy-ender-dragon config work again\nPortion of diff was dropped in the mappings update commit.\nAlso remove the option to remove invalid statistics. The server will \nautomatically do this now as of... 1.13?, our option wasn't even doing\nanything."
+   }
+  ]
+ },
+ {
+  "id": 483,
+  "time": "2018-12-17T06:04:43.359Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3496f2d7e494b44d152c02e1779881f4e55813c1",
+    "time": "2018-12-17T05:19:39Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nDevelopers!: You will need to clean up your work/Minecraft/1.13.2 folder\nfor this\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: b850a822 SPIGOT-4526: Add conversion time API for Zombie\n& subclasses\nCraftBukkit Changes: 38cf676e SPIGOT-4534: CreatureSpawnEvent not being\ncalled for CHUNK_GEN b446cb5d SPIGOT-4527: Fix sponges with waterlogged\nblocks 6ec8ea5c SPIGOT-4526: Add conversion time API for Zombie &\nsubclasses c64fe508 Mappings Update a3c2ec03 Fix missing\nServerListPingEvent call for legacy pings\nSpigot Changes: 1dc156ce Rebuild patches 140f654d Mappings Update"
+   }
+  ]
+ },
+ {
+  "id": 484,
+  "time": "2018-12-17T23:56:10.562Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1f59f78c6f1227be5d013f6b253a1f3913cee8cd",
+    "time": "2018-12-17T23:51:44Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: bb6f384a SPIGOT-4534: Only call event for new\nchunks"
+   }
+  ]
+ },
+ {
+  "id": 485,
+  "time": "2018-12-18T01:57:44.028Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e2936885783a5f545ee550d27fb0ae17ed126b1e",
+    "time": "2018-12-18T01:56:54Z",
+    "message": "Actually add entities to chunks\nBecause, you know, vanishing entities is always nice to have"
+   }
+  ]
+ },
+ {
+  "id": 486,
+  "time": "2018-12-18T02:23:58.084Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b2f6b9f7ea28f69b27ff1e218aae666d745bbb9b",
+    "time": "2018-12-18T02:20:03Z",
+    "message": "Prevent Enderman from loading chunks"
+   },
+   {
+    "sha": "6c3463960526f0e214932935a3cfa4cedc3c3c28",
+    "time": "2018-12-18T02:07:05Z",
+    "message": "Cleanup Entity add to world fixes"
+   }
+  ]
+ },
+ {
+  "id": 487,
+  "time": "2018-12-21T16:11:52.462Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ac66acab27a25efdc3b5d7235332c272d5c66ca0",
+    "time": "2018-12-21T16:09:17Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 78568d11 Tweak Block.getTemperature to return actual\nblock temperature 9ad459ca SPIGOT-2151: Add support for getting simple\nbounding box of a block ad28b19f Add BlockData#getAsString(boolean) to\nhide unspecified states\nCraftBukkit Changes: 1b982fd6 Tweak Block.getTemperature to return\nactual block temperature f55c8191 SPIGOT-2151: Add support for getting\nsimple bounding box of a block 4b843638 Add\nBlockData#getAsString(boolean) to hide unspecified states\nSpigot Changes: 573cdf2c BUILDTOOLS-425: Disable commit.gpgSign in\napplyPatches.sh 667bdd6b Deprecate Spigot version of\nEntity.isInvulnerable"
+   }
+  ]
+ },
+ {
+  "id": 488,
+  "time": "2018-12-23T17:13:06.626Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0318e62b45512b9528305eeb01ae62b4a7bee4c4",
+    "time": "2018-12-23T17:04:13Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 0969eedc Clarify furnace burn time behaviour as per\nSPIGOT-844 16453bfd SPIGOT-4503: Add API to insert complete ItemStack\ninto Jukebox\nCraftBukkit Changes: dff66dfc Reduce copying of positions from block\nstates 91cae6ef SPIGOT-4387: Durability looping from cancelled\nBlockPlaceEvent 24c5e68c SPIGOT-4493: Allow burnt out furnaces to remain\nlit like Vanilla whilst retaining SPIGOT-844 API bc943daf Fix Jukebox\nAPI not synchronizing playing data with state fe89a8c1 SPIGOT-4503: Add\nAPI to insert complete ItemStack into Jukebox fc102494 Make\nCraftBlockState use BlockPosition 89ab4887 SPIGOT-4543: Jukebox playing\ncalls should not use legacy data 6ff5a64c SPIGOT-4541: Cancelled bucket\nevents require inventory update"
+   }
+  ]
+ },
+ {
+  "id": 489,
+  "time": "2019-01-01T05:28:31.154Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b68b28243987b3a009511570f1b59678ace06ea4",
+    "time": "2019-01-01T03:29:51Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nWarning: this commit contains more mapping changes from upstream, As\nalways, ensure that you have working backups and test this build before\ndeployment; Developers working on paper will, yet again, need to delete\ntheir work/Minecraft/1.13.2 folder\nBukkit Changes: 7fca5fd4 SPIGOT-4558: Preserve user order in the face of\ncopied defaults in configurations 15c9b1eb Ignore spurious slot IDs sent\nby client, e.g. in enchanting tables 5d2a10c5 SPIGOT-3747: Add API for\nforce loaded chunks d6dd2bb3 SPIGOT-3538: Add getHitBlockFace for\nProjectileHitEvent 771db4aa SPIGOT-794: Call EntityPlaceEvent for\nMinecart placement 55462509 Add InventoryView#getSlotType 2f3ce5b6\nRemove EntityTransformEvent and CustomItemTagContainer from draft API \nf04ad7b6 Make ProjectileLaunchEvent extend EntitySpawnEvent ccb85808\nDefine EntitySpawnEvent b8cc3ebe Add PlayerItemDamageEvent 184a495d Ease\nClassLoader Deadlocks Where Possible 11ac4728 Expand Boolean Prompt\nValues in Conversation API aae62d51 Added getAllSessionData() to the\nConversation API. 9290ff91 Add InventoryView#getInventory API 995e530f\nAdd API to get / set base arrow damage\nCraftBukkit Changes: c4a67eed SPIGOT-4556: Fix plugins closing inventory\nduring drop events 5be2ddcb Replace version constants with methods to\nprevent compiler inlining a5b9c7b3 Use API method to create offset\ncommand completions 2bc7d1df SPIGOT-3747: Add API for force loaded\nchunks a408f375 SPIGOT-3538: Add getHitBlockFace for ProjectileHitEvent \nb54b9409 SPIGOT-2864: Make Arrow / Item setTicksLived behave like\nFallingBlock 79ded7a8 SPIGOT-1811: Death message not shown on respawn\nscreen b4a4f15d SPIGOT-943: InventoryCloseEvent called on death\nregardless of open inventory 0afed592 SPIGOT-794: Call EntityPlaceEvent\nfor Minecart placement 2b2d084a Add InventoryView#getSlotType 01a9959a\nDo not use deprecated ItemSpawnEvent constructor 9642498d SPIGOT-4547:\nCall EntitySpawnEvent as general spawn fallback event 963f4a5f Add\nPlayerItemDamageEvent 63db0445 Add API to get / set base arrow damage \n531c25d7 Add CraftMagicNumbers.MAPPINGS_VERSION for use by NMS plugins \nd05c8b14 Mappings Update bd36e200 SPIGOT-4551: Ignore invalid attribute\nmodifier slots\nSpigot Changes: 518206a1 Remove redundant trove depend 1959ad21\nMC-11211,SPIGOT-4552: Fix placing double slabs at y = 255 29ab5e43\nSPIGOT-3661: Allow arguments in restart-script 7cc46316 SPIGOT-852:\nGrowth modifiers for beetroots, potatoes, carrots 82e117e1 Squelch\n\"fatal: Resolve operation not in progress\" message 0a1a68e7 Mappings\nUpdate & Patch Rebuild"
+   }
+  ]
+ },
+ {
+  "id": 490,
+  "time": "2019-01-02T07:04:58.909Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9af685abe71c7ae266e1ab4575ab3cc97c7871a1",
+    "time": "2019-01-02T07:04:11Z",
+    "message": "Add APIs to replace OfflinePlayer#getLastPlayed\nCurrently OfflinePlayer#getLastPlayed could more accurately be described \nas \"OfflinePlayer#getLastTimeTheirDataWasSaved\".\nThe API doc says it should return the last time the server \"witnessed\" \nthe player, whilst also saying it should return the last time they \nlogged in. The current implementation does neither.\nGiven this interesting contradiction in the API documentation and the \ncurrent defacto implementation, I've elected to deprecate (with no \nintent to remove) and replace it with two new methods, clearly named and \ndocumented as to their purpose."
+   }
+  ]
+ },
+ {
+  "id": 491,
+  "time": "2019-01-02T16:41:20.102Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5d5e0ad75c87af84694591a92b72883904ae5980",
+    "time": "2019-01-02T16:40:09Z",
+    "message": "Don't double broadcast movement packets (fixes #1784)\nWROOOONG LEEEVERRR...."
+   }
+  ]
+ },
+ {
+  "id": 492,
+  "time": "2019-01-02T18:14:08.053Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ccbeb5c4ed056161da4277993db962d995159df3",
+    "time": "2019-01-02T18:10:14Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 6ffe5a68 Add RecipeChoice.ExactChoice API for NBT\nmatches on ingredients ffccf6b7 SPIGOT-4560: Add HumanEntity.sleep and\nrelated APIs\nCraftBukkit Changes: 917411fd Remove redundant BlockPosition creation\nfrom sleep API 756c38d1 Add RecipeChoice.ExactChoice API for NBT matches\non ingredients 8e65d8df SPIGOT-4560: Add HumanEntity.sleep and related\nAPIs a8382862 SPIGOT-4562: reducedDebugInfo not updated on world change"
+   }
+  ]
+ },
+ {
+  "id": 493,
+  "time": "2019-01-04T19:27:13.401Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b9badbf2bc2ada42f612842009cf667cb95ba89e",
+    "time": "2019-01-04T19:19:36Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 79f6ba25 Skip tests on default builds b85cc32f Further\ndiscourage World.regenerateChunk\nCraftBukkit Changes: 7560d3b5 Skip tests on default builds d0a9130d\nSPIGOT-4563: Fix regenerating chunks saved to disk already\nSpigot Changes: 8173d06f Remove need for redundant second clone of\nrepositories 8ede0393 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 494,
+  "time": "2019-01-06T17:23:42.472Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f4e3b4e4395d9eab5e106e14a5403553cc482496",
+    "time": "2019-01-06T17:15:21Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 5b680f0b Note maximum objective score length in\ndocumentation\nCraftBukkit Changes: 5932f8a7 Load default world spawn areas in\nconsistent order 3a5dc78f Fix confusing migration message appearing on\nfresh server 516a408f Remove redundant CraftBukkit change for secondary\nworld data 73a2c749 Process conversation input on the main thread. \n100c3f07 Cap Objective Score Length 6e842759 Cross World Entity\nTeleportation 7deba1c6 Check for blank OfflinePlayer Names f2746a5e\nDescriptive kick reasons instead of Nope! b0212308 Cap Channel\nRegistrations a610dcd8 Identify CraftScheduler threads with useful names\nSpigot Changes: 19c3c5a5 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 495,
+  "time": "2019-01-06T17:51:14.687Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c608a94ff708b67a23b9d43a3d16b69f2d602d12",
+    "time": "2019-01-06T17:48:24Z",
+    "message": "Use OBFHELPER in previous commit"
+   },
+   {
+    "sha": "5cdbb30e78b0ef6b8328124f2cdeb5532c5cb200",
+    "time": "2019-01-06T17:33:15Z",
+    "message": "Fix PlayerEditBookEvent"
+   }
+  ]
+ },
+ {
+  "id": 496,
+  "time": "2019-01-07T18:29:01.978Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "797c46bd271d52d4fbb3d827db2094d04234cafd",
+    "time": "2019-01-07T18:24:51Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 6de6ac4a BlockDropItemEvent should refer to\ngetBlockState rather than getBlockData 2b555a75 Fix BlockDropItemEvent\nfor Skulls and Shulker Boxes\nCraftBukkit Changes: f17d591c Fix BlockDropItemEvent for Skulls and\nShulker Boxes\nSpigot Changes: f56e2e78 Catch async recipe add"
+   }
+  ]
+ },
+ {
+  "id": 497,
+  "time": "2019-01-07T21:02:37.809Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a6ee4b9965b0163fc86b1d8194b28387c90521a9",
+    "time": "2019-01-07T21:02:11Z",
+    "message": "Add vehicle tracking workaround from 1.12.2 branch"
+   }
+  ]
+ },
+ {
+  "id": 498,
+  "time": "2019-01-08T16:58:26.907Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c42ec4782e19e6c70c16ae7a40ee785c769f594f",
+    "time": "2019-01-08T16:57:27Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: d4e8c8b3 SPIGOT-4570: Add FluidLevelChangeEvent\nCraftBukkit Changes: 9dc56581 SPIGOT-4570: Add FluidLevelChangeEvent \nb15abb12 SPIGOT-4566: Don't special case NETHER_PORTAL teleport reason\nfrom plugins"
+   }
+  ]
+ },
+ {
+  "id": 499,
+  "time": "2019-01-12T16:34:04.242Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a5e033506571cad6e1eff6e079b724eed35e2ecf",
+    "time": "2019-01-12T16:29:15Z",
+    "message": "Address some issues with book limits (#1798)\nThe multibyte calculation has been fixed, now we actually work out which \ncharacters take more than a byte.\nDiminishing returns has been modified, previously the multiplier would\nzero itself out due to floating point limitations"
+   }
+  ]
+ },
+ {
+  "id": 500,
+  "time": "2019-01-12T23:22:30.521Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "21ba01aaf4f53848574a1373c260ecc833857ea0",
+    "time": "2019-01-12T23:13:53Z",
+    "message": "Make anti-xray chunk edge mode LOAD the default\nFixes GH-1749\nSetting the new default to load chunk edge neighbors may have unintended \nside-effects so feedback will be important. Specifically, if you're not \nusing the asynchronous chunk loader, you should probably switch to mode \n2 (WAIT)\nOld users will be migrated automatically if: You're using engine mode 1\n(HIDE) and you're using chunk-edge-mode 1 (DEFAULT). Other users will \nnot be migrated.\nThanks @stonar96"
+   }
+  ]
+ },
+ {
+  "id": 501,
+  "time": "2019-01-15T21:14:25.568Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "54dd19b818bd40ac84aae9c015838ed0f29202a0",
+    "time": "2019-01-15T21:12:19Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 18cda936 Fix variant of unloadChunkRequest that was\nincorrectly never deprecated 00763e1b Deprecate some methods 35a83d54\nSPIGOT-4572: Make default no permission message clearer 6163343d Fix\nsome misplaced material enum entries 8736469c Fix typo in\nTechnicalPiston documentation\nCraftBukkit Changes: 0c715b32 SPIGOT-4579: Shulker boxes not dropping in\ncreative 50fbc3f1 SPIGOT-4576: Fix attributes in itemstack internal data\nbeing lost 8059a937 SPIGOT-4577: Fix loss of int/double custom tags when\nserialized to yaml 07e504c3 Clarify exception thrown when setting drop\nchance for player inventory 98b862ad Fix duplicate iron golem add \n843cee65 Fix a bunch of duplicate EntityCombustEvent calls 43855624\nSPIGOT-4571: EntityCombustEvent not firing for phantoms"
+   }
+  ]
+ },
+ {
+  "id": 502,
+  "time": "2019-01-16T18:06:54.491Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f64dce2719869e93ecd2017ec1cb38280b947cd6",
+    "time": "2019-01-16T18:06:39Z",
+    "message": "Remove \"Fire EntityCombustEvent for phantoms\" patch as it is fixed in\nSpigot (#1805)\nIt is fixed here:\nhttps://hub.spigotmc.org/stash/projects/SPIGOT/repos/craftbukkit/commits/438556243d976e6123308d7ef414fe246180be06"
+   }
+  ]
+ },
+ {
+  "id": 503,
+  "time": "2019-01-17T02:05:25.918Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a7f924c2ca209ceb78cf9569f488cbee37149fb9",
+    "time": "2019-01-17T02:02:56Z",
+    "message": "Remove \"Don't double add golems to world\"\nFixed upstream"
+   }
+  ]
+ },
+ {
+  "id": 504,
+  "time": "2019-01-18T22:56:10.719Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9b05677eefcf2473295f70dedebb85e8e7ebea56",
+    "time": "2019-01-18T22:34:02Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: c64197df SPIGOT-4584: Call events for hatching turtle\neggs f54588bd Add some missing vanilla tags dacf8f8d Fix stray asterisk\nin BukkitScheduler javadocs\nCraftBukkit Changes: 7fc66b28 Fix minecraft.command.selector permission \n47b06d5b SPIGOT-4584: Call events for hatching turtle eggs"
+   }
+  ]
+ },
+ {
+  "id": 505,
+  "time": "2019-01-21T00:37:10.763Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "39f7186e7a7d0e70f2d157562accaa0090154da9",
+    "time": "2019-01-21T00:34:20Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 1a64d4ae SPIGOT-4587: Enforce at least one valid\nchoice for FurnaceRecipe"
+   }
+  ]
+ },
+ {
+  "id": 506,
+  "time": "2019-01-21T07:12:59.846Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "44e66f7e53ecb2dd04e1854a53ac1031864aa4ad",
+    "time": "2019-01-21T07:12:32Z",
+    "message": "Make anti-xray load chunks async when enabled (fixes #1808)"
+   }
+  ]
+ },
+ {
+  "id": 507,
+  "time": "2019-01-21T21:14:12.478Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "88a347c75364d98f3470310c7cc8016df2858a9b",
+    "time": "2019-01-21T20:48:27Z",
+    "message": "Make force actually force a load\nWhile this posed no issues in testing, this is the only behavioral \ndifference which might explain some increased reports in missing chunks\non the client"
+   }
+  ]
+ },
+ {
+  "id": 508,
+  "time": "2019-01-24T21:38:54.728Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "40a8c003dfcbea5cc0866918432127f0a9ce3fd4",
+    "time": "2019-01-24T21:36:24Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: d38ac1be Update compiler 2844ce20 Add CookTimeTotal API\nto Furnace\nCraftBukkit Changes: 13f71402 Update compiler 61c762f4 Add CookTimeTotal\nAPI to Furnace"
+   }
+  ]
+ },
+ {
+  "id": 509,
+  "time": "2019-01-26T00:13:09.273Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f238f3a0f4e86d29f7e9c8c4790705c9b3cb5d6e",
+    "time": "2019-01-26T00:11:42Z",
+    "message": "Force anti-xray chunk edge mode to WAIT"
+   }
+  ]
+ },
+ {
+  "id": 510,
+  "time": "2019-01-28T22:20:17.070Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e3f2448ae1457e964690f644e80b04beca50bf1a",
+    "time": "2019-01-28T22:14:04Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 60268ac8 Recipe choice lists should be copied once\nhanded over to Bukkit 7ab335f2 Consistent multiple choice APIs for\nRecipeChoice. 2b6f3d7f SPIGOT-4586: Change PotionEffectType#value to not\ninclude null\nCraftBukkit Changes: 2aba349f Need to update item in hand if fish bucket\npickup cancelled b634e059 SPIGOT-4591: Must mark itemstacks as dirty in\ncase the handle itself changed 1748af89 Consistent multiple choice APIs\nfor RecipeChoice."
+   }
+  ]
+ },
+ {
+  "id": 511,
+  "time": "2019-01-30T13:29:06.599Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e87859d8a51097efc300b27e845c231aa682fb46",
+    "time": "2019-01-30T13:26:12Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: d58803c2 SPIGOT-4597: Make BlockDropItemEvent use a list \nd450fdf1 Add note about Maven repository usage to pom.xml\nCraftBukkit Changes: ed274c51 SPIGOT-4597: Make BlockDropItemEvent use a\nlist 1734f378 SPIGOT-4598: Shift click on custom workbench inventory\ncauses crash a65b73ad Add note about Maven repository usage to pom.xml"
+   }
+  ]
+ },
+ {
+  "id": 512,
+  "time": "2019-01-31T04:53:54.634Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7a73ce03e9385c9116cde496385d5b5c7914ae3a",
+    "time": "2019-01-31T04:49:52Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 3108e64a SPIGOT-4193: API for selecting entities by\nstrings\nCraftBukkit Changes: ad6070df SPIGOT-4193: API for selecting entities by\nstrings"
+   }
+  ]
+ },
+ {
+  "id": 513,
+  "time": "2019-01-31T21:47:42.795Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8058a8187da9f6185d95bb786783e12c79c8b18",
+    "time": "2019-01-31T21:45:43Z",
+    "message": "Fire BlockPistonRetractEvent for all empty pistons\nThere is an explicit check in the handling code for empty pistons that \nprevents sticky pistons from firing the event. However when we look back \nat the history we see that this check was originally added so that ONLY \nsticky pistons would fire the retract event. I'm not sure why. \nhttps://hub.spigotmc.org/stash/projects/SPIGOT/repos/craftbukkit/commits/1092acbddf07edfa4100bc6824504ac75088e913\nOver the course of several updates, the meaning of that field appears to \nhave changed from \"is NOT sticky\" to \"is sticky\". So now its having the \nopposite effect. Only normal pistons fire the retraction event. And like \nall things in CB, it's just been carried around since.\nIf we are to believe the history, the correct fix for this issue is to \nflip it so it only fires for sticky pistons, but that puts us in a bind.\nIt's already firing for non-sticky pistons, changing it now would likely\nresult in breakage. Furthermore, there is little documentation as to WHY\nthat was ever intended to be the case.\nInstead we opt to remove the check entirely so that the event fires for \nall piston types.\nFixes GH-1829"
+   }
+  ]
+ },
+ {
+  "id": 514,
+  "time": "2019-02-03T16:42:09.657Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "abba3d113b331bee6043a5d11241501a2240ced9",
+    "time": "2019-02-03T15:34:04Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: bb813f6f SPIGOT-4605: Warn against hacking physics\nCraftBukkit Changes: 2ced0233 Don't handle sync packets for kicked\nplayers d5e96882 SPIGOT-4602: Cache reflection in decompile error\nworkaround\nSpigot Changes: b0f4c22b SPIGOT-4605: Catch more physics problems"
+   }
+  ]
+ },
+ {
+  "id": 515,
+  "time": "2019-02-05T03:39:51.045Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5ae3895105bda5347fc60df63f5d780c2cc066dc",
+    "time": "2019-02-05T03:39:00Z",
+    "message": "Fix Async Tab Completion processing\nprevious logic was super broken and did not truncate your currently\ntyped part of the input from the suggestions."
+   }
+  ]
+ },
+ {
+  "id": 516,
+  "time": "2019-02-05T04:44:06.243Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "28cf2696d4078643774b896fb6a9dcda0a35a8fd",
+    "time": "2019-02-05T04:43:28Z",
+    "message": "Block Entity#remove from being called on Players\nThis doesn't result in the same behavior as other entities and causes \nseveral problems. Anyone ever complain about the \"Cannot send chat \nmessage\" thing? That's one of the issues this causes, among others.\nIf a plugin developer can come up with a valid reason to call this on a \nPlayer we will look at limiting the scope of this change. It appears to \nbe unintentional in the few cases we've seen so far."
+   }
+  ]
+ },
+ {
+  "id": 517,
+  "time": "2019-02-05T12:46:57.691Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8211569c9a6d14c56d67bed2e0f024d9bb8f5033",
+    "time": "2019-02-05T12:44:36Z",
+    "message": "Only enforce CraftPlayer#remove exception on instances of EntityPlayer\nShould be more friendly to plugins that dabble in inheriting NMS \nentities."
+   }
+  ]
+ },
+ {
+  "id": 518,
+  "time": "2019-02-06T02:28:45.111Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e952f6ebe2d3d52297da59278b9bc58d8619b7c9",
+    "time": "2019-02-06T02:19:49Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 43b46cbd SPIGOT-4608: Improve quality of MapMeta APIs\nCraftBukkit Changes: c7ba9790 Fix incorrect method descriptor in\nprevious commit 3d19f011 SPIGOT-4608: Improve quality of MapMeta APIs"
+   }
+  ]
+ },
+ {
+  "id": 519,
+  "time": "2019-02-06T19:19:08.083Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "182d4f528fccb9c3eae77ef99f673e14a4cb85cd",
+    "time": "2019-02-06T19:15:46Z",
+    "message": "Fix NPE during server initialization from server list pings"
+   }
+  ]
+ },
+ {
+  "id": 520,
+  "time": "2019-02-07T05:15:29.670Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7d5b217d83f15c6b808134223ebbc78c65bc79e3",
+    "time": "2019-02-07T05:04:29Z",
+    "message": "Fix logic error in async chunk loading\nif a chunk load was cancelled after generating stage started it would\nshort circuit return with a null.\nhowever this skipped the creation of the loadTask, which some code would\nthen invoke in requestChunk and trigger an NPE.\nThis then likely left an incomplete corrupt request in the chunk map \nwhich then crashes servers.\nIt should fix these isseues Fixes #1775 Fixes #1743"
+   }
+  ]
+ },
+ {
+  "id": 521,
+  "time": "2019-02-07T05:48:39.744Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a5172f8d68637ef072400a6c3ecd59bd5b64910d",
+    "time": "2019-02-07T05:48:17Z",
+    "message": "Always run server tests"
+   }
+  ]
+ },
+ {
+  "id": 522,
+  "time": "2019-02-10T21:54:30.922Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "60d222d33044129d29c29b3f8a4ae53a9cbbba6d",
+    "time": "2019-02-10T21:53:53Z",
+    "message": "Fix newline inconsistencies from libraries"
+   },
+   {
+    "sha": "3ddcf052ae0c14559b3632d45bca087d031f7b87",
+    "time": "2019-02-10T21:17:18Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: a8887389 Make AreaEffectCloudApplyEvent cancellable\nCraftBukkit Changes: a2dd0e30 SPIGOT-4615: Missing target event for\nwithers b26fb374 Update outdated spigot link 2b1940ae Make\nAreaEffectCloudApplyEvent cancellable"
+   },
+   {
+    "sha": "d2d296db2dd4791a1b3cebbbdef3f2e4a27c409a",
+    "time": "2019-02-10T20:43:40Z",
+    "message": "fix mcdev nms root"
+   }
+  ]
+ },
+ {
+  "id": 523,
+  "time": "2019-02-13T14:07:42.813Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0ecc1545dd3639acc01df34a21b91ede392eed15",
+    "time": "2019-02-13T14:07:12Z",
+    "message": "Update upstream CB\n--- work/CraftBukkit Submodule work/CraftBukkit a2dd0e303..51c118b1d:\n > SPIGOT-4619: Incorrect packet order for villager inventories\n > Fix EntityPickupItemEvent getRemaining / PlayerInventory#canHold"
+   }
+  ]
+ },
+ {
+  "id": 524,
+  "time": "2019-02-16T01:56:23.428Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "84480114eb940560073d9bcfcbe8bd917705cb3b",
+    "time": "2019-02-16T01:13:38Z",
+    "message": "Allow Saving of Oversized Chunks - READ COMMIT DETAILS!!!\nPlease test this build on a local TEST SERVER before sending to your\nlive server!\nPaperMC is not responsible for any data loss to your chunks.\n-------------------------------------------------------------------\nThe Minecraft World Region File format has a hard cap of 1MB per chunk. \nThis is due to the fact that the header of the file format only\nallocates a single byte for sector count, meaning a maximum of 256\nsectors, at 4k per sector.\nThis limit can be reached fairly easily with books, resulting in the\nchunk being unable to save to the world. Worse off, is that nothing\nprinted when this occured, and silently performed a chunk rollback on\nnext load.\nThis leads to security risk with duplication and is being actively\nexploited.\nThis patch catches the too large scenario, falls back and moves any\nlarge Entity or Tile Entity into a new compound, and this compound is\nsaved into a different file.\nOn Chunk Load, we check for oversized status, and if so, we load the\nextra file and merge the Entities and Tile Entities from the oversized\nchunk back into the level to then be loaded as normal.\nOnce a chunk is returned back to normal size, the oversized flag will\nclear, and no extra data file will exist.\nThis fix maintains compatability with all existing Anvil Region Format\ntools as it does not alter the save format. They will just not know\nabout the extra entities.\nThis fix also maintains compatability if someone switches server jars to\none without this fix, as the data will remain in the oversized file.\nOnce the server returns to a jar with this fix, the data will be\nrestored."
+   },
+   {
+    "sha": "ed626908212736fa3841f6a93d8488681e683854",
+    "time": "2019-02-15T23:33:45Z",
+    "message": "Catch all exceptions thrown by chunk loading\nIf anything throwable is thrown, be sure its caught too.\nBecause I totally did new Error() out of javascript habit...\nThis ensures that chunk loading process cant get stuck due to uncaught\nerrors"
+   }
+  ]
+ },
+ {
+  "id": 525,
+  "time": "2019-02-16T23:23:29.929Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "825191f069a5d7209a26a2e634fecb9477f5c828",
+    "time": "2019-02-16T23:22:35Z",
+    "message": "Fix loot table restriction when replenish is disabled - Fixes #1860"
+   }
+  ]
+ },
+ {
+  "id": 526,
+  "time": "2019-02-22T04:32:27.686Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "13d1abf01e91f471441eeddad6f40eeb8f568d83",
+    "time": "2019-02-22T03:41:40Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has only been PARTIALLY tested by PaperMC and as\nwith ANY update, please do your own testing\nI've tested basic region file saving as well as our oversized chunks\napproach.\nBukkit Changes: e167e549 Clarify MerchantInventory#getSelectedRecipe. \n3a1d5b8f Apply default permissions by registration order. c64cc93f Make\ntags Keyed ec037ed7 Added a method to get a list of tags bfb6ef86\nIntroduce rotation methods to the Vector class fc727372 Remove draft API\nfrom FluidLevelChangeEvent\nCraftBukkit Changes: 6430d9c0 SPIGOT-4632: BlockState location is not\nfixed 14cd1688 Fix CraftInventoryMerchant#getSelectedRecipe if there is\nno active merchant recipe. c24abab7 Load custom permissions after\ndefault permissions. bc99dfe8 Make tags Keyed 6fce004f Added a method to\nget a list of tags\nSpigot Changes: e5e5c7c6 Allow Saving Large Chunks e8d3881c Rebuild\npatches"
+   }
+  ]
+ },
+ {
+  "id": 527,
+  "time": "2019-02-22T05:04:08.121Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ddab622b9a2be7ae9f7933a1d12b3a46d85e6e17",
+    "time": "2019-02-22T05:02:37Z",
+    "message": "Load correct chunks for spawn chunk loading - Fixes #1866\nlogic was loading the wrong x/z in block coords instead of chunk coords"
+   }
+  ]
+ },
+ {
+  "id": 528,
+  "time": "2019-02-23T17:25:49.920Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7ab257e4f1c6542cef17c5b9582e97f3f0d82540",
+    "time": "2019-02-23T17:24:23Z",
+    "message": "Remove ChunkSection debug - #1302\nWhile these logs indicate something is 'off', we've had no reports of\nvisible 'issues' with entities, and no one is going to take the time to\ndebug this farther, so just getting rid of the logs so it's like its\nnever happening!\nIgnorance is bliss."
+   },
+   {
+    "sha": "17b58d00d8616ee6dca6d49589d5d8c53bcb288e",
+    "time": "2019-02-23T17:17:41Z",
+    "message": "Unwrap Event Exceptions\nThis was a useless exception wrapper that ends up making stack traces\nharder to read as well as the JVM cutting off the important parts\nNothing catches this exception, so its safe to just get rid of it and\nlet the REAL exception bubble down"
+   }
+  ]
+ },
+ {
+  "id": 529,
+  "time": "2019-02-23T21:32:55.774Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b4e7e439e483e8b5dd194bb3a1864be3d290477c",
+    "time": "2019-02-23T21:18:46Z",
+    "message": "Missed diff on spigot chunk patch\nnot much concern over it, it would of just misidentified a corrupt chunk\nas not corrupt"
+   },
+   {
+    "sha": "d1b6d22eac5a1233080b3bbd8a68a2b5250ab3c7",
+    "time": "2019-02-23T21:18:34Z",
+    "message": "Improvements to Timings concurrency and lookup performance\nConcurrentHashMap synchronizes on .computeIfAbsent even on hits, so this\ndoes a .get(key) first, which most of our use should be hits, and then\nfalls back to the CHM computeIfAbsent for thread safe puts.\nAlso improve concurrency on handler and group collections to use a\nsynchronized list instead of an array deque for concurrency safety."
+   }
+  ]
+ },
+ {
+  "id": 530,
+  "time": "2019-02-24T09:57:38.139Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "73b65f4f8b99c9735f032f7f35b96ff204344df3",
+    "time": "2019-02-24T09:56:46Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 4e4cde48 Fix experience reward flag gets lost\nduring MerchantRecipe conversion"
+   }
+  ]
+ },
+ {
+  "id": 531,
+  "time": "2019-02-25T07:57:27.278Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e6fc2d18c339d1774813eb31e871627dda20b98e",
+    "time": "2019-02-25T07:56:39Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: acbba8ba SPIGOT-4635: Restore shield damage sound"
+   }
+  ]
+ },
+ {
+  "id": 532,
+  "time": "2019-02-25T08:17:22.339Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "91129b798ed2c29998eeb9bd0237330f2b5cec97",
+    "time": "2019-02-25T08:16:35Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 217dc08d SPIGOT-4634: Make Inventory iteration behaviour\nexplicit"
+   }
+  ]
+ },
+ {
+  "id": 535,
+  "time": "2019-02-25T09:40:32.996Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1e38743b1dcd2223f7ad2586a4d52580bb608fa6",
+    "time": "2019-02-25T09:39:24Z",
+    "message": "Update upstream B/CB/S\nAlso fixes build as a result of an upstream force push\n--- work/Bukkit Submodule work/Bukkit 217dc08d..d13fdf8c:\n > SPIGOT-4637: Add source block to BlockPhysicsEvent.\n--- work/CraftBukkit Submodule work/CraftBukkit acbba8ba..cb98c6ea:\n > Fix line endings in CraftDefaultPermissions\n > SPIGOT-4637: Add source block to BlockPhysicsEvent.\n--- work/Spigot Submodule work/Spigot 75ee78a0c...4165cd8f4 (commits not\npresent)\n > (Manually Added) - Appears to be a result of an upstream force push\n > (Manually Added) - Changed: SPIGOT-4636: Add creative mode NBT\npermissions"
+   }
+  ]
+ },
+ {
+  "id": 540,
+  "time": "2019-02-25T13:12:38.609Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 541,
+  "time": "2019-02-26T00:22:33.101Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c33018eae25bc59ccf3114eb96143f882c8b5217",
+    "time": "2019-02-26T00:21:45Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 40cbae42 SPIGOT-4638: Give last registered recipe\npriority"
+   }
+  ]
+ },
+ {
+  "id": 542,
+  "time": "2019-02-26T02:43:38.530Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e56f465acd520236719c68813d3e5c68304117d1",
+    "time": "2019-02-26T02:31:50Z",
+    "message": "Fix Custom Shapeless Crafting Recipes\nMojang implemented Shapeless different than Shaped\nMake shaped also support the RecipeChoice API"
+   },
+   {
+    "sha": "c83601bcff4c5bdd026b525b1ac3d5927e6da0c2",
+    "time": "2019-02-26T02:31:39Z",
+    "message": "Add ItemStack Recipe API helper methods\nAllows using ExactChoice Recipes with easier methodss"
+   },
+   {
+    "sha": "32b9e543d9d56552423eee5e1a789c03a85b5a23",
+    "time": "2019-02-26T02:26:12Z",
+    "message": "BlockDestroyEvent\nAdds an event for when the server is going to destroy a current block, \npotentially causing it to drop. This event can be cancelled to avoid the\nblock destruction, such as preventing signs from popping when floating\nin the air.\nThis can replace many uses of BlockPhysicsEvent, as this will not fire \nwith the same velocity as BPE."
+   },
+   {
+    "sha": "0a76e7d1aabc4d531e85251c6f6fca75524ca7d1",
+    "time": "2019-02-26T02:26:12Z",
+    "message": "Remove redstone checks for BlockPhysicsEvent as it wasnt working,\ngeneral optimize\nJust make it ignore the event fires when no plugin is listening to it."
+   }
+  ]
+ },
+ {
+  "id": 543,
+  "time": "2019-02-26T06:25:59.227Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2ced55d05fed12faf7ac029554c21b72f8c098e9",
+    "time": "2019-02-26T06:25:27Z",
+    "message": "Revert \"Fix Custom Shapeless Crafting Recipes\"\nThis reverts commit e56f465acd520236719c68813d3e5c68304117d1."
+   }
+  ]
+ },
+ {
+  "id": 544,
+  "time": "2019-02-26T10:17:29.927Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9bde06a0ca3c0b85809902e5d55792e4eaab02cf",
+    "time": "2019-02-26T10:16:39Z",
+    "message": "[Auto] Updated Upstream (Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nSpigot Changes: 3cb9dcb5 SPIGOT-4640: Add debug stick permissions"
+   }
+  ]
+ },
+ {
+  "id": 545,
+  "time": "2019-02-28T02:10:16.991Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ac5b19c55e0327e4400d995e7f59a4c58de845c1",
+    "time": "2019-02-28T02:06:04Z",
+    "message": "Fix Custom Shapeless Custom Crafting Recipes\nMojang implemented Shapeless different than Shaped\nThis made the Bukkit RecipeChoice API not work for Shapeless.\nThis reimplements vanilla logic using the same test logic as Shaped"
+   }
+  ]
+ },
+ {
+  "id": 546,
+  "time": "2019-02-28T05:37:27.613Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4785ef6474c1d68704e1784a2ce62c9ed27213bd",
+    "time": "2019-02-28T05:36:39Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 96e09e50 Add love mode API to Animals\nCraftBukkit Changes: 0f708cbf Add love mode API to Animals"
+   }
+  ]
+ },
+ {
+  "id": 547,
+  "time": "2019-02-28T06:38:22.798Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2f8bdbfde84cea2e385aad576ca466c3516db0be",
+    "time": "2019-02-28T06:35:06Z",
+    "message": "Fix BlockState hashCode optimization patch performance bug\nwe missed something in updating this patch and accidently left hashCode\nas a 0 value. This caused a pretty nasty performance hit for\nBlockStateEnum instances as they would be all a hash collision.\nThis update fixes that and also promotes the optimizations to cover ALL\ncases of Block States, not just enums.\nWhile mojang cached hashCode in 1.13, we can still just use a simple \nlarge prime based hashCode that auto increments guaranteeing no overlap.\nAdditionally, replace all equals with an identity check."
+   },
+   {
+    "sha": "906684ff4f9413fda228122315fdf0fffa674a42",
+    "time": "2019-02-28T05:47:57Z",
+    "message": "Fix a sign memory leak"
+   },
+   {
+    "sha": "b2d7ef4f3cf309eb55db388fb2d1c5a7bdb1d24d",
+    "time": "2019-02-28T05:47:50Z",
+    "message": "Strip extra Sign data to/from client - Fixes #1876\nmodified clients can send abnormally large data from the client to the\nserver and it would get stored on the sign as sent.\nthe client can barely render around 16 characters as-is, but formatting \ncodes can get it to be more than 16 actual length.\nSet a limit of 80 which should give an average of 16 characters 2 sets\nof legacy formatting codes which should be plenty for all uses.\nThis does not strip any existing data from the NBT as plugins may use\nthis for storing data out of the rendered area.\nit only impacts data sent to and from the client.\nSet -DPaper.maxSignLength=XX to change limit or -1 to disable"
+   },
+   {
+    "sha": "47c6e17d45886549bf32ef53cb67ddf24222c799",
+    "time": "2019-02-28T05:45:45Z",
+    "message": "Improve reliability of Shapeless Recipe logic\nper feedback from @liach about a bug with vanillas previous logic that\nwe essentially just reverted to. complex recipes could run into cases\nwhere a recipe that does have enough items can be unsatisfied if the\nitems are in certain orders, making them not truely shapeless.\nthis scenario doesn't occur in vanilla, but users can load custom\nrecipes.\nthis improves the logic to do some sorting on the lists to improve \nchances of matching the recipes harder ingredients before the easier to\nsatisfy ingredients.\nthe likelyhood of someone adding a recipe that still fails this is too \nextreme to care about. i doubt mojangs implementation is perfect either.\nwe can improve this logic more later if we actually get bug reports on\nit."
+   }
+  ]
+ },
+ {
+  "id": 548,
+  "time": "2019-02-28T07:44:32.962Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3ab6da0e4f557b3f7dd7ebd7145863054bc870d2",
+    "time": "2019-02-28T07:43:38Z",
+    "message": "Fix incorrect check on vehicle for auto dismount\nThis fixes an issue where players are dismounted from their horse on\nlogout."
+   }
+  ]
+ },
+ {
+  "id": 549,
+  "time": "2019-02-28T18:09:54.831Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "025a590fbd5d0230f5a68a60fb605dbb03ab9c48",
+    "time": "2019-02-28T18:07:14Z",
+    "message": "Apply sign limits to signs text content"
+   }
+  ]
+ },
+ {
+  "id": 550,
+  "time": "2019-03-01T00:53:10.979Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "24fed5a3a59ad21915ece5ad008fa2745277a45f",
+    "time": "2019-03-01T00:52:12Z",
+    "message": "Fix CanDestroy CanPlaceOn on untagged items"
+   }
+  ]
+ },
+ {
+  "id": 551,
+  "time": "2019-03-01T01:05:16.012Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "40f5a94b8fb1ff03fb9ee5e0b6fa1c9583826038",
+    "time": "2019-03-01T01:04:14Z",
+    "message": "Remove unnecessary set init I missed in last"
+   }
+  ]
+ },
+ {
+  "id": 552,
+  "time": "2019-03-02T20:34:05.204Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a684cde66bc0e7d4c92a0e95393fd25ee82304b0",
+    "time": "2019-03-02T20:30:00Z",
+    "message": "Handle Excessive Signs in Chunks creating too large of packets\nAlso adds a limit to stop sending Sign data to client after 500 signs\nper chunk to limit client lag.\nUse -DPaper.excessiveSignsLimit=500 to configure that limit, or -1 to\ndisable the limit and let your players be abused.\nfixes #1878"
+   },
+   {
+    "sha": "420ce3aaed5db80dcac95062216aafdd0028594b",
+    "time": "2019-03-02T20:29:09Z",
+    "message": "don't check convert signs boolean every sign save\nthat lookup isn't \"cheap\", and synchronizes so cache it to a boolean\ninstead"
+   },
+   {
+    "sha": "58398da145f3add326c272e6ab965c5fb559aadb",
+    "time": "2019-03-02T20:28:04Z",
+    "message": "Remove outbound string length limits on signs, improve codepoint logic\nnow 80 chars counts multi sized code points the same so 80 chinese \ncharacters would be allowed too.\nRemoved outbound limit as it doesn't solve the chunk oversize problem.\nproper fix for chunk sending in another patch next."
+   }
+  ]
+ },
+ {
+  "id": 553,
+  "time": "2019-03-02T21:23:50.357Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7e3169e3def8a00ffc338f7c928ebfdf0dfc1127",
+    "time": "2019-03-02T21:23:06Z",
+    "message": "MC-145260: Fix Whitelist On/Off inconsistency - Fixes #1880\nMojang stored whitelist state in 2 places (Whitelist Object, PlayerList)\nsome things checked PlayerList, some checked object. This moves \neverything to the Whitelist object."
+   },
+   {
+    "sha": "40e666b44a6d4e672287ed775a8a47048f22990e",
+    "time": "2019-03-02T21:22:01Z",
+    "message": "Add config to disable light recalculation optimizations\nI really don't know how this could break things with light, but wanted\nto let it be an option so we can try turning it off to fix some light\nbug reports"
+   }
+  ]
+ },
+ {
+  "id": 554,
+  "time": "2019-03-02T23:55:05.822Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e5f0d0f5dc168970945ec98cb2df853a2047fb72",
+    "time": "2019-03-02T23:54:20Z",
+    "message": "Fix World#getChunkAtAsync(Location) variants incorectly calculating\nchunk x\nThe blockX needs to be floored before converted to int, as float ->\ninteger operations are truncation. (i.e -0.5 -> 0, we want -0.5 -> -1)"
+   },
+   {
+    "sha": "21ee8800f8c75c86ea2b1cb9c637315a40944f7e",
+    "time": "2019-03-02T23:52:16Z",
+    "message": "Remove left over debug from entity slices"
+   }
+  ]
+ },
+ {
+  "id": 555,
+  "time": "2019-03-03T17:22:58.903Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f0d45d4eab9e0ee98d402525d6d88fb3fc2b3e91",
+    "time": "2019-03-03T17:22:24Z",
+    "message": "Fix crops not popping when no plugin listens to physics"
+   }
+  ]
+ },
+ {
+  "id": 556,
+  "time": "2019-03-03T20:24:29.462Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "814356359ae5dc1c0ab694c7c52fc6a0a50137cf",
+    "time": "2019-03-03T20:22:30Z",
+    "message": "Fire PlayerArmorChangeEvent for more cases"
+   }
+  ]
+ },
+ {
+  "id": 557,
+  "time": "2019-03-04T07:28:08.392Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ffd51cbe2d1853c98a69597c2411bb8714dded88",
+    "time": "2019-03-04T07:27:27Z",
+    "message": "Set Zombie lastTick at start of drowned conversion\nFixes GH-1887\nPrior to this change, the lastTick value for zombies would be set to \ntheir initial spawn tick. This caused the drowned conversion process to \nimmediately occur rather than observing the vanilla delay.\nEasy fix, just make sure its set again when the process actually starts.\nAnd no, this change has absolutely nothing to do with the other thing. \nThat's been fixed and remains fixed."
+   }
+  ]
+ },
+ {
+  "id": 558,
+  "time": "2019-03-05T05:47:27.825Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9f8a17af2a8f2d64560bc0a654c8f213c2993a03",
+    "time": "2019-03-05T05:46:37Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: f102d882 SPIGOT-4647: Properly cancel\nVehicleDamageEvent ec17d07d Use getBukkitEntity for ExplosionPrimeEvent\ninstead of creating new one"
+   }
+  ]
+ },
+ {
+  "id": 559,
+  "time": "2019-03-06T05:02:32.390Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2c9924816fa690b0d35bda1f4d436f8981ebe7a1",
+    "time": "2019-03-06T05:00:34Z",
+    "message": "Improve damage handling of dead entities\nManually applied because of upstream patch file issues. Upstream\n73597ed865e92dbfad404b69eb6468fb7e129ad2"
+   }
+  ]
+ },
+ {
+  "id": 560,
+  "time": "2019-03-06T05:14:57.428Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9fdcbf5c9b6556333cfcdc2c1801bb6ce47251c7",
+    "time": "2019-03-06T05:14:07Z",
+    "message": "[dev] Make init script use different author names\nLets us differentiate whats Vanilla and whats from CB at a glance in IJ."
+   }
+  ]
+ },
+ {
+  "id": 561,
+  "time": "2019-03-06T05:46:47.525Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "825d17c326f83fd229e6846b05b94aa75af4359f",
+    "time": "2019-03-06T05:46:21Z",
+    "message": "Update upstream B/CB\n--- work/Bukkit Submodule work/Bukkit 96e09e50..0b95b68f:\n > SPIGOT-4650: Charging API for Vex\n--- work/CraftBukkit Submodule work/CraftBukkit f102d882..77ca7ca0:\n > Rebuild patches\n > Improve damage handling of dead entities\n > SPIGOT-4646: Test + fix InventoryWrapper.getContents\n > SPIGOT-4650: Charging API for Vex"
+   }
+  ]
+ },
+ {
+  "id": 562,
+  "time": "2019-03-07T17:21:37.323Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2828dd1c67bb8d5f9b4e0fcff2a05c7950e5acad",
+    "time": "2019-03-07T17:21:02Z",
+    "message": "Revert \"Don't update snapshot blockstates\" (Fixes #1882)\nCraftBukkit already checks that we're not trying to copy data back to\nthe same snapshot, reverting this fixes the ability to properly update\nnon-snapshot blockstates"
+   }
+  ]
+ },
+ {
+  "id": 563,
+  "time": "2019-03-07T17:37:32.383Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7d843554e9d1c0562d7e7d31a78b9ee1c43a49d5",
+    "time": "2019-03-07T17:36:43Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 77cbdc61 SPIGOT-4651: MerchantRecipe.setIngredients()\nallows more than 2 ingredients"
+   }
+  ]
+ },
+ {
+  "id": 564,
+  "time": "2019-03-09T04:17:33.979Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "988887d2b053d4ef34935b7671cc20d2c7eb920a",
+    "time": "2019-03-09T04:16:44Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: f802d0a5 Use TestPlugin for ConversationTest"
+   }
+  ]
+ },
+ {
+  "id": 565,
+  "time": "2019-03-13T20:51:55.864Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bf2be652f0a1aeb54b92a77471796e08b47fbf92",
+    "time": "2019-03-13T20:51:42Z",
+    "message": "Add WhitelistToggleEvent (#1899)"
+   }
+  ]
+ },
+ {
+  "id": 566,
+  "time": "2019-03-16T03:27:45.330Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c3c889523fb08d918fe94f1ebecc06345f2f4b74",
+    "time": "2019-03-16T03:25:32Z",
+    "message": "Stop loading entity bounding boxes from NBT\nThis may be creating more issues than it's solving cc GH-1806"
+   }
+  ]
+ },
+ {
+  "id": 567,
+  "time": "2019-03-20T00:33:05.765Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0976d52bbd4f541253f458859ff460ce2401b1ba",
+    "time": "2019-03-20T00:31:18Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nPlease note that this build includes changes to meet upstreams \nrequirements for nullability annotations. While we aim for a level of \naccuracy, these might not be 100% correct, if there are any issues, \nplease speak to us on discord, or open an issue on the tracker to \ndiscuss.\nBukkit Changes: 9a6a1de3 Remove nullability annotations from enum\nconstructors 3f0591ea SPIGOT-2540: Add nullability annotations to entire\nBukkit API\nCraftBukkit Changes: 8d8475fc SPIGOT-4666: Force parameter in\nHumanEntity#sleep 8b1588e2 Fix ExplosionPrimeEvent#setFire not working\nwith EnderCrystals 39a287b7 Don't ignore newlines in\nPlayerListHeader/Footer\nSpigot Changes: cf694d87 Add nullability annotations"
+   }
+  ]
+ },
+ {
+  "id": 568,
+  "time": "2019-03-20T02:03:46.020Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ea855e2b46277fab767ec62248a57e5aa5c6e7a8",
+    "time": "2019-03-20T01:55:16Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nDevelopers!: You will need to clean up your work/Minecraft/1.13.2 folder \nfor this\nAlso, restore a patch that was dropped in the last upstream\nBukkit Changes: 279eeab3 Fix command description not being set 96e2bb18\nRemove debug print from SyntheticEventTest\nCraftBukkit Changes: d3ed1516 Fix dangerously threaded beacons 217a293d\nDon't relocate joptsimple to allow --help to work. 1be05a21 Prepare for\nimminent Java 12 release a49270b2 Mappings Update 5259d80c SPIGOT-4669:\nFix PlayerTeleportEvent coordinates for relative teleports\nSpigot Changes: e6eb36f2 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 569,
+  "time": "2019-03-21T04:28:30.851Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2e4520d902bb75dc11fc0f57d715b0b526337d77",
+    "time": "2019-03-21T04:20:56Z",
+    "message": "Use proper max length when serialising BungeeCord text component"
+   }
+  ]
+ },
+ {
+  "id": 570,
+  "time": "2019-03-21T10:22:41.990Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e50b4f608d040306479064294c11d1759fea4769",
+    "time": "2019-03-21T10:21:43Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 0eaf10f1 Add getObject methods to ConfigurationSection"
+   }
+  ]
+ },
+ {
+  "id": 571,
+  "time": "2019-03-22T09:37:36.448Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b587621ad9c0723e57d18d7245fb3ff5d59b08c8",
+    "time": "2019-03-22T09:36:44Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: d65a2576 SPIGOT-4674: Allow spawning hanging on\ntop/bottom of block"
+   }
+  ]
+ },
+ {
+  "id": 572,
+  "time": "2019-03-24T05:16:24.763Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "53684515664e519147e432ca4b6c76e78af60049",
+    "time": "2019-03-24T05:05:20Z",
+    "message": "Only count Natural Spawned mobs towards natural spawn mob limit\nThis resolves the super common complaint about mobs not spawning.\nThis was ultimately a flaw in the vanilla count algorithim that allows \nspawners and other misc mobs to count against the mob limit, which are \nnot bounded, and can prevent the entire world from spawning new.\nI believe Bukkits changes around persistence may of actually made it \nworse than vanilla.\nThis should fully solve all of the issues around it so that only natural \ninfluences natural spawns."
+   },
+   {
+    "sha": "e58c65bb37009c855744418df15d25ed2b6fcbf7",
+    "time": "2019-03-24T05:05:20Z",
+    "message": "Entity#getEntitySpawnReason\nAllows you to return the SpawnReason for why an Entity Spawned\nPre existing entities will return NATURAL if it was a non persistenting\nLiving Entity, SPAWNER for spawners, or DEFAULT since data was not\nstored."
+   },
+   {
+    "sha": "81ff6e67f54d6c48defa72371a3f4ab4cf771607",
+    "time": "2019-03-24T05:05:20Z",
+    "message": "Fix a case where mob spawning could load/gen chunks"
+   }
+  ]
+ },
+ {
+  "id": 573,
+  "time": "2019-03-24T13:17:46.203Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c5ef31cb0d5ca1c65727682b3dc1fbc3e98ea250",
+    "time": "2019-03-24T17:16:59Z",
+    "message": "Restore lost player cooldown APIs\nAccidentally removed in 0976d52bbd4f541253f458859ff460ce2401b1ba"
+   }
+  ]
+ },
+ {
+  "id": 574,
+  "time": "2019-03-24T16:59:56.869Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "76d2a4cb8f7fd2705b40502775d2fb587407483d",
+    "time": "2019-03-24T16:59:28Z",
+    "message": "Add a config for mob spawn change, really shouldn't use it\nturning this to true allows 1 player to deny other players the ability \nto have mobs spawn. It really is a bad idea and reverts back to iffy mob\nspawn limits where mob farms in the world stops natural spawns from\noccuring.\nReally recommend resorting to different solutions than ever using this\nconfig."
+   },
+   {
+    "sha": "458aa79f63b17e9405e140fe97e5614a2bf8a644",
+    "time": "2019-03-24T16:33:39Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 451bd74e Use gson for decoding version command\nCraftBukkit Changes: 51100db8 SPIGOT-4678: Fix placing signs in certain\ncircumstances"
+   }
+  ]
+ },
+ {
+  "id": 575,
+  "time": "2019-03-24T17:03:03.202Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "556259dd97e07f69bad7f4ce9e4d1d4079a8dd96",
+    "time": "2019-03-24T17:01:31Z",
+    "message": "Add GS4 query event (#1906)"
+   },
+   {
+    "sha": "0f82626d760eb359d117d1e430b11c12549a2f66",
+    "time": "2019-03-24T17:00:42Z",
+    "message": "Fixes issues with player interaction preventing metadata from being\nupdated for other players (#1896)"
+   }
+  ]
+ },
+ {
+  "id": 576,
+  "time": "2019-03-24T17:50:57.095Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "830137acbead9b4cfb0586148e1f5593e21de17b",
+    "time": "2019-03-24T17:50:42Z",
+    "message": "Add PlayerPostRespawnEvent (#1622)"
+   }
+  ]
+ },
+ {
+  "id": 577,
+  "time": "2019-03-24T18:11:42.242Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5fc918bbf17f0c0553e2565ec60c434003601c95",
+    "time": "2019-03-24T18:11:06Z",
+    "message": "include chunk gen mobs in natural counting, fix some spawn reasons"
+   }
+  ]
+ },
+ {
+  "id": 580,
+  "time": "2019-03-24T22:33:03.024Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b1777724a599e63e3d97e5270257fff69b344b33",
+    "time": "2019-03-24T22:32:08Z",
+    "message": "Add the unnecessary annotation\ncmon, that wasn't even API.\ni've updated my IDE to now not skip tests :("
+   }
+  ]
+ },
+ {
+  "id": 581,
+  "time": "2019-03-24T23:16:43.279Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4ae1989c4f799c1c25aefbc540784d8be5abfddc",
+    "time": "2019-03-24T23:13:07Z",
+    "message": "Restore some SANITY around nullability annotations\nSome of these were wrong (scoreboard manager), others are counter to \neverything everyone expects (Locations world being null, which wasnt\never safe EVER) others are just too noisy.\nReplace some with Contract to get rid of the nullability constraint and\ngo back to the old days of IDE not considering it strictly one way or\nthe other.\nAlso, stop requiring annotations on package-private.\nIntroduces the next Developer Perk for Paper-API: Your plugin isn't\nyellow anymore.\nAlso fixed random dupe code in ensureServerConversions that got\nmistakenly set in the update."
+   }
+  ]
+ },
+ {
+  "id": 582,
+  "time": "2019-03-24T23:33:53.330Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d4f193e15fcb978bfd69d97f03cba5611cc7006c",
+    "time": "2019-03-24T23:33:26Z",
+    "message": "Improve nullability changes from last commit about getWorld"
+   }
+  ]
+ },
+ {
+  "id": 583,
+  "time": "2019-03-25T03:48:09.123Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8e9ec4b058019fc4e2808e6dba5a07d18da09dec",
+    "time": "2019-03-24T23:55:05Z",
+    "message": "Don't update entity trackers for worlds without players\nPlayerList#moveToWorld already untracks the player from the player list, \nmeaning that we do not need to worry about this untracking players \nwho've left the world, The server also untracks a player during \ndisconnect, handing yet another case.\nIf we don't need to untrack players who've left the world, it should be \nreasonably save to do this, as we're not going to be performing any \nserver->client updates here, which is what this code is intended to do, \nand all players should be untracked."
+   }
+  ]
+ },
+ {
+  "id": 584,
+  "time": "2019-03-25T03:51:59.134Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e8bbfbfddf682fd10cee5f039c11fdacf70eafed",
+    "time": "2019-03-25T03:51:44Z",
+    "message": "[CI-SKIP] [Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   }
+  ]
+ },
+ {
+  "id": 585,
+  "time": "2019-03-26T00:57:02.977Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "364a53e37aef3fd1bcc0e7a2ef2ada050085d43c",
+    "time": "2019-03-26T00:56:16Z",
+    "message": "Ensure that TimedEventExecutor timings are closed (Fixes #1918)\npre this, any event handler firing an exception would leave the timings \nopen, causing the timings stack to be corrupted"
+   }
+  ]
+ },
+ {
+  "id": 586,
+  "time": "2019-03-26T04:59:33.757Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e055103d3dbafe8dabc54aa38f8e84bec9d15167",
+    "time": "2019-03-26T04:58:23Z",
+    "message": "Improve Timings stack protection more\nEnsures in more places that exceptions will not corrupt the Timings\nstack.\nTimings will now better report stack corruption and auto repair itself\ntoo."
+   },
+   {
+    "sha": "f5e771721473d59d3a78cc2e50c9f8b942719b39",
+    "time": "2019-03-26T04:07:20Z",
+    "message": "Optimize Bukkit <-> NMS Mapping tables and legacy conversion\nUse O(1) patterns for mapping conversions to improve plugin performance. \nOptimize collections used by legacy plugin conversion\nThis should improve plugin performance across the board on Paper for\nboth Modern and Legacy Plugins.\nAlso log how long building those tables takes..."
+   }
+  ]
+ },
+ {
+  "id": 587,
+  "time": "2019-03-26T05:33:03.821Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4d3f9e20339ae0a6520c511d87e3565130efa29f",
+    "time": "2019-03-26T05:31:59Z",
+    "message": "Fix issue in last build with null task timings"
+   }
+  ]
+ },
+ {
+  "id": 588,
+  "time": "2019-03-26T06:04:30.345Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "25e5bfe6693b1d7177105621dfd0ec59a16adcf9",
+    "time": "2019-03-26T06:04:09Z",
+    "message": "Revert \"Optimize Bukkit <-> NMS Mapping tables and legacy conversion\"\nThis reverts commit f5e771721473d59d3a78cc2e50c9f8b942719b39.\nHas issues, will fix later"
+   }
+  ]
+ },
+ {
+  "id": 589,
+  "time": "2019-03-27T18:41:42.294Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8383c2b97c324172415402a7cfd0a2776406fe27",
+    "time": "2019-03-27T18:41:12Z",
+    "message": "Updated Upstream (CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 4c8327f7 SPIGOT-4673: EntitySpawnEvent should not\nbe called for players\nSpigot Changes: 5629554b Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 590,
+  "time": "2019-03-28T05:13:19.484Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "be067fea110f374ebf3b9c1a565615ce5ca42378",
+    "time": "2019-03-28T05:12:38Z",
+    "message": "PlayerDeathEvent#getItemsToKeep\nExposes a mutable array on items a player should keep on death.\nThis allows a cleaner method to implement \"Keep certain items on death\" \nthan how plugins currently do it in that it never removes them in first \nplace, so its safe if the player logs out/server is shutdown before\nrespawn.\nExample Usage:\nhttps://gist.github.com/aikar/5bb202de6057a051a950ce1f29feb0b4"
+   },
+   {
+    "sha": "8f25112b9334ac8a40f8aad2aa403c160b4a4409",
+    "time": "2019-03-28T02:49:29Z",
+    "message": "Server Tick Events\nFires event at start and end of a server tick"
+   },
+   {
+    "sha": "af52f138da1df92bd9641a988824f443bf5892ab",
+    "time": "2019-03-28T00:46:46Z",
+    "message": "Remove light optimization\ngetting lots of bug reports on light. just going to drop this even\nthough I really don't see how it could be the source due to my\nunderstanding of the games light engine...\nFixes #1920"
+   }
+  ]
+ },
+ {
+  "id": 591,
+  "time": "2019-03-28T05:28:20.220Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "def003392986c54fdc63fc3f425607998fa5013c",
+    "time": "2019-03-28T05:27:39Z",
+    "message": "Forgot to convert duration to millis per the API expectation for tick\nevent"
+   }
+  ]
+ },
+ {
+  "id": 592,
+  "time": "2019-03-29T03:47:05.956Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a73444b0e1b84cdbaeb048e9f82f2ee2348430b1",
+    "time": "2019-03-29T03:46:45Z",
+    "message": "Reuse buffers for chunk compression to optimize memory use\nInstead of allocating a buffer for every chunk compression, reuse the\nsame 64k sized buffer.\nAlso stopped doing dynamic compression levels. It wasn't helping enough.\nThis will improve memory usage and zlib performance of chunk\ncompression."
+   }
+  ]
+ },
+ {
+  "id": 593,
+  "time": "2019-03-29T03:58:30.996Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4a0da388dab09f614ef50f1550e0e60cc5c41ee0",
+    "time": "2019-03-29T03:58:09Z",
+    "message": "fix javadocs"
+   }
+  ]
+ },
+ {
+  "id": 594,
+  "time": "2019-03-29T04:45:16.666Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e42b8d1c0c625d4d91de4dec87958fe8b9c3d9ec",
+    "time": "2019-03-29T04:44:41Z",
+    "message": "Fix javadocs take 2: electric boogaloo"
+   }
+  ]
+ },
+ {
+  "id": 595,
+  "time": "2019-03-29T07:38:48.322Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f4f4396f0e00366a023ac9ba077f743333fb66ff",
+    "time": "2019-03-29T07:38:23Z",
+    "message": "Restore vanilla behavior of mob counts for persistent mobs\nNow decounts entities that got name tagged or persistent state changed.\nRemoves a bad CB check that ignored some persistent mobs persistence\nstate.\nVanilla code explicitly only cares 'is this mob persistent?' and if it\nis, it is not counted. CB should not of been checking its type state.\nFixes #1922"
+   },
+   {
+    "sha": "27c32b9344f70bc17d8e910a3c4eb9e9021cb5a0",
+    "time": "2019-03-29T07:38:23Z",
+    "message": "Fix map rendering issues - Fixes #1796"
+   },
+   {
+    "sha": "52ebb355bcbbb0f31256e6a910c9b58c3882719e",
+    "time": "2019-03-29T07:38:22Z",
+    "message": "Optimize Persistent Data Loading\nremoves Mineshaft loading legacy as we had pre 1.13.2 to avoid managing \nthat very large data file from legacy systems.\nPrevious to 1.13.2 these data files were never loaded to begin with, so\nthey effectively do not contain valid/relevant data.\nThese files take a long time to convert on large worlds and crashes the\nserver.\nAdditionally, cache the result of a file being missing so we don't keep\nspam checking it."
+   },
+   {
+    "sha": "b66154b26ec7b0d12d246d5769e77c5067beab72",
+    "time": "2019-03-29T07:38:22Z",
+    "message": "Fix a concurrency issue with legacy structure data loading\nThis code could get hit by many threads at once, causing multiple chunk\nloads to convert legacy data, leading to all sorts of fun.\nAdditionally, go ahead and preload it async on world load."
+   }
+  ]
+ },
+ {
+  "id": 596,
+  "time": "2019-03-29T11:40:34.026Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "761d6ae72ef4325ff4919deb5226c112c3dd264c",
+    "time": "2019-03-29T11:37:20Z",
+    "message": "Fix PersistentStructureLegacy NPE on custom worlds\nThis is caused due to the DimensionManager in CB worlds not being \nregistered by NMS, we fix this by copying CBs behavior of using the \nworld providers DimensionManager, vs using the actual dimension manager \nof the world"
+   }
+  ]
+ },
+ {
+  "id": 597,
+  "time": "2019-03-29T12:51:54.263Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "eb3be0ea5ccba5f70afe4e1702ae1e454a6b5164",
+    "time": "2019-03-29T12:50:52Z",
+    "message": "Re-add isTypeNotPersistent check\nseems CB did something different with that field more than I understood.\nSo now it permanently doesn't match vanilla? :("
+   }
+  ]
+ },
+ {
+  "id": 598,
+  "time": "2019-04-03T03:28:24.770Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e9b353ff02dedb21b11053ee371eb1034fbf395d",
+    "time": "2019-04-03T03:27:31Z",
+    "message": "Updated Upstream (CraftBukkit/Spigot)\nWe pretty much reverted most of Spigots changes here as ours is better.\nI guess least Spigot is trying to get closer to us? but missed..\nCraftBukkit Changes: 0bf75bbd SPIGOT-4686: Enchantment ordering\nnondeterministic\nSpigot Changes: f09662d0 Rebuild patches"
+   },
+   {
+    "sha": "96f8b1af6c4e06d91b82fe624cccf410a3427f99",
+    "time": "2019-04-03T03:25:48Z",
+    "message": "Improve upstream merge script to rebuild patches\nthis will help ensure that upstreams apply as cleanly as it does\nmanually\nthe filtering makes the patches more fragile, but usually not an issue\nfor small updates.\nthis will unfilter, apply the cleanest patches, then the next rebuild\nwill filter out unnecessary changes"
+   },
+   {
+    "sha": "747e70a90df4215742343270a40bf467c65bd8f6",
+    "time": "2019-04-03T03:25:48Z",
+    "message": "Try to improve Timings stack management\nI can't reproduce issues locally, but this should be even more 'stable'"
+   },
+   {
+    "sha": "a32840b44974045a24260732cb01e700f61184d9",
+    "time": "2019-04-03T01:46:32Z",
+    "message": "Clean upstream before merging to ensure clean state"
+   }
+  ]
+ },
+ {
+  "id": 599,
+  "time": "2019-04-03T06:33:05.523Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2e437216543251febabe759ba59ef1021d4a00a3",
+    "time": "2019-04-03T06:27:09Z",
+    "message": "Allow login events to fire only after the server has loaded\nPlugins that rely on the async login event to fire can miss the event if\na player tries to log in before the server has loaded.\nThe solution is to simply block the event threads from executing until \nthe server has loaded. This will not have an adverse affect on logins \nsince the event threads are cached and are only used for executing\nevents asynchronously."
+   }
+  ]
+ },
+ {
+  "id": 600,
+  "time": "2019-04-03T08:52:35.908Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "87a726351b1496a4bfea36ec5e54a286790caac2",
+    "time": "2019-04-03T08:51:39Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 7634491f Added Entity#setRotation.\nCraftBukkit Changes: 0e1cea5a Added Entity#setRotation."
+   }
+  ]
+ },
+ {
+  "id": 601,
+  "time": "2019-04-05T04:29:24.677Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c4ff33a9e577e1c9951409f6d640d149e23a19f8",
+    "time": "2019-04-04T02:24:55Z",
+    "message": "Make region files more reliable to write to\nPreviously we would write to header before writing our chunk data, which\nopens a window for corruption (or we would overwrite entirely). Now the\nsaving process has been changed to follow this chain of events:\n1. We always allocate a new space to write so we do not potentially \noverwrite and corrupt the current data 2. Write the chunk data first\n(the order of the fields in the chunk data isn't relevant though) 3.\nFlush to disk 4. Write to the region header last 5. Flush to disk 6.\nThen we free the previous space allocated\nWith this chain of events it is impossible for a chunk write to corrupt \na region file, unless the operating system has lied and we have NOT\nflushed to disk.\nHowever server administrators are still recommended to continue\nperforming regular backups.\nNote that when Mojang finally decides to change their region format to\ndeal with oversized chunks this patch must be changed to deal with \nwhatever system they decide to impose.\nWe also make use of two flushes to disk per chunk save (to ensure \nordering and ensure data has gone to disk), so this will negatively \naffect save performance."
+   }
+  ]
+ },
+ {
+  "id": 602,
+  "time": "2019-04-05T05:10:29.810Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "401cd58e7028453b0cc6a4fe252ba8d910d6a80a",
+    "time": "2019-04-05T05:09:32Z",
+    "message": "Allow configurable nether void height damage\nFixes GH-1804"
+   },
+   {
+    "sha": "58185a044c9dbbba69f6ffe8cd376e36611edc8e",
+    "time": "2019-04-05T05:09:32Z",
+    "message": "Don't throw if a server unregisters the version cmd"
+   },
+   {
+    "sha": "26bbc23a0108196e97d8dd321b0fc19f75e03a3c",
+    "time": "2019-04-05T05:09:26Z",
+    "message": "Prevent negative in lure times - Fixes GH-1583"
+   }
+  ]
+ },
+ {
+  "id": 603,
+  "time": "2019-04-05T05:29:04.864Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b963196ed51fef21b38b90cc1d877fcdb58eb57e",
+    "time": "2019-04-05T05:27:37Z",
+    "message": "Default nether void damage to off and allow that"
+   }
+  ]
+ },
+ {
+  "id": 604,
+  "time": "2019-04-05T09:18:20.567Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "86e6d961f0f9d84cf2b4d509d1f178a9aea8fc82",
+    "time": "2019-04-05T09:17:10Z",
+    "message": "Update upstream CB\n--- work/CraftBukkit Submodule work/CraftBukkit 0e1cea5a..f40143ef:\n > SPIGOT-4691: Fix custom world generator when placing tiles"
+   }
+  ]
+ },
+ {
+  "id": 605,
+  "time": "2019-04-05T12:47:26.161Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5c0133110bde8092dac394ffc937618c0557c49b",
+    "time": "2019-04-05T12:45:21Z",
+    "message": "Revert entityList type in World\nWhy are plugins accessing this?! Whhhhy?!\nFor any plugin developers reading this, this are methods in World \nspecifically for adding entities to the world, aptly called spawnEntity"
+   }
+  ]
+ },
+ {
+  "id": 606,
+  "time": "2019-04-06T03:12:05.421Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9dc4d6448bccc1989bf0f8bd0c0091df3fe9b909",
+    "time": "2019-04-06T03:08:45Z",
+    "message": "Numerous fixes to entity related changes\nWhile it wasn't really \"broken\" before, if plugins use NMS\n(which they really should't be) and mess with entity management \nthemselves, and get it wrong, they could ultimately corrupt our state\nexpectations.\nI've been unable to reproduce any issues locally, but these changes are\nthe result of me analyzing the code pretty deeply and seeing about how\nto make it more durable to abnormal usage.\nAny servers seeing oddities, please run with -Ddebug.entities=true and\nsend me any logs triggered."
+   }
+  ]
+ },
+ {
+  "id": 607,
+  "time": "2019-04-06T03:32:05.482Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "33a5a0f84e6e6ea34c7284277e4f41980a4fdd01",
+    "time": "2019-04-06T03:25:12Z",
+    "message": "Optimize GameRules to use LinkedHashMap\nPreviously TreeMap was used which has poor get(K) performance."
+   }
+  ]
+ },
+ {
+  "id": 608,
+  "time": "2019-04-06T04:36:35.677Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bd5b758a925a563b6f3e7546d634222f5e8a174a",
+    "time": "2019-04-06T04:31:19Z",
+    "message": "Clear containers on cancelled place events\nIt is possible for a container to be brought into the world pre-filled \nin place event (thanks NBT!). When the blockplacevent(s) are cancelled \ntheir blockstate is updated in OBC. This triggers them to drop their \ninventories.\nRather than screwing with the update method which is used elsewhere, we \ncan simply clear any inventories once we are told that a plugin intends \nto cancel the interaction.\nFixes GH-1831"
+   }
+  ]
+ },
+ {
+  "id": 609,
+  "time": "2019-04-06T09:59:56.610Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6d7b032d2ba5b22a054ce09171885059cfb424f0",
+    "time": "2019-04-06T09:59:42Z",
+    "message": "Only flush to disk on chunk saves if paper.flush-on-save is true (#1942)\nThe cost of a call to sync() adds up quickly and especially for\nPlaying around generating chunks for a while warranted a\ntime on a HDD. This is unacceptable default behaviour\nbehaviour is hidden behind a flag for server owners\ntaking a hit on saves (although SSDs will not have\nas bad, since most of the time was spent seeking)."
+   }
+  ]
+ },
+ {
+  "id": 610,
+  "time": "2019-04-06T14:44:32.408Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c36f2062091622baf6307e35e60e389f47abf451",
+    "time": "2019-04-06T14:25:21Z",
+    "message": "Optimize Captured TileEntity Lookup\nupstream was doing a containsKey/get pattern, and always doing it at\nthat. that scenario is only even valid if were in the middle of a block\nplace.\nOptimize to check if the captured list even has values in it, and also\nto just do a get call since the value can never be null."
+   },
+   {
+    "sha": "0ff0c182380dbf469f3606adc25ebbe7804016c7",
+    "time": "2019-04-06T14:23:05Z",
+    "message": "Improve Cancelled Block Place Tile Entity discardment\nWe bandaided this logic on a case by case basis before with Loot Tables\nand Chests, but that is not the correct fix.\nUltimately we just needed to clear out the captured tile entity list so\nthat the update calls did not process the tile entity that is no longer\neven valid.\nThis solution will ensure ALL placed tile entities data is ignored and\nnot just the few cases we previously had filters for."
+   }
+  ]
+ },
+ {
+  "id": 611,
+  "time": "2019-04-08T10:32:49.990Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2cb75d6ccee0a91d72d150d8ad62a05028a08d93",
+    "time": "2019-04-08T10:31:50Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 812f66aa SPIGOT-4684: Update persistence of\nconverting zombie villagers"
+   }
+  ]
+ },
+ {
+  "id": 612,
+  "time": "2019-04-08T10:52:30.785Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "84386e1631a175550211b35e9fa489368a2d9129",
+    "time": "2019-04-08T10:51:36Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 7c395d42 SPIGOT-4681: Note about additional world\ncreation on STARTUP"
+   }
+  ]
+ },
+ {
+  "id": 613,
+  "time": "2019-04-08T23:56:03.096Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0d098ca00d1e63dc603ff0b928f5bc8cf018675f",
+    "time": "2019-04-08T23:55:49Z",
+    "message": "[CI-SKIP] Update makemcdevsrc.sh (#1950)\n[Aikar note] we really should figure out a way to skip CI again :("
+   }
+  ]
+ },
+ {
+  "id": 614,
+  "time": "2019-04-09T04:08:28.853Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0181fb14b6b52052194e2ee30dea5744f14ffc73",
+    "time": "2019-04-09T04:08:14Z",
+    "message": "Add static encode/decode for block long keys (#1712)\nShould make this API easier to use."
+   }
+  ]
+ },
+ {
+  "id": 615,
+  "time": "2019-04-11T03:36:47.626Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "237250c08d805400105adb1ba342e4690a1d68ff",
+    "time": "2019-04-11T03:36:31Z",
+    "message": "Add Heightmap API (#1724)\nResolves #1672 \nin the server to API. This exposes all of the live world heightmaps\ncurrently in the server. \nimplement, api spec allows the implementation to throw\nUnsupportedOperationException (far better than returning some weird\nunexpected value).\n Tested via:\nhttps://gist.github.com/Spottedleaf/5d47f67c55a9fb870251ff344bfeb6b3"
+   }
+  ]
+ },
+ {
+  "id": 616,
+  "time": "2019-04-11T03:41:57.641Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ab8bbdfd8008deb0241d6ed1c62345c24ed34bd8",
+    "time": "2019-04-11T03:41:42Z",
+    "message": "[CI-SKIP] [Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   }
+  ]
+ },
+ {
+  "id": 617,
+  "time": "2019-04-14T11:23:00.410Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "43649ff73aff256714be5380e83b68f1e3aa7901",
+    "time": "2019-04-14T11:22:38Z",
+    "message": "Fix blocking JavaDoc errors"
+   }
+  ]
+ },
+ {
+  "id": 618,
+  "time": "2019-04-14T23:20:27.771Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f28e1455e35fb1431ee9bc8bc5da07c83294078e",
+    "time": "2019-04-14T23:17:55Z",
+    "message": "Mark PlayerMoveEvent#setTo as NotNull"
+   }
+  ]
+ },
+ {
+  "id": 619,
+  "time": "2019-04-15T04:05:38.619Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "41c86a654882e668040d5e4f24840bbf93e6dd78",
+    "time": "2019-04-15T04:05:14Z",
+    "message": "Handle bad chunks more gracefully\nBrought this patch back from the graveyard, 1.13.x changed how chunks \nwhere loaded and the patch was dropped.\nPrior to this change the server would crash when attempting to load a \nchunk from a region with bad data.\nAfter this change the server will defer back to vanilla behavior. At \nthis time, that means attempting to generate a chunk in its place\n(and occasionally just not generating anything and leaving small holes\nin the world (This might not be accurate as of 1.13.x)).\nShould Mojang choose to alter this behavior in the future, this change \nwill simply defer to whatever that new behavior is."
+   }
+  ]
+ },
+ {
+  "id": 620,
+  "time": "2019-04-15T04:10:43.635Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9c79f489ed6d273a262199c615d4f5449a393248",
+    "time": "2019-04-15T04:09:57Z",
+    "message": "Don't try to read the data outside of the try-catch"
+   }
+  ]
+ },
+ {
+  "id": 621,
+  "time": "2019-04-16T23:54:52.114Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "90d8377b5962b729483f3f720de3661cb4abf8f9",
+    "time": "2019-04-16T23:53:55Z",
+    "message": "Fix NPE from sign placement (Closes #1963) (Fixes #1917)\nThis fixes issues with upstreams changes to solve a private issue on \ntheir side, as signs are placed, they may replace existing blocks, e.g. \ngrass, which breaks upstreams assumption that the sign is always placed \nadjacent to a surface"
+   }
+  ]
+ },
+ {
+  "id": 622,
+  "time": "2019-04-21T19:31:30.027Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "faf59c3242c251b74ac4f5fd733c8e45d2a8efc2",
+    "time": "2019-04-20T18:33:53Z",
+    "message": "Only store oversized values on spawners if needed, and ensure that\nvanilla values are read when applicable"
+   },
+   {
+    "sha": "f6a78c9715dc5c63ef033ee97e3dec1a01f95cee",
+    "time": "2019-04-19T18:14:10Z",
+    "message": "Mob Spawner API Enhancements"
+   }
+  ]
+ },
+ {
+  "id": 623,
+  "time": "2019-04-22T19:26:35.756Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "10d58504f7d079381d1b0b189a1a8328a8e6ef51",
+    "time": "2019-04-22T19:20:22Z",
+    "message": "don't NPE on dimensionmanager toString\nCraftBukkit uses vanillas DimensionManager, but does not actually \nregister its own dimension types, etc, due to vanilla\nThis causes issues because anything, e.g. command feedback, trying to\nprint information about the world will often attempt to print out the\ndimension name, which ends up throwing an NPE due to the lack of a\nregistered type, we work around this by just returning the world name, \nthis is not super elegant, but is the only route that promises not to \nbreak stuff."
+   }
+  ]
+ },
+ {
+  "id": 624,
+  "time": "2019-04-22T22:08:21.348Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fb25dc17c62acce335346d5e96899257ae7230c7",
+    "time": "2019-04-22T21:36:14Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: da08d022 SPIGOT-4700: Add PlayerFishEvent.State.REEL_IN \n0cef14e4 Remove draft API from selectEntities\nCraftBukkit Changes: a46fdbc6 Remove outdated build delay. 3697519b\nSPIGOT-4708: Fix ExactChoice recipes neglecting material 9ead7009\nSPIGOT-4677: Add minecraft.admin.command_feedback permission c3749a23\nRemove the Damage tag from items when it is 0. f74c7b95 SPIGOT-4706:\nCan't interact with active item 494eef45 Mention requirement of JIRA\nticket for bug fixes 51d62dec SPIGOT-4702: Exception when middle\nclicking certain slots be557e69 SPIGOT-4700: Add\nPlayerFishEvent.State.REEL_IN"
+   }
+  ]
+ },
+ {
+  "id": 625,
+  "time": "2019-05-10T19:07:09.113Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1183f1aa1e46e3e688e80932adb69e60eb96854e",
+    "time": "2019-04-27T19:05:20Z",
+    "message": "Fix itemframe sound on change"
+   }
+  ]
+ },
+ {
+  "id": 626,
+  "time": "2019-05-15T21:56:18.234Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "17fe7a1b43e2bf409fe761760a943e385c6d0e5f",
+    "time": "2019-05-15T21:53:13Z",
+    "message": "Remove leftover line from spigots tick limiters\nLooking over the code, this appears to be one \"high risk but hopefully \nunlikely that plugins are causing this to break\", this line is however \nredundant leftovers from spigots tick limiter patch, which should be \ndoing nothing as-is."
+   }
+  ]
+ },
+ {
+  "id": 627,
+  "time": "2019-05-27T00:49:33.910Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "07762fc610e0d2c116e81278e728a786f70a7cf0",
+    "time": "2019-05-26T17:40:12Z",
+    "message": "Revert Don-t-recheck-type-after-setting-a-block.patch"
+   }
+  ]
+ },
+ {
+  "id": 628,
+  "time": "2019-05-30T18:05:12.764Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3c6f46936e40f51c178b80a45a7a5c71fbce8d3f",
+    "time": "2019-05-30T15:46:50Z",
+    "message": "Set connection thottle to -1 when Velocity IP forwarding is enabled"
+   }
+  ]
+ },
+ {
+  "id": 629,
+  "time": "2019-06-03T02:49:36.703Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "268b076ab20904075956416157b2386ebe00227b",
+    "time": "2019-06-03T02:49:14Z",
+    "message": "Backport MC-114618 - EntityAreaEffectCloud negative size fix"
+   }
+  ]
+ },
+ {
+  "id": 630,
+  "time": "2019-06-10T09:36:01.762Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a0a6ab18b7519c1534e9e4e5c8c349c77fe57b50",
+    "time": "2019-06-10T08:53:10Z",
+    "message": "Catch exceptions from dispenser entity spawns"
+   }
+  ]
+ },
+ {
+  "id": 631,
+  "time": "2019-06-12T09:04:47.941Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "df9c3222867adb5bb76ae4475bbdd8bc097390e6",
+    "time": "2019-06-12T09:04:13Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 84f3da35 SPIGOT-5054: Prevent issue with invalid\nhanging entities dfa7583f SPIGOT-4734: Sign placement fails when looking\nat grass"
+   }
+  ]
+ },
+ {
+  "id": 632,
+  "time": "2019-06-15T20:30:51.688Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6e5c731ec7be65a7ea4e173c45358d24456a33a4",
+    "time": "2019-06-15T06:36:24Z",
+    "message": "Fixed 1.13 not properly firing the PreCreatureSpawnEvent"
+   }
+  ]
+ },
+ {
+  "id": 633,
+  "time": "2019-06-22T20:28:04.668Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "35e71bbc9cd837e0d0b5a180acff09de6484054b",
+    "time": "2019-06-22T20:27:52Z",
+    "message": "Only write to cached header in RegionFile if write potentially succeeds\n(#2212)\n* Only write to cached header in RegionFile if write potentially\nsucceeds\n\n* Fail write if timestamp update fails\n This way timestamps should be consistent with their actual last write.\n\n* Simply order the time write before the chunk write\n otherwise we end up with an invalid offset on disk, it's better\nhave an invalid timestamp"
+   }
+  ]
+ },
+ {
+  "id": 634,
+  "time": "2019-06-24T13:00:38.050Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "725081bb9509c7860344569a4a1e41a8b6129129",
+    "time": "2019-06-24T13:00:26Z",
+    "message": "Anti-Xray improvements (#2227)"
+   }
+  ]
+ },
+ {
+  "id": 635,
+  "time": "2019-06-25T01:41:08.449Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1b59bbbc7ce8dd13499a3d2082afe2bc1a7a9433",
+    "time": "2019-06-25T01:40:43Z",
+    "message": "Rework fix for MC-114618 so not break map maker's workflow. Fixes #2221"
+   }
+  ]
+ },
+ {
+  "id": 636,
+  "time": "2019-06-25T03:31:39.318Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4180819fc0ce2d7d95abc172e6752a5ee1d9b7aa",
+    "time": "2019-06-25T03:31:20Z",
+    "message": "Update Paperclip for Java 12 dev support"
+   }
+  ]
+ },
+ {
+  "id": 637,
+  "time": "2019-06-30T04:09:45.747Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "73e3c1144d38ab03b51866d197a0466e745c81f9",
+    "time": "2019-06-30T03:40:23Z",
+    "message": "Queue log events when log buffer is full\nThis should resolve out of order logs when the buffer is full"
+   }
+  ]
+ },
+ {
+  "id": 638,
+  "time": "2019-07-08T07:19:10.748Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8d6ef3025b8d9881fd88c3feefef051a0fbfd44c",
+    "time": "2019-07-08T07:18:58Z",
+    "message": "Fix error in patch 'Optimize getChunkIfLoaded type calls' (#2295)\nWe were not correctly updating neighbour loaded when we unloaded chunks\nsince we were not actually retrieving neighbour chunks when unloading.\n Thanks to Aikar to pointing this out here:\nhttps://github.com/PaperMC/Paper/pulls#issuecomment-505573519"
+   }
+  ]
+ },
+ {
+  "id": 639,
+  "time": "2019-07-13T22:50:13.582Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "58bc259a18b6f8f4fa0e30f6aa62db22bf0db2f8",
+    "time": "2019-07-13T22:49:59Z",
+    "message": "Update 0280-Configurable-Bed-Search-Radius.patch (#2260)"
+   }
+  ]
+ },
+ {
+  "id": 640,
+  "time": "2019-07-24T00:56:11.326Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "de6476fab3bb982140bd125d78e473a68f4b3885",
+    "time": "2019-07-24T00:55:10Z",
+    "message": "Add option to disable relative projectile velocity\nAllows server owners to use 1.8 (and prior)'s projectile behavior\n(ignored shooter's velocity when calculating projectile's velocity).\nThis patch adds an option \"disable relative projectile velocity\", which,\nwhen enabled, will cause projectiles to ignore the shooter's current\nvelocity, like they did in Minecraft 1.8 and prior. If a player is\nfalling, for example, their shooting range will be drastically reduced,\nas a downwards velocity is applied to the projectile. This prevents \nplayers from saving themselves from falling off floating islands, for\nexample, as a thrown ender pearl will not make it back to the island,\nwhile it would have in 1.8.\nWhile this could easily be done with plugins, too, there are multiple\nproblems: 1) If multiple plugins cancel the velocity by subtracting the\nshooter's velocity\n  from the projectile's velocity, the projectile's velocity would be\ndifferent.\n  As there's no way to detect whether the projectile's velocity has\nalready been\n  adjusted to ignore the player's velocity, plugins can't not do it if\nit's not\n  necessary. 2) I've noticed some inconsistencies, e.g. weird velocity\nwhen shooting while\n  using an elytra. Checking for those inconsistencies is possible, but\nnot as\n  efficient as just not applying the velocity in the first place. 3)\nSolutions for 1) and especially 2) might not be future-proof, while this\n  server-internal fix makes this change future-proof."
+   }
+  ]
+ },
+ {
+  "id": 641,
+  "time": "2019-07-24T01:48:51.410Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "75dd53c6ca1f90d5e6bc2cc35cbfd195b9e199ce",
+    "time": "2019-07-24T01:46:56Z",
+    "message": "Do not let the server load chunks from newer versions\nIf the server attempts to load a chunk generated by a newer version of \nthe game immediately stop the server to prevent data corruption.\nYou can override this functionality at your own peril."
+   }
+  ]
+ },
+ {
+  "id": 642,
+  "time": "2019-08-10T15:44:06.593Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0a7a855591f7fbf07df2b7e38cd6330fbfd6f615",
+    "time": "2019-08-10T15:42:05Z",
+    "message": "Don't use streams for VoxelShape calls\nFrom GH-2355"
+   }
+  ]
+ },
+ {
+  "id": 643,
+  "time": "2019-08-24T21:43:58.376Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "60da3f17d6a37f45cd0d63e3484b2b3eb6c4f2c8",
+    "time": "2019-08-24T21:43:46Z",
+    "message": "Fix flag for whether to override version check (#2502)"
+   }
+  ]
+ },
+ {
+  "id": 644,
+  "time": "2019-09-01T22:18:52.180Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "98e50a58ca65bdbc19201df1b70d75a3d4512bbc",
+    "time": "2019-09-01T22:18:35Z",
+    "message": "Fix sign line capping check (master) (#2525)"
+   }
+  ]
+ },
+ {
+  "id": 645,
+  "time": "2019-09-02T01:16:47.849Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f1114aa447537a85f311a8df4588301f883ec945",
+    "time": "2019-09-02T01:16:05Z",
+    "message": "Update Paperclip, remove json dependency in paperclip (master)"
+   }
+  ]
+ },
+ {
+  "id": 646,
+  "time": "2019-09-21T21:47:41.980Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e0532a7aa760cd2717f82f7e40e132f9263b3f64",
+    "time": "2019-09-21T21:47:18Z",
+    "message": "Update Paperclip"
+   }
+  ]
+ },
+ {
+  "id": 647,
+  "time": "2019-09-22T03:49:03.089Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "26ec2f97e953dc07a80fcff3e4267bf64ef33f3c",
+    "time": "2019-09-22T03:48:50Z",
+    "message": "Fix shulker bullets exploding immediatly (#2536)"
+   }
+  ]
+ },
+ {
+  "id": 648,
+  "time": "2019-09-25T00:55:22.111Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2153ca474de8e0a9e281e6a20066f16c38270381",
+    "time": "2019-09-25T00:55:02Z",
+    "message": "Allow running on Java 13"
+   }
+  ]
+ },
+ {
+  "id": 649,
+  "time": "2019-10-03T02:02:03.597Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e1ceb8e148e89f293eb82cca19bae21653725e53",
+    "time": "2019-10-03T01:59:04Z",
+    "message": "Don't save canTick of armor stands if it has not been set by API (#2608)"
+   }
+  ]
+ },
+ {
+  "id": 650,
+  "time": "2019-10-03T02:29:43.685Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fee70e21783f6440afdf1c87f489447ea9e071e9",
+    "time": "2019-10-03T02:28:12Z",
+    "message": "Name the specific plugin generator class that isn't updated\nMakes it easier to figure out which custom generator plugin hasn't been \nupdated to a specific version and is spamming you with \nUnsupportedOperationExceptions"
+   }
+  ]
+ },
+ {
+  "id": 651,
+  "time": "2019-10-13T21:18:29.517Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "26c863d3c235932abf006eff2772ad51c92859e2",
+    "time": "2019-10-13T21:18:14Z",
+    "message": "Really fix JLine on Windows (#2633)\nThe history of how paths work in Win32 is a sad story and shall not be\ndocumented here.\nfor jansi's native code since it\nit includes quotes around the actual version. But\napparently doesn't occur if you build on Windows since it removes the\nquotes from the git commandline that is ultimately used to build the\nversion string,\n Go look at Raymond Chen's blog, The Old New Thing. It's full of Windows\noddities and\nworld uses this legacy OS from"
+   }
+  ]
+ },
+ {
+  "id": 652,
+  "time": "2019-10-30T18:03:27.931Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e38aa244d4a2b669aa5f7fb32fd71b2f3363631b",
+    "time": "2019-10-30T17:42:53Z",
+    "message": "Expose the internal current tick"
+   }
+  ]
+ },
+ {
+  "id": 653,
+  "time": "2019-12-23T07:31:34.139Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3adc8eb6e6a4b9f174ff3719af62f34374360619",
+    "time": "2019-12-23T07:31:19Z",
+    "message": "Backport disconnect exploit fixes to 1.13.2 (#2768)"
+   }
+  ]
+ },
+ {
+  "id": 654,
+  "time": "2020-01-17T02:14:42.938Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f28cd6653881806ba88a257ef69d3a64bfefca59",
+    "time": "2020-01-17T02:14:29Z",
+    "message": "Fix dupe with Eigencraft redstone implementation (#2867)"
+   }
+  ]
+ },
+ {
+  "id": 655,
+  "time": "2020-01-18T19:08:00.126Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5c03bfdac2f477a6b091eaf1f990509386fc700f",
+    "time": "2020-01-18T19:07:43Z",
+    "message": "Backport Do less work if we have a custom Bukkit generator (#2873)"
+   }
+  ]
+ },
+ {
+  "id": 656,
+  "time": "2021-12-11T23:31:07.306Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ad9363ff9842649ce93ba40a19576ff18ec322c7",
+    "time": "2021-12-11T18:21:08Z",
+    "message": "Update Upstream (Craftbukkit)"
+   }
+  ]
+ },
+ {
+  "id": 657,
+  "time": "2021-12-20T00:10:51.071Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2c524f085730b908d40806c9191ae33664d30d99",
+    "time": "2021-12-18T20:50:01Z",
+    "message": "Update"
+   }
+  ]
+ }
+]

@@ -1,0 +1,377 @@
+[
+ {
+  "id": 82,
+  "time": "2022-07-27T22:39:26.039Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d41ecbe5c33dfdb8157614e395a91b46e15129e2",
+    "time": "2022-07-27T22:20:14Z",
+    "message": "Make it compie\n"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "time": "2022-07-27T22:45:41.447Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2184cd22524b5e43601527298f6ab8d65c44b79d",
+    "time": "2022-07-27T22:38:37Z",
+    "message": "Fix chat message api using overlay\n"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "time": "2022-07-28T00:05:37.547Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c488d15359ff4817cedada24a96f884be8124da5",
+    "time": "2022-07-27T23:59:19Z",
+    "message": "Don't fire preview event for non-player senders\nFixes #8195\n"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "time": "2022-07-28T00:10:36.163Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "71544ab01fbffcd2457deb4ae113cf735f14c0a4",
+    "time": "2022-07-28T00:02:40Z",
+    "message": "Readd deobfuscation of chat executor stacktraces\n"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "time": "2022-07-28T02:12:43.979Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4a4ee79cd6a70811e9d62c58abc5f3b6a8627f5c",
+    "time": "2022-07-28T02:07:26Z",
+    "message": "Separate out chat and commands sent via API (#8131)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "time": "2022-07-29T07:19:20.025Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2acb479b41f1b248761f4a9b2ade319273841758",
+    "time": "2022-07-28T08:30:32Z",
+    "message": "[ci skip] Fix xray patch code style (#8196)\n\n"
+   },
+   {
+    "sha": "3b895f36fdc7591c661ee9088d4813a6fed0bb3f",
+    "time": "2022-07-29T07:11:11Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n401f1ad58 Re-enable outdated build delay\n40eaff8a5 SPIGOT-7125: Command execution exceptions are not logged\n639814683 SPIGOT-7123: NullPointerException thrown by Player#chat method\n"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "time": "2022-07-29T16:36:49.333Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e5bbb56ac63fc6ec25cab8105c029eab3067c53d",
+    "time": "2022-07-29T16:31:02Z",
+    "message": "Added 1.19 kick event causes (#8204)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "time": "2022-07-29T22:32:22.611Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b72eafc04d66b18efa9d5198e36e4b526db86d44",
+    "time": "2022-07-29T22:26:41Z",
+    "message": "Send block entities after destroy prediction (#8053)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "time": "2022-07-29T23:21:20.471Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b74c4d4587720c74d647b429d4c9b2c83c52edae",
+    "time": "2022-07-29T23:16:26Z",
+    "message": "Warn on plugins accessing faraway chunks (#8208)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "time": "2022-07-29T23:34:22.788Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "65f0b2e2e490448da8c4a8af88e620a02a0797a1",
+    "time": "2022-07-29T23:28:46Z",
+    "message": "Add more needed BlockStateListPopulator Methods (#8021)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "time": "2022-07-30T16:37:22.228Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8a08b86f4bf32ea261637c80a47d0d81d86569e4",
+    "time": "2022-07-30T16:28:24Z",
+    "message": "Custom Chat Completions API (#8212)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "time": "2022-07-30T16:52:48.272Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6ecdbc09c2de043e3cc4e2fb342079ceb5739a9a",
+    "time": "2022-07-30T16:47:35Z",
+    "message": "Use Worldheight for Activation Ranges (#8061)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "time": "2022-07-30T17:03:42.361Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "532dc51d5f4deb036474e8d5921275f937e4c4ac",
+    "time": "2022-07-30T16:58:37Z",
+    "message": "Add missing BlockFadeEvents (#8171)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "time": "2022-07-31T15:37:29.814Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "307778fc7003e487b1b4a107470eb96890fb4593",
+    "time": "2022-07-31T15:30:34Z",
+    "message": "Collision API (#6736)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "time": "2022-07-31T17:20:04.127Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fcb7b7384793b18bd1212d0242dec94d1fd0e6c0",
+    "time": "2022-07-31T16:50:24Z",
+    "message": "[ci skip] remove stale"
+   },
+   {
+    "sha": "1f0d70743ef91389a9972907967444dc3b6106a0",
+    "time": "2022-07-31T17:14:54Z",
+    "message": "Fix issues with CreeperIgniteEvent (#7507)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "time": "2022-07-31T18:31:30.667Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fd557b7d51bba4d5e830d6047005f7e4335f5ada",
+    "time": "2022-07-31T18:25:24Z",
+    "message": "Undeprecate Bed's tile entity interface (#7330)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "time": "2022-08-01T13:08:41.889Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "babffb5a46eeb3b5755816e7a5a896904c4ac028",
+    "time": "2022-08-01T13:02:23Z",
+    "message": "Undeprecate and fix Boat#getBoatMaterial (#8217)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "time": "2022-08-01T14:10:30.585Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d60497ebf2d529807f1bd3900feac686db270f48",
+    "time": "2022-08-01T14:01:20Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\nff64962b SPIGOT-7124: MapPalette.getColor(0) returns the wrong color\n\nCraftBukkit Changes:\n8f3647242 SPIGOT-7127: /say doesn't work from console\n"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "time": "2022-08-01T19:40:40.736Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dd3e4e7bd66c3e94fafd8cf1480d7087f023c89d",
+    "time": "2022-08-01T19:34:55Z",
+    "message": "Initial support for signed messages (#8198)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "time": "2022-08-01T20:01:23.603Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ceef4b9c0977f75b912a1fc993815e83786e47e1",
+    "time": "2022-08-01T19:56:28Z",
+    "message": "Don't call AsyncTabCompleteEvent from netty IO thread (#8218)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "time": "2022-08-02T07:56:59.171Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e0486ae2cde50eaa51de09c81c367f85d46f990e",
+    "time": "2022-08-02T07:51:21Z",
+    "message": "Fix suggest command message for brigadier syntax exceptions (#8221)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "time": "2022-08-02T17:25:33.750Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c032050ad824d8aa60219e8a9a84262c20f200d7",
+    "time": "2022-08-02T17:19:16Z",
+    "message": "Fix command preprocess cancelling and command changing\nWhen a command with signed arguments is cancelled, message headers need to be sent out. Same thing for when the executed command is changed.\n"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "time": "2022-08-02T20:30:11.375Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7044a9c538edb16239a0579722968d395842cdbe",
+    "time": "2022-08-02T20:24:57Z",
+    "message": "Leave a paper.yml.txt stub pointing to new location (#8090)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "time": "2022-08-03T13:31:03.997Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4a00cee9ccc1e7e14b3d58781d4f85a58fa96f9c",
+    "time": "2022-08-03T13:25:11Z",
+    "message": "Readd patch to remove invalid signature on login error\n"
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "time": "2022-08-03T20:07:02.397Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a817697e8a7649a798df49475be1567849b6e936",
+    "time": "2022-08-03T19:59:54Z",
+    "message": "Add async catcher to PlayerConnection internalTeleport\n"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "time": "2022-08-03T20:51:28.482Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef42d2a5751b8d2e47d27c1d6d693757c3904e7b",
+    "time": "2022-08-03T20:46:33Z",
+    "message": "Fix null profile key breaking nullability contracts for PlayerProfile API (#8233)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "time": "2022-08-03T20:56:34.855Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3af906befd112f2736eff74c8449bb879abe4c47",
+    "time": "2022-08-03T20:47:15Z",
+    "message": "Updated Upstream (Bukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n0260da7a PR-776: Fixed javadocs for ItemFlag#HIDE_POTION_EFFECTS\n"
+   },
+   {
+    "sha": "18a0337d6e410484231ba8c63c645d6bf4e584b4",
+    "time": "2022-08-03T20:51:37Z",
+    "message": "[ci skip] Fix grammatical error in README. (#8189)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "time": "2022-08-03T21:20:01.031Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "69950d5a6a22908368bf081c5006ec36d176fd14",
+    "time": "2022-08-03T21:14:04Z",
+    "message": "Block Ticking API (#7202)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "time": "2022-08-05T10:07:34.242Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a311dcecb3a7066a56175834a7aac2a2ba65f8bb",
+    "time": "2022-08-05T09:57:21Z",
+    "message": "Remove RAW_COPPER and add COPPER_BLOCK in MaterialTags.UNWAXED_COPPER_BLOCKS and MaterialTags.COPPER_BLOCKS (#8237)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "time": "2022-08-05T14:17:52.074Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "02831e3369cc9ad76a3add2e4140eb1e6d67cd4f",
+    "time": "2022-08-05T14:10:44Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#8240)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\ncaa7c486 SPIGOT-7109: Add WorldBorder#setSize using TimeUnit\r\n\r\nCraftBukkit Changes:\r\n1e3bf58cd SPIGOT-7109: Add WorldBorder#setSize using TimeUnit"
+   }
+  ]
+ }
+]

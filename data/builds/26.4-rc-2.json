@@ -1,0 +1,90 @@
+[
+ {
+  "id": 46,
+  "time": "2026-12-07T16:49:46Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7f576fb6303d4996a4647191e05f99615f873d4a",
+    "time": "2026-12-07T16:47:28Z",
+    "message": "Update to rc-2\n"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2026-12-07T17:10:40Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7a49f398793130037707e99d83fd25e471a75677",
+    "time": "2026-12-07T17:04:03Z",
+    "message": "api tweaks\n"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2026-12-07T18:42:06Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2c63d3d0f9d2e48220a6e1f97f00a5bd683605be",
+    "time": "2026-12-07T18:40:06Z",
+    "message": "Rewrite SoundGround sound getters to default to stone\n\nWith SoundGround sound getters now being nullable, e.g. for fluid\nblocks, old plugins calling these methods should still get a sound.\nDefault to stone sounds as the universal sound group and best effort.\n"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2026-12-08T16:03:08Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "cbf1c8da334f2cfae266b76ec8732e01efaee79b",
+    "time": "2026-12-08T06:41:30Z",
+    "message": "Fix item pickup with a full inventory\n"
+   },
+   {
+    "sha": "b97ccca36ac2ba9542266802a79ae81594a69449",
+    "time": "2026-12-08T06:40:50Z",
+    "message": "Send no extra slot update for a click on a one item slot\n"
+   },
+   {
+    "sha": "6b6aef7d643dcebd827122da25b1d252ad36151a",
+    "time": "2026-12-08T06:40:40Z",
+    "message": "Let the trader answer a shift-clicked trade again\n"
+   },
+   {
+    "sha": "fa447248923f745385c5e7e2a9686a93772f3f96",
+    "time": "2026-12-08T06:40:17Z",
+    "message": "Remove the rest of \"Fix some rails connecting improperly\"\n\nProperly fixed ages ago.\nLast fix in 26.3\n"
+   },
+   {
+    "sha": "9c0805a8b6ba23ee65257c27cfb820c5dfbb2446",
+    "time": "2026-12-08T06:37:56Z",
+    "message": "Respect a trade's skip_existing_chunks for villager explorer maps\n"
+   },
+   {
+    "sha": "a3d95154adf3aba06f2ba8b3d6c9f4a98bffe83b",
+    "time": "2026-12-08T06:37:45Z",
+    "message": "Shrink a lingering cloud while choosing whom it affects\n"
+   },
+   {
+    "sha": "5233cf9707d6c2dfd1c6ac45ff8aa78ae0170ba1",
+    "time": "2026-12-08T06:37:31Z",
+    "message": "Leave fire behind when TNT burns away\n"
+   },
+   {
+    "sha": "db6a67acd1d4fede93ab7a76c3c0f5a56778990f",
+    "time": "2026-12-08T06:37:14Z",
+    "message": "Remove weird ocelot name tag edge case\n"
+   },
+   {
+    "sha": "e221b4712a97e29eb6b9186ff5bd821bfd8fe71f",
+    "time": "2026-12-08T06:37:02Z",
+    "message": "Remove old PathBlock work around for bed cancelled placement\n"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1234 @@
+{
+ "from": "1.20.4",
+ "to": "1.20.5",
+ "fromArtifact": "1.20.4-R0.1-20241030.192207-176",
+ "toArtifact": "1.20.5-R0.1-20240429.035133-20",
+ "stats": {
+  "classesAdded": 18,
+  "classesRemoved": 6,
+  "classesChanged": 59,
+  "membersAdded": 417,
+  "membersRemoved": 150,
+  "deprecations": 62,
+  "breaking": 6
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.Namespaced",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 2
+  },
+  {
+   "name": "com.destroystokyo.paper.NamespacedTag",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 11
+  },
+  {
+   "name": "io.papermc.paper.enchantments.EnchantmentRarity",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "io.papermc.paper.inventory.ItemRarity",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.TrimPatternKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BOLT: io.papermc.paper.registry.TypedKey",
+    "FLOW: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.attribute.Attribute",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "GENERIC_FALL_DAMAGE_MULTIPLIER: org.bukkit.attribute.Attribute",
+    "GENERIC_GRAVITY: org.bukkit.attribute.Attribute",
+    "GENERIC_JUMP_STRENGTH: org.bukkit.attribute.Attribute",
+    "GENERIC_SAFE_FALL_DISTANCE: org.bukkit.attribute.Attribute",
+    "GENERIC_SCALE: org.bukkit.attribute.Attribute",
+    "GENERIC_STEP_HEIGHT: org.bukkit.attribute.Attribute",
+    "PLAYER_BLOCK_BREAK_SPEED: org.bukkit.attribute.Attribute",
+    "PLAYER_BLOCK_INTERACTION_RANGE: org.bukkit.attribute.Attribute",
+    "PLAYER_ENTITY_INTERACTION_RANGE: org.bukkit.attribute.Attribute"
+   ],
+   "removed": [
+    "HORSE_JUMP_STRENGTH: org.bukkit.attribute.Attribute"
+   ]
+  },
+  {
+   "name": "org.bukkit.attribute.AttributeModifier",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.util.UUID, java.lang.String, double, org.bukkit.attribute.AttributeModifier$Operation, org.bukkit.inventory.EquipmentSlotGroup)",
+    "getSlotGroup(): org.bukkit.inventory.EquipmentSlotGroup"
+   ],
+   "deprecated": [
+    "getSlot(): org.bukkit.inventory.EquipmentSlot"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.banner.PatternType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CIRCLE: org.bukkit.block.banner.PatternType",
+    "DIAGONAL_UP_LEFT: org.bukkit.block.banner.PatternType",
+    "DIAGONAL_UP_RIGHT: org.bukkit.block.banner.PatternType",
+    "FLOW: org.bukkit.block.banner.PatternType",
+    "GUSTER: org.bukkit.block.banner.PatternType",
+    "HALF_HORIZONTAL_BOTTOM: org.bukkit.block.banner.PatternType",
+    "HALF_VERTICAL_RIGHT: org.bukkit.block.banner.PatternType",
+    "RHOMBUS: org.bukkit.block.banner.PatternType",
+    "SMALL_STRIPES: org.bukkit.block.banner.PatternType"
+   ],
+   "removed": [
+    "CIRCLE_MIDDLE: org.bukkit.block.banner.PatternType",
+    "DIAGONAL_LEFT_MIRROR: org.bukkit.block.banner.PatternType",
+    "DIAGONAL_RIGHT_MIRROR: org.bukkit.block.banner.PatternType",
+    "HALF_HORIZONTAL_MIRROR: org.bukkit.block.banner.PatternType",
+    "HALF_VERTICAL_MIRROR: org.bukkit.block.banner.PatternType",
+    "RHOMBUS_MIDDLE: org.bukkit.block.banner.PatternType",
+    "STRIPE_SMALL: org.bukkit.block.banner.PatternType"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.BlockState",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "copy(org.bukkit.Location): org.bukkit.block.BlockState"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Conduit",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getFrameBlockCount(): int",
+    "getFrameBlocks(): java.util.Collection",
+    "getHuntingArea(): org.bukkit.util.BoundingBox",
+    "hasTarget(): boolean",
+    "isHunting(): boolean",
+    "setTarget(org.bukkit.entity.LivingEntity): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.type.TrialSpawner",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isOminous(): boolean",
+    "setOminous(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.type.Vault",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.block.data.type.Vault$State",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.block.spawner.SpawnerEntry",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.EntitySnapshot, int, org.bukkit.block.spawner.SpawnRule, org.bukkit.block.spawner.SpawnerEntry$Equipment)",
+    "getEquipment(): org.bukkit.block.spawner.SpawnerEntry$Equipment",
+    "setEquipment(org.bukkit.block.spawner.SpawnerEntry$Equipment)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.spawner.SpawnerEntry$Equipment",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.block.Vault",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getEntityFactory(): org.bukkit.entity.EntityFactory",
+    "isAcceptingTransfers(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.command.Command",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "permissionMessage(): net.kyori.adventure.text.Component",
+    "permissionMessage(net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "org.bukkit.damage.DamageType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "SPIT: org.bukkit.damage.DamageType"
+   ]
+  },
+  {
+   "name": "org.bukkit.Effect",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BEE_GROWTH: org.bukkit.Effect",
+    "SMASH_ATTACK: org.bukkit.Effect",
+    "SPAWN_COBWEB: org.bukkit.Effect",
+    "TRIAL_SPAWNER_BECOME_OMINOUS: org.bukkit.Effect",
+    "TRIAL_SPAWNER_DETECT_PLAYER_OMINOUS: org.bukkit.Effect",
+    "TRIAL_SPAWNER_SPAWN_ITEM: org.bukkit.Effect",
+    "TURTLE_EGG_PLACEMENT: org.bukkit.Effect",
+    "VAULT_ACTIVATE: org.bukkit.Effect",
+    "VAULT_DEACTIVATE: org.bukkit.Effect",
+    "VAULT_EJECT_ITEM: org.bukkit.Effect"
+   ],
+   "deprecated": [
+    "GUST_DUST: org.bukkit.Effect [for removal]",
+    "VILLAGER_PLANT_GROW: org.bukkit.Effect [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.enchantments.Enchantment",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "AQUA_AFFINITY: org.bukkit.enchantments.Enchantment",
+    "BANE_OF_ARTHROPODS: org.bukkit.enchantments.Enchantment",
+    "BLAST_PROTECTION: org.bukkit.enchantments.Enchantment",
+    "BREACH: org.bukkit.enchantments.Enchantment",
+    "DENSITY: org.bukkit.enchantments.Enchantment",
+    "EFFICIENCY: org.bukkit.enchantments.Enchantment",
+    "FEATHER_FALLING: org.bukkit.enchantments.Enchantment",
+    "FIRE_PROTECTION: org.bukkit.enchantments.Enchantment",
+    "FLAME: org.bukkit.enchantments.Enchantment",
+    "FORTUNE: org.bukkit.enchantments.Enchantment",
+    "INFINITY: org.bukkit.enchantments.Enchantment",
+    "LOOTING: org.bukkit.enchantments.Enchantment",
+    "LUCK_OF_THE_SEA: org.bukkit.enchantments.Enchantment",
+    "POWER: org.bukkit.enchantments.Enchantment",
+    "PROJECTILE_PROTECTION: org.bukkit.enchantments.Enchantment",
+    "PROTECTION: org.bukkit.enchantments.Enchantment",
+    "PUNCH: org.bukkit.enchantments.Enchantment",
+    "RESPIRATION: org.bukkit.enchantments.Enchantment",
+    "SHARPNESS: org.bukkit.enchantments.Enchantment",
+    "SMITE: org.bukkit.enchantments.Enchantment",
+    "UNBREAKING: org.bukkit.enchantments.Enchantment",
+    "WIND_BURST: org.bukkit.enchantments.Enchantment",
+    "getDamageIncrease(int, org.bukkit.entity.EntityType): float"
+   ],
+   "removed": [
+    "ARROW_DAMAGE: org.bukkit.enchantments.Enchantment",
+    "ARROW_FIRE: org.bukkit.enchantments.Enchantment",
+    "ARROW_INFINITE: org.bukkit.enchantments.Enchantment",
+    "ARROW_KNOCKBACK: org.bukkit.enchantments.Enchantment",
+    "DAMAGE_ALL: org.bukkit.enchantments.Enchantment",
+    "DAMAGE_ARTHROPODS: org.bukkit.enchantments.Enchantment",
+    "DAMAGE_UNDEAD: org.bukkit.enchantments.Enchantment",
+    "DIG_SPEED: org.bukkit.enchantments.Enchantment",
+    "DURABILITY: org.bukkit.enchantments.Enchantment",
+    "LOOT_BONUS_BLOCKS: org.bukkit.enchantments.Enchantment",
+    "LOOT_BONUS_MOBS: org.bukkit.enchantments.Enchantment",
+    "LUCK: org.bukkit.enchantments.Enchantment",
+    "OXYGEN: org.bukkit.enchantments.Enchantment",
+    "PROTECTION_ENVIRONMENTAL: org.bukkit.enchantments.Enchantment",
+    "PROTECTION_EXPLOSIONS: org.bukkit.enchantments.Enchantment",
+    "PROTECTION_FALL: org.bukkit.enchantments.Enchantment",
+    "PROTECTION_FIRE: org.bukkit.enchantments.Enchantment",
+    "PROTECTION_PROJECTILE: org.bukkit.enchantments.Enchantment",
+    "WATER_WORKER: org.bukkit.enchantments.Enchantment"
+   ],
+   "deprecated": [
+    "getDamageIncrease(int, org.bukkit.entity.EntityCategory): float [for removal]",
+    "getItemTarget(): org.bukkit.enchantments.EnchantmentTarget [for removal]",
+    "getRarity(): io.papermc.paper.enchantments.EnchantmentRarity [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.AbstractWindCharge",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.entity.AreaEffectCloud",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "getBasePotionData(): org.bukkit.potion.PotionData",
+    "setBasePotionData(org.bukkit.potion.PotionData)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Armadillo",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Arrow",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "getBasePotionData(): org.bukkit.potion.PotionData",
+    "setBasePotionData(org.bukkit.potion.PotionData)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Bogged",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.BreezeWindCharge",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Entity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getAsString(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.EntityFactory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.entity.EntitySnapshot",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getAsString(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ARMADILLO: org.bukkit.entity.EntityType",
+    "BOGGED: org.bukkit.entity.EntityType",
+    "BREEZE_WIND_CHARGE: org.bukkit.entity.EntityType",
+    "CHEST_MINECART: org.bukkit.entity.EntityType",
+    "COMMAND_BLOCK_MINECART: org.bukkit.entity.EntityType",
+    "END_CRYSTAL: org.bukkit.entity.EntityType",
+    "EXPERIENCE_BOTTLE: org.bukkit.entity.EntityType",
+    "EYE_OF_ENDER: org.bukkit.entity.EntityType",
+    "FIREWORK_ROCKET: org.bukkit.entity.EntityType",
+    "FISHING_BOBBER: org.bukkit.entity.EntityType",
+    "FURNACE_MINECART: org.bukkit.entity.EntityType",
+    "HOPPER_MINECART: org.bukkit.entity.EntityType",
+    "ITEM: org.bukkit.entity.EntityType",
+    "LEASH_KNOT: org.bukkit.entity.EntityType",
+    "LIGHTNING_BOLT: org.bukkit.entity.EntityType",
+    "MOOSHROOM: org.bukkit.entity.EntityType",
+    "OMINOUS_ITEM_SPAWNER: org.bukkit.entity.EntityType",
+    "POTION: org.bukkit.entity.EntityType",
+    "SNOW_GOLEM: org.bukkit.entity.EntityType",
+    "SPAWNER_MINECART: org.bukkit.entity.EntityType",
+    "TNT: org.bukkit.entity.EntityType",
+    "TNT_MINECART: org.bukkit.entity.EntityType"
+   ],
+   "removed": [
+    "DROPPED_ITEM: org.bukkit.entity.EntityType",
+    "ENDER_CRYSTAL: org.bukkit.entity.EntityType",
+    "ENDER_SIGNAL: org.bukkit.entity.EntityType",
+    "FIREWORK: org.bukkit.entity.EntityType",
+    "FISHING_HOOK: org.bukkit.entity.EntityType",
+    "LEASH_HITCH: org.bukkit.entity.EntityType",
+    "LIGHTNING: org.bukkit.entity.EntityType",
+    "MINECART_CHEST: org.bukkit.entity.EntityType",
+    "MINECART_COMMAND: org.bukkit.entity.EntityType",
+    "MINECART_FURNACE: org.bukkit.entity.EntityType",
+    "MINECART_HOPPER: org.bukkit.entity.EntityType",
+    "MINECART_MOB_SPAWNER: org.bukkit.entity.EntityType",
+    "MINECART_TNT: org.bukkit.entity.EntityType",
+    "MUSHROOM_COW: org.bukkit.entity.EntityType",
+    "PRIMED_TNT: org.bukkit.entity.EntityType",
+    "SNOWMAN: org.bukkit.entity.EntityType",
+    "SPLASH_POTION: org.bukkit.entity.EntityType",
+    "THROWN_EXP_BOTTLE: org.bukkit.entity.EntityType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "getCategory(): org.bukkit.entity.EntityCategory [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.OminousItemSpawner",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isTransferred(): boolean",
+    "retrieveCookie(org.bukkit.NamespacedKey): java.util.concurrent.CompletableFuture",
+    "storeCookie(org.bukkit.NamespacedKey, byte[])",
+    "transfer(java.lang.String, int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Skeleton$SkeletonType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BOGGED: org.bukkit.entity.Skeleton$SkeletonType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.WindCharge",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "explode()"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Wolf",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getVariant(): org.bukkit.entity.Wolf$Variant",
+    "setVariant(org.bukkit.entity.Wolf$Variant)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Wolf$Variant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityShootBowEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "setConsumeItem(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.AsyncPlayerPreLoginEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.String, java.net.InetAddress, java.net.InetAddress, java.util.UUID, boolean, com.destroystokyo.paper.profile.PlayerProfile)",
+    "<init>(java.lang.String, java.net.InetAddress, java.net.InetAddress, java.util.UUID, boolean, com.destroystokyo.paper.profile.PlayerProfile, java.lang.String)",
+    "<init>(java.lang.String, java.net.InetAddress, java.util.UUID, boolean)",
+    "<init>(java.lang.String, java.net.InetAddress, java.util.UUID, boolean, com.destroystokyo.paper.profile.PlayerProfile)",
+    "isTransferred(): boolean"
+   ],
+   "removed": [
+    "<init>(java.lang.String, java.net.InetAddress, java.net.InetAddress, java.util.UUID, com.destroystokyo.paper.profile.PlayerProfile)",
+    "<init>(java.lang.String, java.net.InetAddress, java.net.InetAddress, java.util.UUID, com.destroystokyo.paper.profile.PlayerProfile, java.lang.String)",
+    "<init>(java.lang.String, java.net.InetAddress, java.util.UUID, com.destroystokyo.paper.profile.PlayerProfile)"
+   ],
+   "deprecated": [
+    "<init>(java.lang.String, java.net.InetAddress, java.util.UUID)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerKickEvent$Cause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "INVALID_COOKIE: org.bukkit.event.player.PlayerKickEvent$Cause"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameRule",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "SPAWN_CHUNK_RADIUS: org.bukkit.GameRule"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.EquipmentSlot",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BODY: org.bukkit.inventory.EquipmentSlot",
+    "getGroup(): org.bukkit.inventory.EquipmentSlotGroup"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.EquipmentSlotGroup",
+   "status": "NEW",
+   "kind": "class",
+   "members": 13
+  },
+  {
+   "name": "org.bukkit.inventory.ItemFlag",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "HIDE_ADDITIONAL_TOOLTIP: org.bukkit.inventory.ItemFlag",
+    "HIDE_STORED_ENCHANTS: org.bukkit.inventory.ItemFlag"
+   ],
+   "removed": [
+    "HIDE_POTION_EFFECTS: org.bukkit.inventory.ItemFlag"
+   ],
+   "deprecated": [
+    "HIDE_ITEM_SPECIFICS: org.bukkit.inventory.ItemFlag"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ItemRarity",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.inventory.ItemStack",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "getRarity(): io.papermc.paper.inventory.ItemRarity [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.BannerMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "getBaseColor(): org.bukkit.DyeColor",
+    "setBaseColor(org.bukkit.DyeColor)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.BookMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "getPageCount(): int",
+    "hasPages(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.components.FoodComponent",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 11
+  },
+  {
+   "name": "org.bukkit.inventory.meta.components.FoodComponent$FoodEffect",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.inventory.meta.Damageable",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getMaxDamage(): int",
+    "hasMaxDamage(): boolean",
+    "setMaxDamage(java.lang.Integer)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.ItemMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getEnchantmentGlintOverride(): java.lang.Boolean",
+    "getFood(): org.bukkit.inventory.meta.components.FoodComponent",
+    "getItemName(): java.lang.String",
+    "getMaxStackSize(): int",
+    "getRarity(): org.bukkit.inventory.ItemRarity",
+    "hasEnchantmentGlintOverride(): boolean",
+    "hasFood(): boolean",
+    "hasItemName(): boolean",
+    "hasMaxStackSize(): boolean",
+    "hasRarity(): boolean",
+    "isFireResistant(): boolean",
+    "isHideTooltip(): boolean",
+    "itemName(): net.kyori.adventure.text.Component",
+    "itemName(net.kyori.adventure.text.Component)",
+    "setEnchantmentGlintOverride(java.lang.Boolean)",
+    "setFireResistant(boolean)",
+    "setFood(org.bukkit.inventory.meta.components.FoodComponent)",
+    "setHideTooltip(boolean)",
+    "setItemName(java.lang.String)",
+    "setMaxStackSize(java.lang.Integer)",
+    "setRarity(org.bukkit.inventory.ItemRarity)"
+   ],
+   "removed": [
+    "getCanDestroy(): java.util.Set",
+    "getCanPlaceOn(): java.util.Set",
+    "getDestroyableKeys(): java.util.Set",
+    "getPlaceableKeys(): java.util.Set",
+    "hasDestroyableKeys(): boolean",
+    "hasPlaceableKeys(): boolean",
+    "setCanDestroy(java.util.Set)",
+    "setCanPlaceOn(java.util.Set)",
+    "setDestroyableKeys(java.util.Collection)",
+    "setPlaceableKeys(java.util.Collection)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.OminousBottleMeta",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.inventory.meta.PotionMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hasBasePotionType(): boolean"
+   ],
+   "removed": [
+    "getBasePotionData(): org.bukkit.potion.PotionData",
+    "setBasePotionData(org.bukkit.potion.PotionData)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.trim.TrimPattern",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BOLT: org.bukkit.inventory.meta.trim.TrimPattern",
+    "FLOW: org.bukkit.inventory.meta.trim.TrimPattern"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.WritableBookMeta",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "org.bukkit.inventory.SmithingRecipe",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "willCopyDataComponents(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.loot.LootTables",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "EQUIPMENT_TRIAL_CHAMBER: org.bukkit.loot.LootTables",
+    "EQUIPMENT_TRIAL_CHAMBER_MELEE: org.bukkit.loot.LootTables",
+    "EQUIPMENT_TRIAL_CHAMBER_RANGED: org.bukkit.loot.LootTables",
+    "OMINOUS_TRIAL_CHAMBER_CONSUMABLES: org.bukkit.loot.LootTables",
+    "OMINOUS_TRIAL_CHAMBER_KEY: org.bukkit.loot.LootTables",
+    "PANDA_SNEEZE: org.bukkit.loot.LootTables",
+    "SHEARING_BOGGED: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBERS_REWARD_COMMON: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBERS_REWARD_OMINOUS: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBERS_REWARD_OMINOUS_COMMON: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBERS_REWARD_OMINOUS_RARE: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBERS_REWARD_OMINOUS_UNIQUE: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBERS_REWARD_RARE: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBERS_REWARD_UNIQUE: org.bukkit.loot.LootTables",
+    "TRIAL_CHAMBER_ITEMS_TO_DROP_WHEN_OMINOUS: org.bukkit.loot.LootTables"
+   ]
+  },
+  {
+   "name": "org.bukkit.map.MapCanvas",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "setPixel(int, int, byte)"
+   ]
+  },
+  {
+   "name": "org.bukkit.map.MapCursor$Type",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLUE_MARKER: org.bukkit.map.MapCursor$Type",
+    "FRAME: org.bukkit.map.MapCursor$Type",
+    "MONUMENT: org.bukkit.map.MapCursor$Type",
+    "PLAYER: org.bukkit.map.MapCursor$Type",
+    "PLAYER_OFF_LIMITS: org.bukkit.map.MapCursor$Type",
+    "PLAYER_OFF_MAP: org.bukkit.map.MapCursor$Type",
+    "TARGET_POINT: org.bukkit.map.MapCursor$Type",
+    "TARGET_X: org.bukkit.map.MapCursor$Type",
+    "TRIAL_CHAMBERS: org.bukkit.map.MapCursor$Type",
+    "VILLAGE_DESERT: org.bukkit.map.MapCursor$Type",
+    "VILLAGE_PLAINS: org.bukkit.map.MapCursor$Type",
+    "VILLAGE_SAVANNA: org.bukkit.map.MapCursor$Type",
+    "VILLAGE_SNOWY: org.bukkit.map.MapCursor$Type",
+    "VILLAGE_TAIGA: org.bukkit.map.MapCursor$Type",
+    "getKey(): org.bukkit.NamespacedKey"
+   ],
+   "removed": [
+    "BLUE_POINTER: org.bukkit.map.MapCursor$Type",
+    "DESERT_VILLAGE: org.bukkit.map.MapCursor$Type",
+    "GREEN_POINTER: org.bukkit.map.MapCursor$Type",
+    "PLAINS_VILLAGE: org.bukkit.map.MapCursor$Type",
+    "RED_POINTER: org.bukkit.map.MapCursor$Type",
+    "SAVANNA_VILLAGE: org.bukkit.map.MapCursor$Type",
+    "SMALL_WHITE_CIRCLE: org.bukkit.map.MapCursor$Type",
+    "SNOWY_VILLAGE: org.bukkit.map.MapCursor$Type",
+    "TAIGA_VILLAGE: org.bukkit.map.MapCursor$Type",
+    "TEMPLE: org.bukkit.map.MapCursor$Type",
+    "WHITE_CIRCLE: org.bukkit.map.MapCursor$Type",
+    "WHITE_CROSS: org.bukkit.map.MapCursor$Type",
+    "WHITE_POINTER: org.bukkit.map.MapCursor$Type"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ARMADILLO_SCUTE: org.bukkit.Material",
+    "ARMADILLO_SPAWN_EGG: org.bukkit.Material",
+    "BOGGED_SPAWN_EGG: org.bukkit.Material",
+    "BOLT_ARMOR_TRIM_SMITHING_TEMPLATE: org.bukkit.Material",
+    "BREEZE_ROD: org.bukkit.Material",
+    "FLOW_ARMOR_TRIM_SMITHING_TEMPLATE: org.bukkit.Material",
+    "FLOW_BANNER_PATTERN: org.bukkit.Material",
+    "FLOW_POTTERY_SHERD: org.bukkit.Material",
+    "GUSTER_BANNER_PATTERN: org.bukkit.Material",
+    "GUSTER_POTTERY_SHERD: org.bukkit.Material",
+    "HEAVY_CORE: org.bukkit.Material",
+    "MACE: org.bukkit.Material",
+    "OMINOUS_BOTTLE: org.bukkit.Material",
+    "OMINOUS_TRIAL_KEY: org.bukkit.Material",
+    "SCRAPE_POTTERY_SHERD: org.bukkit.Material",
+    "TURTLE_SCUTE: org.bukkit.Material",
+    "VAULT: org.bukkit.Material",
+    "WIND_CHARGE: org.bukkit.Material",
+    "WOLF_ARMOR: org.bukkit.Material"
+   ],
+   "removed": [
+    "SCUTE: org.bukkit.Material"
+   ],
+   "deprecated": [
+    "getItemRarity(): io.papermc.paper.inventory.ItemRarity [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.MinecraftExperimental",
+   "status": "MODIFIED",
+   "kind": "annotation",
+   "changed": [
+    "value(): org.bukkit.MinecraftExperimental$Requires (return java.lang.String → org.bukkit.MinecraftExperimental$Requires)"
+   ]
+  },
+  {
+   "name": "org.bukkit.MinecraftExperimental$Requires",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.MusicInstrument",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ADMIRE_GOAT_HORN: org.bukkit.MusicInstrument",
+    "CALL_GOAT_HORN: org.bukkit.MusicInstrument",
+    "DREAM_GOAT_HORN: org.bukkit.MusicInstrument",
+    "FEEL_GOAT_HORN: org.bukkit.MusicInstrument",
+    "PONDER_GOAT_HORN: org.bukkit.MusicInstrument",
+    "SEEK_GOAT_HORN: org.bukkit.MusicInstrument",
+    "SING_GOAT_HORN: org.bukkit.MusicInstrument",
+    "YEARN_GOAT_HORN: org.bukkit.MusicInstrument"
+   ],
+   "removed": [
+    "ADMIRE: org.bukkit.MusicInstrument",
+    "CALL: org.bukkit.MusicInstrument",
+    "DREAM: org.bukkit.MusicInstrument",
+    "FEEL: org.bukkit.MusicInstrument",
+    "PONDER: org.bukkit.MusicInstrument",
+    "SEEK: org.bukkit.MusicInstrument",
+    "SING: org.bukkit.MusicInstrument",
+    "YEARN: org.bukkit.MusicInstrument"
+   ]
+  },
+  {
+   "name": "org.bukkit.NamespacedKey",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "randomKey(): org.bukkit.NamespacedKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ANGRY_VILLAGER: org.bukkit.Particle",
+    "BLOCK: org.bukkit.Particle",
+    "BUBBLE: org.bukkit.Particle",
+    "DRIPPING_LAVA: org.bukkit.Particle",
+    "DRIPPING_WATER: org.bukkit.Particle",
+    "DUST: org.bukkit.Particle",
+    "DUST_PILLAR: org.bukkit.Particle",
+    "EFFECT: org.bukkit.Particle",
+    "ELDER_GUARDIAN: org.bukkit.Particle",
+    "ENCHANT: org.bukkit.Particle",
+    "ENCHANTED_HIT: org.bukkit.Particle",
+    "ENTITY_EFFECT: org.bukkit.Particle",
+    "EXPLOSION: org.bukkit.Particle",
+    "EXPLOSION_EMITTER: org.bukkit.Particle",
+    "FIREWORK: org.bukkit.Particle",
+    "FISHING: org.bukkit.Particle",
+    "GUST_EMITTER_LARGE: org.bukkit.Particle",
+    "GUST_EMITTER_SMALL: org.bukkit.Particle",
+    "HAPPY_VILLAGER: org.bukkit.Particle",
+    "INFESTED: org.bukkit.Particle",
+    "INSTANT_EFFECT: org.bukkit.Particle",
+    "ITEM: org.bukkit.Particle",
+    "ITEM_COBWEB: org.bukkit.Particle",
+    "ITEM_SLIME: org.bukkit.Particle",
+    "ITEM_SNOWBALL: org.bukkit.Particle",
+    "LARGE_SMOKE: org.bukkit.Particle",
+    "MYCELIUM: org.bukkit.Particle",
+    "OMINOUS_SPAWNING: org.bukkit.Particle",
+    "POOF: org.bukkit.Particle",
+    "RAID_OMEN: org.bukkit.Particle",
+    "RAIN: org.bukkit.Particle",
+    "SMALL_GUST: org.bukkit.Particle",
+    "SMOKE: org.bukkit.Particle",
+    "SPLASH: org.bukkit.Particle",
+    "TOTEM_OF_UNDYING: org.bukkit.Particle",
+    "TRIAL_OMEN: org.bukkit.Particle",
+    "TRIAL_SPAWNER_DETECTION_OMINOUS: org.bukkit.Particle",
+    "UNDERWATER: org.bukkit.Particle",
+    "VAULT_CONNECTION: org.bukkit.Particle",
+    "WITCH: org.bukkit.Particle"
+   ],
+   "removed": [
+    "BLOCK_CRACK: org.bukkit.Particle",
+    "BLOCK_DUST: org.bukkit.Particle",
+    "CRIT_MAGIC: org.bukkit.Particle",
+    "DRIP_LAVA: org.bukkit.Particle",
+    "DRIP_WATER: org.bukkit.Particle",
+    "ENCHANTMENT_TABLE: org.bukkit.Particle",
+    "EXPLOSION_HUGE: org.bukkit.Particle",
+    "EXPLOSION_LARGE: org.bukkit.Particle",
+    "EXPLOSION_NORMAL: org.bukkit.Particle",
+    "FIREWORKS_SPARK: org.bukkit.Particle",
+    "GUST_DUST: org.bukkit.Particle",
+    "GUST_EMITTER: org.bukkit.Particle",
+    "ITEM_CRACK: org.bukkit.Particle",
+    "LEGACY_BLOCK_CRACK: org.bukkit.Particle",
+    "LEGACY_BLOCK_DUST: org.bukkit.Particle",
+    "LEGACY_FALLING_DUST: org.bukkit.Particle",
+    "MOB_APPEARANCE: org.bukkit.Particle",
+    "REDSTONE: org.bukkit.Particle",
+    "SLIME: org.bukkit.Particle",
+    "SMOKE_LARGE: org.bukkit.Particle",
+    "SMOKE_NORMAL: org.bukkit.Particle",
+    "SNOWBALL: org.bukkit.Particle",
+    "SNOW_SHOVEL: org.bukkit.Particle",
+    "SPELL: org.bukkit.Particle",
+    "SPELL_INSTANT: org.bukkit.Particle",
+    "SPELL_MOB: org.bukkit.Particle",
+    "SPELL_MOB_AMBIENT: org.bukkit.Particle",
+    "SPELL_WITCH: org.bukkit.Particle",
+    "SUSPENDED: org.bukkit.Particle",
+    "SUSPENDED_DEPTH: org.bukkit.Particle",
+    "TOTEM: org.bukkit.Particle",
+    "TOWN_AURA: org.bukkit.Particle",
+    "VILLAGER_ANGRY: org.bukkit.Particle",
+    "VILLAGER_HAPPY: org.bukkit.Particle",
+    "WATER_BUBBLE: org.bukkit.Particle",
+    "WATER_DROP: org.bukkit.Particle",
+    "WATER_SPLASH: org.bukkit.Particle",
+    "WATER_WAKE: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.java.LibraryLoader",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "LIBRARY_LOADER_FACTORY: java.util.function.BiFunction",
+    "REMAPPER: java.util.function.Function"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.PluginManager",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "loadPlugins(java.io.File[]): org.bukkit.plugin.Plugin[]"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.SimplePluginManager",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "loadPlugins(java.io.File[]): org.bukkit.plugin.Plugin[]"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.Potion",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 26
+  },
+  {
+   "name": "org.bukkit.potion.PotionBrewer",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getEffectsFromDamage(int): java.util.Collection (modified)"
+   ],
+   "deprecated": [
+    "createEffect(org.bukkit.potion.PotionEffectType, int, int): org.bukkit.potion.PotionEffect [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionData",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectType",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "HASTE: org.bukkit.potion.PotionEffectType",
+    "INFESTED: org.bukkit.potion.PotionEffectType",
+    "INSTANT_DAMAGE: org.bukkit.potion.PotionEffectType",
+    "INSTANT_HEALTH: org.bukkit.potion.PotionEffectType",
+    "JUMP_BOOST: org.bukkit.potion.PotionEffectType",
+    "MINING_FATIGUE: org.bukkit.potion.PotionEffectType",
+    "NAUSEA: org.bukkit.potion.PotionEffectType",
+    "OOZING: org.bukkit.potion.PotionEffectType",
+    "RAID_OMEN: org.bukkit.potion.PotionEffectType",
+    "RESISTANCE: org.bukkit.potion.PotionEffectType",
+    "SLOWNESS: org.bukkit.potion.PotionEffectType",
+    "STRENGTH: org.bukkit.potion.PotionEffectType",
+    "TRIAL_OMEN: org.bukkit.potion.PotionEffectType",
+    "WEAVING: org.bukkit.potion.PotionEffectType",
+    "WIND_CHARGED: org.bukkit.potion.PotionEffectType"
+   ],
+   "removed": [
+    "CONFUSION: org.bukkit.potion.PotionEffectType",
+    "DAMAGE_RESISTANCE: org.bukkit.potion.PotionEffectType",
+    "FAST_DIGGING: org.bukkit.potion.PotionEffectType",
+    "HARM: org.bukkit.potion.PotionEffectType",
+    "HEAL: org.bukkit.potion.PotionEffectType",
+    "INCREASE_DAMAGE: org.bukkit.potion.PotionEffectType",
+    "JUMP: org.bukkit.potion.PotionEffectType",
+    "SLOW: org.bukkit.potion.PotionEffectType",
+    "SLOW_DIGGING: org.bukkit.potion.PotionEffectType"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "HARMING: org.bukkit.potion.PotionType",
+    "HEALING: org.bukkit.potion.PotionType",
+    "INFESTED: org.bukkit.potion.PotionType",
+    "LEAPING: org.bukkit.potion.PotionType",
+    "OOZING: org.bukkit.potion.PotionType",
+    "REGENERATION: org.bukkit.potion.PotionType",
+    "SWIFTNESS: org.bukkit.potion.PotionType",
+    "WEAVING: org.bukkit.potion.PotionType",
+    "WIND_CHARGED: org.bukkit.potion.PotionType"
+   ],
+   "removed": [
+    "INSTANT_DAMAGE: org.bukkit.potion.PotionType",
+    "INSTANT_HEAL: org.bukkit.potion.PotionType",
+    "JUMP: org.bukkit.potion.PotionType",
+    "REGEN: org.bukkit.potion.PotionType",
+    "SPEED: org.bukkit.potion.PotionType",
+    "UNCRAFTABLE: org.bukkit.potion.PotionType"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "MAP_DECORATION_TYPE: org.bukkit.Registry",
+    "WOLF_VARIANT: org.bukkit.Registry"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getEntityFactory(): org.bukkit.entity.EntityFactory",
+    "isAcceptingTransfers(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLOCK_COBWEB_BREAK: org.bukkit.Sound",
+    "BLOCK_COBWEB_FALL: org.bukkit.Sound",
+    "BLOCK_COBWEB_HIT: org.bukkit.Sound",
+    "BLOCK_COBWEB_PLACE: org.bukkit.Sound",
+    "BLOCK_COBWEB_STEP: org.bukkit.Sound",
+    "BLOCK_HEAVY_CORE_BREAK: org.bukkit.Sound",
+    "BLOCK_HEAVY_CORE_FALL: org.bukkit.Sound",
+    "BLOCK_HEAVY_CORE_HIT: org.bukkit.Sound",
+    "BLOCK_HEAVY_CORE_PLACE: org.bukkit.Sound",
+    "BLOCK_HEAVY_CORE_STEP: org.bukkit.Sound",
+    "BLOCK_TRIAL_SPAWNER_ABOUT_TO_SPAWN_ITEM: org.bukkit.Sound",
+    "BLOCK_TRIAL_SPAWNER_AMBIENT_CHARGED: org.bukkit.Sound",
+    "BLOCK_TRIAL_SPAWNER_CHARGE_ACTIVATE: org.bukkit.Sound",
+    "BLOCK_TRIAL_SPAWNER_SPAWN_ITEM: org.bukkit.Sound",
+    "BLOCK_TRIAL_SPAWNER_SPAWN_ITEM_BEGIN: org.bukkit.Sound",
+    "BLOCK_VAULT_ACTIVATE: org.bukkit.Sound",
+    "BLOCK_VAULT_AMBIENT: org.bukkit.Sound",
+    "BLOCK_VAULT_BREAK: org.bukkit.Sound",
+    "BLOCK_VAULT_CLOSE_SHUTTER: org.bukkit.Sound",
+    "BLOCK_VAULT_DEACTIVATE: org.bukkit.Sound",
+    "BLOCK_VAULT_EJECT_ITEM: org.bukkit.Sound",
+    "BLOCK_VAULT_FALL: org.bukkit.Sound",
+    "BLOCK_VAULT_HIT: org.bukkit.Sound",
+    "BLOCK_VAULT_INSERT_ITEM: org.bukkit.Sound",
+    "BLOCK_VAULT_INSERT_ITEM_FAIL: org.bukkit.Sound",
+    "BLOCK_VAULT_OPEN_SHUTTER: org.bukkit.Sound",
+    "BLOCK_VAULT_PLACE: org.bukkit.Sound",
+    "BLOCK_VAULT_STEP: org.bukkit.Sound",
+    "BLOCK_WET_SPONGE_DRIES: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_AMBIENT: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_BRUSH: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_DEATH: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_EAT: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_HURT: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_HURT_REDUCED: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_LAND: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_PEEK: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_ROLL: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_SCUTE_DROP: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_STEP: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_UNROLL_FINISH: org.bukkit.Sound",
+    "ENTITY_ARMADILLO_UNROLL_START: org.bukkit.Sound",
+    "ENTITY_BOGGED_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BOGGED_DEATH: org.bukkit.Sound",
+    "ENTITY_BOGGED_HURT: org.bukkit.Sound",
+    "ENTITY_BOGGED_SHEAR: org.bukkit.Sound",
+    "ENTITY_BOGGED_STEP: org.bukkit.Sound",
+    "ENTITY_BREEZE_CHARGE: org.bukkit.Sound",
+    "ENTITY_BREEZE_DEFLECT: org.bukkit.Sound",
+    "ENTITY_BREEZE_WHIRL: org.bukkit.Sound",
+    "ENTITY_BREEZE_WIND_BURST: org.bukkit.Sound",
+    "ENTITY_DONKEY_JUMP: org.bukkit.Sound",
+    "ENTITY_MULE_JUMP: org.bukkit.Sound",
+    "ENTITY_PARROT_IMITATE_BOGGED: org.bukkit.Sound",
+    "ENTITY_WIND_CHARGE_THROW: org.bukkit.Sound",
+    "ENTITY_WIND_CHARGE_WIND_BURST: org.bukkit.Sound",
+    "EVENT_MOB_EFFECT_BAD_OMEN: org.bukkit.Sound",
+    "EVENT_MOB_EFFECT_RAID_OMEN: org.bukkit.Sound",
+    "EVENT_MOB_EFFECT_TRIAL_OMEN: org.bukkit.Sound",
+    "ITEM_ARMOR_EQUIP_WOLF: org.bukkit.Sound",
+    "ITEM_ARMOR_UNEQUIP_WOLF: org.bukkit.Sound",
+    "ITEM_MACE_SMASH_AIR: org.bukkit.Sound",
+    "ITEM_MACE_SMASH_GROUND: org.bukkit.Sound",
+    "ITEM_MACE_SMASH_GROUND_HEAVY: org.bukkit.Sound",
+    "ITEM_OMINOUS_BOTTLE_DISPOSE: org.bukkit.Sound",
+    "ITEM_WOLF_ARMOR_BREAK: org.bukkit.Sound",
+    "ITEM_WOLF_ARMOR_CRACK: org.bukkit.Sound",
+    "ITEM_WOLF_ARMOR_DAMAGE: org.bukkit.Sound",
+    "ITEM_WOLF_ARMOR_REPAIR: org.bukkit.Sound"
+   ],
+   "removed": [
+    "ENTITY_GENERIC_WIND_BURST: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ARMADILLO_SPAWNABLE_ON: org.bukkit.Tag",
+    "BADLANDS_TERRACOTTA: org.bukkit.Tag",
+    "BLOCKS_WIND_CHARGE_EXPLOSIONS: org.bukkit.Tag",
+    "DOES_NOT_BLOCK_HOPPERS: org.bukkit.Tag",
+    "ENTITY_TYPES_AQUATIC: org.bukkit.Tag",
+    "ENTITY_TYPES_ARTHROPOD: org.bukkit.Tag",
+    "ENTITY_TYPES_DEFLECTS_PROJECTILES: org.bukkit.Tag",
+    "ENTITY_TYPES_IGNORES_POISON_AND_REGEN: org.bukkit.Tag",
+    "ENTITY_TYPES_ILLAGER: org.bukkit.Tag",
+    "ENTITY_TYPES_ILLAGER_FRIENDS: org.bukkit.Tag",
+    "ENTITY_TYPES_IMMUNE_TO_INFESTED: org.bukkit.Tag",
+    "ENTITY_TYPES_IMMUNE_TO_OOZING: org.bukkit.Tag",
+    "ENTITY_TYPES_INVERTED_HEALING_AND_HARM: org.bukkit.Tag",
+    "ENTITY_TYPES_NOT_SCARY_FOR_PUFFERFISH: org.bukkit.Tag",
+    "ENTITY_TYPES_NO_ANGER_FROM_WIND_CHARGE: org.bukkit.Tag",
+    "ENTITY_TYPES_REDIRECTABLE_PROJECTILE: org.bukkit.Tag",
+    "ENTITY_TYPES_SENSITIVE_TO_BANE_OF_ARTHROPODS: org.bukkit.Tag",
+    "ENTITY_TYPES_SENSITIVE_TO_IMPALING: org.bukkit.Tag",
+    "ENTITY_TYPES_SENSITIVE_TO_SMITE: org.bukkit.Tag",
+    "ENTITY_TYPES_WITHER_FRIENDS: org.bukkit.Tag",
+    "INCORRECT_FOR_DIAMOND_TOOL: org.bukkit.Tag",
+    "INCORRECT_FOR_GOLD_TOOL: org.bukkit.Tag",
+    "INCORRECT_FOR_IRON_TOOL: org.bukkit.Tag",
+    "INCORRECT_FOR_NETHERITE_TOOL: org.bukkit.Tag",
+    "INCORRECT_FOR_STONE_TOOL: org.bukkit.Tag",
+    "INCORRECT_FOR_WOODEN_TOOL: org.bukkit.Tag",
+    "ITEMS_ARMADILLO_FOOD: org.bukkit.Tag",
+    "ITEMS_AXOLOTL_FOOD: org.bukkit.Tag",
+    "ITEMS_BEE_FOOD: org.bukkit.Tag",
+    "ITEMS_CAMEL_FOOD: org.bukkit.Tag",
+    "ITEMS_CAT_FOOD: org.bukkit.Tag",
+    "ITEMS_CHEST_ARMOR: org.bukkit.Tag",
+    "ITEMS_CHICKEN_FOOD: org.bukkit.Tag",
+    "ITEMS_COW_FOOD: org.bukkit.Tag",
+    "ITEMS_DYEABLE: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_ARMOR: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_BOW: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_CHEST_ARMOR: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_CROSSBOW: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_DURABILITY: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_EQUIPPABLE: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_FIRE_ASPECT: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_FISHING: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_FOOT_ARMOR: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_HEAD_ARMOR: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_LEG_ARMOR: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_MACE: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_MINING: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_MINING_LOOT: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_SHARP_WEAPON: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_SWORD: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_TRIDENT: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_VANISHING: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_WEAPON: org.bukkit.Tag",
+    "ITEMS_FOOT_ARMOR: org.bukkit.Tag",
+    "ITEMS_FOX_FOOD: org.bukkit.Tag",
+    "ITEMS_FROG_FOOD: org.bukkit.Tag",
+    "ITEMS_GOAT_FOOD: org.bukkit.Tag",
+    "ITEMS_HEAD_ARMOR: org.bukkit.Tag",
+    "ITEMS_HOGLIN_FOOD: org.bukkit.Tag",
+    "ITEMS_HORSE_FOOD: org.bukkit.Tag",
+    "ITEMS_HORSE_TEMPT_ITEMS: org.bukkit.Tag",
+    "ITEMS_LEG_ARMOR: org.bukkit.Tag",
+    "ITEMS_LLAMA_FOOD: org.bukkit.Tag",
+    "ITEMS_LLAMA_TEMPT_ITEMS: org.bukkit.Tag",
+    "ITEMS_MEAT: org.bukkit.Tag",
+    "ITEMS_OCELOT_FOOD: org.bukkit.Tag",
+    "ITEMS_PANDA_FOOD: org.bukkit.Tag",
+    "ITEMS_PARROT_FOOD: org.bukkit.Tag",
+    "ITEMS_PARROT_POISONOUS_FOOD: org.bukkit.Tag",
+    "ITEMS_PIGLIN_FOOD: org.bukkit.Tag",
+    "ITEMS_PIG_FOOD: org.bukkit.Tag",
+    "ITEMS_RABBIT_FOOD: org.bukkit.Tag",
+    "ITEMS_SHEEP_FOOD: org.bukkit.Tag",
+    "ITEMS_SKULLS: org.bukkit.Tag",
+    "ITEMS_STRIDER_FOOD: org.bukkit.Tag",
+    "ITEMS_STRIDER_TEMPT_ITEMS: org.bukkit.Tag",
+    "ITEMS_TURTLE_FOOD: org.bukkit.Tag",
+    "ITEMS_WOLF_FOOD: org.bukkit.Tag"
+   ],
+   "removed": [
+    "ENTITY_TYPES_DEFLECTS_TRIDENTS: org.bukkit.Tag"
+   ],
+   "deprecated": [
+    "AXOLOTL_TEMPT_ITEMS: org.bukkit.Tag",
+    "ENTITY_TYPES_DEFLECTS_ARROWS: org.bukkit.Tag",
+    "FOX_FOOD: org.bukkit.Tag",
+    "PIGLIN_FOOD: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.UnsafeValues",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "getItemAttributes(org.bukkit.Material, org.bukkit.inventory.EquipmentSlot): com.google.common.collect.Multimap",
+    "getItemRarity(org.bukkit.Material): io.papermc.paper.inventory.ItemRarity",
+    "getItemStackRarity(org.bukkit.inventory.ItemStack): io.papermc.paper.inventory.ItemRarity"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "getKeepSpawnInMemory(): boolean",
+    "setKeepSpawnInMemory(boolean)"
+   ]
+  },
+  {
+   "name": "org.spigotmc.event.entity.EntityDismountEvent",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 8
+  },
+  {
+   "name": "org.spigotmc.event.entity.EntityMountEvent",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 6
+  }
+ ]
+}

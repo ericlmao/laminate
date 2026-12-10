@@ -1,0 +1,857 @@
+[
+ {
+  "id": 1105,
+  "time": "2017-06-08T22:21:02.853Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5e40806ee260d12b4b0572b366f4d9a5b53bef76",
+    "time": "2017-06-08T22:19:12Z",
+    "message": "Remove 1.12 prerelease changes patch"
+   },
+   {
+    "sha": "1f626a5ed9de2adadbd09b691eb3462ee5317983",
+    "time": "2017-06-08T18:07:00Z",
+    "message": "Do not relocate fastutil"
+   },
+   {
+    "sha": "3c9f2a0a2090fa919298f4e09c32ceeb7ddca51c",
+    "time": "2017-06-08T14:17:11Z",
+    "message": "Update Paper to MC 1.12"
+   },
+   {
+    "sha": "bd34f2060d8747b715310d038652a84e7ea37583",
+    "time": "2017-06-04T20:11:50Z",
+    "message": "Update upstream B/CB"
+   },
+   {
+    "sha": "04d2d3858198d975894bb76faa9cd10e45d74d31",
+    "time": "2017-06-03T04:41:05Z",
+    "message": "Update upstream B/CB"
+   },
+   {
+    "sha": "adab11a1f71d55ee4d46f93a567c3a93c0d65128",
+    "time": "2017-06-01T03:12:46Z",
+    "message": "Update to 1.12-pre6"
+   },
+   {
+    "sha": "a7d4bd3735146f12de887f3b56bdbef5bfd3c6e8",
+    "time": "2017-05-29T21:11:54Z",
+    "message": "Update upstream B/CB"
+   },
+   {
+    "sha": "d032cd05683d1946d26b7b130dd2ae49f42c3a70",
+    "time": "2017-05-28T05:06:26Z",
+    "message": "Add more info, triggers to watchdog velocity warn\nAdds entity name to exception message Checks that the velocity to be set\nis NaN"
+   },
+   {
+    "sha": "7611b62cf020bd75ee7696cabd58bac5c0e311e1",
+    "time": "2017-05-28T04:36:18Z",
+    "message": "Remove unnecessary doclint param on API"
+   },
+   {
+    "sha": "066f383b951f9d82a83e77b554d18bd845701678",
+    "time": "2017-05-28T04:25:17Z",
+    "message": "Update upstream B/CB/S"
+   },
+   {
+    "sha": "9d6bb9d4c8c33f75ee9a8a70908e44c78d5f90b3",
+    "time": "2017-05-27T03:46:27Z",
+    "message": "Bump outdated build notification back out to norm\nMerge outdated notification patch into existing branding patch"
+   },
+   {
+    "sha": "8e2ea2277b77ee154406ada824af454342b6d860",
+    "time": "2017-05-27T03:09:24Z",
+    "message": "Update upstream B/CB"
+   },
+   {
+    "sha": "720769bf30890c6cf650f18b0ead0e1047240371",
+    "time": "2017-05-23T22:11:28Z",
+    "message": "Update upstream B/S"
+   },
+   {
+    "sha": "c1d0b4b4c674cfe7d4312b956ebfee73bdd6495f",
+    "time": "2017-05-21T04:49:56Z",
+    "message": "Update Paper to MC 1.12-pre5"
+   },
+   {
+    "sha": "ce5d34a9ab49274ac9a8f74529ad83e3527b09dc",
+    "time": "2017-05-18T02:51:42Z",
+    "message": "Update test server JVM flags. Bad me not even using my own flags!"
+   },
+   {
+    "sha": "6bfe26df49897331a6233be84af96448a701b2ab",
+    "time": "2017-05-17T22:24:58Z",
+    "message": "Update upstream CB"
+   },
+   {
+    "sha": "c6e0ceabd753ef01b69de6dbfbc0026348713f3b",
+    "time": "2017-05-17T02:34:47Z",
+    "message": "Add an option to make parrots stick to shoulders\nWhen enabled, Parrots will not fly off of a player's shoulder everytime \nthey change Y level, touch water, sneeze, etc. Instead, a player must\ntoggle shift to \"shake\" the parrots off."
+   },
+   {
+    "sha": "19134fa224950766d53d6fba2fe5286065b5dcb1",
+    "time": "2017-05-16T22:17:58Z",
+    "message": "Update upstream B/CB"
+   },
+   {
+    "sha": "baf762a2c150b2ae995689a53943d0cfe0f85948",
+    "time": "2017-05-15T16:25:20Z",
+    "message": "Update upstream B/CB/S"
+   },
+   {
+    "sha": "6e2332a592d0cbd3504c939e276c1a3536234a43",
+    "time": "2017-05-15T15:28:28Z",
+    "message": "Switch 1.12-pre2 to its own version checks\nFix stream formatting issue that had been bugging me"
+   },
+   {
+    "sha": "491286def4bc615c634c9649cc1237f79daf9977",
+    "time": "2017-05-14T21:06:27Z",
+    "message": "Update to MC 1.12-pre2"
+   },
+   {
+    "sha": "828d600143c982d7928f712b10118c2cae528d81",
+    "time": "2017-05-14T13:46:44Z",
+    "message": "Update API patches to MC 1.12pre2"
+   }
+  ]
+ },
+ {
+  "id": 1106,
+  "time": "2017-06-09T02:09:43.407Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c829f34e0c2962151af67bbd02c409e5bb903b65",
+    "time": "2017-06-09T00:46:54Z",
+    "message": "Re: Actually exit the JVM after stopping the server when /restart is ran"
+   }
+  ]
+ },
+ {
+  "id": 1107,
+  "time": "2017-06-09T12:30:54.797Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "19e9e0d647b1070dbf38adea314b7249566ef89b",
+    "time": "2017-06-09T12:29:44Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 1108,
+  "time": "2017-06-09T14:48:30.121Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "90b2d020918a1d18df950e360edf70d62c131b6e",
+    "time": "2017-06-09T14:32:12Z",
+    "message": "Add configuration option to prevent player names from being suggested"
+   }
+  ]
+ },
+ {
+  "id": 1109,
+  "time": "2017-06-10T00:42:41.473Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1df56f43698075396fc2da6489bdc636c787bae5",
+    "time": "2017-06-10T00:40:41Z",
+    "message": "Go back to disabling javadoc linting for now\nIt's breaking our maven deployments. This should be fixed properly in \nthe future when I have more time and have had less to drink."
+   }
+  ]
+ },
+ {
+  "id": 1110,
+  "time": "2017-06-10T17:16:03.862Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8121250409a3aa9979563282b6fcdffcd0d3a968",
+    "time": "2017-06-10T17:14:52Z",
+    "message": "upstream update"
+   }
+  ]
+ },
+ {
+  "id": 1111,
+  "time": "2017-06-10T22:18:34.557Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fe4678c414341f7e13f533019d0fb042ffdef16b",
+    "time": "2017-06-10T22:12:48Z",
+    "message": "Properly fix JavaDoc linting issues\nFixes our own, and upstream's, issues with the stricter Java 8 JavaDoc \nlinter.\nAlso removes the destroystokyo-release maven repository. I'm not sure \nwhy I added it originally, but it's unnecessary now."
+   }
+  ]
+ },
+ {
+  "id": 1112,
+  "time": "2017-06-11T17:04:32.241Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "263bd3f539c6aa9d79b949324c6f1c0e81155bbc",
+    "time": "2017-06-11T17:03:07Z",
+    "message": "Update upstream CB/S"
+   }
+  ]
+ },
+ {
+  "id": 1113,
+  "time": "2017-06-11T20:13:32.688Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "de2af506f35c415345189814a08f867a70f76a4b",
+    "time": "2017-06-11T12:31:21Z",
+    "message": "Improve console implementation\nRewrite console improvements (console colors, tab completion, persistent\ninput line, ...) using JLine 3.x and TerminalConsoleAppender.\nNew features:\n - Support console colors for Vanilla commands\n - Add console colors for warnings and errors\n - Server can now be turned off safely using CTRL + C. JLine catches\n   the signal and the implementation shuts down the server cleanly.\n - Support console colors and persistent input line when running in\n   IntelliJ IDEA\nOther changes:\n - Update JLine to 3.3.1 (from 2.12.1)\n - Server starts 1-2 seconds faster thanks to optimizations in Log4j\n   configuration"
+   }
+  ]
+ },
+ {
+  "id": 1114,
+  "time": "2017-06-11T20:32:37.735Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "06a34ec40aeb154c70e63d5f911756d4cbbc2f94",
+    "time": "2017-06-11T20:29:04Z",
+    "message": "Provide a configurable option to disable creeper lingering effect spawns"
+   }
+  ]
+ },
+ {
+  "id": 1116,
+  "time": "2017-06-12T00:41:48.312Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1ca53dcefe49f5cbb45d5aed95880166800bed3b",
+    "time": "2017-06-12T00:40:42Z",
+    "message": "Item#canEntityPickup (#680)\nItem#canEntityPickup"
+   }
+  ]
+ },
+ {
+  "id": 1120,
+  "time": "2017-06-12T01:04:38.372Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cb887bb4f4a2bcd6e2fc22f6e7aa9653e06a7c7a",
+    "time": "2017-06-12T01:02:57Z",
+    "message": "Renumber patches, fix conflicts, update for 1.12"
+   }
+  ]
+ },
+ {
+  "id": 1121,
+  "time": "2017-06-12T04:37:58.901Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cce9b7a866d0a5fc1ce9873544098388fbd7a230",
+    "time": "2017-06-12T04:25:44Z",
+    "message": "Update upstream CB"
+   }
+  ]
+ },
+ {
+  "id": 1122,
+  "time": "2017-06-13T03:28:42.337Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2b51986c253062d1f5a7a0553ad594e8ef35dd4f",
+    "time": "2017-06-13T03:28:09Z",
+    "message": "Update upstream B/CB/S"
+   }
+  ]
+ },
+ {
+  "id": 1123,
+  "time": "2017-06-14T01:35:10.345Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "56dcc3fcc7fd46c4df4ecbcb7f05440929d5fbe4",
+    "time": "2017-06-13T08:36:35Z",
+    "message": "Remove unneeded WINDOWS_COMPAT ConsoleAppender\nIt was originally added in Bukkit/CraftBukkit@6aafe7c5a10 as a \nworkaround for BUKKIT-4956 to fix console output on Windows.\nI believe the original issue was related to LOG4J2-965 and fixed in\napache/logging-log4j2@d04659c. Minecraft 1.12 finally updated the Log4J\nversion so this issue is no longer present.\nConsole output is still working fine on Windows after removing this."
+   }
+  ]
+ },
+ {
+  "id": 1124,
+  "time": "2017-06-14T14:31:22.042Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ca2b4c592f4fcfbbf981e7cc5630919d329b6dde",
+    "time": "2017-06-14T07:47:10Z",
+    "message": "Continue reading from console input after EOT\nThere is usually no reason to stop reading from the console, so \npreventing console input after EOT can be extremely confusing.\nTo prevent this, we can simply ignore the exception thrown by JLine and\ncontinue reading normally."
+   }
+  ]
+ },
+ {
+  "id": 1125,
+  "time": "2017-06-17T19:19:17.455Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "76cede4391558bfb7983768d1033b92c0e44b844",
+    "time": "2017-06-17T19:18:29Z",
+    "message": "Update upstream CB"
+   }
+  ]
+ },
+ {
+  "id": 1126,
+  "time": "2017-06-17T20:11:52.570Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "68e877889077b247158ffa5a1447ca6009551d74",
+    "time": "2017-06-17T19:21:39Z",
+    "message": "Shoulder Entities Release API\nLet's you eject the Parrot naturally and get the newly spawned Parrot."
+   }
+  ]
+ },
+ {
+  "id": 1127,
+  "time": "2017-06-18T00:53:48.228Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a88fd61a23653b8c43ef4be649a7c96aa23484d3",
+    "time": "2017-06-18T00:53:31Z",
+    "message": "Add UnknownCommandEvent (#746)"
+   }
+  ]
+ },
+ {
+  "id": 1128,
+  "time": "2017-06-18T00:58:18.236Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1ebe37e5a3460ffa230eb19c5225e42672accea6",
+    "time": "2017-06-18T00:57:29Z",
+    "message": "Profile Lookup Events\nAdds a Pre Lookup Event and a Post Lookup Event so that plugins may\nprefill in profile data, and cache the responses from profiles that had\nto be looked up."
+   }
+  ]
+ },
+ {
+  "id": 1129,
+  "time": "2017-06-19T02:00:01.483Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "272f130b5a52ec93f0aafe009af5eb3b4dfa1e29",
+    "time": "2017-06-19T01:37:08Z",
+    "message": "Update upstream CB/S"
+   }
+  ]
+ },
+ {
+  "id": 1130,
+  "time": "2017-06-20T22:59:47.348Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a96a9962132f001159b1e4185693455eeedc4e83",
+    "time": "2017-06-20T22:59:23Z",
+    "message": "Allow plugins to override Vanilla commands with aliases\nSpigot broke this in 1.12, re-adding the logic back"
+   },
+   {
+    "sha": "eb67c684d9373a901ca02d7abbab264e9d4b3905",
+    "time": "2017-06-20T22:59:18Z",
+    "message": "Fix Lootable bug"
+   },
+   {
+    "sha": "825834273c996b4513cad0e6a7c63d02c82ab3d2",
+    "time": "2017-06-20T22:53:55Z",
+    "message": "update upstream"
+   }
+  ]
+ },
+ {
+  "id": 1131,
+  "time": "2017-06-21T17:22:39.779Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "816fa837346fea7a12071b5aa26baa7face97860",
+    "time": "2017-06-21T09:04:28Z",
+    "message": "Avoid using System.out for colored messages. Fixes #757\nMessages written to System.out are automatically redirected to the root\nlogger by CraftBukkit. However, before the messages reach the logger,\nthey are encoded and later decoded again using the standard system\nencoding.\nOn some systems (e.g. FreeBSD), the standard system encoding is US-ASCII\nby default, which doesn't support the section sign (§) that is used for\nthe color codes. Consequently, they will never reach the formatter that\ntranslates them into ANSI escape codes.\nThere is no reason to write these messages to System.out - it just adds\nadditional overhead and the encoding problems. We can just log the\nmessages directly with the root logger."
+   }
+  ]
+ },
+ {
+  "id": 1132,
+  "time": "2017-06-22T03:13:11.081Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8a45451a97802ad3b97783301f69a4c5de41ee2d",
+    "time": "2017-06-22T03:12:40Z",
+    "message": "Update upstream B/CB/S"
+   }
+  ]
+ },
+ {
+  "id": 1133,
+  "time": "2017-06-23T03:14:49.223Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7daa2e11b960cbcd8eebc1abdb232059cef87928",
+    "time": "2017-06-23T03:14:20Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 1134,
+  "time": "2017-06-24T18:53:14.040Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4793368f7233688ce1f7668f024c46ec0bc739f0",
+    "time": "2017-06-24T18:52:44Z",
+    "message": "Update upstream CB"
+   }
+  ]
+ },
+ {
+  "id": 1136,
+  "time": "2017-06-25T23:37:42.810Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dedf848bead2cf25ec28bbfa19b73d4a149f3fd6",
+    "time": "2017-06-25T23:37:00Z",
+    "message": "Update upstream S\nFixes build"
+   }
+  ]
+ },
+ {
+  "id": 1137,
+  "time": "2017-06-25T23:41:12.825Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b3d6ec2d265a3319db30c6eb9659b32cb3576d73",
+    "time": "2017-06-25T23:40:34Z",
+    "message": "SPIGOT-3381: Alias SWEEPING to SWEEPING_EDGE"
+   }
+  ]
+ },
+ {
+  "id": 1138,
+  "time": "2017-06-26T00:26:32.914Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3244d917f3be8268a4aada999e984341be8304bf",
+    "time": "2017-06-26T00:26:00Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 1139,
+  "time": "2017-06-26T01:50:28.107Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7cd81967b42a8956586278f044a6b29ad46e0f0f",
+    "time": "2017-06-26T01:49:58Z",
+    "message": "Update upstream, pretty important bug fix"
+   }
+  ]
+ },
+ {
+  "id": 1140,
+  "time": "2017-06-30T23:13:47.740Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a92bce595d7e1c5da3b7015d42ba38289170a05b",
+    "time": "2017-06-30T23:13:06Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 1141,
+  "time": "2017-07-03T01:59:49.379Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b1d34f6180b33db701a7426aa7087549ba981b2a",
+    "time": "2017-07-03T01:54:29Z",
+    "message": "Make timings more tolerant of corrupt chunks\nFixes GH-744"
+   }
+  ]
+ },
+ {
+  "id": 1142,
+  "time": "2017-07-03T02:39:04.468Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9aae84ea434b591c4a1c0fc663cdeaccee8fa66f",
+    "time": "2017-07-03T02:37:56Z",
+    "message": "Block player logins during server shutdown\nAdds GH-765"
+   }
+  ]
+ },
+ {
+  "id": 1143,
+  "time": "2017-07-03T20:42:56.798Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "18c16a611152d95e1f419a4fd2c0134968b293da",
+    "time": "2017-07-03T18:54:40Z",
+    "message": "Fix javadoc warnings"
+   }
+  ]
+ },
+ {
+  "id": 1144,
+  "time": "2017-07-09T06:40:03.900Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e0e23db4856db27f1f6584ad9322c17ecb45e90e",
+    "time": "2017-07-09T06:39:09Z",
+    "message": "Add Entity#fromMobSpawner API\nMerges and closes GH-752"
+   }
+  ]
+ },
+ {
+  "id": 1145,
+  "time": "2017-07-09T10:12:54.378Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1e4d3c3106302250d3d90aa32ac44f4b87233a0c",
+    "time": "2017-07-09T09:56:36Z",
+    "message": "Update C"
+   }
+  ]
+ },
+ {
+  "id": 1146,
+  "time": "2017-07-10T13:31:33.005Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "18be9d24e40c56fbe019e9ac018ccc99661cd620",
+    "time": "2017-07-10T13:04:41Z",
+    "message": "Update B/CB"
+   }
+  ]
+ },
+ {
+  "id": 1147,
+  "time": "2017-07-12T03:24:02.608Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "00c64f7fb7635663bfb27a1c31eb129068ffa42e",
+    "time": "2017-07-12T03:23:17Z",
+    "message": "Fix Anvil Level sync to client\nhttps://hub.spigotmc.org/stash/projects/SPIGOT/repos/craftbukkit/commits/763827668e6e5cddc111f3c93a0d718fec21ff51\nWas done incorrectly and is now causing level desyncs to client.\nAlways send current level to the client, and instead make\nsetWindowProperty set the level."
+   }
+  ]
+ },
+ {
+  "id": 1148,
+  "time": "2017-07-15T19:50:04.514Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fd624f502d1d2d5fe71f6a9ef2179af5664f9360",
+    "time": "2017-07-15T19:38:16Z",
+    "message": "Clear plugin metadata only after onDisable()\nFixes GH-776"
+   }
+  ]
+ },
+ {
+  "id": 1149,
+  "time": "2017-07-15T19:58:44.540Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9a536c5a7bb51b1bd1ad9b93e71ef89a04432aa3",
+    "time": "2017-07-15T19:57:50Z",
+    "message": "Update upstream CB"
+   }
+  ]
+ },
+ {
+  "id": 1150,
+  "time": "2017-07-16T00:03:20.057Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5938592845a6abcb0ecdd733ae7a3f900a4c3c81",
+    "time": "2017-07-15T23:59:18Z",
+    "message": "Port Sponge's heap dump command feature to Paper\nTo dump the server heap, run the following command:\n`/paper heap`\nThis is added with the intent that it is useful for administrators and \ndevelopers to more easily identify and resolve memory leaks. Both by\nexamining these dumps themselves and by more easily allowing them to\nsend them to knowledgable parties.\nThis is a nearly line-for-line port of the same Sponge feature. So all \ncredit for the idea and implementation belongs to the that team.\nSpecifically the following commits: \nhttps://github.com/SpongePowered/SpongeForge/commit/be08be04b06b413686c7f6c574bf89e918e1d6d3 \nhttps://github.com/SpongePowered/SpongeCommon/commit/5e10a1b7959b9c66f79fdf1a968adae536d63928"
+   }
+  ]
+ },
+ {
+  "id": 1151,
+  "time": "2017-07-17T00:42:18.283Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "05a8914e8cbe77938a30a8727a9af68b1782cbb5",
+    "time": "2017-07-17T00:41:30Z",
+    "message": "SPIGOT-3427: Recalculate ConsoleSender permissions after plugins have\nloaded\nResolves a really weird race condition where the console sender could\nlose permission to execute commands defined in plugin.yml with\ndefault=op"
+   },
+   {
+    "sha": "a7cb000633d608368968d5dfdd65825a427c420a",
+    "time": "2017-07-17T00:36:27Z",
+    "message": "Update upstream (memory leak fix)"
+   }
+  ]
+ },
+ {
+  "id": 1152,
+  "time": "2017-07-17T01:00:33.322Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cba0fa09d17b1dd644a07881b178722584bf7fac",
+    "time": "2017-07-17T00:59:39Z",
+    "message": "Remove last patch, didn't resolve issue."
+   }
+  ]
+ },
+ {
+  "id": 1153,
+  "time": "2017-07-19T23:24:02.834Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8d10a3877990105e67e59d3cd8aa1989bea0cebe",
+    "time": "2017-07-19T22:02:48Z",
+    "message": "Update C"
+   }
+  ]
+ },
+ {
+  "id": 1154,
+  "time": "2017-07-23T01:17:10.457Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c9b00ce95de2d0b80135512f16a2966b805e7242",
+    "time": "2017-07-23T01:16:06Z",
+    "message": "Update upstream CB"
+   }
+  ]
+ },
+ {
+  "id": 1155,
+  "time": "2017-07-24T11:48:54.943Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "43543c78c4f7f8da8b4827510c3d31b2ded1e4ce",
+    "time": "2017-07-24T11:47:43Z",
+    "message": "Update upstream CB"
+   }
+  ]
+ },
+ {
+  "id": 1156,
+  "time": "2017-07-27T01:14:58.564Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dcd4f3710f076de5c30c743ce9f0de716d425efc",
+    "time": "2017-07-27T01:12:40Z",
+    "message": "Upstream update"
+   }
+  ]
+ },
+ {
+  "id": 1157,
+  "time": "2017-07-27T01:30:23.597Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c6c6b4f69a172cd6ee8056fa31be2530ea06d966",
+    "time": "2017-07-27T01:28:56Z",
+    "message": "JDK-8176055: Fix heap dumps on Java 8u141+\nIn Java 8u141 (1.8.0_141-b15) and newer, the \ncom.sun.management.HotSpotDiagnostic::dumpHeap API has changed and now \nrequires all heap dumps to end with the .hprof file extension.\nBefore this change, servers running 8u141 would be unable to perform a \nheap dump.\nFor more information, please see the official release notes of Java 8 \nUpdate 141, linked below. \nhttp://www.oracle.com/technetwork/java/javase/8u141-relnotes-3720385.html"
+   }
+  ]
+ },
+ {
+  "id": 1158,
+  "time": "2017-07-27T03:08:58.814Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c86f61f8afd3b99d490e11690091aca5731d28b0",
+    "time": "2017-07-27T03:06:56Z",
+    "message": "Allow Changing of Player Sample in ServerListPingEvent"
+   }
+  ]
+ },
+ {
+  "id": 1159,
+  "time": "2017-07-27T03:12:23.836Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6177f2d61e0f9300e703f0569cd57c9e7d419475",
+    "time": "2017-07-27T03:11:09Z",
+    "message": "Add missing coverages for getTileEntity in order to attempt to avoid\nexeptions when calling getTileEntity (#797)"
+   }
+  ]
+ },
+ {
+  "id": 1160,
+  "time": "2017-07-27T03:46:18.937Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7a8cce428f3aafca2a2e532bf9468a23d6aa4424",
+    "time": "2017-07-27T03:45:03Z",
+    "message": "Rebuild patches (forgot to pull :()"
+   },
+   {
+    "sha": "9a7cdcec39a287942113402ef8036e3ea2361312",
+    "time": "2017-07-27T03:44:29Z",
+    "message": "Add getI18NDisplayName API\nGets the Display name as seen in the Client. Currently the server only\nsupports the English language. To override this, You must replace the\nlanguage file embedded in the server jar."
+   },
+   {
+    "sha": "8e78124e4676ed50f1ca694b2d05fcbe2c7b25e8",
+    "time": "2017-07-27T03:44:29Z",
+    "message": "Implement ensureServerConversions API\nThis will take a Bukkit ItemStack and run it through any conversions a\nserver process would perform on it, to ensure it meets latest minecraft\nexpectations."
+   },
+   {
+    "sha": "4a35e438e905ce1d68698648d5ae9e41fd699288",
+    "time": "2017-07-27T03:44:29Z",
+    "message": "Improve the Saddle API for Horses\nNot all horses with Saddles have armor. This lets us break up the horses\nwith saddles and access their saddle state separately from an interface\nshared with Armor."
+   }
+  ]
+ },
+ {
+  "id": 1161,
+  "time": "2017-07-27T04:10:33.988Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fabe552ae92949e482bc695b2e8ade74f9bc9982",
+    "time": "2017-07-27T04:09:24Z",
+    "message": "Resolves GH-806: Respect saving disabled before unloading all chunks in\na world\nThis behavior causes a save to occur even though saving was supposed to\nbe turned off.\nIt's triggered when Hell/End worlds are empty of players."
+   }
+  ]
+ },
+ {
+  "id": 1162,
+  "time": "2017-07-27T04:26:24.020Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "11f2794bbe146bf43ec4f954034ba8cb48e5dee0",
+    "time": "2017-07-27T04:25:13Z",
+    "message": "Remove use of FastUtil for unload queue, very bad performance"
+   }
+  ]
+ },
+ {
+  "id": 1163,
+  "time": "2017-07-27T13:40:15.230Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7afc930c2596417f96027dcbb53d123cd870a9bc",
+    "time": "2017-07-27T13:38:21Z",
+    "message": "Fix a bug in recipe books that prevented them from working as they\nshould"
+   }
+  ]
+ },
+ {
+  "id": 1164,
+  "time": "2017-07-28T02:41:16.878Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5c5e998cded773895750eb5479542ed1bbc2f662",
+    "time": "2017-07-28T02:40:07Z",
+    "message": "There is no reason to continue if we DC a player during shutdown\nThanks Ice"
+   }
+  ]
+ },
+ {
+  "id": 1165,
+  "time": "2017-07-28T03:43:42.010Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5b6dfbc428ecef640185c3a2dab1171a30095224",
+    "time": "2017-07-28T03:42:19Z",
+    "message": "ProfileWhitelistVerifyEvent\nFires when the server is validating if a player is whitelisted.\nAllows you to do dynamic whitelisting and change of kick message"
+   }
+  ]
+ },
+ {
+  "id": 1166,
+  "time": "2017-07-28T04:08:57.074Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d841b8a345ea62b71112cdf58790409139e4d1a6",
+    "time": "2017-07-28T04:04:01Z",
+    "message": "Further refine logic"
+   }
+  ]
+ },
+ {
+  "id": 1167,
+  "time": "2017-07-28T15:48:43.858Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fed4815fffdeee5d35999e0399a85cb4866fb03c",
+    "time": "2017-07-28T14:51:46Z",
+    "message": "Update B/CB"
+   }
+  ]
+ },
+ {
+  "id": 1168,
+  "time": "2017-07-30T22:42:12.149Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cdd6d8562ad95d336c208173f90c4c0bd2f4cdcb",
+    "time": "2017-07-30T22:41:08Z",
+    "message": "Update Upstream"
+   }
+  ]
+ },
+ {
+  "id": 1169,
+  "time": "2017-08-01T02:40:37.150Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2670d1f8eb57ff7cab7ffe905dc932af1147d7a0",
+    "time": "2017-07-31T07:09:13Z",
+    "message": "Make /plugins list alphabetical"
+   }
+  ]
+ }
+]

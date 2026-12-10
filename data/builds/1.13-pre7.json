@@ -1,0 +1,195 @@
+[
+ {
+  "id": 1,
+  "time": "2018-07-19T19:37:15.595Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 2,
+  "time": "2018-07-19T20:09:07.801Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "613db95e016a659cc36f3889073345bd892ad8b9",
+    "time": "2018-07-19T20:08:07Z",
+    "message": "Add an asterisk to plugins onEnable and in command\nEasy visual indicator for server admins to tell which plugins are \noperating under the legacy compat mode, and which have been updated."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2018-07-19T20:51:27.903Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "19bf52c4f456509df9d229c2f63fe5d8317a03a3",
+    "time": "2018-07-19T20:51:04Z",
+    "message": "Update paperclip for new Mojang download URLs"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2018-07-19T21:55:43.064Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "00307085090acddecceabbe3c09617951f79b477",
+    "time": "2018-07-19T21:55:27Z",
+    "message": "Move decomp fix from last up to fixes patch"
+   },
+   {
+    "sha": "18ae09c90a46ea0c252d461be13cc07aadcf1cd5",
+    "time": "2018-07-19T21:51:32Z",
+    "message": "Fix crash in RegionLimitedWorldAccess"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2018-07-19T22:36:28.163Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "09663381ca5feaa10c4a6de9bbe496a16255a665",
+    "time": "2018-07-19T22:33:29Z",
+    "message": "Use 1.13 branch and builds for versioning"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2018-07-20T19:15:53.329Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a081172687881e5126330d37cc66768b03b408ed",
+    "time": "2018-07-20T19:07:54Z",
+    "message": "Rebuild patch numbers"
+   },
+   {
+    "sha": "30ea96ab274e12ca2de48e0cc6260d8ada886bd6",
+    "time": "2018-07-20T19:04:11Z",
+    "message": "Update to TerminalConsoleAppender 1.1.1 (#1240)\nSee\nhttps://github.com/Minecrell/TerminalConsoleAppender/releases/tag/1.1.1"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2018-07-20T19:58:08.431Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1fe8472503988dc20649e204850c413db91390e2",
+    "time": "2018-07-20T19:57:43Z",
+    "message": "update B/CB/S"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2018-07-21T12:47:35.719Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ff4ae7b05e6944b3de5436b5714ec6726d554bd8",
+    "time": "2018-07-21T12:47:22Z",
+    "message": "1.13: Resend bed on cancelled interaction (#1245)\nMinecraft 1.13 requires resending the block for both parts of the bed"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2018-07-21T20:03:36.782Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dc8f51642433441e085669c47513921011e67b65",
+    "time": "2018-07-21T20:03:10Z",
+    "message": "Update Upstream"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2018-07-21T20:43:41.884Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1d28f62522d0159e4b0909626095fa4ed5a6c39e",
+    "time": "2018-07-21T20:43:00Z",
+    "message": "Rebuild patches for upstream merge"
+   },
+   {
+    "sha": "d0cd5b3b2355d4ac9cdeeb80bb49f2510df39731",
+    "time": "2018-07-21T18:47:05Z",
+    "message": "Duplicate UUID Resolve Option\nDue to a bug in\nhttps://github.com/PaperMC/Paper/commit/2e29af3df05ec0a383f48be549d1c03200756d24 \nwhich was added all the way back in March of 2016, it was unknown\n(potentially not at the time) that an entity might actually change the\nseed of the random object.\nAt some point, EntitySquid did start setting the seed. Due to this\nshared random, this caused every entity to use a Random object with a\npredictable seed.\nThis has caused entities to potentially generate with the same UUID....\nOver the years, servers have had entities disappear, but no sign of\ntrouble because CraftBukkit removed the log lines indicating that\nsomething was wrong.\nWe have fixed the root issue causing duplicate UUID's, however we now\nhave chunk files full of entities that have the same UUID as another\nentity!\nWhen these chunks load, the 2nd entity will not be added to the world\ncorrectly.\nIf that chunk loads in a different order in the future, then it will\nreverse and the missing one is now the one added to the world and not\nthe other. This results in very inconsistent entity behavior.\nThis change allows you to recover any duplicate entity by generating a\nnew UUID for it. This also lets you delete them instead if you don't\nwant to risk having new entities added to the world that you previously\ndid not see.\nBut for those who are ok with leaving this inconsistent behavior, you\nmay use WARN or NOTHING options.\nIt is recommended you regenerate the entities, as these were legit\nentities, and deserve your love."
+   },
+   {
+    "sha": "7279362307867518880a2bb499f5da276a4dda61",
+    "time": "2018-07-21T18:46:56Z",
+    "message": "Add more information to Entity.toString"
+   },
+   {
+    "sha": "a24cb4d4d60b4457d63288afd23b3bfb6d2d9a07",
+    "time": "2018-07-21T16:07:33Z",
+    "message": "change LAST_EDIT to PAPER_LAST_EDIT for edit commands\nLAST_EDIT is way too generic considering it pollutes the users global\nenvironment...."
+   },
+   {
+    "sha": "4a4d2996414f70dd04ba15c6929da7a92064a239",
+    "time": "2018-07-21T14:29:37Z",
+    "message": "Add more information to Entity.toString()"
+   },
+   {
+    "sha": "c1c9d850f16509616e07b8868dfe855d4db98f64",
+    "time": "2018-07-21T14:29:14Z",
+    "message": "Add Debug Entities option to debug dupe uuid issues\nAdd -Ddebug.entities=true to your JVM flags to enable more logging"
+   },
+   {
+    "sha": "82bcd1408abe450d02d51116ab8f4dd13c3e3e88",
+    "time": "2018-07-21T14:28:45Z",
+    "message": "Guard the Entity.SHARED_RANDOM from seed changes\nI don't clearly see any, but as a protection for future changes."
+   },
+   {
+    "sha": "fa8406dab407f007da6c91ce0a0aa5586f430f30",
+    "time": "2018-07-21T12:09:40Z",
+    "message": "Create a symlink on not-windows to current minecraft decompile dir\nThis is useful for project developers switching back and forth between \n1.12.2 and 1.13 so we can have our IDE automatically use the current\nversion we are working on for included mc-dev files."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2018-07-21T20:56:36.917Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "39ea0d21dc9e8c4edde9427653b621efcf4f854e",
+    "time": "2018-07-21T20:55:43Z",
+    "message": "Restore World.loadChunkAsync API - but load chunks sync\nWe are still missing Async Chunk Loading, but plugins may be depending\non this API, so it missing blocks upgrading."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2018-07-21T21:26:51.994Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bf2c56e8aecb81951d4232947a7b3c8e130928ff",
+    "time": "2018-07-21T21:24:18Z",
+    "message": "Readd configurable max chunk gens per tick"
+   },
+   {
+    "sha": "34404e60c93c4e92c49d5ba9186bac92d85033e5",
+    "time": "2018-07-21T21:03:26Z",
+    "message": "Restore Configurable Allowance of Perm Chunk Loaders"
+   },
+   {
+    "sha": "13e34d8e1c1cf3f67d7f10a449e4285417883048",
+    "time": "2018-07-21T20:57:12Z",
+    "message": "[CI-SKIP] delete removed patches"
+   }
+  ]
+ }
+]

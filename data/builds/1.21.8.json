@@ -1,0 +1,727 @@
+[
+ {
+  "id": 1,
+  "time": "2025-07-17T14:17:02.852Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d8cb3f5852ef58d4a53ea82f98805dafdfa3bf4e",
+    "time": "2025-07-17T14:03:10Z",
+    "message": "Update DataConverter to 1.21.8-RC1\n\nAdd a non-Vanilla converter which removes ENTITY fall_distance\nentries if they are equal to 0.0. This fixes incorrectly\nconverted data before https://github.com/PaperMC/DataConverter/commit/b6675e47ca068f152c3b648b3869fe63ca12b720\n"
+   },
+   {
+    "sha": "6db4bc01a663902037ba4834d2ad9e2b98d22808",
+    "time": "2025-07-15T15:02:26Z",
+    "message": "1.21.8 generators\n"
+   },
+   {
+    "sha": "a4feb288986579804d8c1011621fbd4db6132116",
+    "time": "2025-07-15T14:58:52Z",
+    "message": "Update to 1.21.8\n"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "time": "2025-07-17T16:10:52.361Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1f93f56670e94ec5f1e3996eb96f97c22eb582df",
+    "time": "2025-07-17T15:59:36Z",
+    "message": "[ci-skip] Improve getPotentialBedLocation deprecation (#12857)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2025-07-17T16:12:28.774Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6fb36e34b6bfc8442b8dbeb61cb82ad9ed39013b",
+    "time": "2025-07-17T16:01:04Z",
+    "message": "Replace compileOnly with implementation for test visibility (#12841)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2025-07-17T23:34:21.258Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aa4ef06748a9b7a74177a326e8979276d54875d0",
+    "time": "2025-07-17T23:23:33Z",
+    "message": "Update DataConverter constants for 1.21.8\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2025-07-18T18:32:54.996Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f7c59f914c15de506ea08084093b1074cc043958",
+    "time": "2025-07-18T18:22:28Z",
+    "message": "Fix broken resource pack API when configured in configuration stage (#12866)\n\nCorrectly return the resource pack status from Player#getResourcePackStatus()\nwhen the resource pack was send and accepted during the configuration stage."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2025-07-18T20:27:51.887Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "782ce950b89053978803b0c9bee8057070198cab",
+    "time": "2025-07-18T20:17:38Z",
+    "message": "Allow forcing break effects when using breakNaturally (#12734)\n\n"
+   },
+   {
+    "sha": "0dad7f150be718e5c13203825a5325af739adb03",
+    "time": "2025-07-18T20:17:06Z",
+    "message": "Add Bee#set/getTimeSinceSting() methods (#12792)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2025-07-20T20:53:02.102Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a2d37f12fb8b564fe0fe88cace5d80cfc13130d6",
+    "time": "2025-07-20T20:42:24Z",
+    "message": "Remove invalid team colors nicely (#12874)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2025-07-20T21:13:28.362Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "617e5a46a135278d8cf9f47debeac534dfa5188c",
+    "time": "2025-07-20T21:05:42Z",
+    "message": "Update to configurate 4.2.0 (#12869)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2025-07-20T22:05:42.461Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "602ea9f0e15095111b4678f4f8103bfc092683b7",
+    "time": "2025-07-20T21:54:27Z",
+    "message": "Restore previous PlayerToggleSneakEvent behaviour (#12815)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2025-07-20T22:12:11.887Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c8a8c0ef8910c809913a00e2d9bdffaec51ff1f4",
+    "time": "2025-07-20T22:01:22Z",
+    "message": "feat(plugin): make Plugin extend Namespaced (#12867)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2025-07-22T08:54:27.185Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a5f2f6140d4cf144d64b3de5f60530ac07965cb7",
+    "time": "2025-07-22T08:42:22Z",
+    "message": "Fix offhand item desync on cancelling interact events (#12828)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2025-07-26T19:42:05.516Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6bb9dc6b732fd412b76d1cbe1fa0fa7d104e4537",
+    "time": "2025-07-26T19:29:47Z",
+    "message": "Normalize and trim spaces in Player#performCommand (#12892)\n\n"
+   },
+   {
+    "sha": "103187750e29fd982b84b2bab114fe5af98a82e5",
+    "time": "2025-07-23T23:24:41Z",
+    "message": "[ci skip] Update mache for codebook 1.0.15 (#12887)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2025-07-26T20:01:02.628Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9ccc51df4339d8f6d0053dc8682f36260c739ed1",
+    "time": "2025-07-26T19:53:29Z",
+    "message": "Fix legacy pearls forgetting owner on disconnect (#12884)\n\n"
+   },
+   {
+    "sha": "840dd9e1f8eab62679b028edeacc6a9c7b7360b2",
+    "time": "2025-07-26T19:35:19Z",
+    "message": "Fix dialog preconditions (#12895)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2025-07-26T21:24:36.944Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "57c13137e4ce1ba60677924705b3225c6a450a8b",
+    "time": "2025-07-26T21:13:42Z",
+    "message": "Allow to change despawnInPeaceful (#12880)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2025-07-26T21:45:38.832Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a57636189a33e5853ff421fc13938e512fc14131",
+    "time": "2025-07-26T21:38:16Z",
+    "message": " Add WorldDifficultyChangeEvent (#12471)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2025-07-26T21:54:26.080Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dbc367ba2d696fec2433b15ed23a893a34895638",
+    "time": "2025-07-26T21:46:30Z",
+    "message": "Keep non-container slots synced when in container view (#12881)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2025-07-30T00:33:40.891Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4d44b5fd55714508649ffa3e77e16e1b8dbb7baf",
+    "time": "2025-07-30T00:22:46Z",
+    "message": "Remove @Experimental annotation from the org.bukkit.damage package (#12898)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2025-07-30T08:01:51.778Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a4da45e3b2992ea3685f22e4c7ccf1cdb91d377c",
+    "time": "2025-07-30T07:52:40Z",
+    "message": "Fix typo in give command (#12905)\n\n"
+   },
+   {
+    "sha": "4f79e9eeca8549c72794f53e88c075c1eba46c58",
+    "time": "2025-07-30T00:25:43Z",
+    "message": "[ci skip] no need to ever import non-library files ever again (#12765)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2025-07-30T17:55:01.172Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ec9c83fa2b17cc4fdb696bed97b51b5feaded8a6",
+    "time": "2025-07-30T17:43:51Z",
+    "message": "Adventure 4.24.0 (#12908)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2025-07-31T02:37:22.153Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ed31825a8d9d4016a1fcd4c10b24926b51ced4cc",
+    "time": "2025-07-31T02:26:35Z",
+    "message": "HIDE_ADDITIONAL_TOOLTIP backwards compat. not hiding disc names (#12900)\n\n"
+   },
+   {
+    "sha": "0c8efe4d0277506ca9674f6ba3eed14cd1683866",
+    "time": "2025-07-30T17:48:12Z",
+    "message": "[ci skip] Remove redundant adventure version specification\n\nThis is handled by a version constraint from the BOM dependency in -api\n"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2025-08-03T15:30:15.281Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bf465e002971815f08326af18efd9974056dd8f2",
+    "time": "2025-08-03T15:17:41Z",
+    "message": "Cancel hit for all vanished entities, not only players (#12906)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2025-08-04T12:06:40.533Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c60f4436f0525cb18671de65a4e9163f20244425",
+    "time": "2025-08-04T11:53:50Z",
+    "message": "Restore players being the inventory holder of an enderchest (#12923)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2025-08-04T12:58:42.404Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e9380882f2049b66b734cdabf3341f3267955d69",
+    "time": "2025-08-04T12:45:52Z",
+    "message": "Lazy evaluate ender chest inventory holder\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2025-08-04T13:14:00.010Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "846c64f4d1852aa0079978c72a71883fd5039ee8",
+    "time": "2025-08-04T13:06:52Z",
+    "message": "Allow for sending plugin messages during configuration stage (#12915)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2025-08-07T10:48:42.229Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9694886daa2af2d02beca7543213df5973abd147",
+    "time": "2025-08-04T16:48:55Z",
+    "message": "Fix endermite spawn position\n\nThe player teleport has been moved up in ThrownEnderpearl to prevent\nendermite spawning in case of a cancelled teleport. This however placed\nthe player at the teleport destination prior to the endermite spawn\nlogic, creating the entity at the wrong location.\n\nThe commit stores the location of the player pre teleportation and uses\nsaid location for spawning the endermite instead.\n\nCo-authored-by: Helvetica Volubi <suisuroru@blue-millennium.fun>\nReviewed-in: https://github.com/PaperMC/Paper/pull/12912\n"
+   },
+   {
+    "sha": "6d0833ece52b9fee45d58d5eb670d1a974609d3d",
+    "time": "2025-08-07T10:36:23Z",
+    "message": "Use target level for waypoint modify command (#12933)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2025-08-07T17:07:46.028Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a664311f0fb2643e45e2ef8aa7683af94f75ea14",
+    "time": "2025-08-07T16:55:48Z",
+    "message": "Fix AbstractArrow not setting noPhysics flag (#12935)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2025-08-08T16:41:25.049Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "abf6b6c2285097bed21c5db98e5f993c54a64a35",
+    "time": "2025-08-08T16:17:34Z",
+    "message": "Allow replace effects in Consumable Component Builder (#12938)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2025-08-11T20:27:09.319Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3d1425f086ba7ee7450499a972b59c8cdfce0f75",
+    "time": "2025-08-11T20:13:29Z",
+    "message": "Fix phantoms failing to target players near non-insomniacs (#12953)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2025-08-12T09:14:17.762Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4fe66e5800114214249c4e64a4ee74b3847e39a2",
+    "time": "2025-08-12T09:01:39Z",
+    "message": "Fix lead_break sound playing after cancelling EntityUnleashEvent (#12944)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2025-08-13T15:41:22.228Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "86b716bc5ba5e6345576a1437bd80b6b70082315",
+    "time": "2025-08-13T15:29:06Z",
+    "message": "Fix BlockFadeEvent not being called when fire extinguishes in rain (#12972)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2025-08-14T17:03:40.431Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f0c1f856f2a5dd41445488e281ecd5166f0d7454",
+    "time": "2025-08-14T16:46:02Z",
+    "message": "Fix Phantom entity Spawn reason (#12980)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2025-08-15T20:08:02.985Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "651fa124c575f97a936e84955eac7439935b25ef",
+    "time": "2025-08-15T19:55:31Z",
+    "message": "Fix cancelled EnderDragonShootFireballEvent playing sound (#12977)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2025-08-15T20:47:50.064Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a22447a555a175457ae303384e34af302c1b4a69",
+    "time": "2025-08-15T20:39:09Z",
+    "message": "Added getWorldPath to World API (#12952)\n\n"
+   },
+   {
+    "sha": "a743e6b1c77692bacc8a0494966abd1c9d142335",
+    "time": "2025-08-15T20:33:10Z",
+    "message": "[ci skip] Clarify tab completion ordering in event jd (#12965)\n\n"
+   },
+   {
+    "sha": "2456ff26ed81cc56b1015ee412e7ead0d86df282",
+    "time": "2025-08-15T20:30:16Z",
+    "message": "[ci skip] Update javadoc for tinted leaves particle (#12962)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2025-08-15T21:05:21.053Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b200237c7d9b843995f23ba1beae0899ef54ae72",
+    "time": "2025-08-15T20:56:54Z",
+    "message": "Fix clone return for Paper PlayerProfile (#12984)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2025-08-17T12:03:17.306Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "47f983f4303315034480e085da748ffeae5fe767",
+    "time": "2025-08-17T11:49:30Z",
+    "message": "Add allow-remote-ender-dragon-respawning setting (#12602)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2025-08-18T02:27:01.142Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "616a8795ea34c6ed8ee427d7558d51b073128ab3",
+    "time": "2025-08-17T14:53:00Z",
+    "message": "Add LootTable to BlockDispenseLootEvent (#12917)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2025-08-19T16:06:12.759Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f866a5fd5497798590aebefb99e417c97a8e1e76",
+    "time": "2025-08-19T15:53:03Z",
+    "message": "Use LinkedHashMap in ChannelInitializeListenerHolder (#13000)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2025-08-22T10:36:06.347Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b0da38c27821e06eaad7c3697dccf1df244bb28d",
+    "time": "2025-08-22T10:25:08Z",
+    "message": "Repository details in RuntimeException for MavenLibraryResolver#addRepository (#12939)\n\n"
+   },
+   {
+    "sha": "38fe16b5f274068df445ce89d84cd39492d1c5da",
+    "time": "2025-08-21T21:13:31Z",
+    "message": "Fix missing reason in disconnectAsync (#13001)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2025-08-23T16:04:15.206Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1922be907401dc2c8dde45ca01f68ba71f875c96",
+    "time": "2025-08-23T15:53:07Z",
+    "message": "Update custom tags (#12183)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2025-08-23T16:34:24.561Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "79cf1353b93973a6c53369cb6974cfcf0c7ef30c",
+    "time": "2025-08-23T16:25:40Z",
+    "message": "Ignore HopperInventorySearchEvent when it has no listeners (#13009)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2025-08-23T16:46:52.140Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ea014f7a77dbef4a486e13e576c76fae5a3c2b4e",
+    "time": "2025-08-23T16:39:19Z",
+    "message": "feat: add stuckEntityPoiRetryDelay config (#12949)\n\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2025-08-23T17:01:10.144Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a9e7674933e65c1a22a4178b5ac9834e02ea6264",
+    "time": "2025-08-23T16:53:46Z",
+    "message": "Support for showNotification in PlayerRecipeDiscoverEvent (#12992)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2025-08-23T17:23:02.756Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5622c9dd73dd7e58aaf72d96daf8462d2df5943a",
+    "time": "2025-08-23T17:15:16Z",
+    "message": "Expose attribute sentiment (#12974)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2025-08-23T20:21:40.917Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "42b653b197671f8449b28d06a73cea0e933bfce1",
+    "time": "2025-08-23T20:10:41Z",
+    "message": "Expose more argument types (#12665)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2025-08-23T21:23:28.206Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "614e9acfca696b98b810c65e3582993fcefc321e",
+    "time": "2025-08-23T21:12:30Z",
+    "message": "Improve APIs around riptide tridents (#12996)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   },
+   {
+    "sha": "52d9a2216cc1fed09bfac06559dcc4453ccbf0b0",
+    "time": "2025-08-23T20:59:05Z",
+    "message": "[ci skip] Fix typo in Display javadoc (#13010)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2025-08-25T02:02:34.687Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "51706e5ac1305c8490538a44c9b7019df0ac2bfc",
+    "time": "2025-08-25T01:49:26Z",
+    "message": "Fixed DyeItem sheep dye hunk\n"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2025-08-29T00:37:15.203Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b6168b7ccc84602dc5fd108ccb74d42c3ecf8d17",
+    "time": "2025-08-29T00:25:42Z",
+    "message": "Get console Brig suggestions from main thread fixes #13027 (#13028)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2025-08-29T01:23:05.937Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "704107c3dd2628b28b5b2c917b78b7c8e004ca87",
+    "time": "2025-08-29T01:11:29Z",
+    "message": "Resend frozen ticks when cancelling EntityInsideBlockEvent for powder snow fixes #13033 (#13035)\n\n"
+   },
+   {
+    "sha": "9d1d0ef3f3c6a4c6d7d31d59d8c64302c1ce8658",
+    "time": "2025-08-29T01:09:09Z",
+    "message": "Add and call RegionizedServerInitEvent from Folia (#13034)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2025-08-29T16:53:58.158Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "63cd4af408860bbe841b04dccc24ed058b6b03d4",
+    "time": "2025-08-29T16:42:35Z",
+    "message": "Fix createProfile not always returning a new profile (#13036)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2025-08-29T17:21:43.272Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "49ca2d2d76da61f0672eb260a91e663975cd7e32",
+    "time": "2025-08-29T17:15:29Z",
+    "message": "chore: remove experimental status from Damageable#damage (#13021)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2025-08-29T20:45:13.719Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "65641d1006c80ee015edeb72ab78de7d9cde67c7",
+    "time": "2025-08-29T20:32:10Z",
+    "message": "Only log name instead of full profile for configuration phase disconnects (#13038)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2025-09-03T21:40:52.010Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "78aecfebafc59ce9ea12be48e0b2f87edec8a1cd",
+    "time": "2025-09-03T21:20:11Z",
+    "message": "Do not remove plugin chunk tickets on shutdown\n\nThe chunk system may not be responsive in a shutdown (i.e\nwatchdog timeout). Therefore, we should avoid interacting\nwith the chunk system to increase the odds of a graceful\nshutdown.\n"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2025-09-03T22:15:27.030Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9aaaadffaa0caad086cf04709904b47eaac161d7",
+    "time": "2025-09-03T21:59:39Z",
+    "message": "Backport DFU changes from snapshots\n\nWhen converting to components:\n - Remove enchantments with levels <= 0\n - Remove the item name if it is not valid JSON\n - Remove lore entries that are not valid JSON\n"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2025-09-06T21:03:20.324Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "19156cdd3be99963884ef56faaf41425813a24be",
+    "time": "2025-09-06T20:49:56Z",
+    "message": "Give the right amount of experience after mending (#13047)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "time": "2025-09-06T21:50:11.982Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "29c8822d90899c89d2689338e81a98f690bcba12",
+    "time": "2025-09-06T21:38:29Z",
+    "message": "Remove no longer needed MC-210802 fix (#13059)\n\n"
+   }
+  ]
+ }
+]

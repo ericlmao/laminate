@@ -1,0 +1,2038 @@
+{
+ "from": "26.2",
+ "to": "26.3",
+ "fromArtifact": "26.2.build.135-stable",
+ "toArtifact": "26.3.build.273-stable",
+ "stats": {
+  "classesAdded": 42,
+  "classesRemoved": 3,
+  "classesChanged": 90,
+  "membersAdded": 961,
+  "membersRemoved": 38,
+  "deprecations": 71,
+  "breaking": 3
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "CAT_LIE_ON_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DOLPHIN_MOVE_TO_ITEM: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TRY_FIND_LIQUID: com.destroystokyo.paper.entity.ai.GoalKey"
+   ],
+   "removed": [
+    "CAT_LIE_ON_BED: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TRY_FIND_WATER: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.entity.villager.Reputation",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getReputationsSet(): java.util.Set"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.event.player.PlayerConnectionCloseEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.util.UUID, java.lang.String, java.net.SocketAddress, boolean)",
+    "getSocketAddress(): java.net.SocketAddress"
+   ],
+   "removed": [
+    "<init>(java.util.UUID, java.lang.String, java.net.InetAddress, boolean)"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.MaterialTags",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "MUSHROOMS: com.destroystokyo.paper.MaterialSetTag",
+    "ORES: com.destroystokyo.paper.MaterialSetTag"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.network.NetworkClient",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSocketAddress(): java.net.SocketAddress"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.ParticleBuilder",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "randomizationType(): org.bukkit.Particle$RandomizationType",
+    "randomizationType(org.bukkit.Particle$RandomizationType): com.destroystokyo.paper.ParticleBuilder",
+    "speed(double): com.destroystokyo.paper.ParticleBuilder",
+    "speed(double, double, double): com.destroystokyo.paper.ParticleBuilder",
+    "speedX(): double",
+    "speedY(): double",
+    "speedZ(): double"
+   ],
+   "deprecated": [
+    "extra(): double [for removal]",
+    "extra(double): com.destroystokyo.paper.ParticleBuilder [for removal]"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.util.SneakyThrow",
+   "status": "MODIFIED",
+   "kind": "class"
+  },
+  {
+   "name": "com.destroystokyo.paper.utils.PaperPluginLogger",
+   "status": "MODIFIED",
+   "kind": "class"
+  },
+  {
+   "name": "io.papermc.paper.block.pot.PotPatternType",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.block.pot.PotPatternTypes",
+   "status": "NEW",
+   "kind": "class",
+   "members": 23
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.BasicCommand",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "execute(io.papermc.paper.command.brigadier.CommandSourceStack, java.lang.String[]) (modified)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.Commands",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "unrestricted(java.util.function.Predicate): java.util.function.Predicate"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.CommandSourceStack",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "sendFailure(net.kyori.adventure.text.ComponentLike)",
+    "sendReply(net.kyori.adventure.text.ComponentLike)",
+    "sendRichFailure(java.lang.String, net.kyori.adventure.text.minimessage.tag.resolver.TagResolver[])",
+    "sendRichReply(java.lang.String, net.kyori.adventure.text.minimessage.tag.resolver.TagResolver[])",
+    "sendRichSuccess(java.lang.String, net.kyori.adventure.text.minimessage.tag.resolver.TagResolver[])",
+    "sendSuccess(net.kyori.adventure.text.ComponentLike)",
+    "sendSuccess(net.kyori.adventure.text.ComponentLike, boolean)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentTypes",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ATTACK_ANIMATION: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "CUSHION_COLOR: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "INTERACT_ANIMATION: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "MOB_VISIBILITY: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "PROVIDES_POTTERY_PATTERN: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "SIGN_TEXT_BACK: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "SIGN_TEXT_FRONT: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "VILLAGER_FOOD: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "WAXED: io.papermc.paper.datacomponent.DataComponentType$NonValued"
+   ],
+   "removed": [
+    "MAP_COLOR: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "SWING_ANIMATION: io.papermc.paper.datacomponent.DataComponentType$Valued"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "teleportRandomlyEffect(float, boolean): io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$TeleportRandomly"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ConsumeEffect$TeleportRandomly",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "directionalParticles(): boolean"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapItemColor",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MapItemColor$Builder",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.MobVisibility",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SignText",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SignText$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.VillagerFood",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.entity.PlayerPostEffects",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.event.block.CompostItemEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.block.Block, org.bukkit.inventory.ItemStack, int)",
+    "getLevelsToRaise(): int",
+    "setLevelsToRaise(int)"
+   ],
+   "removed": [
+    "<init>(org.bukkit.block.Block, org.bukkit.inventory.ItemStack, boolean)"
+   ],
+   "deprecated": [
+    "setWillRaiseLevel(boolean) [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityBreakByEntityEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityBreakEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityBreakEvent$RemoveCause",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityCompostItemEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Entity, org.bukkit.block.Block, org.bukkit.inventory.ItemStack, int)"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Entity, org.bukkit.block.Block, org.bukkit.inventory.ItemStack, boolean)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityLandEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityPotentSulfurLaunchEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.event.entity.ItemTransportingEntitySortEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.inventory.PlayerBundleItemSelectEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 12
+  },
+  {
+   "name": "io.papermc.paper.event.inventory.PlayerBundleItemSelectEvent$Direction",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.event.inventory.PrepareHopperTransferEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerAdvancementCriterionRevokeEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerAdvancementRevokeEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerLecternPageChangeEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.inventory.LecternInventory, org.bukkit.block.Lectern, org.bukkit.inventory.ItemStack, io.papermc.paper.event.player.PlayerLecternPageChangeEvent$PageChangeDirection, int, int)",
+    "getInventory(): org.bukkit.inventory.LecternInventory"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Lectern, org.bukkit.inventory.ItemStack, io.papermc.paper.event.player.PlayerLecternPageChangeEvent$PageChangeDirection, int, int)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.InternalAPIBridge",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "createPersistentDataKey(net.kyori.adventure.key.Key, org.bukkit.persistence.PersistentDataType): io.papermc.paper.persistence.PersistentDataKey",
+    "restricted(java.util.function.Predicate, boolean): java.util.function.Predicate",
+    "rollEnchantmentOffers(org.bukkit.inventory.ItemStack, int, int, int): org.bukkit.enchantments.EnchantmentOffer[]"
+   ],
+   "removed": [
+    "restricted(java.util.function.Predicate): java.util.function.Predicate"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.persistence.PersistentDataContainerView",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "get(io.papermc.paper.persistence.PersistentDataKey): java.lang.Object",
+    "getOrDefault(io.papermc.paper.persistence.PersistentDataKey, java.lang.Object): java.lang.Object",
+    "getPrimitiveStorageType(net.kyori.adventure.key.Key): org.bukkit.persistence.PersistentDataType",
+    "has(io.papermc.paper.persistence.PersistentDataKey): boolean"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.persistence.PersistentDataKey",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.plugin.provider.util.ProviderUtil",
+   "status": "MODIFIED",
+   "kind": "class"
+  },
+  {
+   "name": "io.papermc.paper.potion.PotionMix",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "io.papermc.paper.registry.data.DecoratedPotPatternRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.registry.data.DecoratedPotPatternRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.registry.data.InstrumentRegistryEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "durabilityDamage(): int"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.InstrumentRegistryEntry$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "durabilityDamage(int): io.papermc.paper.registry.data.InstrumentRegistryEntry$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.TimelineRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.TimelineRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.data.TimelineRegistryEntry$TimeMarker",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.data.TrimMaterialRegistryEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "paletteId(): net.kyori.adventure.key.Key"
+   ],
+   "removed": [
+    "assetPathOverrides(): java.util.Map",
+    "baseAssetPath(): java.lang.String"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.TrimMaterialRegistryEntry$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "paletteId(net.kyori.adventure.key.Key): io.papermc.paper.registry.data.TrimMaterialRegistryEntry$Builder"
+   ],
+   "removed": [
+    "assetPathOverrides(java.util.Map): io.papermc.paper.registry.data.TrimMaterialRegistryEntry$Builder",
+    "baseAssetPath(java.lang.String): io.papermc.paper.registry.data.TrimMaterialRegistryEntry$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.WorldClockRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.registry.data.WorldClockRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEvents",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DECORATED_POT_PATTERN: io.papermc.paper.registry.event.RegistryEventProvider",
+    "TIMELINE: io.papermc.paper.registry.event.RegistryEventProvider",
+    "WORLD_CLOCK: io.papermc.paper.registry.event.RegistryEventProvider"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BiomeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DAPPLED_FOREST: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BlockTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLACK_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLACK_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BLACK_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLACK_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BLUE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLUE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BLUE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLUE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BROWN_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "BROWN_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BROWN_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "BROWN_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "CYAN_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "CYAN_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "CYAN_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "CYAN_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "GRAY_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "GRAY_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "GRAY_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "GRAY_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "GREEN_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "GREEN_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "GREEN_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "GREEN_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIME_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIME_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIME_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIME_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "ORANGE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "ORANGE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "ORANGE_POPLAR_LEAVES: io.papermc.paper.registry.TypedKey",
+    "ORANGE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "ORANGE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PINK_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "PINK_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PINK_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "PINK_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "POPLAR_BUTTON: io.papermc.paper.registry.TypedKey",
+    "POPLAR_DOOR: io.papermc.paper.registry.TypedKey",
+    "POPLAR_FENCE: io.papermc.paper.registry.TypedKey",
+    "POPLAR_FENCE_GATE: io.papermc.paper.registry.TypedKey",
+    "POPLAR_HANGING_SIGN: io.papermc.paper.registry.TypedKey",
+    "POPLAR_LOG: io.papermc.paper.registry.TypedKey",
+    "POPLAR_PLANKS: io.papermc.paper.registry.TypedKey",
+    "POPLAR_PRESSURE_PLATE: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SAPLING: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SHELF: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SIGN: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SLAB: io.papermc.paper.registry.TypedKey",
+    "POPLAR_STAIRS: io.papermc.paper.registry.TypedKey",
+    "POPLAR_TRAPDOOR: io.papermc.paper.registry.TypedKey",
+    "POPLAR_WALL_HANGING_SIGN: io.papermc.paper.registry.TypedKey",
+    "POPLAR_WALL_SIGN: io.papermc.paper.registry.TypedKey",
+    "POPLAR_WOOD: io.papermc.paper.registry.TypedKey",
+    "POTTED_POPLAR_SAPLING: io.papermc.paper.registry.TypedKey",
+    "PURPLE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "PURPLE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PURPLE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "PURPLE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "RED_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "RED_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "RED_POPLAR_LEAVES: io.papermc.paper.registry.TypedKey",
+    "RED_SHRUB: io.papermc.paper.registry.TypedKey",
+    "RED_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "RED_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "SHELF_MUSHROOM: io.papermc.paper.registry.TypedKey",
+    "STRAW_BED: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_POPLAR_LOG: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_POPLAR_WOOD: io.papermc.paper.registry.TypedKey",
+    "WHITE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "WHITE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "WHITE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "WHITE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "YELLOW_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "YELLOW_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "YELLOW_POPLAR_LEAVES: io.papermc.paper.registry.TypedKey",
+    "YELLOW_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "YELLOW_WOOL_STAIRS: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DataComponentTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ATTACK_ANIMATION: io.papermc.paper.registry.TypedKey",
+    "BLOCK_TRANSFORMER: io.papermc.paper.registry.TypedKey",
+    "BREWING_FUEL: io.papermc.paper.registry.TypedKey",
+    "COMPOSTABLE: io.papermc.paper.registry.TypedKey",
+    "COOKING_FUEL: io.papermc.paper.registry.TypedKey",
+    "CUSHION_COLOR: io.papermc.paper.registry.TypedKey",
+    "INTERACT_ANIMATION: io.papermc.paper.registry.TypedKey",
+    "MOB_VISIBILITY: io.papermc.paper.registry.TypedKey",
+    "PROVIDES_POTTERY_PATTERN: io.papermc.paper.registry.TypedKey",
+    "SIGN_TEXT_BACK: io.papermc.paper.registry.TypedKey",
+    "SIGN_TEXT_FRONT: io.papermc.paper.registry.TypedKey",
+    "VILLAGER_FOOD: io.papermc.paper.registry.TypedKey",
+    "WAXED: io.papermc.paper.registry.TypedKey"
+   ],
+   "removed": [
+    "MAP_COLOR: io.papermc.paper.registry.TypedKey",
+    "SWING_ANIMATION: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DecoratedPotPatternKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 24
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ItemTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ABANDONED_CAMP_MAP: io.papermc.paper.registry.TypedKey",
+    "BLACK_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLACK_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BLACK_CUSHION: io.papermc.paper.registry.TypedKey",
+    "BLACK_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLACK_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BLUE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLUE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BLUE_CUSHION: io.papermc.paper.registry.TypedKey",
+    "BLUE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "BLUE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BROWN_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "BROWN_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BROWN_CUSHION: io.papermc.paper.registry.TypedKey",
+    "BROWN_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "BROWN_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "BURIED_ANCIENT_CITY_MAP: io.papermc.paper.registry.TypedKey",
+    "BURIED_MINESHAFT_MAP: io.papermc.paper.registry.TypedKey",
+    "BURIED_TREASURE_MAP: io.papermc.paper.registry.TypedKey",
+    "BURIED_TRIAL_CHAMBERS_MAP: io.papermc.paper.registry.TypedKey",
+    "CYAN_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "CYAN_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "CYAN_CUSHION: io.papermc.paper.registry.TypedKey",
+    "CYAN_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "CYAN_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "DESERT_PYRAMID_MAP: io.papermc.paper.registry.TypedKey",
+    "DESERT_VILLAGE_MAP: io.papermc.paper.registry.TypedKey",
+    "GRAY_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "GRAY_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "GRAY_CUSHION: io.papermc.paper.registry.TypedKey",
+    "GRAY_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "GRAY_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "GREEN_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "GREEN_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "GREEN_CUSHION: io.papermc.paper.registry.TypedKey",
+    "GREEN_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "GREEN_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "JUNGLE_PYRAMID_MAP: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_CUSHION: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_BLUE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_CUSHION: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIGHT_GRAY_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIME_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIME_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "LIME_CUSHION: io.papermc.paper.registry.TypedKey",
+    "LIME_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "LIME_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_CUSHION: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "MAGENTA_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "OCEAN_MONUMENT_MAP: io.papermc.paper.registry.TypedKey",
+    "ORANGE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "ORANGE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "ORANGE_CUSHION: io.papermc.paper.registry.TypedKey",
+    "ORANGE_POPLAR_LEAVES: io.papermc.paper.registry.TypedKey",
+    "ORANGE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "ORANGE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PINK_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "PINK_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PINK_CUSHION: io.papermc.paper.registry.TypedKey",
+    "PINK_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "PINK_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PLAINS_VILLAGE_MAP: io.papermc.paper.registry.TypedKey",
+    "POPLAR_BOAT: io.papermc.paper.registry.TypedKey",
+    "POPLAR_BUTTON: io.papermc.paper.registry.TypedKey",
+    "POPLAR_CHEST_BOAT: io.papermc.paper.registry.TypedKey",
+    "POPLAR_DOOR: io.papermc.paper.registry.TypedKey",
+    "POPLAR_FENCE: io.papermc.paper.registry.TypedKey",
+    "POPLAR_FENCE_GATE: io.papermc.paper.registry.TypedKey",
+    "POPLAR_HANGING_SIGN: io.papermc.paper.registry.TypedKey",
+    "POPLAR_LOG: io.papermc.paper.registry.TypedKey",
+    "POPLAR_PLANKS: io.papermc.paper.registry.TypedKey",
+    "POPLAR_PRESSURE_PLATE: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SAPLING: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SHELF: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SIGN: io.papermc.paper.registry.TypedKey",
+    "POPLAR_SLAB: io.papermc.paper.registry.TypedKey",
+    "POPLAR_STAIRS: io.papermc.paper.registry.TypedKey",
+    "POPLAR_TRAPDOOR: io.papermc.paper.registry.TypedKey",
+    "POPLAR_WOOD: io.papermc.paper.registry.TypedKey",
+    "PURPLE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "PURPLE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "PURPLE_CUSHION: io.papermc.paper.registry.TypedKey",
+    "PURPLE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "PURPLE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "RED_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "RED_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "RED_CUSHION: io.papermc.paper.registry.TypedKey",
+    "RED_POPLAR_LEAVES: io.papermc.paper.registry.TypedKey",
+    "RED_SHRUB: io.papermc.paper.registry.TypedKey",
+    "RED_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "RED_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "SAVANNA_VILLAGE_MAP: io.papermc.paper.registry.TypedKey",
+    "SHELF_MUSHROOM: io.papermc.paper.registry.TypedKey",
+    "SNOWY_VILLAGE_MAP: io.papermc.paper.registry.TypedKey",
+    "STRAW_BED: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_POPLAR_LOG: io.papermc.paper.registry.TypedKey",
+    "STRIPPED_POPLAR_WOOD: io.papermc.paper.registry.TypedKey",
+    "SWAMP_HUT_MAP: io.papermc.paper.registry.TypedKey",
+    "TAIGA_VILLAGE_MAP: io.papermc.paper.registry.TypedKey",
+    "WARM_OCEAN_RUINS_MAP: io.papermc.paper.registry.TypedKey",
+    "WHITE_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "WHITE_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "WHITE_CUSHION: io.papermc.paper.registry.TypedKey",
+    "WHITE_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "WHITE_WOOL_STAIRS: io.papermc.paper.registry.TypedKey",
+    "WOODLAND_MANSION_MAP: io.papermc.paper.registry.TypedKey",
+    "YELLOW_CONCRETE_SLAB: io.papermc.paper.registry.TypedKey",
+    "YELLOW_CONCRETE_STAIRS: io.papermc.paper.registry.TypedKey",
+    "YELLOW_CUSHION: io.papermc.paper.registry.TypedKey",
+    "YELLOW_POPLAR_LEAVES: io.papermc.paper.registry.TypedKey",
+    "YELLOW_WOOL_SLAB: io.papermc.paper.registry.TypedKey",
+    "YELLOW_WOOL_STAIRS: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.MapDecorationTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ABANDONED_CAMP: io.papermc.paper.registry.TypedKey",
+    "ANCIENT_CITY: io.papermc.paper.registry.TypedKey",
+    "DESERT_PYRAMID: io.papermc.paper.registry.TypedKey",
+    "MINESHAFT: io.papermc.paper.registry.TypedKey",
+    "OCEAN_RUIN_WARM: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SoundEventKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLOCK_POPLAR_LEAVES_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_POPLAR_LEAVES_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_POPLAR_LEAVES_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_POPLAR_LEAVES_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_POPLAR_LEAVES_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_POPLAR_LEAVES_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_RED_SHRUB_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_RED_SHRUB_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_MUSHROOM_BOUNCE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_MUSHROOM_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_MUSHROOM_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_MUSHROOM_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_MUSHROOM_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_STRAW_BED_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_STRAW_BED_BREAK_LEAVE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_STRAW_BED_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_STRAW_BED_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_STRAW_BED_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_STRAW_BED_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CUSHION_BREAK: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CUSHION_GET_UP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CUSHION_PLACE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CUSHION_SIT: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.StructureKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ABANDONED_CAMP_BAMBOO_JUNGLE: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_BIRCH_FOREST: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_CHERRY_GROVE: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_DAPPLED_FOREST: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_FLOWER_FOREST: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_FOREST: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_MEADOW: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_OLD_GROWTH_BIRCH_FOREST: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_OLD_GROWTH_PINE_TAIGA: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_OLD_GROWTH_SPRUCE_TAIGA: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_PALE_GARDEN: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_SAVANNA: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_SNOWY_TAIGA: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_SPARSE_JUNGLE: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_SWAMP: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_TAIGA: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_WINDSWEPT_FOREST: io.papermc.paper.registry.TypedKey",
+    "ABANDONED_CAMP_WOODED_BADLANDS: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BiomeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "HAS_STRUCTURE_ABANDONED_CAMP_BAMBOO_JUNGLE: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_BIRCH_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_CHERRY_GROVE: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_DAPPLED_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_FLOWER_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_MEADOW: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_OLD_GROWTH_BIRCH_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_OLD_GROWTH_PINE_TAIGA: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_OLD_GROWTH_SPRUCE_TAIGA: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_PALE_GARDEN: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_SAVANNA: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_SNOWY_TAIGA: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_SPARSE_JUNGLE: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_SWAMP: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_TAIGA: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_WINDSWEPT_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "HAS_STRUCTURE_ABANDONED_CAMP_WOODED_BADLANDS: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BlockTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLOCKS_DOLPHIN_JUMP: io.papermc.paper.registry.tag.TagKey",
+    "BLOCKS_FLUID_FLOW: io.papermc.paper.registry.tag.TagKey",
+    "BLOCKS_LAVA_FIRE_SPREAD: io.papermc.paper.registry.tag.TagKey",
+    "BLOCKS_MOTION: io.papermc.paper.registry.tag.TagKey",
+    "BLOCKS_MOTION_IN_HEIGHTMAP: io.papermc.paper.registry.tag.TagKey",
+    "BLOCKS_MOTION_IN_HEIGHTMAP_NO_LEAVES: io.papermc.paper.registry.tag.TagKey",
+    "BLOCKS_MOTION_NO_LEAVES: io.papermc.paper.registry.tag.TagKey",
+    "CANNOT_PLACE_BASALT_PILLAR_ON: io.papermc.paper.registry.tag.TagKey",
+    "CATS_CAN_LIE_ON: io.papermc.paper.registry.tag.TagKey",
+    "CATS_CAN_SIT_ON: io.papermc.paper.registry.tag.TagKey",
+    "CAT_DOES_NOT_TELEPORT_TO: io.papermc.paper.registry.tag.TagKey",
+    "CAUSES_SUFFOCATION: io.papermc.paper.registry.tag.TagKey",
+    "CONCRETE_SLABS: io.papermc.paper.registry.tag.TagKey",
+    "CONCRETE_STAIRS: io.papermc.paper.registry.tag.TagKey",
+    "CONDUIT_EFFECT_BLOCK: io.papermc.paper.registry.tag.TagKey",
+    "CONVERTIBLE_TO_MUD: io.papermc.paper.registry.tag.TagKey",
+    "CUSHION_USES_COLLISION_SHAPE: io.papermc.paper.registry.tag.TagKey",
+    "DANGEROUS_FOR_TELEPORTATION: io.papermc.paper.registry.tag.TagKey",
+    "ENDERMAN_DOES_NOT_TELEPORT_TO: io.papermc.paper.registry.tag.TagKey",
+    "ENTITIES_CAN_TELEPORT_TO: io.papermc.paper.registry.tag.TagKey",
+    "HEIGHT_SPECIFIC_ORE_REPLACEABLES: io.papermc.paper.registry.tag.TagKey",
+    "ICE_MELTS_WHEN_DESTROYED_ABOVE: io.papermc.paper.registry.tag.TagKey",
+    "NETHER_PORTAL_FRAME: io.papermc.paper.registry.tag.TagKey",
+    "ORES: io.papermc.paper.registry.tag.TagKey",
+    "POPLAR_LOGS: io.papermc.paper.registry.tag.TagKey",
+    "REQUIRED_FOR_POPLAR_LEAF_AMBIENCE: io.papermc.paper.registry.tag.TagKey",
+    "SCULK_GROWTH_INHIBITORS: io.papermc.paper.registry.tag.TagKey",
+    "SHULKER_DOES_NOT_TELEPORT_TO: io.papermc.paper.registry.tag.TagKey",
+    "SKULLS: io.papermc.paper.registry.tag.TagKey",
+    "SPEEDS_UP_ZOMBIE_VILLAGER_CURING: io.papermc.paper.registry.tag.TagKey",
+    "TURNS_INTO_DIRT_PATH: io.papermc.paper.registry.tag.TagKey",
+    "TURNS_INTO_FARMLAND: io.papermc.paper.registry.tag.TagKey",
+    "UNCARVABLE: io.papermc.paper.registry.tag.TagKey",
+    "VILLAGERS_CAN_SLEEP_ON_BED: io.papermc.paper.registry.tag.TagKey",
+    "VILLAGER_BABIES_CAN_JUMP_ON_BED: io.papermc.paper.registry.tag.TagKey",
+    "WASHED_AWAY_BY_FLUIDS: io.papermc.paper.registry.tag.TagKey",
+    "WOOL_SLABS: io.papermc.paper.registry.tag.TagKey",
+    "WOOL_STAIRS: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "CONVERTABLE_TO_MUD: io.papermc.paper.registry.tag.TagKey",
+    "NETHER_CARVER_REPLACEABLES: io.papermc.paper.registry.tag.TagKey",
+    "OVERWORLD_CARVER_REPLACEABLES: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.DamageTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BYPASSES_COOLDOWN: io.papermc.paper.registry.tag.TagKey",
+    "NO_WOLF_RETALIATION: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.EntityTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CANNOT_BE_DISMOUNTED_BY_ITEM_USAGE: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.FluidTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "AXOLOTL_TRIES_TO_FIND: io.papermc.paper.registry.tag.TagKey",
+    "DOLPHIN_TRIES_TO_FIND: io.papermc.paper.registry.tag.TagKey",
+    "ENTITY_FLOATABLE: io.papermc.paper.registry.tag.TagKey",
+    "FROG_TRIES_TO_FIND_LAND_NEAR: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.ItemTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BREWING_POTION_INPUTS: io.papermc.paper.registry.tag.TagKey",
+    "CLONABLE_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "CONCRETE_SLABS: io.papermc.paper.registry.tag.TagKey",
+    "CONCRETE_STAIRS: io.papermc.paper.registry.tag.TagKey",
+    "CUSHIONS: io.papermc.paper.registry.tag.TagKey",
+    "DOUSES_CAMPFIRES: io.papermc.paper.registry.tag.TagKey",
+    "EXTENDABLE_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "FURNACE_FUEL_BOTTOM_TAKEABLE: io.papermc.paper.registry.tag.TagKey",
+    "MUSHROOMS: io.papermc.paper.registry.tag.TagKey",
+    "ORES: io.papermc.paper.registry.tag.TagKey",
+    "POPLAR_LOGS: io.papermc.paper.registry.tag.TagKey",
+    "WOOL_SLABS: io.papermc.paper.registry.tag.TagKey",
+    "WOOL_STAIRS: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "BREWING_FUEL: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.PotionTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "DOUSES_FIRE: io.papermc.paper.registry.tag.TagKey",
+    "EXTINGUISHES_ENTITIES: io.papermc.paper.registry.tag.TagKey",
+    "HURTS_WATER_SENSITIVE_ENTITIES: io.papermc.paper.registry.tag.TagKey",
+    "REHYDRATES_AXOLOTLS: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.StructureTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ABANDONED_CAMP: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_BAMBOO_JUNGLE: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_BIRCH_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_CHERRY_GROVE: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_DAPPLED_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_FLOWER_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_PALE_GARDEN: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_SWAMP: io.papermc.paper.registry.tag.TagKey",
+    "ON_ABANDONED_CAMP_WINDSWEPT_FOREST: io.papermc.paper.registry.tag.TagKey",
+    "ON_ANCIENT_CITY_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_BURIED_TRIAL_CHAMBERS_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_DESERT_PYRAMID_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_JUNGLE_PYRAMID_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_MINESHAFT_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_OCEAN_MONUMENT_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_OCEAN_RUIN_WARM_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_SWAMP_HUT_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_WOODLAND_MANSION_MAPS: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "ON_JUNGLE_EXPLORER_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_OCEAN_EXPLORER_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_SWAMP_EXPLORER_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_TRIAL_CHAMBERS_MAPS: io.papermc.paper.registry.tag.TagKey",
+    "ON_WOODLAND_EXPLORER_MAPS: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.TimelineTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.TimelineKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.WorldClockKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryKey",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "DECORATED_POT_PATTERN: io.papermc.paper.registry.RegistryKey",
+    "TIMELINE: io.papermc.paper.registry.RegistryKey",
+    "WORLD_CLOCK: io.papermc.paper.registry.RegistryKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.world.chunk.ChunkGenerationState",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.world.Timeline",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.world.Timelines",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.world.WorldClock",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.world.WorldClocks",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.advancement.AdvancementDisplay",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getX(): float (modified)",
+    "getY(): float (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Biome",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "DAPPLED_FOREST: org.bukkit.block.Biome"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.BlockType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BLACK_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "BLACK_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "BLACK_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "BLACK_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "BLUE_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "BLUE_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "BLUE_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "BLUE_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "BROWN_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "BROWN_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "BROWN_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "BROWN_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "CYAN_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "CYAN_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "CYAN_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "CYAN_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "GRAY_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "GRAY_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "GRAY_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "GRAY_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "GREEN_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "GREEN_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "GREEN_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "GREEN_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "LIGHT_BLUE_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "LIGHT_BLUE_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "LIGHT_BLUE_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "LIGHT_BLUE_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "LIGHT_GRAY_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "LIGHT_GRAY_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "LIGHT_GRAY_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "LIGHT_GRAY_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "LIME_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "LIME_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "LIME_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "LIME_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "MAGENTA_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "MAGENTA_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "MAGENTA_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "MAGENTA_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "ORANGE_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "ORANGE_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "ORANGE_POPLAR_LEAVES: org.bukkit.block.BlockType$Typed",
+    "ORANGE_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "ORANGE_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "PINK_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "PINK_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "PINK_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "PINK_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "POPLAR_BUTTON: org.bukkit.block.BlockType$Typed",
+    "POPLAR_DOOR: org.bukkit.block.BlockType$Typed",
+    "POPLAR_FENCE: org.bukkit.block.BlockType$Typed",
+    "POPLAR_FENCE_GATE: org.bukkit.block.BlockType$Typed",
+    "POPLAR_HANGING_SIGN: org.bukkit.block.BlockType$Typed",
+    "POPLAR_LOG: org.bukkit.block.BlockType$Typed",
+    "POPLAR_PLANKS: org.bukkit.block.BlockType$Typed",
+    "POPLAR_PRESSURE_PLATE: org.bukkit.block.BlockType$Typed",
+    "POPLAR_SAPLING: org.bukkit.block.BlockType$Typed",
+    "POPLAR_SHELF: org.bukkit.block.BlockType$Typed",
+    "POPLAR_SIGN: org.bukkit.block.BlockType$Typed",
+    "POPLAR_SLAB: org.bukkit.block.BlockType$Typed",
+    "POPLAR_STAIRS: org.bukkit.block.BlockType$Typed",
+    "POPLAR_TRAPDOOR: org.bukkit.block.BlockType$Typed",
+    "POPLAR_WALL_HANGING_SIGN: org.bukkit.block.BlockType$Typed",
+    "POPLAR_WALL_SIGN: org.bukkit.block.BlockType$Typed",
+    "POPLAR_WOOD: org.bukkit.block.BlockType$Typed",
+    "POTTED_POPLAR_SAPLING: org.bukkit.block.BlockType$Typed",
+    "PURPLE_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "PURPLE_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "PURPLE_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "PURPLE_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "RED_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "RED_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "RED_POPLAR_LEAVES: org.bukkit.block.BlockType$Typed",
+    "RED_SHRUB: org.bukkit.block.BlockType$Typed",
+    "RED_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "RED_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "SHELF_MUSHROOM: org.bukkit.block.BlockType$Typed",
+    "STRAW_BED: org.bukkit.block.BlockType$Typed",
+    "STRIPPED_POPLAR_LOG: org.bukkit.block.BlockType$Typed",
+    "STRIPPED_POPLAR_WOOD: org.bukkit.block.BlockType$Typed",
+    "WHITE_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "WHITE_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "WHITE_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "WHITE_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "YELLOW_CONCRETE_SLAB: org.bukkit.block.BlockType$Typed",
+    "YELLOW_CONCRETE_STAIRS: org.bukkit.block.BlockType$Typed",
+    "YELLOW_POPLAR_LEAVES: org.bukkit.block.BlockType$Typed",
+    "YELLOW_WOOL_SLAB: org.bukkit.block.BlockType$Typed",
+    "YELLOW_WOOL_STAIRS: org.bukkit.block.BlockType$Typed",
+    "getInstrument(): org.bukkit.Instrument"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.AttachableDirectional",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.block.data.type.Grindstone",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.block.data.type.PinkPetals",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.ShelfMushroom",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.Switch",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.block.Sign",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isOperatorFeaturesAllowed(): boolean",
+    "setOperatorFeaturesAllowed(boolean)"
+   ],
+   "changed": [
+    "getColor(): org.bukkit.DyeColor (modified)",
+    "getLine(int): java.lang.String (modified)",
+    "getLines(): java.lang.String[] (modified)",
+    "isEditable(): boolean (modified)",
+    "isGlowingText(): boolean (modified)",
+    "line(int): net.kyori.adventure.text.Component (modified)",
+    "line(int, net.kyori.adventure.text.Component) (modified)",
+    "lines(): java.util.List (modified)",
+    "setColor(org.bukkit.DyeColor) (modified)",
+    "setEditable(boolean) (modified)",
+    "setGlowingText(boolean) (modified)",
+    "setLine(int, java.lang.String) (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "addRecipes(java.lang.Iterable): boolean",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.Structure, org.bukkit.map.MapCursor$Type): org.bukkit.inventory.ItemStack",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.Structure, org.bukkit.map.MapCursor$Type, int, boolean): org.bukkit.inventory.ItemStack",
+    "hasRecipe(org.bukkit.NamespacedKey): boolean",
+    "removeRecipes(java.lang.Iterable): boolean"
+   ],
+   "deprecated": [
+    "addRecipe(org.bukkit.inventory.Recipe, boolean): boolean",
+    "getPotionBrewer(): org.bukkit.potion.PotionBrewer [for removal]",
+    "removeRecipe(org.bukkit.NamespacedKey, boolean): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.Color",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "alpha(): int",
+    "blue(): int",
+    "green(): int",
+    "red(): int"
+   ]
+  },
+  {
+   "name": "org.bukkit.Effect",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CONSUME_EFFECT_TELEPORT: org.bukkit.Effect",
+    "DESTROY_BLOCK_WITH_SOUND: org.bukkit.Effect",
+    "DESTROY_PROGRESS: org.bukkit.Effect",
+    "DESTROY_PROGRESS_WITH_SOUND: org.bukkit.Effect",
+    "ENDERMAN_TELEPORT: org.bukkit.Effect",
+    "ENDER_DRAGON_EGG_TELEPORT: org.bukkit.Effect",
+    "INSTANT_POTION_SPLASH: org.bukkit.Effect",
+    "SHULKER_TELEPORT: org.bukkit.Effect",
+    "SPELL_POTION_SPLASH: org.bukkit.Effect"
+   ]
+  },
+  {
+   "name": "org.bukkit.enchantments.EnchantmentOffer",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "equals(java.lang.Object): boolean",
+    "hashCode(): int",
+    "rollEnchantmentOffers(org.bukkit.inventory.ItemStack, int, int, int): org.bukkit.enchantments.EnchantmentOffer[]"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.boat.PoplarBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.boat.PoplarChestBoat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Cushion",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Entity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "addAdditionalAlliedRule(net.kyori.adventure.key.Key, java.util.function.Predicate)",
+    "getAdditionalAlliedRules(): java.util.Map",
+    "getAirDrag(): float",
+    "getDefaultGravity(): double",
+    "getGravity(): double",
+    "getInvulnerableTime(): int",
+    "getWeapon(): org.bukkit.inventory.ItemStack",
+    "isAlliedTo(org.bukkit.entity.Entity): boolean",
+    "isInvulnerableTo(org.bukkit.damage.DamageSource): boolean",
+    "isMarkedInvulnerable(): boolean",
+    "removeAdditionalAlliedRule(net.kyori.adventure.key.Key)",
+    "removeAdditionalAlliedRule(net.kyori.adventure.key.Namespaced)",
+    "setInvulnerableTime(int)"
+   ],
+   "deprecated": [
+    "isInvulnerable(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CUSHION: org.bukkit.entity.EntityType",
+    "POPLAR_BOAT: org.bukkit.entity.EntityType",
+    "POPLAR_CHEST_BOAT: org.bukkit.entity.EntityType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.FishHook",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getMaxFishHookDistance(): float",
+    "setMaxFishHookDistance(float)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.HumanEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "canCriticalAttack(org.bukkit.entity.Entity): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "swingHand(org.bukkit.inventory.EquipmentSlot, io.papermc.paper.datacomponent.item.SwingAnimation)"
+   ],
+   "deprecated": [
+    "getRemoveWhenFarAway(): boolean",
+    "setRemoveWhenFarAway(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.memory.MemoryKey",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "IS_TEMPTED: org.bukkit.entity.memory.MemoryKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Mob",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isPersistenceRequired(): boolean",
+    "setPersistenceRequired(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSocketAddress(): java.net.SocketAddress",
+    "postEffects(): io.papermc.paper.entity.PlayerPostEffects",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, double, double, double, java.lang.Object, boolean, org.bukkit.Particle$RandomizationType)"
+   ],
+   "changed": [
+    "sendSignChange(org.bukkit.Location, java.lang.String[]) (modified)",
+    "sendSignChange(org.bukkit.Location, java.lang.String[], org.bukkit.DyeColor) (modified)",
+    "sendSignChange(org.bukkit.Location, java.lang.String[], org.bukkit.DyeColor, boolean) (modified)",
+    "sendSignChange(org.bukkit.Location, java.util.List) (modified)",
+    "sendSignChange(org.bukkit.Location, java.util.List, boolean) (modified)",
+    "sendSignChange(org.bukkit.Location, java.util.List, org.bukkit.DyeColor) (modified)",
+    "sendSignChange(org.bukkit.Location, java.util.List, org.bukkit.DyeColor, boolean) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, double, java.lang.Object, boolean) (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.EntityEffect",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BOAT_LAUNCH: org.bukkit.EntityEffect",
+    "BOAT_SINK: org.bukkit.EntityEffect"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.HandlerList",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "hasListeners(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.AsyncPlayerPreLoginEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.String, java.net.InetAddress, java.net.SocketAddress, java.util.UUID, boolean, com.destroystokyo.paper.profile.PlayerProfile, java.lang.String, io.papermc.paper.connection.PlayerLoginConnection)",
+    "getRawSocketAddress(): java.net.SocketAddress"
+   ],
+   "removed": [
+    "<init>(java.lang.String, java.net.InetAddress, java.net.InetAddress, java.util.UUID, boolean, com.destroystokyo.paper.profile.PlayerProfile, java.lang.String, io.papermc.paper.connection.PlayerLoginConnection)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerAnimationEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerLoginEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, java.lang.String, java.net.InetAddress, java.net.SocketAddress)",
+    "getRealSocketAddress(): java.net.SocketAddress"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerTakeLecternBookEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.inventory.LecternInventory, org.bukkit.block.Lectern)",
+    "getInventory(): org.bukkit.inventory.LecternInventory"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Lectern)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.server.ServerListPingEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.String, java.net.SocketAddress, java.lang.String, int)",
+    "<init>(java.lang.String, java.net.SocketAddress, java.lang.String, int, int)",
+    "<init>(java.lang.String, java.net.SocketAddress, net.kyori.adventure.text.Component, int)",
+    "<init>(java.lang.String, java.net.SocketAddress, net.kyori.adventure.text.Component, int, int)",
+    "getSocketAddress(): java.net.SocketAddress"
+   ],
+   "removed": [
+    "<init>(java.lang.String, java.net.InetAddress, java.lang.String, int)",
+    "<init>(java.lang.String, java.net.InetAddress, java.lang.String, int, int)",
+    "<init>(java.lang.String, java.net.InetAddress, net.kyori.adventure.text.Component, int)",
+    "<init>(java.lang.String, java.net.InetAddress, net.kyori.adventure.text.Component, int, int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.world.ClockTimeSkipEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(io.papermc.paper.world.WorldClock, org.bukkit.event.world.ClockTimeSkipEvent$SkipReason, long)",
+    "getClock(): io.papermc.paper.world.WorldClock"
+   ],
+   "removed": [
+    "<init>(org.bukkit.event.world.ClockTimeSkipEvent$SkipReason, long)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.world.TimeSkipEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.World, io.papermc.paper.world.WorldClock, org.bukkit.event.world.ClockTimeSkipEvent$SkipReason, long)"
+   ],
+   "removed": [
+    "<init>(org.bukkit.World, org.bukkit.event.world.ClockTimeSkipEvent$SkipReason, long)",
+    "getHandlerList(): org.bukkit.event.HandlerList",
+    "getHandlers(): org.bukkit.event.HandlerList"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.BiomeParameterPoint",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "deprecated": [
+    "getMaxContinentalness(): double [for removal]",
+    "getMaxDepth(): double [for removal]",
+    "getMaxErosion(): double [for removal]",
+    "getMaxHumidity(): double [for removal]",
+    "getMaxTemperature(): double [for removal]",
+    "getMaxWeirdness(): double [for removal]",
+    "getMinContinentalness(): double [for removal]",
+    "getMinDepth(): double [for removal]",
+    "getMinErosion(): double [for removal]",
+    "getMinHumidity(): double [for removal]",
+    "getMinTemperature(): double [for removal]",
+    "getMinWeirdness(): double [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.structure.Structure",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ABANDONED_CAMP_BAMBOO_JUNGLE: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_BIRCH_FOREST: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_CHERRY_GROVE: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_DAPPLED_FOREST: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_FLOWER_FOREST: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_FOREST: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_MEADOW: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_OLD_GROWTH_BIRCH_FOREST: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_OLD_GROWTH_PINE_TAIGA: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_OLD_GROWTH_SPRUCE_TAIGA: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_PALE_GARDEN: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_SAVANNA: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_SNOWY_TAIGA: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_SPARSE_JUNGLE: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_SWAMP: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_TAIGA: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_WINDSWEPT_FOREST: org.bukkit.generator.structure.Structure",
+    "ABANDONED_CAMP_WOODED_BADLANDS: org.bukkit.generator.structure.Structure"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.BrewingRecipe",
+   "status": "NEW",
+   "kind": "class",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.inventory.ItemType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ABANDONED_CAMP_MAP: org.bukkit.inventory.ItemType$Typed",
+    "BLACK_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "BLACK_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "BLACK_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "BLACK_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "BLACK_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "BLUE_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "BLUE_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "BLUE_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "BLUE_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "BLUE_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "BROWN_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "BROWN_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "BROWN_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "BROWN_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "BROWN_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "BURIED_ANCIENT_CITY_MAP: org.bukkit.inventory.ItemType$Typed",
+    "BURIED_MINESHAFT_MAP: org.bukkit.inventory.ItemType$Typed",
+    "BURIED_TREASURE_MAP: org.bukkit.inventory.ItemType$Typed",
+    "BURIED_TRIAL_CHAMBERS_MAP: org.bukkit.inventory.ItemType$Typed",
+    "CYAN_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "CYAN_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "CYAN_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "CYAN_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "CYAN_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "DESERT_PYRAMID_MAP: org.bukkit.inventory.ItemType$Typed",
+    "DESERT_VILLAGE_MAP: org.bukkit.inventory.ItemType$Typed",
+    "GRAY_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "GRAY_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "GRAY_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "GRAY_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "GRAY_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "GREEN_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "GREEN_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "GREEN_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "GREEN_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "GREEN_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "JUNGLE_PYRAMID_MAP: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_BLUE_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_BLUE_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_BLUE_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_BLUE_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_BLUE_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_GRAY_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_GRAY_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_GRAY_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_GRAY_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "LIGHT_GRAY_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "LIME_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "LIME_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "LIME_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "LIME_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "LIME_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "MAGENTA_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "MAGENTA_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "MAGENTA_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "MAGENTA_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "MAGENTA_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "OCEAN_MONUMENT_MAP: org.bukkit.inventory.ItemType$Typed",
+    "ORANGE_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "ORANGE_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "ORANGE_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "ORANGE_POPLAR_LEAVES: org.bukkit.inventory.ItemType$Typed",
+    "ORANGE_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "ORANGE_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "PINK_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "PINK_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "PINK_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "PINK_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "PINK_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "PLAINS_VILLAGE_MAP: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_BOAT: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_BUTTON: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_CHEST_BOAT: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_DOOR: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_FENCE: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_FENCE_GATE: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_HANGING_SIGN: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_LOG: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_PLANKS: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_PRESSURE_PLATE: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_SAPLING: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_SIGN: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_TRAPDOOR: org.bukkit.inventory.ItemType$Typed",
+    "POPLAR_WOOD: org.bukkit.inventory.ItemType$Typed",
+    "PURPLE_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "PURPLE_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "PURPLE_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "PURPLE_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "PURPLE_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "RED_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "RED_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "RED_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "RED_POPLAR_LEAVES: org.bukkit.inventory.ItemType$Typed",
+    "RED_SHRUB: org.bukkit.inventory.ItemType$Typed",
+    "RED_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "RED_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "SAVANNA_VILLAGE_MAP: org.bukkit.inventory.ItemType$Typed",
+    "SHELF_MUSHROOM: org.bukkit.inventory.ItemType$Typed",
+    "SNOWY_VILLAGE_MAP: org.bukkit.inventory.ItemType$Typed",
+    "STRAW_BED: org.bukkit.inventory.ItemType$Typed",
+    "STRIPPED_POPLAR_LOG: org.bukkit.inventory.ItemType$Typed",
+    "STRIPPED_POPLAR_WOOD: org.bukkit.inventory.ItemType$Typed",
+    "SWAMP_HUT_MAP: org.bukkit.inventory.ItemType$Typed",
+    "TAIGA_VILLAGE_MAP: org.bukkit.inventory.ItemType$Typed",
+    "WARM_OCEAN_RUINS_MAP: org.bukkit.inventory.ItemType$Typed",
+    "WHITE_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "WHITE_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "WHITE_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "WHITE_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "WHITE_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "WOODLAND_MANSION_MAP: org.bukkit.inventory.ItemType$Typed",
+    "YELLOW_CONCRETE_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "YELLOW_CONCRETE_STAIRS: org.bukkit.inventory.ItemType$Typed",
+    "YELLOW_CUSHION: org.bukkit.inventory.ItemType$Typed",
+    "YELLOW_POPLAR_LEAVES: org.bukkit.inventory.ItemType$Typed",
+    "YELLOW_WOOL_SLAB: org.bukkit.inventory.ItemType$Typed",
+    "YELLOW_WOOL_STAIRS: org.bukkit.inventory.ItemType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.MapMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getLocationName(): java.lang.String (modified)",
+    "hasLocationName(): boolean (modified)",
+    "setLocationName(java.lang.String) (modified)"
+   ],
+   "deprecated": [
+    "getColor(): org.bukkit.Color",
+    "hasColor(): boolean",
+    "setColor(org.bukkit.Color)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.view.MerchantView",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "updateRecipes()"
+   ]
+  },
+  {
+   "name": "org.bukkit.loot.LootTables",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ABANDONED_CAMP_BARREL: org.bukkit.loot.LootTables",
+    "ABANDONED_CAMP_COMMON_CHEST: org.bukkit.loot.LootTables",
+    "ABANDONED_CAMP_SECRET_CHEST: org.bukkit.loot.LootTables",
+    "TILL_ROOTED_DIRT: org.bukkit.loot.LootTables"
+   ]
+  },
+  {
+   "name": "org.bukkit.map.MapCursor$Type",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ABANDONED_CAMP: org.bukkit.map.MapCursor$Type",
+    "ANCIENT_CITY: org.bukkit.map.MapCursor$Type",
+    "DESERT_PYRAMID: org.bukkit.map.MapCursor$Type",
+    "MINESHAFT: org.bukkit.map.MapCursor$Type",
+    "OCEAN_RUIN_WARM: org.bukkit.map.MapCursor$Type"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ABANDONED_CAMP_MAP: org.bukkit.Material",
+    "BLACK_CONCRETE_SLAB: org.bukkit.Material",
+    "BLACK_CONCRETE_STAIRS: org.bukkit.Material",
+    "BLACK_CUSHION: org.bukkit.Material",
+    "BLACK_WOOL_SLAB: org.bukkit.Material",
+    "BLACK_WOOL_STAIRS: org.bukkit.Material",
+    "BLUE_CONCRETE_SLAB: org.bukkit.Material",
+    "BLUE_CONCRETE_STAIRS: org.bukkit.Material",
+    "BLUE_CUSHION: org.bukkit.Material",
+    "BLUE_WOOL_SLAB: org.bukkit.Material",
+    "BLUE_WOOL_STAIRS: org.bukkit.Material",
+    "BROWN_CONCRETE_SLAB: org.bukkit.Material",
+    "BROWN_CONCRETE_STAIRS: org.bukkit.Material",
+    "BROWN_CUSHION: org.bukkit.Material",
+    "BROWN_WOOL_SLAB: org.bukkit.Material",
+    "BROWN_WOOL_STAIRS: org.bukkit.Material",
+    "BURIED_ANCIENT_CITY_MAP: org.bukkit.Material",
+    "BURIED_MINESHAFT_MAP: org.bukkit.Material",
+    "BURIED_TREASURE_MAP: org.bukkit.Material",
+    "BURIED_TRIAL_CHAMBERS_MAP: org.bukkit.Material",
+    "CYAN_CONCRETE_SLAB: org.bukkit.Material",
+    "CYAN_CONCRETE_STAIRS: org.bukkit.Material",
+    "CYAN_CUSHION: org.bukkit.Material",
+    "CYAN_WOOL_SLAB: org.bukkit.Material",
+    "CYAN_WOOL_STAIRS: org.bukkit.Material",
+    "DESERT_PYRAMID_MAP: org.bukkit.Material",
+    "DESERT_VILLAGE_MAP: org.bukkit.Material",
+    "GRAY_CONCRETE_SLAB: org.bukkit.Material",
+    "GRAY_CONCRETE_STAIRS: org.bukkit.Material",
+    "GRAY_CUSHION: org.bukkit.Material",
+    "GRAY_WOOL_SLAB: org.bukkit.Material",
+    "GRAY_WOOL_STAIRS: org.bukkit.Material",
+    "GREEN_CONCRETE_SLAB: org.bukkit.Material",
+    "GREEN_CONCRETE_STAIRS: org.bukkit.Material",
+    "GREEN_CUSHION: org.bukkit.Material",
+    "GREEN_WOOL_SLAB: org.bukkit.Material",
+    "GREEN_WOOL_STAIRS: org.bukkit.Material",
+    "JUNGLE_PYRAMID_MAP: org.bukkit.Material",
+    "LIGHT_BLUE_CONCRETE_SLAB: org.bukkit.Material",
+    "LIGHT_BLUE_CONCRETE_STAIRS: org.bukkit.Material",
+    "LIGHT_BLUE_CUSHION: org.bukkit.Material",
+    "LIGHT_BLUE_WOOL_SLAB: org.bukkit.Material",
+    "LIGHT_BLUE_WOOL_STAIRS: org.bukkit.Material",
+    "LIGHT_GRAY_CONCRETE_SLAB: org.bukkit.Material",
+    "LIGHT_GRAY_CONCRETE_STAIRS: org.bukkit.Material",
+    "LIGHT_GRAY_CUSHION: org.bukkit.Material",
+    "LIGHT_GRAY_WOOL_SLAB: org.bukkit.Material",
+    "LIGHT_GRAY_WOOL_STAIRS: org.bukkit.Material",
+    "LIME_CONCRETE_SLAB: org.bukkit.Material",
+    "LIME_CONCRETE_STAIRS: org.bukkit.Material",
+    "LIME_CUSHION: org.bukkit.Material",
+    "LIME_WOOL_SLAB: org.bukkit.Material",
+    "LIME_WOOL_STAIRS: org.bukkit.Material",
+    "MAGENTA_CONCRETE_SLAB: org.bukkit.Material",
+    "MAGENTA_CONCRETE_STAIRS: org.bukkit.Material",
+    "MAGENTA_CUSHION: org.bukkit.Material",
+    "MAGENTA_WOOL_SLAB: org.bukkit.Material",
+    "MAGENTA_WOOL_STAIRS: org.bukkit.Material",
+    "OCEAN_MONUMENT_MAP: org.bukkit.Material",
+    "ORANGE_CONCRETE_SLAB: org.bukkit.Material",
+    "ORANGE_CONCRETE_STAIRS: org.bukkit.Material",
+    "ORANGE_CUSHION: org.bukkit.Material",
+    "ORANGE_POPLAR_LEAVES: org.bukkit.Material",
+    "ORANGE_WOOL_SLAB: org.bukkit.Material",
+    "ORANGE_WOOL_STAIRS: org.bukkit.Material",
+    "PINK_CONCRETE_SLAB: org.bukkit.Material",
+    "PINK_CONCRETE_STAIRS: org.bukkit.Material",
+    "PINK_CUSHION: org.bukkit.Material",
+    "PINK_WOOL_SLAB: org.bukkit.Material",
+    "PINK_WOOL_STAIRS: org.bukkit.Material",
+    "PLAINS_VILLAGE_MAP: org.bukkit.Material",
+    "POPLAR_BOAT: org.bukkit.Material",
+    "POPLAR_BUTTON: org.bukkit.Material",
+    "POPLAR_CHEST_BOAT: org.bukkit.Material",
+    "POPLAR_DOOR: org.bukkit.Material",
+    "POPLAR_FENCE: org.bukkit.Material",
+    "POPLAR_FENCE_GATE: org.bukkit.Material",
+    "POPLAR_HANGING_SIGN: org.bukkit.Material",
+    "POPLAR_LOG: org.bukkit.Material",
+    "POPLAR_PLANKS: org.bukkit.Material",
+    "POPLAR_PRESSURE_PLATE: org.bukkit.Material",
+    "POPLAR_SAPLING: org.bukkit.Material",
+    "POPLAR_SHELF: org.bukkit.Material",
+    "POPLAR_SIGN: org.bukkit.Material",
+    "POPLAR_SLAB: org.bukkit.Material",
+    "POPLAR_STAIRS: org.bukkit.Material",
+    "POPLAR_TRAPDOOR: org.bukkit.Material",
+    "POPLAR_WALL_HANGING_SIGN: org.bukkit.Material",
+    "POPLAR_WALL_SIGN: org.bukkit.Material",
+    "POPLAR_WOOD: org.bukkit.Material",
+    "POTTED_POPLAR_SAPLING: org.bukkit.Material",
+    "PURPLE_CONCRETE_SLAB: org.bukkit.Material",
+    "PURPLE_CONCRETE_STAIRS: org.bukkit.Material",
+    "PURPLE_CUSHION: org.bukkit.Material",
+    "PURPLE_WOOL_SLAB: org.bukkit.Material",
+    "PURPLE_WOOL_STAIRS: org.bukkit.Material",
+    "RED_CONCRETE_SLAB: org.bukkit.Material",
+    "RED_CONCRETE_STAIRS: org.bukkit.Material",
+    "RED_CUSHION: org.bukkit.Material",
+    "RED_POPLAR_LEAVES: org.bukkit.Material",
+    "RED_SHRUB: org.bukkit.Material",
+    "RED_WOOL_SLAB: org.bukkit.Material",
+    "RED_WOOL_STAIRS: org.bukkit.Material",
+    "SAVANNA_VILLAGE_MAP: org.bukkit.Material",
+    "SHELF_MUSHROOM: org.bukkit.Material",
+    "SNOWY_VILLAGE_MAP: org.bukkit.Material",
+    "STRAW_BED: org.bukkit.Material",
+    "STRIPPED_POPLAR_LOG: org.bukkit.Material",
+    "STRIPPED_POPLAR_WOOD: org.bukkit.Material",
+    "SWAMP_HUT_MAP: org.bukkit.Material",
+    "TAIGA_VILLAGE_MAP: org.bukkit.Material",
+    "WARM_OCEAN_RUINS_MAP: org.bukkit.Material",
+    "WHITE_CONCRETE_SLAB: org.bukkit.Material",
+    "WHITE_CONCRETE_STAIRS: org.bukkit.Material",
+    "WHITE_CUSHION: org.bukkit.Material",
+    "WHITE_WOOL_SLAB: org.bukkit.Material",
+    "WHITE_WOOL_STAIRS: org.bukkit.Material",
+    "WOODLAND_MANSION_MAP: org.bukkit.Material",
+    "YELLOW_CONCRETE_SLAB: org.bukkit.Material",
+    "YELLOW_CONCRETE_STAIRS: org.bukkit.Material",
+    "YELLOW_CUSHION: org.bukkit.Material",
+    "YELLOW_POPLAR_LEAVES: org.bukkit.Material",
+    "YELLOW_WOOL_SLAB: org.bukkit.Material",
+    "YELLOW_WOOL_STAIRS: org.bukkit.Material"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ORANGE_POPLAR_LEAVES: org.bukkit.Particle",
+    "RED_POPLAR_LEAVES: org.bukkit.Particle",
+    "YELLOW_POPLAR_LEAVES: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle$RandomizationType",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.persistence.PersistentDataContainer",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "remove(io.papermc.paper.persistence.PersistentDataKey)",
+    "set(io.papermc.paper.persistence.PersistentDataKey, java.lang.Object)"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionBrewer",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "deprecated": [
+    "addPotionMix(io.papermc.paper.potion.PotionMix) [for removal]",
+    "removePotionMix(org.bukkit.NamespacedKey) [for removal]",
+    "resetPotionMixes() [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectType",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "getCategory(): org.bukkit.potion.PotionEffectTypeCategory"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectTypeCategory",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "addRecipes(java.lang.Iterable): boolean",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.Structure, org.bukkit.map.MapCursor$Type): org.bukkit.inventory.ItemStack",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.Structure, org.bukkit.map.MapCursor$Type, int, boolean): org.bukkit.inventory.ItemStack",
+    "hasRecipe(org.bukkit.NamespacedKey): boolean",
+    "removeRecipes(java.lang.Iterable): boolean"
+   ],
+   "changed": [
+    "addRecipe(org.bukkit.inventory.Recipe): boolean (modified)",
+    "removeRecipe(org.bukkit.NamespacedKey): boolean (modified)"
+   ],
+   "deprecated": [
+    "addRecipe(org.bukkit.inventory.Recipe, boolean): boolean",
+    "getPotionBrewer(): org.bukkit.potion.PotionBrewer [for removal]",
+    "removeRecipe(org.bukkit.NamespacedKey, boolean): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BLOCK_POPLAR_LEAVES_AMBIENT: org.bukkit.Sound",
+    "BLOCK_POPLAR_LEAVES_BREAK: org.bukkit.Sound",
+    "BLOCK_POPLAR_LEAVES_FALL: org.bukkit.Sound",
+    "BLOCK_POPLAR_LEAVES_HIT: org.bukkit.Sound",
+    "BLOCK_POPLAR_LEAVES_PLACE: org.bukkit.Sound",
+    "BLOCK_POPLAR_LEAVES_STEP: org.bukkit.Sound",
+    "BLOCK_RED_SHRUB_BREAK: org.bukkit.Sound",
+    "BLOCK_RED_SHRUB_PLACE: org.bukkit.Sound",
+    "BLOCK_SHELF_MUSHROOM_BOUNCE: org.bukkit.Sound",
+    "BLOCK_SHELF_MUSHROOM_BREAK: org.bukkit.Sound",
+    "BLOCK_SHELF_MUSHROOM_FALL: org.bukkit.Sound",
+    "BLOCK_SHELF_MUSHROOM_PLACE: org.bukkit.Sound",
+    "BLOCK_SHELF_MUSHROOM_STEP: org.bukkit.Sound",
+    "BLOCK_STRAW_BED_BREAK: org.bukkit.Sound",
+    "BLOCK_STRAW_BED_BREAK_LEAVE: org.bukkit.Sound",
+    "BLOCK_STRAW_BED_FALL: org.bukkit.Sound",
+    "BLOCK_STRAW_BED_HIT: org.bukkit.Sound",
+    "BLOCK_STRAW_BED_PLACE: org.bukkit.Sound",
+    "BLOCK_STRAW_BED_STEP: org.bukkit.Sound",
+    "ENTITY_CUSHION_BREAK: org.bukkit.Sound",
+    "ENTITY_CUSHION_GET_UP: org.bukkit.Sound",
+    "ENTITY_CUSHION_PLACE: org.bukkit.Sound",
+    "ENTITY_CUSHION_SIT: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Statistic",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "SLEEP_IN_STRAW_BED: org.bukkit.Statistic"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BLOCKS_DOLPHIN_JUMP: org.bukkit.Tag",
+    "BLOCKS_FLUID_FLOW: org.bukkit.Tag",
+    "BLOCKS_LAVA_FIRE_SPREAD: org.bukkit.Tag",
+    "BLOCKS_MOTION: org.bukkit.Tag",
+    "BLOCKS_MOTION_IN_HEIGHTMAP: org.bukkit.Tag",
+    "BLOCKS_MOTION_IN_HEIGHTMAP_NO_LEAVES: org.bukkit.Tag",
+    "BLOCKS_MOTION_NO_LEAVES: org.bukkit.Tag",
+    "CANNOT_PLACE_BASALT_PILLAR_ON: org.bukkit.Tag",
+    "CATS_CAN_LIE_ON: org.bukkit.Tag",
+    "CATS_CAN_SIT_ON: org.bukkit.Tag",
+    "CAT_DOES_NOT_TELEPORT_TO: org.bukkit.Tag",
+    "CAUSES_SUFFOCATION: org.bukkit.Tag",
+    "CONCRETE_SLABS: org.bukkit.Tag",
+    "CONCRETE_STAIRS: org.bukkit.Tag",
+    "CONDUIT_EFFECT_BLOCK: org.bukkit.Tag",
+    "CONVERTIBLE_TO_MUD: org.bukkit.Tag",
+    "CUSHION_USES_COLLISION_SHAPE: org.bukkit.Tag",
+    "DANGEROUS_FOR_TELEPORTATION: org.bukkit.Tag",
+    "ENDERMAN_DOES_NOT_TELEPORT_TO: org.bukkit.Tag",
+    "ENTITIES_CAN_TELEPORT_TO: org.bukkit.Tag",
+    "ENTITY_TYPES_CANNOT_BE_DISMOUNTED_BY_ITEM_USAGE: org.bukkit.Tag",
+    "FLUIDS_AXOLOTL_TRIES_TO_FIND: org.bukkit.Tag",
+    "FLUIDS_DOLPHIN_TRIES_TO_FIND: org.bukkit.Tag",
+    "FLUIDS_ENTITY_FLOATABLE: org.bukkit.Tag",
+    "FLUIDS_FROG_TRIES_TO_FIND_LAND_NEAR: org.bukkit.Tag",
+    "HEIGHT_SPECIFIC_ORE_REPLACEABLES: org.bukkit.Tag",
+    "ICE_MELTS_WHEN_DESTROYED_ABOVE: org.bukkit.Tag",
+    "ITEMS_BREWING_POTION_INPUTS: org.bukkit.Tag",
+    "ITEMS_CLONABLE_MAPS: org.bukkit.Tag",
+    "ITEMS_CONCRETE_SLABS: org.bukkit.Tag",
+    "ITEMS_CONCRETE_STAIRS: org.bukkit.Tag",
+    "ITEMS_CUSHIONS: org.bukkit.Tag",
+    "ITEMS_DOUSES_CAMPFIRES: org.bukkit.Tag",
+    "ITEMS_EXTENDABLE_MAPS: org.bukkit.Tag",
+    "ITEMS_FURNACE_FUEL_BOTTOM_TAKEABLE: org.bukkit.Tag",
+    "ITEMS_MUSHROOMS: org.bukkit.Tag",
+    "ITEMS_ORES: org.bukkit.Tag",
+    "ITEMS_POPLAR_LOGS: org.bukkit.Tag",
+    "ITEMS_WOOL_SLABS: org.bukkit.Tag",
+    "ITEMS_WOOL_STAIRS: org.bukkit.Tag",
+    "NETHER_PORTAL_FRAME: org.bukkit.Tag",
+    "ORES: org.bukkit.Tag",
+    "POPLAR_LOGS: org.bukkit.Tag",
+    "REQUIRED_FOR_POPLAR_LEAF_AMBIENCE: org.bukkit.Tag",
+    "SCULK_GROWTH_INHIBITORS: org.bukkit.Tag",
+    "SHULKER_DOES_NOT_TELEPORT_TO: org.bukkit.Tag",
+    "SKULLS: org.bukkit.Tag",
+    "SPEEDS_UP_ZOMBIE_VILLAGER_CURING: org.bukkit.Tag",
+    "TURNS_INTO_DIRT_PATH: org.bukkit.Tag",
+    "TURNS_INTO_FARMLAND: org.bukkit.Tag",
+    "UNCARVABLE: org.bukkit.Tag",
+    "VILLAGERS_CAN_SLEEP_ON_BED: org.bukkit.Tag",
+    "VILLAGER_BABIES_CAN_JUMP_ON_BED: org.bukkit.Tag",
+    "WASHED_AWAY_BY_FLUIDS: org.bukkit.Tag",
+    "WOOL_SLABS: org.bukkit.Tag",
+    "WOOL_STAIRS: org.bukkit.Tag"
+   ],
+   "removed": [
+    "ITEMS_BREWING_FUEL: org.bukkit.Tag",
+    "NETHER_CARVER_REPLACEABLES: org.bukkit.Tag",
+    "OVERWORLD_CARVER_REPLACEABLES: org.bukkit.Tag"
+   ],
+   "deprecated": [
+    "CONVERTABLE_TO_MUD: org.bukkit.Tag [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.tag.DamageTypeTags",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BYPASSES_COOLDOWN: org.bukkit.Tag",
+    "NO_WOLF_RETALIATION: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.TreeType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ORANGE_POPLAR: org.bukkit.TreeType",
+    "RED_POPLAR: org.bukkit.TreeType",
+    "YELLOW_POPLAR: org.bukkit.TreeType"
+   ]
+  },
+  {
+   "name": "org.bukkit.Warning",
+   "status": "MODIFIED",
+   "kind": "annotation",
+   "added": [
+    "propagate(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getChunkGenerationState(int, int): io.papermc.paper.world.chunk.ChunkGenerationState",
+    "getChunkGenerationStateAsync(int, int): java.util.concurrent.CompletableFuture",
+    "getClockRate(io.papermc.paper.world.WorldClock): float",
+    "getDefaultClock(): io.papermc.paper.world.WorldClock",
+    "getFullTime(io.papermc.paper.world.WorldClock): long",
+    "isClockPaused(io.papermc.paper.world.WorldClock): boolean",
+    "setClockPaused(io.papermc.paper.world.WorldClock, boolean)",
+    "setClockRate(io.papermc.paper.world.WorldClock, float)",
+    "setFullTime(io.papermc.paper.world.WorldClock, long)",
+    "spawnParticle(org.bukkit.Particle, java.util.List, org.bukkit.entity.Player, double, double, double, int, double, double, double, double, double, double, java.lang.Object, boolean, org.bukkit.Particle$RandomizationType)"
+   ],
+   "changed": [
+    "spawnParticle(org.bukkit.Particle, java.util.List, org.bukkit.entity.Player, double, double, double, int, double, double, double, double, java.lang.Object, boolean) (modified)"
+   ]
+  }
+ ]
+}

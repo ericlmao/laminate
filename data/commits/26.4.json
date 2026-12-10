@@ -1,0 +1,128 @@
+[
+ {
+  "sha": "8e3e4c95a16a56368d7c466a7225ca67d4e40a97",
+  "build": 50,
+  "channel": "ALPHA",
+  "time": "2026-12-08T16:06:18Z",
+  "title": "26.4",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c3abe94033752365c5fab47b26b11fc5ec619d51",
+  "build": 51,
+  "channel": "ALPHA",
+  "time": "2026-12-08T17:40:56Z",
+  "title": "Fix SoundGroup Commodore handling",
+  "body": "Fixes #14547",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "508c74eeb2a35e04b2d99ac121168576e0658bac",
+  "build": 52,
+  "channel": "ALPHA",
+  "time": "2026-12-08T19:28:43Z",
+  "title": "Fix commands packet default requirement",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "e19204b11f08d5f3d88638dba37fe7fa3f7e8b0b",
+  "build": 53,
+  "channel": "ALPHA",
+  "time": "2026-12-08T20:29:36Z",
+  "title": "Update Moonrise (#14550)",
+  "pr": 14550,
+  "author": "Owen",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "b17adf15951081b0f622469703ec75980a93a29c",
+  "build": 54,
+  "channel": "ALPHA",
+  "time": "2026-12-09T12:37:51Z",
+  "title": "Add InventoryViewBuilder#validator (#14526)",
+  "pr": 14526,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/inventory/view/builder/InventoryViewBuilder.java",
+   "paper-api/src/main/java/org/bukkit/inventory/view/builder/LocationInventoryViewBuilder.java",
+   "paper-api/src/main/java/org/bukkit/inventory/view/builder/MerchantInventoryViewBuilder.java"
+  ]
+ },
+ {
+  "sha": "2ce32de6d04d067fe4e61ba127aa6e21b806dc9f",
+  "build": 55,
+  "channel": "ALPHA",
+  "time": "2026-12-09T13:13:07Z",
+  "title": "Add TradeResultUpdateEvent (#14527)",
+  "pr": 14527,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/event/inventory/TradeResultUpdateEvent.java"
+  ]
+ },
+ {
+  "sha": "a2acc6350fe59f70108d09da393a08a823e8b6ae",
+  "build": 56,
+  "channel": "ALPHA",
+  "time": "2026-12-09T13:24:13Z",
+  "title": "Improvement LootContext API (#12778)",
+  "body": "Co-authored-by: Doc <git@mrdoc.dev>",
+  "pr": 12778,
+  "author": "Jake Potrebic",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/loot/LootContextKey.java",
+   "paper-api/src/main/java/io/papermc/paper/loot/LootContextKeyImpl.java",
+   "paper-api/src/main/java/io/papermc/paper/loot/LootContextKeys.java",
+   "paper-api/src/main/java/io/papermc/paper/loot/package-info.java",
+   "paper-api/src/main/java/org/bukkit/loot/LootContext.java",
+   "paper-api/src/main/java/org/bukkit/loot/LootTable.java",
+   "paper-api/src/main/java/org/bukkit/loot/LootTables.java",
+   "paper-api/src/main/java/org/bukkit/loot/Lootable.java",
+   "paper-api/src/main/java/org/bukkit/loot/package-info.java"
+  ]
+ },
+ {
+  "sha": "d4dd350f66a5873a8105dacbf086fcec0021d44c",
+  "build": 57,
+  "channel": "ALPHA",
+  "time": "2026-12-09T13:46:45Z",
+  "title": "Apply config for disable explosion knockback (#14548)",
+  "pr": 14548,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "7996df60fb97528cfc4ead66e5798306c4208019",
+  "build": 58,
+  "channel": "ALPHA",
+  "time": "2026-12-10T00:14:41Z",
+  "title": "Fix advancement progress loss on updateResources (#14546)",
+  "pr": 14546,
+  "author": "KioProject",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ }
+]

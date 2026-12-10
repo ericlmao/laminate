@@ -1,0 +1,2156 @@
+[
+ {
+  "id": 14,
+  "time": "2018-07-22T05:31:08.731Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c025f19c314f1f948016a8626e5793d133e3e173",
+    "time": "2018-07-22T05:30:37Z",
+    "message": "because upstream force pushed... lets try again"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2018-07-22T17:11:50.402Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4b66f1978dfe8c180ae560e75d17518d932beee3",
+    "time": "2018-07-22T17:10:15Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2018-07-22T22:48:11.195Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4dd6ddb86b9cc27e0cbd42d1f7baf6675914360a",
+    "time": "2018-07-22T22:46:13Z",
+    "message": "Re-add block inlining - Closes #1229\nAlso reordered MC Utils to be higher up"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2018-07-22T23:04:21.234Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9a279b3947d1f71e6a78d3b21f2adbbd58a50d9a",
+    "time": "2018-07-22T23:03:54Z",
+    "message": "Re-add Optimize Hoppers patch"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2018-07-22T23:53:31.353Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "643187e289f436dfa2d5018202b1253259a3acdf",
+    "time": "2018-07-22T23:53:01Z",
+    "message": "Fix spawn loading percentages"
+   },
+   {
+    "sha": "b801b4baa89aa3afa4d29a3b2a93876df302bd72",
+    "time": "2018-07-22T23:39:56Z",
+    "message": "Fix Chest open/close animations"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2018-07-23T01:26:21.577Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dda43c2566fe46e7ba3948e5ec0727683ccd3fdf",
+    "time": "2018-07-23T01:25:48Z",
+    "message": "Don't save Proto Chunks\nThese chunks are unfinished, and waste cpu time saving these unfinished\nchunks. the loadChunk method refuses to acknoledge they exists, and will\nrestart a new chunk generation process to begin with, so saving them\nserves no benefit."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2018-07-23T02:34:16.711Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6e3ef06255722faf39a7e908f2f248cb21125f23",
+    "time": "2018-07-23T02:33:43Z",
+    "message": "Remove debug that got left in proto chunk change last build"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2018-07-23T08:45:27.707Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aad194a32ec20310e3ca1f22f4f94652161ba3b7",
+    "time": "2018-07-23T08:44:57Z",
+    "message": "Update B/CB/S"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2018-07-23T09:27:22.823Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "12b0bf79832042c6183ed88d38241a5b16a8fdbc",
+    "time": "2018-07-23T09:25:03Z",
+    "message": "Avoid ArithmeticException should server be stopped before worlds are\nloaded\nOur changes for the spawn radius have the potential to throw an\nArithmeticException should the server be stopped before we've loaded\nworlds, we check if the server is running earlier to check if we should\neven consider attempting to load chunks, which would cause us to, 1) not\nload chunks anyways, as we're disabled; 2) throw an ArithmeticException\ndue to us expecting that we're going to be loading more than 0 chunks."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2018-07-23T17:21:43.913Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4608731dcac011cbb8ef9844b41c8af8987eafb9",
+    "time": "2018-07-23T17:21:07Z",
+    "message": "Update S\nAlso drop a few patches which are no longer needed/already merged in."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2018-07-23T23:45:29.790Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2c2b45ddb98273c55ce0d1b4003bebe0d211b1d1",
+    "time": "2018-07-23T23:41:41Z",
+    "message": "Fix a concurrency issue with chunk scheduler\nIt's possible we won't hit this on the servers current state since\nnothing is async, but we are working towards that.\nI experienced a crash due to this code during my work."
+   },
+   {
+    "sha": "433c56c2d370c7920623378db7af46eeaf9942cd",
+    "time": "2018-07-23T23:41:29Z",
+    "message": "Fix memory leak in proto chunk change"
+   },
+   {
+    "sha": "9a17bddf127d5e84dc3c12c3b2ffeb4efd8350b5",
+    "time": "2018-07-23T23:41:14Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2018-07-24T00:18:39.870Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "56d4a0e1fef7d74a57008423bb19999b2904bfb5",
+    "time": "2018-07-24T00:16:48Z",
+    "message": "rebuild patch and delete unused"
+   },
+   {
+    "sha": "0069113b2e7e1a0d914011afe2a6ded58db81d0f",
+    "time": "2018-07-23T17:10:06Z",
+    "message": "Put the decompile fixes into MC Dev Fixes patch"
+   },
+   {
+    "sha": "608b5e52353523c579c0467cb2ee0f91106108d6",
+    "time": "2018-07-23T16:58:48Z",
+    "message": "Optimize RegistryID.c()\nFixes #1253"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2018-07-24T00:23:29.881Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0fbf3e775d35b78478690994041a0b0e63027ac9",
+    "time": "2018-07-23T14:04:03Z",
+    "message": "Re-add Option to prevent armor stands from doing entity lookups\nRemove old patch"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2018-07-24T00:30:44.898Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c2d29a73aca6f5a9171947766599631dfc03a7d2",
+    "time": "2018-07-21T07:00:31Z",
+    "message": "PlayerElytraBoostEvent"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2018-07-24T00:34:34.907Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b3f73074b3a74912d1fd582f4fbba160c7418f3d",
+    "time": "2018-07-24T00:32:40Z",
+    "message": "Licensing stuff\nI agree to license all of my current and future Paper changes under the\nMIT license."
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2018-07-24T03:01:20.264Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "166eb8b489c3844fdb23985bc29f7d58fffb572c",
+    "time": "2018-07-24T03:00:57Z",
+    "message": "Update upstream"
+   },
+   {
+    "sha": "29e39cbbc1abde1651bacab122b2cdd796f8b1d4",
+    "time": "2018-07-24T01:05:04Z",
+    "message": "[CI-SKIP] Add Self to MIT List (#1262)\nApparently I wasn't already on this list.."
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2018-07-24T03:21:15.311Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d155366b5420147429817f3cce515518bcbdcf58",
+    "time": "2018-07-24T02:55:27Z",
+    "message": "Add some debug for entity slices\nIf we find any entity in an unexpected state, log it so we can discover \nwhat potentially put it in that state to relate to issue #1223"
+   },
+   {
+    "sha": "ba80c7e58054944018612c415d17e7425d5d07e3",
+    "time": "2018-07-24T02:54:52Z",
+    "message": "Mark chunk dirty on entity changes\nThis is to hopefully help avoid any chunk saving entity issues. Marks\nthe chunk that it NEEDS to be saved, ensuring the latest state gets\nsaved."
+   },
+   {
+    "sha": "9ec7ffa358eb8193cbddab6e3536820552002e80",
+    "time": "2018-07-24T02:54:43Z",
+    "message": "Reduce and improve dupe uuid resolve message"
+   },
+   {
+    "sha": "5c4367f9d3e94751266c6f5640fef47a9a8a8baf",
+    "time": "2018-07-24T02:50:47Z",
+    "message": "Add more entity debug info"
+   },
+   {
+    "sha": "009031a21f41ff1bb31c4391ac4d2af69d8031fa",
+    "time": "2018-07-24T01:09:25Z",
+    "message": "Bring some 1.13 authors to master"
+   },
+   {
+    "sha": "7dd5837dd00436339a68e4412e71f7e677fd7cb8",
+    "time": "2018-07-21T17:17:54Z",
+    "message": "Fixed more stuff"
+   },
+   {
+    "sha": "09f013532aa4a80b8322bb500c77797f0a3894e6",
+    "time": "2018-07-21T15:54:52Z",
+    "message": "Remove unsed method"
+   },
+   {
+    "sha": "e5ea4656b23a82abca04d6dc20e478ed46983bf3",
+    "time": "2018-07-21T15:22:10Z",
+    "message": "Extend player profile API to support skin changes\nAdded code that refreshes the player's skin by sending packets with a\nspecial order, telling the client to respawn the player and re-apply the\ngame profile"
+   },
+   {
+    "sha": "e67d55d00d990e222edd03036743351239cb51cf",
+    "time": "2018-07-21T14:17:59Z",
+    "message": "Extend player profile API to support skin changes\nAdded code that refreshes the player's skin by sending packets with a\nspecial order, telling the client to respawn the player and re-apply the\ngame profile"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2018-07-24T03:50:50.383Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "84d229cd2942b1cf917c3c42b68dbaba0d1d049d",
+    "time": "2018-07-24T03:50:09Z",
+    "message": "Optimize Region File Cache\nCraftBukkit added synchronization to read and write methods. This adds \nmuch more contention on this object for accessing region files, as the\nentire read and write of NBT data is now a blocking operation.\nThis causes issues when something then simply needs to check if a chunk\nexists on the main thread, causing a block...\nHowever, this synchronization was unnecessary, because there is already \nenough synchronization done to keep things safe\n1) Obtaining a Region File: Those methods are still static synchronized.\n  Meaning we can safely obtain a Region File concurrently.\n2) RegionFile data access: Methods reading and manipulating data from\n  a region file are also marked synchronized, ensuring that no 2\nprocesses\n  are reading or writing data at the same time.\n3) Checking a region file for chunkExists: getOffset is also\nsynchronized\n  ensuring that even if a chunk is currently being written, it will be\nsafe.\nBy removing these synchronizations, we reduce the locking to only when\ndata is being write or read.\nGZIP compression and NBT Buffer creation will no longer be part of the \nsynchronized context, reducing lock times.\nUltimately: This brings us back to Vanilla, which has had no indication\nof region file loss.\nCloses #1260"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2018-07-24T04:48:30.520Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "480011c529b478f2a7f9a9a2fcbc3d7396147d10",
+    "time": "2018-07-24T04:48:07Z",
+    "message": "restore uuid to Entity.toString"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2018-07-25T00:53:53.301Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0e5e60c1d88bb33d7b7a2fed02513799613d71fc",
+    "time": "2018-07-25T00:53:26Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2018-07-25T01:39:48.444Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "af561492ab5bf3470bb9529a895c2730f454b7e4",
+    "time": "2018-07-25T01:39:30Z",
+    "message": "Fix broken block iteration (#1269)\nFixes https://github.com/PaperMC/Paper/issues/1259 and generation of the\nend pillars"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2018-07-25T05:11:38.929Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c280d84172d18f92f00a4ff4f750cdbc0c2237aa",
+    "time": "2018-07-25T05:11:08Z",
+    "message": "Update upstream and remove hopper patch for #1270"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2018-07-25T05:25:08.961Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1ae30bb6b2c71db3b06a716c86aca0bf4f2efb2a",
+    "time": "2018-07-25T05:24:28Z",
+    "message": "Fix RCON Ip Defaulting to wrong value - Closes #1267"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "time": "2018-07-25T05:41:39.002Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cae33c7e3cae94d0cd096fd5c0c8314505f4cef8",
+    "time": "2018-07-25T05:38:37Z",
+    "message": "Expand Location Manipulation API - Closes #1265\nAdds set(x, y, z), add(base, x, y, z), subtract(base, x, y, z);"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2018-07-25T09:00:59.491Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "23ed74032c7eb0232623332cf569a359918030be",
+    "time": "2018-07-25T08:58:03Z",
+    "message": "Explictly reset chat format in vanilla scoreboard display (fixes #1263)\nVanilla now uses chat components for scoreboards, thus no longer returns\na string which also resets the chat the chat format, add this back\nourselves."
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2018-07-25T23:08:21.455Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "48d75228ed0cd915d2b648d959ac2f019e1a66d6",
+    "time": "2018-07-25T23:05:07Z",
+    "message": "Update upstream"
+   },
+   {
+    "sha": "ef0dfd0628538977318e305dbf467362a2f83113",
+    "time": "2018-07-25T22:19:51Z",
+    "message": "Apply spawner delay for cancelled pre spawn events (#1276)\nSetting the flag updates the spawner's delay which stops the spawner\nfrom trying to find a new spawn position each tick efter the event was\ncancelled/aborted which makes it usable for mob stackers/mergers and\nother plugins that don't actually want any mob to spawn in the spawner\ncycle but keep the overall behaviour close to vanilla.\n This might slightly effect existing plugins that use this event but I\ndoubt anyone really relied on this behaviour, the only possible use case\nthat I can think of is cancelling the event until you find a suitable\nposition in your plugin... and this should be handled by the plugin\nitself by cancelling and spawning at the position manually."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2018-07-25T23:42:26.537Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bfbd24c5be0c4ef674e9994cd00561f75421405b",
+    "time": "2018-07-24T18:16:10Z",
+    "message": "Fix decompile error"
+   },
+   {
+    "sha": "1f5d23d96d3fdf0aaa12b55a8d4b70303067066a",
+    "time": "2018-07-24T18:15:57Z",
+    "message": "Re-add Vanished players don't have rights patch"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2018-07-26T02:51:06.962Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e64513b585e490cb6ba17a2524f1f0a889ad3e85",
+    "time": "2018-07-26T02:49:43Z",
+    "message": "Remove deprecated AuthLib API from Paper-API\nUse the PlayerProfile API as a replacement"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2018-07-26T02:56:11.975Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "64e27b40d9dab3703873bb9e2c54d3420d50ea2e",
+    "time": "2018-07-26T02:55:25Z",
+    "message": "Move part of last change into proper file"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2018-07-26T03:01:08.611Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 44,
+  "time": "2018-07-26T04:57:37.286Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "42f6bebcc37faed99b24537adf1477e9df013a6a",
+    "time": "2018-07-26T04:51:20Z",
+    "message": "Prevent Saving Bad entities to chunks\nSee https://github.com/PaperMC/Paper/issues/1223\nShould fix Vanilla bugs\nMinecraft is saving invalid entities to the chunk files.\nAvoid saving bad data, and also make improvements to handle loading\nthese chunks. Any invalid entity will be instant killed, so lets avoid\nadding it to the world...\nThis lets us be safer about the dupe UUID resolver too, as now we can\nignore instant killed entities and avoid risk of duplicating an invalid\nentity.\nThis should reduce log occurrences of dupe uuid messages.\nAlso reduce the logging spam overall."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2018-07-26T15:21:18.757Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "88086295504c035ccbb0c2d84309fe5628aaf69e",
+    "time": "2018-07-26T15:20:37Z",
+    "message": "Update B/CB/S"
+   },
+   {
+    "sha": "4d3db05d2c67bfd4440df3cd7081f3ef6aa71421",
+    "time": "2018-07-26T05:28:53Z",
+    "message": "[CI-SKIP] Patch of progress on async chunkload, delay until 1.13.1\nDo not even try to use this. It's seriously not ready.\n1.13.1 changes a lot of stuff here, so i'm going to wait until that to\nresume this work."
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2018-07-26T17:43:49.088Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fa99bd704994f2d663301b95db1cfea679f1107c",
+    "time": "2018-07-26T17:41:03Z",
+    "message": "Fix EntityDismountEvent changes\nWhile upstream has now made this event cancellable, their changes result\nin the vechicle being removed before the event is called, thus leading\ncancellation to not behave as expected."
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2018-07-27T04:45:15.671Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8175ec916f31dcd130fe0884fe46bdc187d829aa",
+    "time": "2018-07-27T03:57:31Z",
+    "message": "Relookup Entity Save ID if was null during precache\nShould fix #1280\nCitizens hijacks entity map, and im guessing under the right conditions \nthe result might actually be null during entity creation\nPre the cache patch, the id is looked up on save, so it was fine.\nNow, if its null and the save ID is requested, we will try to look it up\nagain and cache it if found."
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2018-07-27T05:27:32.506Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 49,
+  "time": "2018-07-27T18:11:02.966Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4eec0c9b271d4b38a9d8ab40a6339d09e1d94534",
+    "time": "2018-07-27T18:10:30Z",
+    "message": "Update upstream B/CB"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2018-07-28T02:38:34.150Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f7d02b2518b764580cdef83aa44a17d9a89b8cf2",
+    "time": "2018-07-28T02:38:13Z",
+    "message": "Update CB/S"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2018-07-28T06:00:29.634Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2c6773c85fd3c9910be859edaca5244e561021a4",
+    "time": "2018-07-28T05:20:06Z",
+    "message": "Fix Dupe UUID logic triggering when the duplicate is pending unload\nVanilla logic checks unload queue and overwrites if its in it. we're\ntriggering this if a chunk unloads, and reloads immediately in same\ntick.\nAdded check for unload queue to not treat as duplicate\nAlso fixed the config setting not even loading"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2018-07-28T06:03:49.643Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fa9224721e1fbde70b915753756561b935d868fb",
+    "time": "2018-07-28T06:03:10Z",
+    "message": "1.13: EnderDragon Events (#1247)\nReplaces PR #1185 for 1.13\n Add some new cancellable enderdragon events dealing with its fireball\nshooting and the areaeffectcloud it spawns. Based on [talking with\nsomeone with a specific\nuse-case](https://www.spigotmc.org/threads/cancel-projectilehitevent.326466/)\nthis was [confirmed to work](http://i.imgur.com/ezlfpKC.png) for them in\nPM."
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2018-07-29T16:30:19.417Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6d166798e69c8f31822b2c3910970e85a96bd130",
+    "time": "2018-07-29T16:30:01Z",
+    "message": "Optimize hasItemMeta (remove getItemMeta call) (#1279)\nSpigot 1.13 checks if any field (which are manually copied from the\nItemStack's \"tag\" NBT tag) on the ItemMeta class of an ItemStack is set.\n\n We could just check if the \"tag\" NBT tag is empty, albeit that would\nbreak some plugins. The only general tag added on 1.13 is \"Damage\", and\nwe can just check if the \"tag\" NBT tag contains any other tag that's not\n\"Damage\"\n(https://minecraft.gamepedia.com/Player.dat_format#Item_structure)\nmaking the `hasItemStack` method behave as before.\n Check the `ItemMetaTest#testTaggedButNotMeta` method to see how this\nmethod behaves. (I also added some extra tests).\n\n`hasItemMeta()` will return true if `ItemStack.getDamage() != 0` or it\nhas the `Damage` tag or any other tag is set.\n Closes #1222"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2018-07-29T16:42:29.819Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "566740114e1cc567a9b4150afb48e2a31b005acd",
+    "time": "2018-07-29T16:42:07Z",
+    "message": "update upstream"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2018-07-29T17:12:59.891Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f35324dbed150269aeb30e0b06366e72336d68e2",
+    "time": "2018-07-29T16:10:20Z",
+    "message": "Always process chunk registration after moving\nThis will help guarantee that entities are always in the chunk that they\nare currently located at.\nShould hopefully also fix Citizens triggering the \"Saved to wrong chunk\"\nmessage"
+   },
+   {
+    "sha": "c6d6773678486fc24ec0a784b37da9fc904bca61",
+    "time": "2018-07-29T16:06:35Z",
+    "message": "Always move Entity to its new Chunk even if unloaded\nVanilla logic here would allow us to remvoe an entity from its current\nchunk, and if it was going to move into an unloaded chunk, that entity\nwould not be added to the unloaded chunk.\nThis is bad because this will result in the entity being lost!\nIn almost all cases, the chunk will be loaded, but in the event it\nwasn't, instead of losing the entity, load the chunk to add the entity\nto it."
+   },
+   {
+    "sha": "e674d3a00f651dc0947ebb1393de072a71960baf",
+    "time": "2018-07-29T16:06:20Z",
+    "message": "If Entity is added to chunk, look up the chunk if current isnt set\nHopefully will (f)ix #1280...\nI'm suspicious that Citizens isn't calling things in the same order and\ncauses the current chunk to not be set, which then bugs removals. Though\nthis doesn't make any sense to me, so this likely won't fix it...\nBut if the isAddedToChunk is true, we really should be returning a chunk\nanyways if its loaded."
+   },
+   {
+    "sha": "d98f6afef09b191038e37661c28744d84f259fe6",
+    "time": "2018-07-28T16:26:36Z",
+    "message": "Ignore Dead Entities in entityList iteration\nA spigot change delays removal of entities from the entity list. This\ncauses a change in behavior from Vanilla where getEntities type methods\nwill return dead entities that they shouldn't otherwise be doing.\nThis will ensure that dead entities are skipped from iteration since \nthey shouldn't of been in the list in the first place."
+   },
+   {
+    "sha": "9e250168e864678de0ab2914cb53503a5c927b11",
+    "time": "2018-07-28T16:13:52Z",
+    "message": "Always process chunk removal in removeEntity\nSpigot might skip chunk registration changes in removeEntity which can\nkeep them in the chunk when they shouldnt be if done during entity\nticking.\nShould fix some cases where \"Entity is still in another chunk section\" \nRelated to #1223"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2018-07-29T21:27:15.492Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9e4f11cc460a0129715505ab59e20222bb8af7ef",
+    "time": "2018-07-29T21:21:02Z",
+    "message": "[EXPERIMENTAL] Provide option to use a versioned world folder for\ntesting\nThis should not ever be used in production!!\nThis setting is intended for testing so you can try out converting your\nworld without actually modifying the world files.\nThis will add some additional overhead to your world, but you're just\ntesting anyways so that's not a big deal :)\nWill store in a folder named after the current version.\nPlayerData and Data folders are copied on server start, so there may be\nsome delay there, but region files are only copied on demand.\nThis is highly experiemental so backup your world before relying on this\nto not modify it"
+   },
+   {
+    "sha": "9e1a6c5a1fe6c6c5ea7114bac94e9eb1827d9d23",
+    "time": "2018-07-29T21:05:24Z",
+    "message": "Process Chunk.addEntities before chunkLoadEvent\n1.13 undesirably changed behavior here that chunk load event fired \nbefore the entities were added to the world.\nThis means any plugin that spawns entities in chunk load event causes\nthe entities to be registered to the chunk, and then added to the world\ntwice.\nMoves Entity Add to World to be done anytime a chunk is registered to\nthe Chunk Map, and ignore other calls.\nFixes #1288"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2018-07-30T01:54:26.093Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "87aa6e662624aa83771907905f0b1a33085de0d5",
+    "time": "2018-07-30T01:53:02Z",
+    "message": "Fix bug with entities not being added from loaded chunks\nNo entities were lost in this bug, just we were triggering the add\nentities before they were loaded due to an inconsistent order of putting\nchunk into chunkmap.\nAny entity that appeared to be gone on the last build will now be back."
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2018-07-30T02:16:36.147Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b9b32ba7dc4a8d49a90308f049e1c863234b4666",
+    "time": "2018-07-30T02:16:15Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2018-07-30T03:01:06.265Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fb19b8c1c1ea6a0ffe3d8ef73063a568271a780b",
+    "time": "2018-07-30T03:00:00Z",
+    "message": "MC-111480: Start Entity ID's at 1 - Closes #1287\nDataWatchers that store Entity ID's treat 0 as special, and can break\nthings such as Elytra Fireworks."
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "time": "2018-07-30T03:06:11.276Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e356cd3989d73652525cc6f2a6b874f90c3e9689",
+    "time": "2018-07-30T03:05:35Z",
+    "message": "Fix last patch for 1.13, pulled the push button too quickly..."
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "time": "2018-07-30T04:12:57.159Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3e19de0cf521343ba4c07e09db94b09e11d1e116",
+    "time": "2018-07-29T03:15:52Z",
+    "message": "Rebuild Patches"
+   },
+   {
+    "sha": "8e5db9955271f9c152d8f529e92f9d987ec3814c",
+    "time": "2018-07-28T06:33:36Z",
+    "message": "AnvilDamageEvent"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "time": "2018-07-30T05:07:42.516Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e7a59cde75b0ca1847913498e7008b4206d7d507",
+    "time": "2018-07-30T04:51:58Z",
+    "message": "clear current chunk and entity slice on chunk unload\nideally this should of never mattered, as it will only be hit if you\nteleport out of an unloaded chunk...\nBut apparently some people are triggering this.\nSee #1223"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "time": "2018-07-30T05:10:37.694Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "76e1e4d79f15c025442fe71f9b91d56a2497e1b7",
+    "time": "2018-07-30T05:08:59Z",
+    "message": "Update Upstream\nRemoved my ChunkLoadEvent patch as upstream fixed it"
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "time": "2018-07-30T21:14:19.833Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "12f9b10e449c028772a56ea7c76a5f15f1c4a0e2",
+    "time": "2018-07-30T21:12:47Z",
+    "message": "Fix i18n String API\nIn 1.13 the method previously used now returns translatable keys.\n`block.minecraft.cobblestone` instead of `Cobblestone`\nWe just need to make sure we're translating those keys."
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "time": "2018-07-30T21:41:28.536Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d54ce6c17fb7a35238d6b9f734d30a4289886773",
+    "time": "2018-07-30T21:37:24Z",
+    "message": "Properly forward exit 1 code from the paper root command\nThis is so the CI server can pick up when applying patches fails, and\nmark the build as a failure."
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "time": "2018-07-31T01:20:09.029Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "96ce4bd9fd9c6fc307ef851b815fb0582920ae31",
+    "time": "2018-07-31T01:19:41Z",
+    "message": "Update upstream B/CB"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "time": "2018-07-31T04:27:59.482Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "30caec4d945d16c270508356eb7b09c0baf60bfe",
+    "time": "2018-07-31T04:27:45Z",
+    "message": "World EntityHuman Lookup Optimizations (#1291)\nFixes #1290"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "time": "2018-07-31T05:45:25.374Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a3db62f3c26d964a9c2319bbfcbe8285c936cbc9",
+    "time": "2018-07-31T05:41:43Z",
+    "message": "PlayerProfile.complete shouldn't throw NPE\nWe have a result boolean for this already, and this method was meant to\nbe \"Try from cache, if that fails, look it up\"\nSo NPE'ing there just wasn't correct."
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "time": "2018-07-31T06:04:20.486Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b854308c88e932908b36b5ac3670ba29e348dbf3",
+    "time": "2018-07-16T11:32:13Z",
+    "message": "Add TNTPrimeEvent"
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "time": "2018-07-31T14:01:42.055Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "81806abef656b5a5bb00105acf7c1b068c2645cb",
+    "time": "2018-07-31T12:53:49Z",
+    "message": "Break up and make tab spam limits configurable\nDue to the changes in 1.13, clients will send a tab completion request \nfor all bukkit commands in order to factor in the lack of support for \nbrigadier and provide backwards support in the API.\nCraftbukkit, however; has moved the chat spam limiter to also interact \nwith the tab completion request, which while good for avoiding abuse, \ncauses 1.13 clients to easilly be kicked from a server in bukkit due to\nthis. Removing the spam limit could cause issues for servers, however, \nthere is no way for servers to manipulate this without blindly\ncancelling kick events, which only causes additional complications. This\nalso causes issues in that the tab spam limit and chat share the same\nfield but different limits, meaning that a player having typed a long\ncommand may be kicked from the server.\nSplitting the field up and making it configurable allows for server\nowners to take the burden of this into their own hand without having to\nrely on plugins doing unsafe things.\nThis patch has been applied to 1.12.2 in order to allow people using \nplugins which allow clients of newer versions to connect, this is not a\ncommon practice, however is being done as a level of nicety given the\ncurrent status of 1.13"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "time": "2018-07-31T14:15:12.088Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5311679c74d7ac351dbe2fad2851461e34088bb0",
+    "time": "2018-07-31T14:14:54Z",
+    "message": "Cleanup PortalCreateEvent patch"
+   },
+   {
+    "sha": "acf5b98565c899c70caa3bd6b424ceaf933f13f2",
+    "time": "2018-07-31T13:33:30Z",
+    "message": "Fix nether portals (#1286)"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "time": "2018-07-31T15:39:47.330Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6ea611dc68bd4501279c6a58b9b5cf24a371e06b",
+    "time": "2018-07-31T15:39:08Z",
+    "message": "Fixup keepalive logic (closes #1274)"
+   },
+   {
+    "sha": "806cafd070533f76d3f7587b6c0bd330c5589986",
+    "time": "2018-07-31T14:19:18Z",
+    "message": "Fix misapplied line in keepalive changes"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "time": "2018-07-31T20:17:12.974Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e8eb4bfee529498e807548f21df5525a1092f110",
+    "time": "2018-07-31T20:16:12Z",
+    "message": "Re-add GH-1286 fix for portals\nAccidentally removed in 5311679c74d7ac351dbe2fad2851461e34088bb0\nAlso added to End Portals"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "time": "2018-07-31T21:45:08.185Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2a5c62f3fc6fb763274a667dc7b5d51be6746e7e",
+    "time": "2018-07-31T21:41:33Z",
+    "message": "[CI-SKIP] Add paper comment to last patch edit"
+   },
+   {
+    "sha": "ef1242fc36b13149b61245e830f9939769a222c3",
+    "time": "2018-07-31T21:39:15Z",
+    "message": "Ensure players are not marked to be removed after re-add"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "time": "2018-07-31T21:56:43.216Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9939390df72a6d10ea6516467f8c86092d89ec42",
+    "time": "2018-07-31T21:55:57Z",
+    "message": "Add decompile fix for ChunkSection"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "time": "2018-08-01T01:19:43.828Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6a48a4529b1c59913fea4522105ea1f46b0078d9",
+    "time": "2018-08-01T01:13:40Z",
+    "message": "Make portal teleportation adjustment math more accurate\nFixes GH-1295\nNon-standard sized portals exacerbate a flaw in the vanilla portal\nteleportation adjustment logic. As a result, an entity can end up\nslightly inside of the surrounding portal blocks. In vanilla, this issue\nis minor and you are adjusted out as if it never happened. In\nCraftBukkit and derivatives, the anti-suffocation behavior activates and\nplayers end up teleported on top of their portals.\nThis improves the offset so as to keep the issue from ever occurring in \nthe first place.\nSpecial thanks to CarpetMod who appears to have had this fixed for some \ntime, and has licensed their code such that we can use it as needed."
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "time": "2018-08-02T02:50:17.434Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1abd4d51c1bffba629b57779cf5bd1c9abd0999f",
+    "time": "2018-08-02T02:49:47Z",
+    "message": "Update upstream"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "time": "2018-08-02T23:29:55.323Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dbde9e633288274069793fd43f88767d9a33c765",
+    "time": "2018-08-02T23:29:34Z",
+    "message": "Update upstream B/CB"
+   },
+   {
+    "sha": "376140dfd109e67a896889664906cca93c7c557f",
+    "time": "2018-08-02T23:12:29Z",
+    "message": "Update upstream B/CB"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "time": "2018-08-03T05:08:00.246Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6b00d856be5c9eada3175fd6e4cded51912e89c0",
+    "time": "2018-08-03T05:04:28Z",
+    "message": "Upstream update"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "time": "2018-08-03T05:34:00.374Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f4f8a3be2dc1d66b8199938c4e9f6f8bc57347a0",
+    "time": "2018-08-03T05:32:00Z",
+    "message": "fix missed break statement and enum check on dupe uuid resolve"
+   },
+   {
+    "sha": "38af7610e325f6ddccdbe1e64d2ce8f3a834805d",
+    "time": "2018-08-03T04:07:02Z",
+    "message": "MC-135506: Experience should save as Integers\nA large orb will lose its EXP value if it went over 32k due to short\ntruncation."
+   },
+   {
+    "sha": "56b92ff216d4ec7a48537a4ee808ba5bcb1d8d62",
+    "time": "2018-08-03T04:06:20Z",
+    "message": "Fix EXP orb merging causing values to go negative - Closes #1169"
+   },
+   {
+    "sha": "17dca0a0fed54727af1f07a01b57557472564fc0",
+    "time": "2018-08-03T03:25:37Z",
+    "message": "Add \"Safe Regen\" Duplicate UUID resolver and make default\nAfter witnessing behavior of the regeneration logs, its clear that\nVanilla has had bugs with saving duplicate entities for a while....\nSome entities are saved in multiple chunks, and now we are bringing\nthose duplicates out that use to never surface.\nThis mode will analyze if the entity appears to be a duplicate (near the\nother dupe uuid) and delete the entity instead.\nThis should reduce regenerations to entities that are nowhere near each\nother, and therefore more likely to be subject to real UUID collisions\ndue to our previous bug, and therefor should survive the chunk load."
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "time": "2018-08-03T08:28:25.761Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "03028e52a34883115367f3e73edf7a2709735aca",
+    "time": "2018-08-03T08:26:10Z",
+    "message": "Use correct update flag and blockdata for portals\nFixes GH-1286"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "time": "2018-08-03T12:51:31.397Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dc3dc772458c66ce9d4b6d03ee9adeeef9d9ef2a",
+    "time": "2018-08-03T12:51:04Z",
+    "message": "fix missing | on dupe uuid patch"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "time": "2018-08-03T13:27:26.482Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "22b2bf6270a1c7adf5ed5486cbdbec557ee5ca70",
+    "time": "2018-08-03T13:25:21Z",
+    "message": "Fix \"MC-135506: Experience should save as Integers\" still saving as\nshort\" (#1301)"
+   },
+   {
+    "sha": "3c61083c72ffa465be38b85c4ed183c1e7eb191e",
+    "time": "2018-08-03T12:51:29Z",
+    "message": "fix missing | on dupe uuid patch"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "time": "2018-08-04T01:24:39.131Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7fe0b31e5f99cc2af15a51002ac37567aa28ffc8",
+    "time": "2018-08-04T01:23:57Z",
+    "message": "remove PotionEffect color API as it was removed upstream\nappears that value was never even used anyways"
+   },
+   {
+    "sha": "b3eb265ab5b34a56ebd9fd07c774cfb68a7d74ed",
+    "time": "2018-08-04T00:59:35Z",
+    "message": "Fix logic bug in negative XP bug fix - Closes #1169"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "time": "2018-08-04T04:33:39.598Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aea67db7a0db769f96e2aff1ea9dab9497ac843a",
+    "time": "2018-08-04T04:26:56Z",
+    "message": "make dupe uuid saferegen delete range configurable\nalso ensure we never process already valid entities. this shouldnt be\npossible as of recent commits as we made the entity slice array safer,\nbut doesn't hurt for this logic to be safe too incase that patch got\ndropped in a future version by accident/necessarily"
+   },
+   {
+    "sha": "444ce8619463ae5b988dfef0b29c8aba8707c105",
+    "time": "2018-08-04T03:02:44Z",
+    "message": "Entity add to world fixes - #1223\n1) Chunk Registration might kill an entity, don't add it to the world if\nit did!\n2) By default, entities are added to the world per slice iteration. This\nopens risk of the slices being manipulated during chunk add if an \nEntityAddToWorldEvent spawns an entity into this chunk. Fix this by\ndiffering entity add to world for all entities at the same time\n3) If a duplicate entity is attempted to add to the world of an entity,\nand the original entity is dead, overwrite it as the logic does for\nunloaod queued entities.\nShould hopefully finish up issues with #1223"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "time": "2018-08-04T05:23:19.702Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b78002eeba0ca0386b04245df82c85c2a020a4a9",
+    "time": "2018-08-04T05:13:10Z",
+    "message": "Fix ItemStack.removeEnchantment returning wrong value"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "time": "2018-08-04T17:00:46.367Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "28caff2299eee2589158d7f3c9ef77b66172e6e0",
+    "time": "2018-08-04T16:53:38Z",
+    "message": "Undo a mistaken chunk registration change - Closes #1302\nI misinterpreted some code as a risk of entity loss, but now after\ndeeper study, I see how that code was used more and why it was adding\nentities to chunks that they shouldn't have been in during a world\ntransfer process."
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "time": "2018-08-04T23:39:18.830Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "93fa0ac04a2196683581cf7410f9f94b53f67b42",
+    "time": "2018-08-04T23:38:58Z",
+    "message": "Provide Chunk Coordinates as a Long API\nAllows you to easily access the chunks X/z as a long, and a method to\nlook up by the long key too."
+   },
+   {
+    "sha": "716db7fb5e7e9ca7ea1577a56a07f71dbc3a3a7d",
+    "time": "2018-08-04T21:03:53Z",
+    "message": "[CI-SKIP] Re-add getBukkitEntity methods to child classes\nHelps with development to not need to cast as much...\nNo clue why upstream makes some of the decisions they do...."
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "time": "2018-08-05T00:42:53.987Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7abf02b17c7199de7a6b22473fafd31677be5464",
+    "time": "2018-08-05T00:42:27Z",
+    "message": "Fix client rendering skulls from same user\nSee: https://github.com/PaperMC/Paper/issues/1304\nChanges the UUID sent to client to be based on either the texture\npayload, or random.\nThis allows the client to render multiple skull textures from the same\nuser, for when different skins were used when skull was made.\nCloses #1304"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "time": "2018-08-05T01:12:55.704Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "adcd0c1505502d8150bf263ea62ee1c97e9ad453",
+    "time": "2018-08-05T01:12:41Z",
+    "message": "SkeletonHorse Additions (#1283)"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "time": "2018-08-05T22:55:38.754Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a4e7bdb3060bc1ca3619ac113b6624f8b5b17d38",
+    "time": "2018-08-05T22:55:03Z",
+    "message": "[Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "time": "2018-08-05T23:47:13.880Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "05466e3b476a2d223f8f88fe163612c9aa396817",
+    "time": "2018-08-05T23:46:43Z",
+    "message": "[Auto] Update Upstream\nUpstream has released updates that appear to apply compile correctly. \nThis update has not been tested by PaperMC and as with ANY update,\nplease do your own testing.\nBukkit Changes: d2834556 SPIGOT-4219: Event for PigZombies angering.\nCraftBukkit Changes: a9c796f1 SPIGOT-4184: Fix furnaces not matching\nVanilla smelt or animations 195f071e SPIGOT-4219: Event for PigZombies\nangering. 5e3082c7 SPIGOT-4230: Improve legacy block types"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "time": "2018-08-06T00:36:44.003Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "182a016edd0654ea8ad427088aff52d8785aefae",
+    "time": "2018-08-06T00:36:26Z",
+    "message": "[Auto] Update Upstream\nUpstream has released updates that appear to apply compile correctly. \nThis update has not been tested by PaperMC and as with ANY update,\nplease do your own testing.\nSpigot Changes: 1503de9c Update default spawn-range"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "time": "2018-08-06T04:58:49.644Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a57facb10cbebef78afd3930f7ff38b219e0f49a",
+    "time": "2018-08-06T04:58:30Z",
+    "message": "[Auto] Update Upstream\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing.\nBukkit Changes: 97d31e64 Add merging and matching of parsed BlockData\nCraftBukkit Changes: cfc67965 Add merging and matching of parsed\nBlockData"
+   },
+   {
+    "sha": "c341aad25ec73e94d2a6632e7473486af500e6e8",
+    "time": "2018-08-06T01:31:40Z",
+    "message": "[CI-SKIP] Add script to commit upstream changelogs\nPaper team can do paper upcommit when manual upstream updates are needed \nthis will generate a changelog of everything that has changed between\nthen and now."
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "time": "2018-08-06T05:25:09.683Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d5eb80049c513dc396aaeafef23483bb5e33d384",
+    "time": "2018-08-06T05:24:55Z",
+    "message": "[1.13] Skull block profile api (#1308)\nAdds #1307"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "time": "2018-08-06T10:19:45.406Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "72083fd891c134fab3883f7e6347b2bacccd3a8f",
+    "time": "2018-08-06T10:19:26Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nupcommit\nCraftBukkit Changes: 200b2398 SPIGOT-4233: Fix some missing handled NBT\ntags"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "time": "2018-08-07T03:19:47.829Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a96460a635ecc6066c5046e8e13a3e23c4061589",
+    "time": "2018-08-07T03:19:31Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nupcommit\nBukkit Changes: dd18c0fc Deprecate and add note to regenerateChunk\nmethod"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "time": "2018-08-07T14:45:01.497Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dd17f98e612b14142eeabf76b12233e431fd80e7",
+    "time": "2018-08-07T14:44:44Z",
+    "message": "[1.13] Hand for bucket events (#1300)\nThis adds the `getHand()` method to the `PlayerBucketEvent`s"
+   },
+   {
+    "sha": "e861035fc4596876b46037b63fb58a7fa6bfc379",
+    "time": "2018-08-07T05:14:22Z",
+    "message": "[CI-SKIP] add .editorconfig for base code style settings"
+   },
+   {
+    "sha": "e4dcd5359a3be2a865c16501136b474477579856",
+    "time": "2018-08-07T03:24:38Z",
+    "message": "[CI-SKIP] pop $1 off before passing args to upcommit\nargs is suppose to be an OPTIONAL message override, but the command\nitself was being passed"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "time": "2018-08-07T14:56:21.534Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4bff8198908e249f1165f2ef3043160984c24d3c",
+    "time": "2018-08-07T14:56:06Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 53d3ac0a SPIGOT-4238: Sometimes buckets are leaky\nclient side when empty event is cancelled"
+   },
+   {
+    "sha": "85bfc4508ace5da07e482d66c487fc4ca51d8d5e",
+    "time": "2018-08-07T14:51:42Z",
+    "message": "[CI-SKIP] [Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "time": "2018-08-07T22:59:52.697Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8d1c8d8acf5c695fb0fd8b819d8fa45b272d7c39",
+    "time": "2018-08-07T22:59:35Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 935f75de SPIGOT-4242: Treat cave / void air as\ntransparent"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "time": "2018-08-08T08:14:58.979Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a53a01b082e5abcf0c90b444b403fe79cb66b59f",
+    "time": "2018-08-08T08:14:42Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 497877c3 Add getHardness and getBlastResistance to\nMaterial\nCraftBukkit Changes: c4220dc2 Add Unit Tests for geHardness and\ngetBlastResistance"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "time": "2018-08-08T09:04:54.107Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b81cf90c5aa951d5418d8156ff016de61073564c",
+    "time": "2018-08-08T09:04:37Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 4487c1f9 SPIGOT-4245, MC-128441: use target world\nas teleport destination"
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "time": "2018-08-08T21:07:55.755Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1ed5531ace80d2831562236d6b0338108eb6f9fc",
+    "time": "2018-08-08T21:06:18Z",
+    "message": "Rebuild merged patch file"
+   },
+   {
+    "sha": "b369e70970322d15e928f8b4d1135578e0f9c58a",
+    "time": "2018-08-08T20:58:02Z",
+    "message": "Add 5 second short dumps to watchdog (#1314)"
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "time": "2018-08-09T13:14:37.983Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3ac743124ecdb7f219213f7782e61c3eff89339a",
+    "time": "2018-08-09T13:14:17Z",
+    "message": "re: Fixup improve tick loop patch"
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "time": "2018-08-09T22:29:54.264Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c86adf99ca8a03e814c5f7159f8368cdc8349952",
+    "time": "2018-08-09T22:29:38Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 6875ad8b Update documentation and status of command\ncompletion related events"
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "time": "2018-08-10T02:50:39.870Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aca003c22ad6d924bccecc1186f3a4710c8143a8",
+    "time": "2018-08-10T02:50:05Z",
+    "message": "Fix JDK compiler issue, apparently eclipse compiles this ambiguityo"
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "time": "2018-08-10T14:28:56.576Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c2c18b2b7f9219dd7f5765a53787813eb84ae65a",
+    "time": "2018-08-10T14:27:42Z",
+    "message": "Don't reset current tick based on system time"
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "time": "2018-08-11T02:23:03.198Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f835a91d1560f5feb3f1c3190e263a1a3e8a0f31",
+    "time": "2018-08-11T02:20:59Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit), deprecate SentientNPC API\nUpstream has added the equivalent of our SentientNPC API, with exception\nto the EnderDragon.\nWe've added Mob to the EnderDragon, and our SentientNPC API should\nbehave the same.\nVex#getOwner has been deprecated and a replacement Vex#getSummoner has\nbeen added using Mob.\nHowever, since 1.13 is not production ready, SentientNPC API is subject\nfor removal in 1.13.1 since 1.13 API is not compatible with 1.12.\nPlease move to the Mob interface ASAP.\nThis update has not been tested by PaperMC and as with ANY update,\nplease do your own testing\nBukkit Changes: c5ab54d8 Expand GameRule API ab9a606c Improve entity\nhierarchy by adding Mob interface.\nCraftBukkit Changes: 29e75648 Expand GameRule API 50e6858b Improve\nentity hierarchy by adding Mob interface. 0e1d79b4 Correct error in\nprevious patch"
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "time": "2018-08-11T04:56:18.563Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c93d1f53beb291f8fc70f11cfe50a6d841d7675b",
+    "time": "2018-08-11T04:55:42Z",
+    "message": "Detect and repair corrupt Region Files - Closes #1317\nIf the file has partial data written but not the full 8192 bytes, then\nthe server will be unable to load that region file...\nI don't know why mojang only checks for 4096, when anything less than\n8192 is a crash.\nBut to be safe, it will attempt to back up the file."
+   },
+   {
+    "sha": "6666adc92ccd953fea83a5369fae1b8280c1200d",
+    "time": "2018-08-11T04:12:25Z",
+    "message": "don't try to load protochunks, we don't save them\nno reason to try to load them when we don't save them!"
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "time": "2018-08-11T07:49:54.002Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a288b486aef23aa69f3bf62f952b4f3780361589",
+    "time": "2018-08-11T07:49:37Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 1f85e526 SPIGOT-4253: Add way to prioritise item\nconversion\nCraftBukkit Changes: 96778caa SPIGOT-4253: Add way to prioritise item\nconversion"
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "time": "2018-08-11T10:24:54.367Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "224f5afdb99b241513da23d85e93631f7fd937ab",
+    "time": "2018-08-11T10:24:35Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: a0a27e58 Switch around item conversion code as well"
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "time": "2018-08-11T12:45:54.676Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "57798530bf72b7362a4af617c95a5ace574f91c1",
+    "time": "2018-08-11T12:45:38Z",
+    "message": "Fix custom permissions reloading (#1325)"
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "time": "2018-08-11T13:35:34.792Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6ef9abeec2fc9be9d2467c1950cfe9d5bf4260e7",
+    "time": "2018-08-11T12:46:46Z",
+    "message": "Use ConcurrentHashMap in JsonList & Optimize (#471) (#1309)\n* [CI-SKIP] add .editorconfig for base code style settings\n\n* * Created patch 0349 (fixes #471)\n\n* * Made requested modifications\n\n* * Made requested modifications (x2)\n\n* * Made recommended changes (x3)\n\n* * Moved ConcurrentMap return values to Map as no functions specific to\nConcurrentMap were used (backing map is still ConcurrentMap)\n* Removed ConcurrentMap import"
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "time": "2018-08-11T13:46:14.818Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "895a4dcafcb7de512889fffd977612c6ebdedbe4",
+    "time": "2018-08-11T13:39:53Z",
+    "message": "Fix custom permissions reloading (#1325)"
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "time": "2018-08-11T22:09:45.984Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "90d1b736011c9e8fae0e71ed7b6125db53e72265",
+    "time": "2018-08-11T22:09:30Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: b47946ff Fix regression in item priority conversion"
+   },
+   {
+    "sha": "e665cd9936bf94f2cf2dcb1d74074124d5f19ef7",
+    "time": "2018-08-11T17:48:31Z",
+    "message": "[CI-SKIP] Fix duplicate getServer() method in DedicatedPlayerList\nThis causes CraftServer to show as an error state and other files too..\nIt's driving me nuts."
+   },
+   {
+    "sha": "ac12a97076d6244bdee577d8c6f98e27b85c148a",
+    "time": "2018-08-11T17:42:15Z",
+    "message": "[CI-SKIP] If mc-dev src folder exists, rebuild it on apply\nThis ensures your local copy of this folder is up to date whenever mcdev\nimports change on the project.\nBefore, as we/upstream add/remove's imports, your local folder could be\nout of sync and you have to randomly check 'do i need to run this?'\nThis will just automate it. For those people who don't use this folder\n(not sure why you don't!), it won't change anything."
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "time": "2018-08-11T23:18:46.177Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8ad4c1e475dc069d20347d75126122d4e30a5e70",
+    "time": "2018-08-11T23:18:30Z",
+    "message": "Fix PortalCreateEvent again (#1324)"
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "time": "2018-08-12T06:08:37.102Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4bb44d2fcb463350ca74144c4d92f70049f74b6e",
+    "time": "2018-08-12T06:08:09Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: c23d391f Update documentation of BlockPhysicsEvent \n14fcd896 SPIGOT-4258: Add Player.updateCommands method\nCraftBukkit Changes: 15da7067 SPIGOT-4258: Add Player.updateCommands\nmethod\nSpigot Changes: 2b0e71c7 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "time": "2018-08-12T06:14:53.330Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "646ddfd6f98ff6b585e4d96c186372b9426ff0be",
+    "time": "2018-08-12T06:14:31Z",
+    "message": "Restore portal fix"
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "time": "2018-08-12T06:37:08.384Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8ecb526e711139f09df408c6e72a9f0022d53c5",
+    "time": "2018-08-12T06:36:46Z",
+    "message": "Fix queue patch"
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "time": "2018-08-12T17:12:15.374Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3a70bed5f439ca59145bcb17956da72adc7dd860",
+    "time": "2018-08-12T17:11:13Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) for LootTable API\nI have tested that the Replenishing Feature still works as expected. \nLootable API's that now have Bukkit equivalents are now deprecated.\nBukkit Changes: f0f33981 SPIGOT-1936: LootTable API\nCraftBukkit Changes: c0df4b82 SPIGOT-1936: LootTable API"
+   },
+   {
+    "sha": "668ad2cf0b3f0ad44ebcd2ce6ce8548770901c66",
+    "time": "2018-08-12T15:54:35Z",
+    "message": "[CI-SKIP] Avoid rebuilding Paper-Server if Paper-API did not apply\nThis scenario occurs when Paper-API fails, we then rebuild the patches, \nhowever Paper-Server was left un an outdated state since the most recent\npatches did not get applied to it.\nThis results in us reverting Paper-Server to an older state.\nIf Paper-API fails to apply, then Paper-Server has to be considered\ndirty.\nThis should avoid us having accidental patch reversions"
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "time": "2018-08-12T17:29:21.640Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "716ca620b1542ead8916ce6fe42deb3b6888c660",
+    "time": "2018-08-12T17:27:23Z",
+    "message": "Improve Watchdog Early Warning Feature - Closes #1319\n1) Don't kick in until server has started (the full crash will still\nkick in before full start) 2) Delay reporting until 10 seconds, then\nprint every 5 3) Make the intervals configurable 4) Make it able to be\ndisabled by setting every interval to <= 0"
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "time": "2018-08-13T08:29:53.711Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d285e05dd8cdcd15933793bb2a1c1c2504626a53",
+    "time": "2018-08-13T08:29:35Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 4a241086 SPIGOT-4261: Missing turtle / phantom\nspawn egg meta"
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "time": "2018-08-14T02:40:41.213Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "49aa3c4e2df8b86e54c085b75f86619a273383bb",
+    "time": "2018-08-14T02:39:50Z",
+    "message": "Fix NPE in AnvilDamageEvent - Closes #1331"
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "time": "2018-08-14T10:44:57.324Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0510cdeed35f2646ccb6a1991710afaa4894cd89",
+    "time": "2018-08-14T10:44:42Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 290eb729 SPIGOT-4264: Fix channeling EnchantmentWrapper"
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "time": "2018-08-14T15:26:24.438Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bd1d0bf4266d0ecd9d3a870dd89a4823d8934bd5",
+    "time": "2018-08-14T05:42:31Z",
+    "message": "Add a force option to the ParticleBuilder API (#1322)\nParticle packets contain a boolean which marks the particle to either\nforce or show normal to the receiver.\nparticles with the force boolean which overrides client particle\nsettings.\n Related changes in this commit;\n- Add a force option to the ParticleBuilder API, which defaults to true\nto keep spigot consistent with existing api.\n- Add a new spawnParticle method to support this mode as a parameter. Of\ncourse kept existing api methods the same so as to not break them.\n Let me know if changes are needed."
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "time": "2018-08-14T22:59:59.882Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1d2b2da49eca947be326ceaa5c7dc2149a5f791d",
+    "time": "2018-08-14T22:59:40Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: dde07e23 Update docs for Enderman carrying methods\nCraftBukkit Changes: 452a1738 SPIGOT-4271: Fix API error when enderman\nare not carrying a block"
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "time": "2018-08-15T00:06:35.067Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ac8779029916298672f43e1aae39d9f8161636ad",
+    "time": "2018-08-14T23:59:53Z",
+    "message": "fix makemcdevsrc auto rebuild"
+   },
+   {
+    "sha": "4c1a7f12657741721ea7580798498d7755be7eba",
+    "time": "2018-08-14T22:43:17Z",
+    "message": "Provide Chunk Coordinates as a Long API\nAllows you to easily access the chunks X/z as a long, and a method to\nlook up by the long key too."
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "time": "2018-08-15T05:28:30.829Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3bc40e491f806c9ada08da83c6ad3a1d355a9d61",
+    "time": "2018-08-15T05:21:10Z",
+    "message": "Fix NPE in CraftBanner due to null world, potentially other things fixed\nBanners only load color if the world is set. I don't know why...\nFor some reason, the world was not set on these, so it was changing\nbehavior.\nSo if we want an accurate clone, world needs to be set."
+   },
+   {
+    "sha": "36e6c991af959188bbc84e92eaee7f20ffe10574",
+    "time": "2018-08-15T05:20:40Z",
+    "message": "Ability to get Tile Entities from chunks without snapshots\nAlso make Timings use said new feature and not create snapshots on it\nreading data"
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "time": "2018-08-15T06:15:46.532Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7d915467fe1ca87d6468f04b01671530047bc0d3",
+    "time": "2018-08-15T06:15:28Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 7ba8d633 SPIGOT-4265: Declare org.bukkit module"
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "time": "2018-08-15T08:14:51.786Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "47a42deb01afe1503e11614812cfd10a38498b90",
+    "time": "2018-08-15T08:14:35Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 7c341e9b Fix StructureGrowEvent originating from\ndispensers"
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "time": "2018-08-15T12:49:04.958Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0e7932315b77a90ebbfadfa0ac77463dc04d48bb",
+    "time": "2018-08-15T12:47:34Z",
+    "message": "Fix NPE Potential in CraftBanner - Fixes #1337, #1336"
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "time": "2018-08-15T21:54:56.694Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c63a561336611ec7e9593b307c926f9231292fa7",
+    "time": "2018-08-15T21:54:39Z",
+    "message": "[Auto] Updated Upstream (Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nSpigot Changes: fe3ab0d8 Update BungeeCord chat API"
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "time": "2018-08-15T23:29:51.922Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3ab7d467930ddefcfea6d534d791f06e55dffb2a",
+    "time": "2018-08-15T23:29:36Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: b7af60cc Remove draft status from PigZombieAngerEvent\nand PlayerRiptideEvent"
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "time": "2018-08-16T10:29:58.491Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "158412117ea3c2fb372c13f95b4f2332472f578f",
+    "time": "2018-08-16T10:29:40Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: b865db3b SPIGOT-4278: EntityChangeBlockEvent for\nturtles laying eggs 1728eb29 SPIGOT-4279: Move turtle egg interact event"
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "time": "2018-08-16T10:44:48.539Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4e37cd9c01a289adad0f1eed323f5a0de0e0b562",
+    "time": "2018-08-16T10:44:30Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 5bf0abb3 SPIGOT-4281: Fix looting enchantment"
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "time": "2018-08-16T10:49:48.547Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "55b9520076f555a4fb4c43a2be914a97365a87bf",
+    "time": "2018-08-16T10:49:29Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 06112946 Fix whitespace issue in previous commit \n375bc637 SPIGOT-4276: Fix untyped statistics causing client errors"
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "time": "2018-08-16T22:27:59.394Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6e2711d666533234703cb1ab36d3f834c7c3f05a",
+    "time": "2018-08-16T21:52:24Z",
+    "message": "Fix bug in last patch"
+   },
+   {
+    "sha": "0645364ee5ae64571844eb828eed0da069355fff",
+    "time": "2018-08-16T21:46:38Z",
+    "message": "Ensure chunks are always loaded on hard position sets\nPlayer Movement, Entity Creation and Teleportation move entities with a\nvery \"You are here, no debate\" change, making the server register them\nas there, regardless if that chunk was loaded or not.\nIt appears possible that with hack clients and lag, a player may be able\nto move fast enough to move into an unloaded chunk and get into a buggy\nstate.\nTo prevent this, we will ensure a chunk is always loaded, guaranteeing\nthat the entity will be properly registered into its new home\ncomfortably.\nCloses #1316"
+   },
+   {
+    "sha": "dc428860cf1ef8df4df5b53b97ea61f551f50b11",
+    "time": "2018-08-16T21:30:26Z",
+    "message": "Improve Watchdog Early Warning Feature - Closes #1319\n1) Don't kick in until server has started (the full crash will still\nkick in before full start) 2) Delay reporting until 10 seconds, then\nprint every 5 3) Make the intervals configurable 4) Make it able to be\ndisabled by setting every interval to <= 0"
+   },
+   {
+    "sha": "edb9d18aed46e0e9db831fdac4d58be1d4827841",
+    "time": "2018-08-15T08:29:41Z",
+    "message": "Allow disabling armour stand ticking"
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "time": "2018-08-16T22:44:49.435Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dbf5cf3942bdf7f7beb4020355b6f730d440a5aa",
+    "time": "2018-08-16T22:44:32Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 5d659aa0 Fix Material.createBlockData methods"
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "time": "2018-08-17T04:32:10.247Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "98d4ba9dce69245640e5537e7a596656d00a209c",
+    "time": "2018-08-17T04:29:16Z",
+    "message": "Cleanup javadoc warnings for 1.13"
+   },
+   {
+    "sha": "4f4a4fc1001326e4f0a0b4be41fa97c289d96419",
+    "time": "2018-08-17T03:02:03Z",
+    "message": "Cleanup javadoc warnings"
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "time": "2018-08-17T10:49:56.106Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3d1abdee73bc2d76d282dd3d7b2db65bb6510ee8",
+    "time": "2018-08-17T10:49:39Z",
+    "message": "[Auto] Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: f7662d5c SPIGOT-4283: Allow setting recipe groups\nCraftBukkit Changes: bfb91314 SPIGOT-4283: Allow setting recipe groups"
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "time": "2018-08-17T16:15:19.053Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3f883badab24c73cbb55e37b11d2920f17458be9",
+    "time": "2018-08-17T16:09:08Z",
+    "message": "Fix watchdog restarting on short timeout (#1344)"
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "time": "2018-08-17T21:55:54.830Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "04f61108963f781d0f06637af64f9af50b8acf44",
+    "time": "2018-08-17T21:55:40Z",
+    "message": "1.13: Player launch projectile event (#1249)\nReplaces PR #1193 for 1.13\n I'm pretty sure I got all player launched projectiles (except arrows).\nLet me know if I missed any.\n This fixes a use-case specific issue that was discovered\n[here](https://www.spigotmc.org/threads/projectilehitevent-doesnt-work-in-survival-mode.327097/page-2#post-3059433).\nI have a use-case example a few posts down,\n[here](https://www.spigotmc.org/threads/projectilehitevent-doesnt-work-in-survival-mode.327097/page-2#post-3060204)."
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "time": "2018-08-18T09:13:51.515Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ce750d7618cff718c97a01947235df4bce9d0036",
+    "time": "2018-08-18T08:58:53Z",
+    "message": "Don't iterate twice - Fixes GH-1346"
+   },
+   {
+    "sha": "51e29fb2a197ae36aa963bb139f222313de38fc7",
+    "time": "2018-08-17T22:05:00Z",
+    "message": "Send nearby packets from world list instead of server list (#1196)"
+   },
+   {
+    "sha": "fa254d2142a6ccd7f84fab167f88ac94f2b55cc2",
+    "time": "2018-08-17T22:01:37Z",
+    "message": "[CI-SKIP] [Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   },
+   {
+    "sha": "af57a5fed5e3b3f1dccc8b192f4795373bcf0faa",
+    "time": "2018-08-17T21:55:01Z",
+    "message": "Allow Blocks to be accessed via a long key (#1335)\nThe key can be retrieved via methods Location#toBlockKey() and\nBlock#getBlockKey()\n World provides lookup for blocks by long key via method\nWorld#getBlockAtKey(long)\n The formatting for the key is as follows:\n 10 bit y|27 bit z|27 bit x\n The y value is considered unsigned while z and x are considered two's\ncomplement\n Y range: [0, 1023]\n\n Checked encoding and decoding via\nhttps://gist.github.com/Spottedleaf/74f4e241012ca2fa67d8f1c7e8e34722"
+   },
+   {
+    "sha": "9c4490bda47e0c7be6078f156e253c7857a24030",
+    "time": "2018-08-17T21:51:56Z",
+    "message": "Optimize BlockPosition helper methods (#1339)\nResolves #1338"
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "time": "2018-08-18T16:24:37.534Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6656d07bd277fcd9d73c686766d2b68dc7b19634",
+    "time": "2018-08-15T21:07:30Z",
+    "message": "pr changes, flat array"
+   },
+   {
+    "sha": "65a71d18c4af105e7431cb105acaa3e2258b705c",
+    "time": "2018-08-09T12:35:13Z",
+    "message": "clean up, pr fixes"
+   },
+   {
+    "sha": "40e32744ddcbcb0a26e27f51d6c01f3c6c5043b1",
+    "time": "2018-08-09T02:49:02Z",
+    "message": "reduced down to EnumCreatureType"
+   },
+   {
+    "sha": "0753b9271fe6f418907eb580bee86629303f4c76",
+    "time": "2018-08-09T00:07:03Z",
+    "message": "pr fixes"
+   },
+   {
+    "sha": "c09191b7f97a67777f9fa82e19f21e5916b1b6fe",
+    "time": "2018-08-08T21:23:54Z",
+    "message": "Configurable water over lava #1227"
+   },
+   {
+    "sha": "a12c0881a098b6e671211ece2fde3955e8284c7d",
+    "time": "2018-08-08T21:22:58Z",
+    "message": "add entity count cache #1207"
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "time": "2018-08-18T16:44:07.561Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7b466d5f8326e2de56907f9834d33f155df7488c",
+    "time": "2018-08-18T16:43:44Z",
+    "message": "restore vanilla default mob-spawn-range"
+   },
+   {
+    "sha": "ecf97ddca008c513e326f88069ebbe9436369db6",
+    "time": "2018-08-18T16:42:17Z",
+    "message": "Fix some performance regression in last patch"
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "time": "2018-08-18T22:22:13.381Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0e3549023c6bf6fb99059c44927eb9389b89827a",
+    "time": "2018-08-18T22:21:35Z",
+    "message": "Restore Optimized Hoppers patch\nMojang changed behavior of .cloneItemStack() so that if you clone while \ncount = 0, it clones as AIR instead of original Item type.\nSo we needed a flag to keep old behavior."
+   },
+   {
+    "sha": "62a5faf378c188cabc91a890226b41d75ce1ebb3",
+    "time": "2018-08-18T20:18:55Z",
+    "message": "[CI-SKIP] Remove some unneeded patches from removed folder\nillegal packet concept is gone hoppers was old version, newer version\nwas under diff file name jungle appears completely different and\ninapplicable now invalid stats was already re-applied"
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "time": "2018-08-19T04:29:54.254Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d6df1e92f0d2973f680f7bb9a75bb099a5483b8b",
+    "time": "2018-08-19T04:29:35Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: fd6a980a Fix PlayerInventory.setItem docs"
+   },
+   {
+    "sha": "4816b3fa161e41cff5fdad66b08af9c05108ee2b",
+    "time": "2018-08-18T22:31:29Z",
+    "message": "[CI-SKIP] Remove old optimize hopper patch from removed"
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "time": "2018-08-19T15:53:26.164Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "66733df5f97165fcfd3c740be7498df284cd382b",
+    "time": "2018-08-19T15:50:40Z",
+    "message": "add World#getLocationAtKey for Block Key API\nFor when you don't want to actually load the block"
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "time": "2018-08-20T02:55:01.250Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3a4b8921463d0a12ab0c6e6aa1995a899f0cd33f",
+    "time": "2018-08-20T02:54:42Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 82f4b3b1 SPIGOT-4292: Ignore itemstacks with\ninvalid enchants"
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "time": "2018-08-20T04:58:31.557Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c775246c69460745835550636d85736b96f26e70",
+    "time": "2018-08-20T04:54:03Z",
+    "message": "Fix false positive on Chunk Entity slice messages #1302\nUpdate links too"
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "time": "2018-08-21T00:23:29.352Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1218b4aae6724d4a825dcf1ace8afbd29b0a8493",
+    "time": "2018-08-21T00:20:40Z",
+    "message": "Fix some false positive warnings printing that shouldnt be\nreduces some log spam"
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "time": "2018-08-21T08:29:50.484Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "72a726b3285617c61d932533af6ed26a8b5af19a",
+    "time": "2018-08-21T08:29:35Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: ec86574b README.md updates 903c0e30 SPIGOT-4296:\nEnsure recipe group set in craft translation 89492315 launchProjectile\nFish -> FishHook"
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "time": "2018-08-21T22:59:50.766Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fae72e764bb9e58458ab9ebdd6d10d88111066a6",
+    "time": "2018-08-21T22:59:30Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 3418f8d7 SPIGOT-4298: Block command sender returns\nwrong block"
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "time": "2018-08-23T17:03:11.583Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ac5ba5bcc896e037b3ce54897462b48d4bf17724",
+    "time": "2018-08-23T17:02:57Z",
+    "message": "Fix MC-124320 (#1369)"
+   },
+   {
+    "sha": "817a884d8eb123c541fb942a5719285eb02c1316",
+    "time": "2018-08-23T02:18:12Z",
+    "message": "[CI-SKIP] Update importmcdev.sh instructions for 1.13+"
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "time": "2018-08-23T19:41:31.971Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a420df2fd439186032bde4687447e9e82ed35dc3",
+    "time": "2018-08-23T19:40:00Z",
+    "message": "Allow ProtoChunks to be loaded\nReverts 6666adc92ccd953fea83a5369fae1b8280c1200d Fixes GH-1348"
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "time": "2018-08-23T20:44:58.696Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fe10e42094b2bb6ef30709cb2e982deae5fc241f",
+    "time": "2018-08-23T20:44:41Z",
+    "message": "Cached IBlockData to CraftBlockData conversion (#1368)\nAvoid using reflection to create CraftBlockData instances. \n Computes the class to use on IBlockData creation and clones it when\nneeded."
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "time": "2018-08-24T11:04:55.683Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2d688cd95a5d83cd78fe033cd945712efc29946f",
+    "time": "2018-08-24T11:04:40Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 1bc24337 SPIGOT-4304: Turtle helmet overrides water\nbreathing potion"
+   },
+   {
+    "sha": "ae2cf4828a2f35c140a3cd27007c417040219517",
+    "time": "2018-08-23T20:46:33Z",
+    "message": "[CI-SKIP] [Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "time": "2018-08-24T14:40:31.187Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "56569f781289e3d135b7e90cd0e5a7575e85b7f9",
+    "time": "2018-08-24T14:40:14Z",
+    "message": "1.13: Slime Patherfinder Events (#1246)\nReplaces PR #1161 for 1.13\n Resolves #930 \n Adds new slime pathfinder related events. All events can be cancelled.\n- `SlimePathfindEvent` is the base event of all added events. Cancelling\nthis event will cancel all pathfinders.\n- `SlimeWanderEvent` is called when slimes wander around by either\nswimming or moving/jumping forward. Cancelling this event will prevent\nslimes from moving around and jumping, but they will still look around\nand target players.\n- `SlimeSwimEvent`is called when slimes are swimming in water/lava.\nCancelling will prevent the slimes from moving/jumping in water/lava.\n- `SlimeChangeDirectionEvent` is called when a slime changes directions.\nIt contains the new `yaw` position the slime wants to change to, and it\ncan be set to another value. Cancelling this event will prevent slimes\nfrom changing directions (except for when targeting players).\n- `SlimeTargetLivingEntityEvent` is called when a slime targets a\nplayer. NMS uses EntityLiving here so it is named this. Contains the\nLivingEntity the slime has targeted. Cancelling this event will prevent\nthe slime from targeting the entity and will make it lose current focus.\n\n Adds `Slime#canWander()` and `Slime#setWander(boolean)` for a more\npersistent control (does not persist server restarts) over all 4\npathfinder types without the spammy event having to be cancelled a\nbajillion times a second.\n Video demonstration: https://youtu.be/8hcLqazmO28\n Test plugin: https://pastebin.com/cFgcgdWV"
+   }
+  ]
+ },
+ {
+  "id": 166,
+  "time": "2018-08-24T16:17:16.413Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a1e9cd39d258e0d071d0e1d0f4e86d9409a2793d",
+    "time": "2018-08-24T14:38:31Z",
+    "message": "Add source block to BlockPhysicsEvent (#1364)\nResolves #1275 \n For plants, the source block is itself, because the `changed` type is\nitself."
+   },
+   {
+    "sha": "0ade5595ada580e9a399c07e56128d08816c488d",
+    "time": "2018-08-24T01:51:13Z",
+    "message": "[CI-SKIP] Ensure symlink process never fails build\nnot sure if this is source of #1365, but doesn't hurt to make this a non\nfatal error if the symlink command fails."
+   },
+   {
+    "sha": "6c32ee4a5ccc139401593fd76cd587f71690cd67",
+    "time": "2018-08-23T01:13:03Z",
+    "message": "Add isChunkGenerated API (#1363)\nResolves #1329"
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "time": "2018-08-25T04:21:18.036Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "43cc35a1cf9d03c4c1177740232d156721713b9a",
+    "time": "2018-08-25T04:20:58Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: f41aae40 Remove reflection from CraftBlockData"
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "time": "2018-08-25T04:59:48.126Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "af531797132154da934821fadd3eea6d35c9cfbb",
+    "time": "2018-08-25T04:59:29Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 07ae1eea Remove draft status from BlockData merge /\nmatches"
+   }
+  ]
+ },
+ {
+  "id": 169,
+  "time": "2018-08-25T12:34:54.217Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "da126a405e0633c6e6689691156c2f622d0b3ca0",
+    "time": "2018-08-25T12:34:37Z",
+    "message": "[Auto] Updated Upstream (Bukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 23c1a2ba Deprecate ItemStack durability methods in\nfavour of ItemMeta Damageable as they are being frequently used\nincorrectly."
+   }
+  ]
+ },
+ {
+  "id": 170,
+  "time": "2018-08-26T02:38:11.124Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bd232d80dacf2daae04f90143c4ae4ea8a7ba2aa",
+    "time": "2018-08-26T02:37:58Z",
+    "message": "1.13: Readd Anti-Xray (#1366)\n* Decompile fixes for ProtoChunk and DataPaletteBlock\n\n* Do changes\n\n* final change\n\n* more changes\n\n* First Anti-Xray build\n\n* Fixes and cleanups\n\n* Cleanups and renamings\n\n* Cleanups renamings and move OBFHELPERs to 0004-MC-Utils.patch\n\n* Implement obfuscation for newly generated chunks\n\n* Implement chunk edge mode\n\n* Implement block updates\n\n* Cleanups\n\n* Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "time": "2018-08-26T02:49:31.153Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c1c1ac6f8bc1a2b65f777a64e207df21e27a3d6b",
+    "time": "2018-08-26T02:48:49Z",
+    "message": "Rebuild and simplify map call"
+   },
+   {
+    "sha": "081b7b00f88cb64868887f6f649cefb32aad7842",
+    "time": "2018-08-26T02:41:32Z",
+    "message": "[CI-SKIP] [Auto] Rebuild Patches\nA recent commit has been made that caused patches to be out of order,\nrebuilding"
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "time": "2018-08-26T02:58:11.175Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fdd92dc143f90390594a9ce8aeac132be45eac67",
+    "time": "2018-08-26T02:57:30Z",
+    "message": "Re-add Configurable speed for water flowing over lava\nCloses GH-1227"
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "time": "2018-08-26T04:04:46.336Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c53484804732d09ffef6fdc46d9585aacfe66e9c",
+    "time": "2018-08-26T04:04:29Z",
+    "message": "[Auto] Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 162bda93 Add note about 1.13.1"
+   }
+  ]
+ }
+]

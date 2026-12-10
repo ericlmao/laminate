@@ -1,0 +1,1299 @@
+{
+ "from": "1.19.2",
+ "to": "1.19.3",
+ "fromArtifact": "1.19.2-R0.1-20221206.184705-189",
+ "toArtifact": "1.19.3-R0.1-20230312.180621-141",
+ "stats": {
+  "classesAdded": 49,
+  "classesRemoved": 1,
+  "classesChanged": 80,
+  "membersAdded": 272,
+  "membersRemoved": 43,
+  "deprecations": 155,
+  "breaking": 3
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.block.TargetBlockInfo",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "com.destroystokyo.paper.block.TargetBlockInfo$FluidMode",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "deprecated": "for-removal",
+   "added": [
+    "bukkit: org.bukkit.FluidCollisionMode"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "RANDOM_STAND: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.entity.TargetEntityInfo",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "com.destroystokyo.paper.event.entity.EntityKnockbackByEntityEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getAcceleration(): org.bukkit.util.Vector",
+    "getHandlerList(): org.bukkit.event.HandlerList",
+    "getHandlers(): org.bukkit.event.HandlerList",
+    "isCancelled(): boolean",
+    "setCancelled(boolean)"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.event.entity.ProjectileCollideEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "com.destroystokyo.paper.event.inventory.PrepareResultEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getHandlerList(): org.bukkit.event.HandlerList",
+    "getHandlers(): org.bukkit.event.HandlerList"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.event.server.PaperServerListPingEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(com.destroystokyo.paper.network.StatusClient, java.lang.String, int, int, java.lang.String, int, org.bukkit.util.CachedServerIcon)",
+    "<init>(com.destroystokyo.paper.network.StatusClient, net.kyori.adventure.text.Component, int, int, java.lang.String, int, org.bukkit.util.CachedServerIcon)"
+   ],
+   "removed": [
+    "<init>(com.destroystokyo.paper.network.StatusClient, java.lang.String, boolean, int, int, java.lang.String, int, org.bukkit.util.CachedServerIcon)",
+    "<init>(com.destroystokyo.paper.network.StatusClient, net.kyori.adventure.text.Component, boolean, int, int, java.lang.String, int, org.bukkit.util.CachedServerIcon)"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.utils.PaperPluginLogger",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getLogger(io.papermc.paper.plugin.configuration.PluginMeta): java.util.logging.Logger"
+   ],
+   "deprecated": [
+    "getLogger(org.bukkit.plugin.PluginDescriptionFile): java.util.logging.Logger [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.block.LockableTileState",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.entity.RelativeTeleportFlag",
+   "status": "REMOVED",
+   "kind": "enum",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.entity.TeleportFlag",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.entity.TeleportFlag$EntityState",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.entity.TeleportFlag$Relative",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.event.block.BlockLockCheckEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 16
+  },
+  {
+   "name": "io.papermc.paper.event.block.CompostItemEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityCompostItemEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityFertilizeEggEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 12
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityPushedByEntityAttackEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.event.entity.WaterBottleSplashEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.event.player.AbstractChatEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "signedMessage(): net.kyori.adventure.chat.SignedMessage"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.AsyncChatCommandDecorateEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(boolean, org.bukkit.entity.Player, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component)"
+   ],
+   "removed": [
+    "<init>(boolean, org.bukkit.entity.Player, net.kyori.adventure.text.Component, boolean, net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.AsyncChatDecorateEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(boolean, org.bukkit.entity.Player, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component)"
+   ],
+   "removed": [
+    "<init>(boolean, org.bukkit.entity.Player, net.kyori.adventure.text.Component, boolean, net.kyori.adventure.text.Component)"
+   ],
+   "deprecated": [
+    "isPreview(): boolean [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.AsyncChatEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(boolean, org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component, net.kyori.adventure.chat.SignedMessage)"
+   ],
+   "removed": [
+    "<init>(boolean, org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.ChatEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component, net.kyori.adventure.chat.SignedMessage)"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.world.StructuresLocateEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getStructures(): java.util.List",
+    "setStructures(java.util.List)"
+   ],
+   "deprecated": [
+    "getConfiguredStructures(): java.util.List [for removal]",
+    "setConfiguredStructures(java.util.List) [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.world.StructuresLocateEvent$Result",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(io.papermc.paper.math.Position, org.bukkit.generator.structure.Structure)",
+    "pos(): io.papermc.paper.math.Position",
+    "structure(): org.bukkit.generator.structure.Structure"
+   ],
+   "deprecated": [
+    "<init>(org.bukkit.Location, io.papermc.paper.world.structure.ConfiguredStructure)",
+    "configuredStructure(): io.papermc.paper.world.structure.ConfiguredStructure [for removal]",
+    "position(): org.bukkit.Location [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.math.BlockPosition",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 11
+  },
+  {
+   "name": "io.papermc.paper.math.FinePosition",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.math.Position",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 20
+  },
+  {
+   "name": "io.papermc.paper.plugin.bootstrap.PluginBootstrap",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.plugin.bootstrap.PluginProviderContext",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.plugin.configuration.PluginMeta",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 17
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.library.ClassPathLibrary",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.library.impl.JarLibrary",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.library.impl.MavenLibraryResolver",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.library.LibraryLoadingException",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.library.LibraryStore",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.PluginClasspathBuilder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.PluginLoader",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.plugin.PermissionManager",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 15
+  },
+  {
+   "name": "io.papermc.paper.plugin.provider.classloader.ClassLoaderAccess",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.plugin.provider.classloader.ConfiguredPluginClassLoader",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.plugin.provider.classloader.PaperClassLoaderStorage",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.plugin.provider.classloader.PluginClassLoaderGroup",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.plugin.provider.entrypoint.DependencyContext",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.plugin.provider.util.ProviderUtil",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.world.structure.ConfiguredStructure",
+   "status": "MODIFIED",
+   "kind": "class",
+   "deprecated": "for-removal",
+   "added": [
+    "fromModern(org.bukkit.generator.structure.Structure): io.papermc.paper.world.structure.ConfiguredStructure",
+    "toModern(): org.bukkit.generator.structure.Structure"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Beacon",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "breakNaturally(boolean, boolean): boolean",
+    "breakNaturally(org.bukkit.inventory.ItemStack, boolean, boolean): boolean"
+   ],
+   "changed": [
+    "breakNaturally(boolean): boolean (modified)",
+    "breakNaturally(org.bukkit.inventory.ItemStack, boolean): boolean (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.ChiseledBookshelf",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.block.Container",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.block.data.BlockData",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getLightEmission(): int",
+    "getPistonMoveReaction(): org.bukkit.block.PistonMoveReaction",
+    "isOccluding(): boolean",
+    "requiresCorrectToolForDrops(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.type.ChiseledBookshelf",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.block.data.type.HangingSign",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.WallHangingSign",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.HangingSign",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.Skull",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getNoteBlockSound(): org.bukkit.NamespacedKey",
+    "setNoteBlockSound(org.bukkit.NamespacedKey)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "shouldSendChatPreviews(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.Chunk",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "contains(org.bukkit.block.Biome): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.ChunkSnapshot",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "contains(org.bukkit.block.Biome): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.command.PluginCommand",
+   "status": "MODIFIED",
+   "kind": "class"
+  },
+  {
+   "name": "org.bukkit.Effect",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": [
+    "DOOR_CLOSE: org.bukkit.Effect",
+    "DOOR_TOGGLE: org.bukkit.Effect",
+    "FENCE_GATE_CLOSE: org.bukkit.Effect",
+    "FENCE_GATE_TOGGLE: org.bukkit.Effect",
+    "IRON_DOOR_CLOSE: org.bukkit.Effect",
+    "IRON_DOOR_TOGGLE: org.bukkit.Effect",
+    "IRON_TRAPDOOR_CLOSE: org.bukkit.Effect",
+    "IRON_TRAPDOOR_TOGGLE: org.bukkit.Effect",
+    "TRAPDOOR_CLOSE: org.bukkit.Effect",
+    "TRAPDOOR_TOGGLE: org.bukkit.Effect"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Boat$Type",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BAMBOO: org.bukkit.entity.Boat$Type"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Camel",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.Enemy",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Entity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isSneaking(): boolean",
+    "setSneaking(boolean)",
+    "teleport(org.bukkit.Location, io.papermc.paper.entity.TeleportFlag[]): boolean",
+    "teleport(org.bukkit.Location, org.bukkit.event.player.PlayerTeleportEvent$TeleportCause, io.papermc.paper.entity.TeleportFlag[]): boolean"
+   ],
+   "removed": [
+    "teleport(org.bukkit.Location, boolean): boolean",
+    "teleport(org.bukkit.Location, boolean, boolean): boolean",
+    "teleport(org.bukkit.Location, org.bukkit.event.player.PlayerTeleportEvent$TeleportCause, boolean): boolean",
+    "teleport(org.bukkit.Location, org.bukkit.event.player.PlayerTeleportEvent$TeleportCause, boolean, boolean): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CAMEL: org.bukkit.entity.EntityType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Horse$Variant",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CAMEL: org.bukkit.entity.Horse$Variant"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.HumanEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getEnchantmentSeed(): int",
+    "setEnchantmentSeed(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getBodyYaw(): float",
+    "getTargetBlockFace(int, org.bukkit.FluidCollisionMode): org.bukkit.block.BlockFace",
+    "rayTraceEntities(int): org.bukkit.util.RayTraceResult",
+    "rayTraceEntities(int, boolean): org.bukkit.util.RayTraceResult",
+    "setArrowsInBody(int, boolean)",
+    "setBodyYaw(float)"
+   ],
+   "changed": [
+    "setArrowsInBody(int) (modified)"
+   ],
+   "deprecated": [
+    "getArrowsStuck(): int",
+    "getTargetBlock(int): org.bukkit.block.Block [for removal]",
+    "getTargetBlock(int, com.destroystokyo.paper.block.TargetBlockInfo$FluidMode): org.bukkit.block.Block [for removal]",
+    "getTargetBlockFace(int, com.destroystokyo.paper.block.TargetBlockInfo$FluidMode): org.bukkit.block.BlockFace [for removal]",
+    "getTargetBlockInfo(int): com.destroystokyo.paper.block.TargetBlockInfo [for removal]",
+    "getTargetBlockInfo(int, com.destroystokyo.paper.block.TargetBlockInfo$FluidMode): com.destroystokyo.paper.block.TargetBlockInfo [for removal]",
+    "getTargetEntityInfo(int): com.destroystokyo.paper.entity.TargetEntityInfo [for removal]",
+    "getTargetEntityInfo(int, boolean): com.destroystokyo.paper.entity.TargetEntityInfo [for removal]",
+    "setArrowsStuck(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.minecart.ExplosiveMinecart",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "explode()",
+    "explode(double)",
+    "ignite()",
+    "isIgnited(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hasFlyingFallDamage(): net.kyori.adventure.util.TriState",
+    "hasSeenWinScreen(): boolean",
+    "lookAt(io.papermc.paper.math.Position, io.papermc.paper.entity.LookAnchor)",
+    "playSound(org.bukkit.entity.Entity, java.lang.String, float, float)",
+    "playSound(org.bukkit.entity.Entity, java.lang.String, org.bukkit.SoundCategory, float, float)",
+    "sendEquipmentChange(org.bukkit.entity.LivingEntity, java.util.Map)",
+    "setFlyingFallDamage(net.kyori.adventure.util.TriState)",
+    "setHasSeenWinScreen(boolean)",
+    "showWinScreen()"
+   ],
+   "removed": [
+    "lookAt(org.bukkit.Location, io.papermc.paper.entity.LookAnchor)",
+    "teleport(org.bukkit.Location, org.bukkit.event.player.PlayerTeleportEvent$TeleportCause, boolean, boolean, io.papermc.paper.entity.RelativeTeleportFlag[]): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Pose",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "SITTING: org.bukkit.entity.Pose"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Projectile",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "canHitEntity(org.bukkit.entity.Entity): boolean",
+    "hitEntity(org.bukkit.entity.Entity)",
+    "hitEntity(org.bukkit.entity.Entity, org.bukkit.util.Vector)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Rabbit",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getMoreCarrotTicks(): int",
+    "setMoreCarrotTicks(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Tadpole",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getAgeLock(): boolean",
+    "setAgeLock(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.BlockExplodeEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.block.Block, java.util.List, float, org.bukkit.block.BlockState)",
+    "getExplodedBlockState(): org.bukkit.block.BlockState"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.BrewingStartEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.event.block.CampfireStartEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.event.block.InventoryBlockStartEvent",
+   "status": "NEW",
+   "kind": "class",
+   "deprecated": true,
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.event.command.UnknownCommandEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "<init>(org.bukkit.command.CommandSender, java.lang.String, java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityPortalEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Entity, org.bukkit.Location, org.bukkit.Location, int, org.bukkit.PortalType)",
+    "getPortalType(): org.bukkit.PortalType",
+    "getTo(): org.bukkit.Location",
+    "setTo(org.bukkit.Location)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.PotionSplashEvent",
+   "status": "MODIFIED",
+   "kind": "class"
+  },
+  {
+   "name": "org.bukkit.event.inventory.FurnaceStartSmeltEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getHandlerList(): org.bukkit.event.HandlerList",
+    "getHandlers(): org.bukkit.event.HandlerList",
+    "getSource(): org.bukkit.inventory.ItemStack"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.InventoryType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CHISELED_BOOKSHELF: org.bukkit.event.inventory.InventoryType"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.PrepareAnvilEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getResult(): org.bukkit.inventory.ItemStack",
+    "setResult(org.bukkit.inventory.ItemStack)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.PrepareGrindstoneEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.event.inventory.PrepareInventoryResultEvent",
+   "status": "NEW",
+   "kind": "class",
+   "deprecated": true,
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.event.inventory.PrepareSmithingEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getResult(): org.bukkit.inventory.ItemStack",
+    "setResult(org.bukkit.inventory.ItemStack)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerKickEvent$Cause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "EXPIRED_PROFILE_PUBLIC_KEY: org.bukkit.event.player.PlayerKickEvent$Cause",
+    "INVALID_PUBLIC_KEY_SIGNATURE: org.bukkit.event.player.PlayerKickEvent$Cause"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerPortalEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getRelativeTeleportationFlags(): java.util.Set",
+    "getTo(): org.bukkit.Location",
+    "setTo(org.bukkit.Location)",
+    "willDismountPlayer(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerTeleportEvent$TeleportCause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "DISMOUNT: org.bukkit.event.player.PlayerTeleportEvent$TeleportCause"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.server.ServerListPingEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.String, java.net.InetAddress, java.lang.String, int)",
+    "<init>(java.lang.String, java.net.InetAddress, java.lang.String, int, int)",
+    "<init>(java.lang.String, java.net.InetAddress, net.kyori.adventure.text.Component, int)",
+    "<init>(java.lang.String, java.net.InetAddress, net.kyori.adventure.text.Component, int, int)",
+    "<init>(java.net.InetAddress, net.kyori.adventure.text.Component, int)",
+    "<init>(java.net.InetAddress, net.kyori.adventure.text.Component, int, int)"
+   ],
+   "removed": [
+    "<init>(java.lang.String, java.net.InetAddress, java.lang.String, boolean, int)",
+    "<init>(java.lang.String, java.net.InetAddress, java.lang.String, boolean, int, int)",
+    "<init>(java.lang.String, java.net.InetAddress, net.kyori.adventure.text.Component, boolean, int)",
+    "<init>(java.lang.String, java.net.InetAddress, net.kyori.adventure.text.Component, boolean, int, int)",
+    "<init>(java.net.InetAddress, java.lang.String, boolean, int)",
+    "<init>(java.net.InetAddress, java.lang.String, boolean, int, int)",
+    "<init>(java.net.InetAddress, net.kyori.adventure.text.Component, boolean, int)",
+    "<init>(java.net.InetAddress, net.kyori.adventure.text.Component, boolean, int, int)"
+   ],
+   "deprecated": [
+    "shouldSendChatPreviews(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.vehicle.VehicleBlockCollisionEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Vehicle, org.bukkit.block.Block, org.bukkit.util.Vector)",
+    "getVelocity(): org.bukkit.util.Vector"
+   ],
+   "deprecated": [
+    "<init>(org.bukkit.entity.Vehicle, org.bukkit.block.Block)"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameRule",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLOCK_EXPLOSION_DROP_DECAY: org.bukkit.GameRule",
+    "GLOBAL_SOUND_EVENTS: org.bukkit.GameRule",
+    "LAVA_SOURCE_CONVERSION: org.bukkit.GameRule",
+    "MOB_EXPLOSION_DROP_DECAY: org.bukkit.GameRule",
+    "SNOW_ACCUMULATION_HEIGHT: org.bukkit.GameRule",
+    "TNT_EXPLOSION_DROP_DECAY: org.bukkit.GameRule",
+    "WATER_SOURCE_CONVERSION: org.bukkit.GameRule"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.BiomeParameterPoint",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 18
+  },
+  {
+   "name": "org.bukkit.generator.BiomeProvider",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getBiome(org.bukkit.generator.WorldInfo, int, int, int, org.bukkit.generator.BiomeParameterPoint): org.bukkit.block.Biome"
+   ]
+  },
+  {
+   "name": "org.bukkit.Instrument",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CREEPER: org.bukkit.Instrument",
+    "CUSTOM_HEAD: org.bukkit.Instrument",
+    "DRAGON: org.bukkit.Instrument",
+    "PIGLIN: org.bukkit.Instrument",
+    "SKELETON: org.bukkit.Instrument",
+    "WITHER_SKELETON: org.bukkit.Instrument",
+    "ZOMBIE: org.bukkit.Instrument"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ChiseledBookshelfInventory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.inventory.CookingRecipe",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getCategory(): org.bukkit.inventory.recipe.CookingBookCategory",
+    "setCategory(org.bukkit.inventory.recipe.CookingBookCategory)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ItemFlag",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "HIDE_ITEM_SPECIFICS: org.bukkit.inventory.ItemFlag"
+   ],
+   "deprecated": [
+    "HIDE_POTION_EFFECTS: org.bukkit.inventory.ItemFlag"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.MusicInstrumentMeta",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.inventory.meta.SkullMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getNoteBlockSound(): org.bukkit.NamespacedKey",
+    "setNoteBlockSound(org.bukkit.NamespacedKey)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.recipe.CookingBookCategory",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.inventory.recipe.CraftingBookCategory",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.inventory.ShapedRecipe",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getCategory(): org.bukkit.inventory.recipe.CraftingBookCategory",
+    "setCategory(org.bukkit.inventory.recipe.CraftingBookCategory)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ShapelessRecipe",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getCategory(): org.bukkit.inventory.recipe.CraftingBookCategory",
+    "setCategory(org.bukkit.inventory.recipe.CraftingBookCategory)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Location",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ],
+   "added": [
+    "toLocation(org.bukkit.World): org.bukkit.Location",
+    "x(): double",
+    "y(): double",
+    "z(): double"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ACACIA_HANGING_SIGN: org.bukkit.Material",
+    "ACACIA_WALL_HANGING_SIGN: org.bukkit.Material",
+    "BAMBOO_BLOCK: org.bukkit.Material",
+    "BAMBOO_BUTTON: org.bukkit.Material",
+    "BAMBOO_CHEST_RAFT: org.bukkit.Material",
+    "BAMBOO_DOOR: org.bukkit.Material",
+    "BAMBOO_FENCE: org.bukkit.Material",
+    "BAMBOO_FENCE_GATE: org.bukkit.Material",
+    "BAMBOO_HANGING_SIGN: org.bukkit.Material",
+    "BAMBOO_MOSAIC: org.bukkit.Material",
+    "BAMBOO_MOSAIC_SLAB: org.bukkit.Material",
+    "BAMBOO_MOSAIC_STAIRS: org.bukkit.Material",
+    "BAMBOO_PLANKS: org.bukkit.Material",
+    "BAMBOO_PRESSURE_PLATE: org.bukkit.Material",
+    "BAMBOO_RAFT: org.bukkit.Material",
+    "BAMBOO_SIGN: org.bukkit.Material",
+    "BAMBOO_SLAB: org.bukkit.Material",
+    "BAMBOO_STAIRS: org.bukkit.Material",
+    "BAMBOO_TRAPDOOR: org.bukkit.Material",
+    "BAMBOO_WALL_HANGING_SIGN: org.bukkit.Material",
+    "BAMBOO_WALL_SIGN: org.bukkit.Material",
+    "BIRCH_HANGING_SIGN: org.bukkit.Material",
+    "BIRCH_WALL_HANGING_SIGN: org.bukkit.Material",
+    "CAMEL_SPAWN_EGG: org.bukkit.Material",
+    "CHISELED_BOOKSHELF: org.bukkit.Material",
+    "CRIMSON_HANGING_SIGN: org.bukkit.Material",
+    "CRIMSON_WALL_HANGING_SIGN: org.bukkit.Material",
+    "DARK_OAK_HANGING_SIGN: org.bukkit.Material",
+    "DARK_OAK_WALL_HANGING_SIGN: org.bukkit.Material",
+    "ENDER_DRAGON_SPAWN_EGG: org.bukkit.Material",
+    "IRON_GOLEM_SPAWN_EGG: org.bukkit.Material",
+    "JUNGLE_HANGING_SIGN: org.bukkit.Material",
+    "JUNGLE_WALL_HANGING_SIGN: org.bukkit.Material",
+    "MANGROVE_HANGING_SIGN: org.bukkit.Material",
+    "MANGROVE_WALL_HANGING_SIGN: org.bukkit.Material",
+    "OAK_HANGING_SIGN: org.bukkit.Material",
+    "OAK_WALL_HANGING_SIGN: org.bukkit.Material",
+    "PIGLIN_HEAD: org.bukkit.Material",
+    "PIGLIN_WALL_HEAD: org.bukkit.Material",
+    "SNOW_GOLEM_SPAWN_EGG: org.bukkit.Material",
+    "SPRUCE_HANGING_SIGN: org.bukkit.Material",
+    "SPRUCE_WALL_HANGING_SIGN: org.bukkit.Material",
+    "STRIPPED_BAMBOO_BLOCK: org.bukkit.Material",
+    "WARPED_HANGING_SIGN: org.bukkit.Material",
+    "WARPED_WALL_HANGING_SIGN: org.bukkit.Material",
+    "WITHER_SPAWN_EGG: org.bukkit.Material",
+    "getBlockTranslationKey(): java.lang.String",
+    "getItemTranslationKey(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.MusicInstrument",
+   "status": "NEW",
+   "kind": "class",
+   "members": 11
+  },
+  {
+   "name": "org.bukkit.OfflinePlayer",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getPlayerProfile(): com.destroystokyo.paper.profile.PlayerProfile (return org.bukkit.profile.PlayerProfile → com.destroystokyo.paper.profile.PlayerProfile)"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.java.JavaPlugin",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getPluginMeta(): io.papermc.paper.plugin.configuration.PluginMeta",
+    "init(org.bukkit.Server, org.bukkit.plugin.PluginDescriptionFile, java.io.File, java.io.File, java.lang.ClassLoader, io.papermc.paper.plugin.configuration.PluginMeta)"
+   ],
+   "changed": [
+    "init(org.bukkit.plugin.PluginLoader, org.bukkit.Server, org.bukkit.plugin.PluginDescriptionFile, java.io.File, java.io.File, java.lang.ClassLoader) (modified)",
+    "setEnabled(boolean) (modified)"
+   ],
+   "deprecated": [
+    "<init>(org.bukkit.plugin.java.JavaPluginLoader, org.bukkit.plugin.PluginDescriptionFile, java.io.File, java.io.File)",
+    "getDescription(): org.bukkit.plugin.PluginDescriptionFile",
+    "getPluginLoader(): org.bukkit.plugin.PluginLoader [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.java.JavaPluginLoader",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.plugin.java.LibraryLoader",
+   "status": "MODIFIED",
+   "kind": "class"
+  },
+  {
+   "name": "org.bukkit.plugin.java.PluginClassLoader",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.ClassLoader, org.bukkit.plugin.PluginDescriptionFile, java.io.File, java.io.File, java.lang.ClassLoader, java.util.jar.JarFile, io.papermc.paper.plugin.provider.entrypoint.DependencyContext)",
+    "dependencyContext: io.papermc.paper.plugin.provider.entrypoint.DependencyContext",
+    "getConfiguration(): io.papermc.paper.plugin.configuration.PluginMeta",
+    "getGroup(): io.papermc.paper.plugin.provider.classloader.PluginClassLoaderGroup",
+    "init(org.bukkit.plugin.java.JavaPlugin)",
+    "loadClass(java.lang.String, boolean, boolean, boolean): java.lang.Class"
+   ],
+   "changed": [
+    "initialize(org.bukkit.plugin.java.JavaPlugin) (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.Plugin",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getPluginMeta(): io.papermc.paper.plugin.configuration.PluginMeta"
+   ],
+   "deprecated": [
+    "getDescription(): org.bukkit.plugin.PluginDescriptionFile",
+    "getPluginLoader(): org.bukkit.plugin.PluginLoader [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.PluginDescriptionFile",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.String, java.lang.String, java.util.List, java.lang.String, java.lang.String, java.util.List, java.util.List, java.util.List, java.lang.String, java.util.Map, java.lang.String, java.util.List, java.util.List, java.lang.String, java.lang.String, org.bukkit.plugin.PluginLoadOrder, java.util.List, org.bukkit.permissions.PermissionDefault, java.util.Set, java.lang.String, java.util.List)",
+    "getLoadBeforePlugins(): java.util.List",
+    "getLoadOrder(): org.bukkit.plugin.PluginLoadOrder",
+    "getLoggerPrefix(): java.lang.String",
+    "getMainClass(): java.lang.String",
+    "getPluginDependencies(): java.util.List",
+    "getPluginSoftDependencies(): java.util.List",
+    "getProvidedPlugins(): java.util.List"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.PluginLoader",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "deprecated": "for-removal",
+   "removed": [
+    "disablePlugin(org.bukkit.plugin.Plugin, boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.PluginManager",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ],
+   "added": [
+    "isTransitiveDependency(io.papermc.paper.plugin.configuration.PluginMeta, io.papermc.paper.plugin.configuration.PluginMeta): boolean",
+    "overridePermissionManager(org.bukkit.plugin.Plugin, io.papermc.paper.plugin.PermissionManager)"
+   ],
+   "removed": [
+    "disablePlugin(org.bukkit.plugin.Plugin, boolean)"
+   ],
+   "deprecated": [
+    "registerInterface(java.lang.Class) [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.SimplePluginManager",
+   "status": "MODIFIED",
+   "kind": "class",
+   "deprecated": "for-removal",
+   "added": [
+    "addPermissions(java.util.List)",
+    "isTransitiveDependency(io.papermc.paper.plugin.configuration.PluginMeta, io.papermc.paper.plugin.configuration.PluginMeta): boolean",
+    "overridePermissionManager(org.bukkit.plugin.Plugin, io.papermc.paper.plugin.PermissionManager)",
+    "paperPluginManager: org.bukkit.plugin.PluginManager"
+   ],
+   "removed": [
+    "disablePlugins(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "match(java.lang.String): org.bukkit.Keyed"
+   ],
+   "deprecated": [
+    "CONFIGURED_STRUCTURE: org.bukkit.Registry [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "shouldSendChatPreviews(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.SkullType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "PIGLIN: org.bukkit.SkullType"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLOCK_BAMBOO_WOOD_BREAK: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_BUTTON_CLICK_OFF: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_BUTTON_CLICK_ON: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_DOOR_CLOSE: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_DOOR_OPEN: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_FALL: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_FENCE_GATE_CLOSE: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_FENCE_GATE_OPEN: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_HANGING_SIGN_BREAK: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_HANGING_SIGN_FALL: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_HANGING_SIGN_HIT: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_HANGING_SIGN_PLACE: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_HANGING_SIGN_STEP: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_HIT: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_PLACE: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_PRESSURE_PLATE_CLICK_OFF: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_PRESSURE_PLATE_CLICK_ON: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_STEP: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_TRAPDOOR_CLOSE: org.bukkit.Sound",
+    "BLOCK_BAMBOO_WOOD_TRAPDOOR_OPEN: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_BREAK: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_FALL: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_HIT: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_INSERT: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_INSERT_ENCHANTED: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_PICKUP: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_PICKUP_ENCHANTED: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_PLACE: org.bukkit.Sound",
+    "BLOCK_CHISELED_BOOKSHELF_STEP: org.bukkit.Sound",
+    "BLOCK_HANGING_SIGN_BREAK: org.bukkit.Sound",
+    "BLOCK_HANGING_SIGN_FALL: org.bukkit.Sound",
+    "BLOCK_HANGING_SIGN_HIT: org.bukkit.Sound",
+    "BLOCK_HANGING_SIGN_PLACE: org.bukkit.Sound",
+    "BLOCK_HANGING_SIGN_STEP: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_BREAK: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_BUTTON_CLICK_OFF: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_BUTTON_CLICK_ON: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_DOOR_CLOSE: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_DOOR_OPEN: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_FALL: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_FENCE_GATE_CLOSE: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_FENCE_GATE_OPEN: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_HANGING_SIGN_BREAK: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_HANGING_SIGN_FALL: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_HANGING_SIGN_HIT: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_HANGING_SIGN_PLACE: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_HANGING_SIGN_STEP: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_HIT: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_PLACE: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_PRESSURE_PLATE_CLICK_OFF: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_PRESSURE_PLATE_CLICK_ON: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_STEP: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_TRAPDOOR_CLOSE: org.bukkit.Sound",
+    "BLOCK_NETHER_WOOD_TRAPDOOR_OPEN: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_IMITATE_CREEPER: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_IMITATE_ENDER_DRAGON: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_IMITATE_PIGLIN: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_IMITATE_SKELETON: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_IMITATE_WITHER_SKELETON: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_IMITATE_ZOMBIE: org.bukkit.Sound",
+    "ENTITY_CAMEL_AMBIENT: org.bukkit.Sound",
+    "ENTITY_CAMEL_DASH: org.bukkit.Sound",
+    "ENTITY_CAMEL_DASH_READY: org.bukkit.Sound",
+    "ENTITY_CAMEL_DEATH: org.bukkit.Sound",
+    "ENTITY_CAMEL_EAT: org.bukkit.Sound",
+    "ENTITY_CAMEL_HURT: org.bukkit.Sound",
+    "ENTITY_CAMEL_SADDLE: org.bukkit.Sound",
+    "ENTITY_CAMEL_SIT: org.bukkit.Sound",
+    "ENTITY_CAMEL_STAND: org.bukkit.Sound",
+    "ENTITY_CAMEL_STEP: org.bukkit.Sound",
+    "ENTITY_CAMEL_STEP_SAND: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ALL_HANGING_SIGNS: org.bukkit.Tag",
+    "ALL_SIGNS: org.bukkit.Tag",
+    "BAMBOO_BLOCKS: org.bukkit.Tag",
+    "CEILING_HANGING_SIGNS: org.bukkit.Tag",
+    "INVALID_SPAWN_INSIDE: org.bukkit.Tag",
+    "ITEMS_BOOKSHELF_BOOKS: org.bukkit.Tag",
+    "ITEMS_CREEPER_IGNITERS: org.bukkit.Tag",
+    "ITEMS_HANGING_SIGNS: org.bukkit.Tag",
+    "ITEMS_NON_FLAMMABLE_WOOD: org.bukkit.Tag",
+    "WALL_HANGING_SIGNS: org.bukkit.Tag"
+   ],
+   "removed": [
+    "NON_FLAMMABLE_WOOD: org.bukkit.Tag",
+    "OVERWORLD_NATURAL_LOGS: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.Translatable",
+   "status": "NEW",
+   "kind": "interface",
+   "deprecated": "for-removal",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.UnsafeValues",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getBlockTranslationKey(org.bukkit.Material): java.lang.String",
+    "getItemTranslationKey(org.bukkit.Material): java.lang.String"
+   ],
+   "removed": [
+    "getTranslationKey(org.bukkit.Material): java.lang.String",
+    "getTranslationKey(org.bukkit.block.Block): java.lang.String",
+    "registryFor(java.lang.Class): org.bukkit.Registry"
+   ],
+   "deprecated": [
+    "isLegacyPlugin(org.bukkit.plugin.Plugin): boolean [for removal]",
+    "isSupportedApiVersion(java.lang.String): boolean [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.util.Vector",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "isZero(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "playSound(org.bukkit.entity.Entity, java.lang.String, float, float)",
+    "playSound(org.bukkit.entity.Entity, java.lang.String, org.bukkit.SoundCategory, float, float)"
+   ]
+  }
+ ]
+}

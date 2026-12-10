@@ -1,0 +1,71 @@
+[
+ {
+  "sha": "b786cbe83a8bc4517e5a2e9ff2d31e4a1692a7a8",
+  "build": 9,
+  "channel": "ALPHA",
+  "time": "2025-12-01T17:24:41Z",
+  "title": "Update to 1.21.11-pre4 (#13357)",
+  "pr": 13357,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/AttackRange.java"
+  ]
+ },
+ {
+  "sha": "889c6617d9ad890745ed904b0a8cc90fa8892064",
+  "build": 10,
+  "channel": "ALPHA",
+  "time": "2025-12-02T05:21:17Z",
+  "title": "Flush region storage if configured for ChunkMap#synchronize",
+  "body": "This is just to maintain closer behaviour to Vanilla if mods\ninvoke this function.\n\nhttps://github.com/Tuinity/Moonrise/commit/adddf3cd96256285a2dffe49499b1fd3b545cf4d",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c7a138b06ca3dced220d547d5289783ab86a7ea2",
+  "build": 11,
+  "channel": "ALPHA",
+  "time": "2025-12-03T02:01:02Z",
+  "title": "Remove ItemStack mutation on drop methods (#11831)",
+  "body": "This caused drop methods to no longer cause mutation of the underlying ItemStack being dropped (turning it into air).\nThis caused a large amount of unintended behavior changes and broke stuff.",
+  "pr": 11831,
+  "author": "Owen",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "1d09b617f20410fd252001c5093edfbb503cf5d2",
+  "build": 12,
+  "channel": "ALPHA",
+  "time": "2025-12-03T14:23:42Z",
+  "title": "Fix ItemType#isEdible to also check for DataComponents#CONSUMABLE (#13348)",
+  "pr": 13348,
+  "author": "aerulion",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/Material.java",
+   "paper-api/src/main/java/org/bukkit/inventory/ItemType.java"
+  ]
+ },
+ {
+  "sha": "84a789b263ab51484ac5debf7c81a51e23bda6b2",
+  "build": 13,
+  "channel": "ALPHA",
+  "time": "2025-12-03T15:30:29Z",
+  "title": "Add Decorated Pot wobble API (#12994)",
+  "pr": 12994,
+  "author": "Valgrifer",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/block/DecoratedPot.java"
+  ]
+ }
+]

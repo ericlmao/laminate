@@ -1,0 +1,1617 @@
+[
+ {
+  "id": 10,
+  "time": "2026-06-16T15:16:04Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "59797420d003e551521c1ddf071195b1c58f4624",
+    "time": "2026-06-16T15:14:35Z",
+    "message": "26.2\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2026-06-16T19:51:56Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "389befc200a2fac94a573025f7d9f31a0a16c385",
+    "time": "2026-06-16T19:37:41Z",
+    "message": "drop old ATs\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2026-06-16T20:13:42Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "14bb579bc49aa04fed206a69f598e29be47e8ff3",
+    "time": "2026-06-16T20:11:27Z",
+    "message": "fix bad exhaustion reasons for player movement\n"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2026-06-16T23:44:38Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0b4fed78843db5d4e251d0f465005b8351da9f82",
+    "time": "2026-06-16T23:40:54Z",
+    "message": "fix misc issues\n\nthanks to demidude76 for reporting these\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2026-06-17T12:33:22Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "384ff9893c94c78bf9052c39c3a0575722e78fa5",
+    "time": "2026-06-17T12:19:11Z",
+    "message": "fix contract of ItemContainerContents#contents\n\nThe method was wrongly updated and could return null items instead of empty ones\n"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2026-06-17T13:30:53Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "af55c9de7052bca1508114915e954825b57389ef",
+    "time": "2026-06-17T13:29:38Z",
+    "message": "Fix Geyser particle options waterBlocks precondition (#13961)"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2026-06-17T14:05:43Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1daadd58cf8b60a4766b311ca34a37b7bb326358",
+    "time": "2026-06-17T14:05:32Z",
+    "message": "Prevent EnderDragon and Wither from receiving effect of vanilla sources (#13956)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2026-06-17T19:01:56Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "80d109893799b4a9fdb62f07b3663f2ec04c689b",
+    "time": "2026-06-17T19:00:35Z",
+    "message": "Expose Entity Source for EntityPotionEffectEvent (#13957)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   },
+   {
+    "sha": "ca8eb49f937c2349992da828243c325ae12bd7d5",
+    "time": "2026-06-17T14:12:34Z",
+    "message": "Mention MOJIRA issue for correct stacktrace fix in FileFixerUpper [ci skip] (#13962)"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2026-06-17T19:31:24Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2c0341f9f291cba995c5293122bf888138427d17",
+    "time": "2026-03-31T13:57:17Z",
+    "message": "Update adventure to 5.1.1\n\nCo-authored-by: Jason Penilla <11360596+jpenilla@users.noreply.github.com>\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2026-06-17T20:11:27Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "783b6f09726d339fd1578797a30ae8d9ab3ea1d9",
+    "time": "2026-06-17T20:01:19Z",
+    "message": "add preconditions to particles\n"
+   },
+   {
+    "sha": "649002a4275125dd89664efde1b103fe4c26c6d0",
+    "time": "2026-06-17T19:50:41Z",
+    "message": "fix IOOB for '..' namespace\n"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2026-06-18T11:51:25Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "11427785e07eb16fbc7d6ff4eefd3c8ac28a0509",
+    "time": "2026-06-18T11:08:54Z",
+    "message": "only pre cancel InventoryClickEvent when in spectator\n"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2026-06-18T19:00:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "250ea420645e9bcbaa7d96c6412de36ac1d85f65",
+    "time": "2026-06-18T18:55:36Z",
+    "message": "add missing kick event causes\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2026-06-19T12:57:50Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1e3ffb92e567c07117978dbf17435aaa6ff642eb",
+    "time": "2026-06-19T12:53:02Z",
+    "message": "clean block placement from API\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2026-06-20T16:25:53Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "13f9986cd09fd391f48d8c1a482f800850259017",
+    "time": "2026-06-20T16:10:34Z",
+    "message": "fail fast for out of bound access in LimitedRegion\n"
+   },
+   {
+    "sha": "19d83f9dc9ad835830aa7e9ff1fb8d8f970ec9f2",
+    "time": "2026-06-19T13:21:05Z",
+    "message": "Add missing obsolete on Bukkit.getWorldContainer [ci skip] (#13970)"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2026-06-21T04:21:03Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "193803df5f8e3da7c155e03182d0b3844f74121a",
+    "time": "2026-06-21T04:12:05Z",
+    "message": "Migrate to leafpile\n\nSee https://github.com/Tuinity/Moonrise/commit/652b6abc222a5f1f98ea1b99e0d6b36c5480fe48\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2026-06-21T11:44:24Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "daf505c4908f38de46c81d7cfc38e663eb05703c",
+    "time": "2026-06-21T10:33:10Z",
+    "message": "update item meta\n\nCo-authored-by: Pedro <3602279+Doc94@users.noreply.github.com>\n"
+   },
+   {
+    "sha": "dbde0e0185fb4c10351dbc710aab7ce2899d3e46",
+    "time": "2026-06-21T10:22:37Z",
+    "message": "fix compile errors without feature patches\n"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2026-06-21T12:52:58Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "85072339e39a7c28bc50d990dc4f497ab9e84677",
+    "time": "2026-06-21T12:41:41Z",
+    "message": "migrate old tag more properly from entity_data\n"
+   },
+   {
+    "sha": "d335ed5b63f7a85405122174873c4b7e2da2b052",
+    "time": "2026-06-21T11:57:49Z",
+    "message": "[ci skip] add back entity tag reading for tropical fish bucket\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2026-06-21T12:56:05Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "bb32c3767ed5acb7583a324bce51692b55ff4079",
+    "time": "2026-06-21T12:54:04Z",
+    "message": "Reset destroy pos\n"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2026-06-21T19:43:11Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "43f4dcd5e13d316630e4c45449ae2610067ee696",
+    "time": "2026-06-21T19:41:13Z",
+    "message": "Handle slime class rewrite in RegionAccessor#spawn\n\nCloses #13978\n"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2026-06-22T14:37:39Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a1e989c03643f812772d2213b087d34f6d917d49",
+    "time": "2026-06-22T14:32:58Z",
+    "message": "send jsonrpc notification when saving chunks on shutdown\n"
+   },
+   {
+    "sha": "5dcffd144d321b707e47c2b1e01b86b7c7cb9a3c",
+    "time": "2026-06-22T11:55:11Z",
+    "message": "[ci skip] remove last dependency on feature patches to compile source patches\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2026-06-23T12:37:14Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d26bcd80c9a3400119541a044a76357b82f9884b",
+    "time": "2026-06-23T12:17:46Z",
+    "message": "call EntityKnockbackByEntityEvent when punching a sulfur cube\n"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2026-06-24T12:26:16Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9d320c511f9563e55fe6656605a83bbe560b6456",
+    "time": "2026-06-24T12:05:02Z",
+    "message": "resend block entity data to clients from API\n\nThe API allow to edit block entity data without changing the state\nin that case, we need to resend the data manually like the /setblock\ncommand.\n"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2026-06-24T12:51:21Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "296037944d74daa4976ddabbbde4e332d932acdc",
+    "time": "2026-06-24T12:50:14Z",
+    "message": "fix inverted check in RedStoneOreBlock\n\nsmall oversight of 3c9347c882696e42cc4fb8fb72a0503a57368295\n"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2026-06-27T10:47:25Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e4fb02616127758219b5c084540f3d8f597959d9",
+    "time": "2026-06-27T10:46:07Z",
+    "message": "Update adventure to 5.2.0 (#13993)"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2026-06-27T14:43:11Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "747c984fcba30da6b159f58f71b75fdea8b2a9b0",
+    "time": "2026-06-27T14:41:46Z",
+    "message": "Update effect (#12169)"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "time": "2026-06-27T22:00:27Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f86d935a4e1a8fee6261b5287ac1fe769fa15b23",
+    "time": "2026-06-27T21:57:51Z",
+    "message": "fix FurnaceBurnEvent\n"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2026-06-27T22:45:34Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "58e1f844b1f37a2efe4e9536f57f4a288733e0cb",
+    "time": "2026-06-27T22:36:51Z",
+    "message": "deprecate Mob#setDespawnInPeacefulOverride\n\nClients no longer render those entities\n"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2026-06-28T12:00:41Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "528ed2b76a094c87aca1c3c1a3657ad91d55378c",
+    "time": "2026-06-28T11:58:17Z",
+    "message": "Call EntityUnleashEvent after prime event for sulfur cube\n"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2026-06-28T19:28:02Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6d23cedf3e2e5724fe62cbce727bb1d963264b2c",
+    "time": "2026-06-28T19:26:39Z",
+    "message": "Preliminary update to dataconverter (#13965)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   },
+   {
+    "sha": "5c1849558cba55049cf60bf9c6f28289849b5f07",
+    "time": "2026-06-28T12:04:55Z",
+    "message": "[ci skip] move dead flag as well in deferred callback\n"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2026-07-02T17:53:19Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4f11c4d5b41c966fa35ec408b6693c0c41f01ae6",
+    "time": "2026-07-02T19:51:25Z",
+    "message": "Fix sign placement (#14018)"
+   },
+   {
+    "sha": "213718b009ec80035ca8d8c8dce47805b64827bb",
+    "time": "2026-07-03T01:26:23Z",
+    "message": "[ci skip] Fix wrong default value for ItemDisplayTransform (#14020)"
+   },
+   {
+    "sha": "1c67f14d78f3eb1c5160eac65e4a582d4768ff9a",
+    "time": "2026-07-02T19:02:32Z",
+    "message": "[ci skip] Rebuild patches"
+   },
+   {
+    "sha": "8c8eb86f41d67ab999c091b5ebd90fd4d46da652",
+    "time": "2026-07-01T17:10:35Z",
+    "message": "[ci skip] chore: Remove Jetbrains sponsor"
+   },
+   {
+    "sha": "0ae1b4239e9559516917f86bfcac404a091c710c",
+    "time": "2026-06-28T21:57:36Z",
+    "message": "Combined 26.2 dev work (#14001)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>\nCo-authored-by: Pedro <3602279+Doc94@users.noreply.github.com>\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>\nCo-authored-by: Spottedleaf <Spottedleaf@users.noreply.github.com>\nCo-authored-by: Kieran Wallbanks <kieran.wallbanks@gmail.com>\nCo-authored-by: Jason Penilla <11360596+jpenilla@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2026-07-02T20:18:38Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a0bf412b4d8555cf3dd2d0b3c7981501576503ca",
+    "time": "2026-07-02T16:17:24Z",
+    "message": "Fix Block#applyBoneMeal returning false on success (#14014)"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2026-07-02T21:01:46Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "fab88871e29ff9b228bc1dbf5609467f47520628",
+    "time": "2026-07-03T02:30:32Z",
+    "message": "Fix connection throttle cleanup wiping the whole tracker (#14011)"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2026-07-03T12:18:13Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1c72b04048127b189d41fc02e8b92d0fffe18951",
+    "time": "2026-07-03T14:17:03Z",
+    "message": "fix(#13934): creation of KeyedBossBar instance does not match when retrieving (#13938)"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2026-07-03T12:20:58Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b99b5038e05dd94442e3d0f90ff510c732bf3e1a",
+    "time": "2026-07-03T14:19:13Z",
+    "message": "Fix summoned trident damage (#13923)"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2026-07-03T13:38:07Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "76d2669d8de886a2a68c688db19605db20a0da91",
+    "time": "2026-07-03T15:36:59Z",
+    "message": "Expand Entity Sound API (#13914)"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2026-07-03T18:53:37Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ad5d26a7bbe09ab7ad624fd01a874c45dea1d494",
+    "time": "2026-07-03T18:52:40Z",
+    "message": "update fill-gradle to fix changelog (#14028)"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2026-07-04T14:09:05Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "87c4d4222211994a5a2627791931852b25bc5cf0",
+    "time": "2026-07-04T14:06:36Z",
+    "message": "Add EntityLookup#hasEntity(int)\n\nAlso, adjust hasEntity(UUID) so that non-accessible\nentities do return true. This brings behavior for this\nfunction back in line with Vanilla.\n\nPort of https://github.com/Tuinity/Moonrise/commit/615ce340ef1dccf7be70c3188fbc4b89143c4975\n"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2026-07-06T16:40:44Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c7d6b3de23cd0dd475bc66b1e94b2e43534a175d",
+    "time": "2026-07-06T13:52:29Z",
+    "message": "Remove timings executor from event executor stack (#13969)"
+   },
+   {
+    "sha": "eb44b4bfd0dbcfa7a5c8c099654407ce9aeb344f",
+    "time": "2026-07-06T16:36:59Z",
+    "message": "[ci skip] Update actions\n"
+   },
+   {
+    "sha": "2717585e686d7d294cabce9f1753280780ecf847",
+    "time": "2026-07-04T15:18:12Z",
+    "message": "[ci skip] Move moonrise fixes into feature patch\n\nDedicatedServer#saveAllChunks needs to include the close param\nintroduced by moonrise to the MinecraftServer type to ensure\nnotification managers are called.\n\nHaving this diff in the per-file patches prevents non-moonrise execution\nof paper.\n"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2026-07-06T17:33:13Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3f59d1ed485e12a5473c7a1205e80c4b4e89c39f",
+    "time": "2026-07-06T17:32:15Z",
+    "message": "Add registry api for trim patterns and materials (#12812)"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2026-07-06T17:39:35Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f6ce45447126724b434fedce9fab99d660d8ee73",
+    "time": "2026-07-06T17:38:47Z",
+    "message": "Expose client brand to connection (#13931)"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2026-07-06T17:45:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "950c429a62dca0c2184b1cfa5716f4af3e83d221",
+    "time": "2026-07-06T17:45:21Z",
+    "message": "Only call EntityUnleashEvent for leashed Sulfur Cube (#14036)"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2026-07-06T18:15:12Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3a3d1c00faefe0f5623cabbb828a6b8078a90092",
+    "time": "2026-07-06T18:14:44Z",
+    "message": "Fix build limit message being sent when it shouldn't be (#13971)"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2026-07-08T18:06:19Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "111d388863259bf5f591c780710e13fbde9c97c8",
+    "time": "2026-07-08T18:05:36Z",
+    "message": "Deprecate concrete custom tag in favour of vanilla tag (#14037)"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2026-07-08T18:15:52Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a313ca15477cf331c859f329d548eeef31ded16b",
+    "time": "2026-07-08T18:15:25Z",
+    "message": "Require permission level for chase command (#14034)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2026-07-09T08:35:16Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8cd4f472d8797df57951e98b438b97d63df9da46",
+    "time": "2026-07-09T08:34:35Z",
+    "message": "Deprecate spawnAnimals spawn flag (#14043)"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2026-07-12T12:43:05Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e04b266661d48f38b6152b5253fbeda17d452f5d",
+    "time": "2026-07-12T12:42:17Z",
+    "message": "Add AsyncServerDataFixerRemoveBlockEntityEvent (#14033)"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2026-07-12T13:42:35Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "aaa6591bebb502ac07f04455f4269085f0cf5794",
+    "time": "2026-07-12T13:41:43Z",
+    "message": "Do not delay when running minor file fix (#14054)"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2026-07-12T13:51:49Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "7cc950aba43f7e095ff4b961d8ae659aa924e84c",
+    "time": "2026-07-12T13:47:26Z",
+    "message": "Promote build channel to BETA\n"
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "time": "2026-07-12T16:08:02Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "1cb58fb4e2fc4d219de73647185c137d9c57c97b",
+    "time": "2026-07-12T16:07:19Z",
+    "message": "Add warning reason for the PigZapEvent deprecation (#14055)"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "time": "2026-07-17T11:01:23Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "1569b8dc7646ba56a4040042eaeb870e76beee56",
+    "time": "2026-07-17T10:59:46Z",
+    "message": "Remove unnecessary extra copy of item stack template result\n"
+   },
+   {
+    "sha": "21053009724ecca08bd82af8a3fbb6aeeeefcbb6",
+    "time": "2026-07-16T09:56:55Z",
+    "message": "[ci skip] Only run review status checks on our org\n"
+   },
+   {
+    "sha": "dff5410a5936dd9125963f8b00c430bd9c4566ec",
+    "time": "2026-07-15T17:45:32Z",
+    "message": "[ci skip] Update update-projects-action actions\n"
+   },
+   {
+    "sha": "7e6f626dadc9e2038fde6c2bc5fc7a1fdf9ce4fd",
+    "time": "2026-07-15T17:07:32Z",
+    "message": "[ci skip] Make pr-review-status run through signal action\nApprovals (and anything else running on a PR) runs on the fork (for some reason, even if the workflow itself is taken from the default branch?), whichs doesn't have access to secrets\n"
+   },
+   {
+    "sha": "53cd8f0df6bd89397fb6292d4ec829d540ea501d",
+    "time": "2026-07-15T16:13:10Z",
+    "message": "[ci skip] Test client-id in one of the app-token actions\n"
+   },
+   {
+    "sha": "042abf65dc9ea156ab0842ffc2b2fe0e18dcdcd3",
+    "time": "2026-07-15T15:09:26Z",
+    "message": "[ci skip] Add missing period to README.md (#14068)"
+   },
+   {
+    "sha": "b4e83001d95e1af79e01c9523f2206c10efe3663",
+    "time": "2026-07-12T18:13:18Z",
+    "message": "[ci skip] Add action to set PR Projects review status (#14038)"
+   },
+   {
+    "sha": "f2d7ce8473ea5e0195d0e8437916df0f08945304",
+    "time": "2026-07-12T16:22:12Z",
+    "message": "[ci skip] Fix GraalVmProcessor compile time warning (#14052)"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "time": "2026-07-17T17:14:52Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "75c0b485bf038c175d6f3e6efc67519cd5cd524d",
+    "time": "2026-07-17T17:13:33Z",
+    "message": "Skip entity data fixer schema validation during startup\nSaves about half a second of startup time from Vanilla data fixer building\n"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "time": "2026-07-21T11:27:16Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "3a55f625d42410b6d7863060efccc221152faf83",
+    "time": "2026-07-21T11:26:27Z",
+    "message": "Fix Adventure Codec for ClickEvent#custom when BinaryTagHolder is null (#14075)"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "time": "2026-07-22T08:54:39Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "6f3917fe92e92600a5738bfd22db49278df2aa0d",
+    "time": "2026-07-22T08:53:41Z",
+    "message": "Pre-load crash report and data fixers off-main (#14077)"
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "time": "2026-07-22T08:55:19Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "fc9375aa0768aadd5326bd7f4459be99ec55e76a",
+    "time": "2026-07-22T08:54:29Z",
+    "message": "[ci skip[ Update build and publish_pr actions (#14070)"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "time": "2026-07-25T11:27:14Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "480a19b0f917d2e699a152b3eaebfbd28a7500af",
+    "time": "2026-07-25T11:26:15Z",
+    "message": "Implement CraftRegistry#toString (#14095)"
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "time": "2026-07-25T11:48:31Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "a7292641d611c28b8ed0e3ccb04ce7897a35e11c",
+    "time": "2026-07-25T11:48:09Z",
+    "message": "Fix data component conversion in CraftEntity throwing a ClassCastException (#14099)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "time": "2026-07-25T12:21:55Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "c1408c2db165390e4538962566b661ac98369c10",
+    "time": "2026-07-25T12:21:42Z",
+    "message": "Position riders before API teleportation (#13342)"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "time": "2026-07-25T13:32:56Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "4b3b3974f369318ea3b9bd8c1e0157f50cf78c8b",
+    "time": "2026-07-25T13:31:59Z",
+    "message": "Port mspt command to brigadier (#12630)"
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "time": "2026-07-25T13:41:09Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "013d163927ff82fc40fd84f310886865dc37a1de",
+    "time": "2026-07-25T13:40:59Z",
+    "message": "Filter out disallowed control chars (#14057)"
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "time": "2026-07-25T13:55:11Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "5563e58283f7771bd5ace9baad8b68614e37ad16",
+    "time": "2026-07-25T13:54:40Z",
+    "message": "Optimize waypoint distance check (#13857)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "time": "2026-07-26T07:37:17Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "ccee0479b206da0f516dd243b306fda7968c021e",
+    "time": "2026-07-26T07:36:27Z",
+    "message": "Fix PlayerLinksSendEvent not firing when no global links are configured (#14026)"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "time": "2026-07-26T07:51:12Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "a00ccce33cf1b051af1f91858d38f298af48d6fe",
+    "time": "2026-07-26T07:50:56Z",
+    "message": "Add Adventure playSound(Sound, Position) (#14100)"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "time": "2026-07-26T07:53:23Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "1220b0c3a9dd5fd4d99182b1c681ca80cdb07164",
+    "time": "2026-07-26T07:52:32Z",
+    "message": "Add API for CreakingHeart (#12095)"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "time": "2026-07-26T07:57:13Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "41a2e07ac2a3df11679a2150fffa922c424b4b0e",
+    "time": "2026-07-25T14:49:13Z",
+    "message": "Hook up shelves to item obfuscator\n\nSimilar to items held by players, items displayed in shelves can be\ninspected by malicious clients and inspected without actually removing\nfrom the shelve.\nThe existing anticheat settings already cover the player held items but\ndo not cover the shelve block.\n"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "time": "2026-07-26T08:06:13Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "d5c888a77d3b5e520d7d87179403e70fd521021e",
+    "time": "2026-07-26T08:06:02Z",
+    "message": "Configurable TPS catchup (#14089)"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "time": "2026-07-26T08:08:24Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "26a624bc52b3a8aebb41ab3e99f067dbb7fa23ef",
+    "time": "2026-07-26T08:07:56Z",
+    "message": "Add internal API to configure pending player network id (#14051)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "time": "2026-07-26T08:12:34Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "572ef8fd039ef3d51168a79d1c94ef9d6848a97d",
+    "time": "2026-07-26T08:12:20Z",
+    "message": "Skip migration for deleted dimensions post first migration in server (#13874)\n\nCo-authored-by: Jason Penilla <11360596+jpenilla@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "time": "2026-07-26T08:49:50Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "8a52ce8c27894a771b9a57b262ffb027c6d4ae25",
+    "time": "2026-07-26T08:49:01Z",
+    "message": "Don't create help and permissions files by default\n\nAdding permissions to commands that don't have any yet may be eventually put into a more easily usable config option, or into a separate plugin. Changing help messages seems to have no use whatsoever and offers less than stellar configurability anyway"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "time": "2026-07-26T11:13:57Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "2d76c9c1d0e27bd41e32d456445faf3ff688d69f",
+    "time": "2026-07-26T11:13:06Z",
+    "message": "Fix BlockData merge for cached states (#14080)"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "time": "2026-07-26T12:52:14Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "57d665efcceea186aa8666a4d75953be6fccb258",
+    "time": "2026-07-26T12:51:17Z",
+    "message": "Move version and console history to .paper dir (#14104)"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "time": "2026-07-26T13:34:22Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "05277d49495b2d054e8273f84b058397bd1dce4c",
+    "time": "2026-07-26T13:33:34Z",
+    "message": "Expose relative parameters to setRotation (#13901)"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "time": "2026-07-26T16:57:41Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f9fb80b79ee52d4f346036dc13ffebc390b305f4",
+    "time": "2026-07-26T16:56:36Z",
+    "message": "Change build channel to stable\n"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "time": "2026-07-26T18:11:33Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "26e81c450999316badcd28f4318f32d7109b2995",
+    "time": "2026-07-26T18:10:38Z",
+    "message": "Add PlayerCodeOfConductSendEvent (#13512)"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "time": "2026-07-28T21:23:29Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "782a076f0eb5e95ed46cfb81c9e4d5a61548ac58",
+    "time": "2026-07-28T21:22:29Z",
+    "message": "Don't show entities from hideEntity API when changing dimension (#13350)"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "time": "2026-07-28T21:37:41Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4ba9bed2f633d8652fa545e43d95a7ad8f32697f",
+    "time": "2026-07-28T21:37:22Z",
+    "message": "Always load totalEntityAge (#13918)"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "time": "2026-07-28T22:11:27Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a95ae8d00f4434acb823ba345d249ea084cec785",
+    "time": "2026-07-28T22:11:09Z",
+    "message": "Expose reachRange argument in findPath for PathFinder (#13026)"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "time": "2026-08-02T14:57:43Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f538c61c2c7ac1ef218af92becac91e5590a2b0c",
+    "time": "2026-08-02T14:57:04Z",
+    "message": "Add getPlayer/EntityOrThrow utility methods to CommandSourceStack (#14116)\n\nCo-authored-by: Doc <git@mrdoc.dev>"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "time": "2026-08-02T15:13:37Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b59e472cda8036c8ca70dcb1b429815d3324a86f",
+    "time": "2026-08-02T15:13:24Z",
+    "message": "Update villager prices before opening menu to player (#13906)"
+   },
+   {
+    "sha": "e472fdbdd2a096a6c9bd952eeafb2018343453f8",
+    "time": "2026-08-02T15:11:57Z",
+    "message": "[ci skip] Update action-pr-publishing\n"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "time": "2026-08-02T15:19:58Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c69283261859279e1a9069a14fe26f0510402524",
+    "time": "2026-08-02T15:19:36Z",
+    "message": "Add getLastDamageTime method to Combat Tracker API (#13854)"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "time": "2026-08-02T15:32:40Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "281bd765172fe0e940fa18ae244ed91471a1eae1",
+    "time": "2026-08-02T15:32:15Z",
+    "message": "Expose resetFlyingTicks for Player (#14016)"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "time": "2026-08-02T20:33:44Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0a993450f129c4942c2a9ed45ba047412b4667cf",
+    "time": "2026-08-02T20:32:48Z",
+    "message": "Add Player#unsetFixedPose (#12853)\n\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>"
+   },
+   {
+    "sha": "caf76f1f961140254359ffb75907ee508d83b0c3",
+    "time": "2026-08-02T19:20:15Z",
+    "message": "[ci skip] Update MIT License authors list (#14134)"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "time": "2026-08-05T13:20:55Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "464d3003b3d50d3219f51c61bd15b21be61b54e9",
+    "time": "2026-08-05T13:20:05Z",
+    "message": "Fix default crafting remainder when recipe is null (#12367)"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "time": "2026-08-05T14:37:29Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3c6ac856f8258ab112a3c2f500eecf9d7e0bd178",
+    "time": "2026-08-05T14:36:44Z",
+    "message": "feat: add EntityType#getSpawnCategory() (#14083)"
+   },
+   {
+    "sha": "1077163fa6b02db9472b0adeb4225726316ed6bb",
+    "time": "2026-08-05T13:50:41Z",
+    "message": "[ci skip] Rebuild patches\n"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "time": "2026-08-05T15:31:47Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c6e0c79af1c432754c074896357f955287bcc47b",
+    "time": "2026-08-05T15:31:24Z",
+    "message": "Add EntityConstructEvent (#13907)"
+   },
+   {
+    "sha": "71fa8decd9ba7eda5302392e82372659aaee8a0d",
+    "time": "2026-08-05T15:09:21Z",
+    "message": "Add SulfurCubeSwallowEvent (#14061)"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "time": "2026-08-05T18:42:53Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "06a75871be972c553b63ebd27b8e84cecdbdf76f",
+    "time": "2026-08-05T18:42:13Z",
+    "message": "Properly remove items from shelves (#13567)"
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "time": "2026-08-05T20:52:58Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "714512e3bcf2b6886db38b765f78661cfd5409b7",
+    "time": "2026-08-05T20:51:57Z",
+    "message": "Add overloads to UnsafeValues#loadAdvancement and fix data persistence (#12553)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "time": "2026-08-06T10:01:05Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2035ad384c28a9e78adc4e22b183d6dd2fd98efd",
+    "time": "2026-08-06T10:00:20Z",
+    "message": "Only scan world if Villager profession has secondary POI (#14144)"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "time": "2026-08-06T10:25:21Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7731202e1f96a883d65b1d2eae457cfb06c7d9a8",
+    "time": "2026-08-06T10:24:52Z",
+    "message": "Remove experimental annotations from a lot of API (#14106)"
+   },
+   {
+    "sha": "5b3f87ac10a268b058fa815f8d8719e1773e3876",
+    "time": "2026-08-06T10:01:55Z",
+    "message": "[ci skip] Move finite check to AngleImpl (#14147)"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "time": "2026-08-06T18:44:01Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "02ef1cf05d0ccbcbca8cef08a8c27f974ada2bbd",
+    "time": "2026-08-06T18:43:20Z",
+    "message": "Remove unnecessary 100ms delay on shutdown (#14139)"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "time": "2026-08-06T19:05:57Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a40947c0acc780cebf578c6ab0f38b6948c3f86e",
+    "time": "2026-08-06T19:05:27Z",
+    "message": "Expose picked item in PlayerPickItemEvent (#14132)"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "time": "2026-08-07T02:42:39Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1f7285664c3a11690a641e19ffcc90321fcc7fde",
+    "time": "2026-08-07T02:40:10Z",
+    "message": "Sync Moorise\n\n- https://github.com/Tuinity/Moonrise/commit/d71d640a4894ade561957a521377a540712ccd93\n- https://github.com/Tuinity/Moonrise/commit/685e160f23fbc545ec830efe0eeeb053d44aa098\n- https://github.com/Tuinity/Moonrise/commit/7aa61f63504140fde60609df53b1fc52b3fba3ad\n- Sort of https://github.com/Tuinity/Moonrise/commit/adfd737278908d6162ec363ad247a662847ae94e\n"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "time": "2026-08-07T07:03:39Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2951b5061343895037cf68a25ccac3d96b1c1eed",
+    "time": "2026-08-07T07:03:16Z",
+    "message": "Fix login compression setup ordering/race condition (#13929)"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "time": "2026-08-07T07:04:37Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b1a33c6b1a1fdfc659f3b80d600870a2b60a9adf",
+    "time": "2026-08-07T07:03:41Z",
+    "message": "Add plugin context to DamageSource (#12991)"
+   },
+   {
+    "sha": "2951b5061343895037cf68a25ccac3d96b1c1eed",
+    "time": "2026-08-07T07:03:16Z",
+    "message": "Fix login compression setup ordering/race condition (#13929)"
+   },
+   {
+    "sha": "ae22db269255080683836403b60ff7dc846d8e91",
+    "time": "2026-08-07T07:02:57Z",
+    "message": "Add maximum time to wait for channels to close (#14126)"
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "time": "2026-08-07T12:10:14Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6cd1c78e821326bfd011a8a7b3f2394bb383268d",
+    "time": "2026-08-07T12:04:28Z",
+    "message": "Use identity/enum maps for material maps\n"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "time": "2026-08-07T12:12:59Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bdd78d0c5deb734d53f8ab4cbd27f03d08a6b308",
+    "time": "2026-08-07T12:11:56Z",
+    "message": "Bump spark-paper to 1.10.172 (#14154)"
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "time": "2026-08-07T14:32:52Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9119d1d121f64f564da245177ee05ba47d226c2d",
+    "time": "2026-08-07T14:32:32Z",
+    "message": "Add EntityCollideWithEntityEvent (#11906)"
+   },
+   {
+    "sha": "592da1c2758a387419acc5ccd9d34adb2882db46",
+    "time": "2026-08-07T14:05:34Z",
+    "message": "Add entity removal reason API (#13075)"
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "time": "2026-08-07T14:37:42Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1cd6d5799c9b6548be562ca6963d8d1367e9bf7f",
+    "time": "2026-08-07T14:36:45Z",
+    "message": "Checkstyle configuration for API (#11859)"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "time": "2026-08-07T16:16:19Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f5706462f8833a858fee5fe1bccc05b60c248922",
+    "time": "2026-08-07T16:06:45Z",
+    "message": "Use nano time when waiting for channels to close\n\nUTC time is not appropriate to use for measuring elapsed time,\nas it may jump.\n"
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "time": "2026-08-11T05:18:39Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c9e894d3cc03f21f80de4f4061a795e11941e89a",
+    "time": "2026-08-11T05:05:18Z",
+    "message": "Do not re-order ClientboundLoginCompressionPacket\n\nUsing Connection#scheduleNettyTask will schedule a task on the netty thread\nin the same manner that Connection#send would. However,\nConnection#send will append to the pending actions if it is not\nempty - causing a re-order if used during the task scheduled with\nConnection#scheduleNettyTask.\n"
+   },
+   {
+    "sha": "11502e7a8f8d0145347e09615be26ffebf682e7f",
+    "time": "2026-08-09T19:42:56Z",
+    "message": "[ci skip] Add agent guidelines (#14172)\n\nNot an official policy or stance, but should help steer agents and their users towards more thoughtful contributions. This is more of an experiment in reducing the triage workload without adding more strict processes like other projects have done (i.e. Ghostty, Pi, Herdr).\n\nThings that might cause us to revisit this:\n- Someone on the team starts using cloud agents for Paper or similar, we may need to adjust the maintainer check instruction\n- The amount of tokens this adds (or behaviors it causes) ends up being a problem for us or external users who follow the guidelines\n- Future models need less explicit instructions"
+   },
+   {
+    "sha": "7e319978c4a521a919d62b1d8099d54981874fec",
+    "time": "2026-08-09T14:50:36Z",
+    "message": "[ci skip] make file patches compilable\n"
+   },
+   {
+    "sha": "6c8d413223ba7fa2dc1c508f96741f49950a90d0",
+    "time": "2026-08-07T18:03:53Z",
+    "message": "[ci skip] fix runDev command not working\n\npartially revert bdd78d0c5deb734d53f8ab4cbd27f03d08a6b308\n"
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "time": "2026-08-22T17:16:32Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "de518f79b596e0b9f70a0d04fdd8a2a55587df1f",
+    "time": "2026-08-22T17:15:46Z",
+    "message": "Bump spark-paper to the latest version (#14205)"
+   },
+   {
+    "sha": "0bdc80db3271ce663457de11e45f74703c989f96",
+    "time": "2026-08-20T19:05:12Z",
+    "message": "Remove name field in Event class (#14198)"
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "time": "2026-08-23T08:59:46Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "37dc5450d9b7acb2e367e8f1fbe0f07bb01334d9",
+    "time": "2026-08-23T08:56:34Z",
+    "message": "Update Leafpile to 1.1.0\n\nThis is mainly to include a fix for MultiThreadedQueue iterator\nremoval and SWMR hash table equality comparison.\n"
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "time": "2026-08-24T16:42:52Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "27af5dde553685b3062a22e3edc7683c79113206",
+    "time": "2026-08-24T16:42:26Z",
+    "message": "Bump velocity-natives to 4.1.0 release\n"
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "time": "2026-08-25T13:11:44Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5d4f9bd0e4f6b1ef70d07feb411580cef7d1a746",
+    "time": "2026-08-25T13:05:47Z",
+    "message": "Sync DataConverter\n\n- https://github.com/PaperMC/DataConverter/commit/72494376717b1a7912fad592a6cf9a203ff66109\n- https://github.com/PaperMC/DataConverter/commit/01cfab62813b3200c9f9e94a5d8feccbc6875d43\n"
+   },
+   {
+    "sha": "bd0c804a19b1cc1dd4b69b3138983c356d5c985d",
+    "time": "2026-08-24T16:49:23Z",
+    "message": "[ci-skip] Fix badge version filter syntax in README.md [ci skip] (#14140)"
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "time": "2026-08-25T13:58:23Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bb09b431d24f586da72ee7c4aa2e8cff2b32a478",
+    "time": "2026-08-25T13:57:53Z",
+    "message": "Bump spark integration to version 1.10.180 (#14214)"
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "time": "2026-08-28T19:56:08Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1797fbccf1f1afffe934943b76ecb1f8d6c2cfcc",
+    "time": "2026-08-28T19:55:17Z",
+    "message": "Add PredicateChoice (#12017)\n\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "time": "2026-08-29T11:32:25Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a2a42c5b12249aaba42a347327fd930a1f94af06",
+    "time": "2026-08-29T11:31:38Z",
+    "message": "Correctly consume chunkStatus in loadChunksAsync (#14220)\n\nReintroduce a missing patch hunk from moonrise which consumes the added chunk status parameter in ServerLevel#loadChunksAsync."
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "time": "2026-09-09T17:13:59Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a3b2cb162a949b42a7084789f4ee6a1b2539e5ad",
+    "time": "2026-09-09T17:12:36Z",
+    "message": "Fix zombie fly when trampling after cancelling EntityInteractEvent (#14225)"
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "time": "2026-09-09T17:32:22Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "50018799f282010f7eb15d32c29cadbbe7c9d740",
+    "time": "2026-09-09T17:31:52Z",
+    "message": "Assign BlockProjectileSource before dispenser projectiles spawn (#14201)"
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "time": "2026-09-15T17:48:49Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "22ca6c7de3f09a62965becca8dc62333b0eb291a",
+    "time": "2026-09-15T17:47:37Z",
+    "message": "Fix panda/bee nearby target reason (#14253)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   },
+   {
+    "sha": "e5fe71723e2ffde7cc9fafc085ac3bb73e63175e",
+    "time": "2026-09-11T16:23:51Z",
+    "message": "[ci skip] Undeprecate Bukkit.setSpawnRadius (#14235)"
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "time": "2026-09-19T18:03:32Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "eb5b0dee240ed10cc828821816af6c3777253139",
+    "time": "2026-09-19T18:02:06Z",
+    "message": "Add SulfurCube#swallow (#14062)"
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "time": "2026-09-20T02:38:48Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c646fafccfc89339257ef3286d6756d8f97624c9",
+    "time": "2026-09-20T02:37:27Z",
+    "message": "Call EntityCollideWithEntityEvent for Sulfur Cube pushed by Player (#14157)"
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "time": "2026-09-21T13:51:02Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ad9a0347f55d7b1e6679d2497f385e7985781edd",
+    "time": "2026-09-21T13:49:49Z",
+    "message": "Fix Player#applyMending for custom items using max_damage (#14276)"
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "time": "2026-09-22T12:09:59Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5749698297979d2f8916eec84da070500560b480",
+    "time": "2026-09-22T12:08:41Z",
+    "message": "Fix weather clear desync on player respawn (#14288)"
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "time": "2026-09-23T18:49:01Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9240f586a4aa2623b3581e331817d527cbae2723",
+    "time": "2026-09-23T18:48:33Z",
+    "message": "Fix golem target block check\n"
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "time": "2026-10-05T17:27:56Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a3d63e8d8105c3199265fc1a4f84573cf4e9cb15",
+    "time": "2026-10-05T17:25:19Z",
+    "message": "Fix bundle contents corruption with item obfuscation and shelves (#14353)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "time": "2026-10-06T18:21:22Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e8c8a68254f64343f54d768b5df805c8eef88c5b",
+    "time": "2026-10-06T18:19:30Z",
+    "message": "Make test block codec conditional\n"
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "time": "2026-10-06T18:55:54Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "19ebc4a49b725b1ea813f95ac559a2ed3931ee4c",
+    "time": "2026-10-06T18:14:10Z",
+    "message": "Prevent shearing villager display items (#14356)\n\nCo-authored-by: Jason Penilla <11360596+jpenilla@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "time": "2026-10-09T17:19:44Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "58e6e45d67c998909581f9079189ef51eb6f1267",
+    "time": "2026-10-09T17:12:51Z",
+    "message": "Correctly revert SulfurCube on cancelled explode event\n\nA plugin cancelling a sulfur cube explosion should fully revert the cube\nto its pre-primed state. Previously the sulfur cube would remain\ninvulnerable after the event was cancelled.\n"
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "time": "2026-10-14T18:33:55Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3e24be0380996655d0e4c842cd3bc0f1c08b09a3",
+    "time": "2026-10-14T18:32:19Z",
+    "message": "Rewrite Adventure Book calls to BookMeta  (#14385)\n\nSee: 6e1bb67eb12d4a456a242b7a12d1d9737f67b616\nCo-authored-by: TheosRee <theosree@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "time": "2026-10-25T11:18:00Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e4d6dfd1597968e78a3d405dce73d1d1f14a4b81",
+    "time": "2026-10-25T11:17:43Z",
+    "message": "Update publishing workflow\n"
+   },
+   {
+    "sha": "91693c3ec1f01c39f65c3c3bd05f53cf45c2cbb7",
+    "time": "2026-10-23T17:12:57Z",
+    "message": "Fix equipment check\n"
+   }
+  ]
+ }
+]

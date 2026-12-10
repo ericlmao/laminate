@@ -1,0 +1,1108 @@
+{
+ "from": "1.21.10",
+ "to": "1.21.11",
+ "fromArtifact": "1.21.10-R0.1-20260104.211118-51",
+ "toArtifact": "1.21.11-R0.1-20260511.115010-91",
+ "stats": {
+  "classesAdded": 37,
+  "classesRemoved": 0,
+  "classesChanged": 62,
+  "membersAdded": 293,
+  "membersRemoved": 30,
+  "deprecations": 90,
+  "breaking": 2
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "HORSE_MOUNT_PANIC: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SPEAR_USE: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.entity.Pathfinder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "findPath(org.bukkit.entity.Entity): com.destroystokyo.paper.entity.Pathfinder$PathResult",
+    "moveTo(org.bukkit.entity.Entity): boolean",
+    "moveTo(org.bukkit.entity.Entity, double): boolean"
+   ],
+   "changed": [
+    "findPath(org.bukkit.entity.LivingEntity): com.destroystokyo.paper.entity.Pathfinder$PathResult (modified)"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.event.server.AsyncTabCompleteEvent$Completion",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "examinableProperties(): java.util.stream.Stream [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.block.bed.BedEnterAction",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.block.bed.BedEnterProblem",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.block.bed.BedRuleResult",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentTypes",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ATTACK_RANGE: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "DAMAGE_TYPE: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "KINETIC_WEAPON: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "MINIMUM_ATTACK_CHARGE: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "PIERCING_WEAPON: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "SWING_ANIMATION: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "USE_EFFECTS: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "ZOMBIE_NAUTILUS_VARIANT: io.papermc.paper.datacomponent.DataComponentType$Valued"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.AttackRange",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.AttackRange$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.consumable.ItemUseAnimation",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "TRIDENT: io.papermc.paper.datacomponent.item.consumable.ItemUseAnimation"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.KineticWeapon",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 11
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.KineticWeapon$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.KineticWeapon$Condition",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PiercingWeapon",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.PiercingWeapon$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SwingAnimation",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SwingAnimation$Animation",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.SwingAnimation$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.UseEffects",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.UseEffects$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.event.inventory.ItemCraftedEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerBedFailEnterEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, io.papermc.paper.event.player.PlayerBedFailEnterEvent$FailReason, org.bukkit.block.Block, boolean, net.kyori.adventure.text.Component, io.papermc.paper.block.bed.BedEnterAction)",
+    "enterAction(): io.papermc.paper.block.bed.BedEnterAction"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, io.papermc.paper.event.player.PlayerBedFailEnterEvent$FailReason, org.bukkit.block.Block, boolean, net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerBedFailEnterEvent$FailReason",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "EXPLOSION: io.papermc.paper.event.player.PlayerBedFailEnterEvent$FailReason"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerPurchaseEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.inventory.Merchant, org.bukkit.inventory.MerchantRecipe, boolean, boolean)",
+    "getMerchant(): org.bukkit.inventory.Merchant"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.inventory.MerchantRecipe, boolean, boolean)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerSwapWithEquipmentSlotEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerTradeEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getMerchant(): org.bukkit.entity.AbstractVillager"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.world.border.WorldBorderBoundsChangeEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getDurationTicks(): long",
+    "setDurationTicks(long)"
+   ],
+   "deprecated": [
+    "getDuration(): long [for removal]",
+    "setDuration(long) [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.world.WorldGameRuleChangeEvent",
+   "status": "MODIFIED",
+   "kind": "class"
+  },
+  {
+   "name": "io.papermc.paper.InternalAPIBridge",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "legacyGameRuleBridge(org.bukkit.GameRule, java.util.function.Function, java.util.function.Function, java.lang.Class): org.bukkit.GameRule",
+    "validMannequinPoses(): java.util.Set"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.raytracing.BlockCollisionMode",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.raytracing.PositionedRayTraceConfigurationBuilder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "blockCollisionMode(io.papermc.paper.raytracing.BlockCollisionMode): io.papermc.paper.raytracing.PositionedRayTraceConfigurationBuilder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ZombieNautilusVariantRegistryEntry",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ZombieNautilusVariantRegistryEntry$Builder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ZombieNautilusVariantRegistryEntry$Model",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEvents",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ZOMBIE_NAUTILUS_VARIANT: io.papermc.paper.registry.event.RegistryEventProvider"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DamageTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "SPEAR: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DataComponentTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ATTACK_RANGE: io.papermc.paper.registry.TypedKey",
+    "DAMAGE_TYPE: io.papermc.paper.registry.TypedKey",
+    "KINETIC_WEAPON: io.papermc.paper.registry.TypedKey",
+    "MINIMUM_ATTACK_CHARGE: io.papermc.paper.registry.TypedKey",
+    "PIERCING_WEAPON: io.papermc.paper.registry.TypedKey",
+    "SWING_ANIMATION: io.papermc.paper.registry.TypedKey",
+    "USE_EFFECTS: io.papermc.paper.registry.TypedKey",
+    "ZOMBIE_NAUTILUS_VARIANT: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.EnchantmentKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "LUNGE: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.GameRuleKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 59
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ItemTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CAMEL_HUSK_SPAWN_EGG: io.papermc.paper.registry.TypedKey",
+    "COPPER_NAUTILUS_ARMOR: io.papermc.paper.registry.TypedKey",
+    "COPPER_SPEAR: io.papermc.paper.registry.TypedKey",
+    "DIAMOND_NAUTILUS_ARMOR: io.papermc.paper.registry.TypedKey",
+    "DIAMOND_SPEAR: io.papermc.paper.registry.TypedKey",
+    "GOLDEN_NAUTILUS_ARMOR: io.papermc.paper.registry.TypedKey",
+    "GOLDEN_SPEAR: io.papermc.paper.registry.TypedKey",
+    "IRON_NAUTILUS_ARMOR: io.papermc.paper.registry.TypedKey",
+    "IRON_SPEAR: io.papermc.paper.registry.TypedKey",
+    "NAUTILUS_SPAWN_EGG: io.papermc.paper.registry.TypedKey",
+    "NETHERITE_HORSE_ARMOR: io.papermc.paper.registry.TypedKey",
+    "NETHERITE_NAUTILUS_ARMOR: io.papermc.paper.registry.TypedKey",
+    "NETHERITE_SPEAR: io.papermc.paper.registry.TypedKey",
+    "PARCHED_SPAWN_EGG: io.papermc.paper.registry.TypedKey",
+    "STONE_SPEAR: io.papermc.paper.registry.TypedKey",
+    "WOODEN_SPEAR: io.papermc.paper.registry.TypedKey",
+    "ZOMBIE_NAUTILUS_SPAWN_EGG: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.MobEffectKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BREATH_OF_THE_NAUTILUS: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SoundEventKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ENTITY_BABY_NAUTILUS_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_NAUTILUS_AMBIENT_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_NAUTILUS_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_NAUTILUS_DEATH_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_NAUTILUS_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_NAUTILUS_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_NAUTILUS_HURT_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_NAUTILUS_SWIM: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_DASH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_DASH_READY: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_SADDLE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_SIT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_STAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAMEL_HUSK_STEP_SAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_AMBIENT_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_DASH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_DASH_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_DASH_READY: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_DASH_READY_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_DEATH_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_HURT_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_RIDING: io.papermc.paper.registry.TypedKey",
+    "ENTITY_NAUTILUS_SWIM: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARCHED_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARCHED_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARCHED_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARCHED_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARROT_IMITATE_CAMEL_HUSK: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARROT_IMITATE_PARCHED: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARROT_IMITATE_ZOMBIE_HORSE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PARROT_IMITATE_ZOMBIE_NAUTILUS: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_HORSE_ANGRY: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_HORSE_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_AMBIENT_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH_READY: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH_READY_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_DEATH_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_HURT_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_ZOMBIE_NAUTILUS_SWIM: io.papermc.paper.registry.TypedKey",
+    "ITEM_ARMOR_EQUIP_NAUTILUS: io.papermc.paper.registry.TypedKey",
+    "ITEM_ARMOR_UNEQUIP_NAUTILUS: io.papermc.paper.registry.TypedKey",
+    "ITEM_NAUTILUS_SADDLE_EQUIP: io.papermc.paper.registry.TypedKey",
+    "ITEM_NAUTILUS_SADDLE_UNDERWATER_EQUIP: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_ATTACK: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_HIT: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_LUNGE_1: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_LUNGE_2: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_LUNGE_3: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_USE: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_WOOD_ATTACK: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_WOOD_HIT: io.papermc.paper.registry.TypedKey",
+    "ITEM_SPEAR_WOOD_USE: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BiomeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "SPAWNS_CORAL_VARIANT_ZOMBIE_NAUTILUS: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "HAS_CLOSER_WATER_FOG: io.papermc.paper.registry.tag.TagKey",
+    "INCREASED_FIRE_BURNOUT: io.papermc.paper.registry.tag.TagKey",
+    "PLAYS_UNDERWATER_MUSIC: io.papermc.paper.registry.tag.TagKey",
+    "SNOW_GOLEM_MELTS: io.papermc.paper.registry.tag.TagKey",
+    "WITHOUT_PATROL_SPAWNS: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BlockTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CAN_GLIDE_THROUGH: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.EntityTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BURN_IN_DAYLIGHT: io.papermc.paper.registry.tag.TagKey",
+    "CAN_FLOAT_WHILE_RIDDEN: io.papermc.paper.registry.tag.TagKey",
+    "CAN_WEAR_NAUTILUS_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "NAUTILUS_HOSTILES: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.ItemTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CAMEL_HUSK_FOOD: io.papermc.paper.registry.tag.TagKey",
+    "ENCHANTABLE_LUNGE: io.papermc.paper.registry.tag.TagKey",
+    "ENCHANTABLE_MELEE_WEAPON: io.papermc.paper.registry.tag.TagKey",
+    "ENCHANTABLE_SWEEPING: io.papermc.paper.registry.tag.TagKey",
+    "NAUTILUS_BUCKET_FOOD: io.papermc.paper.registry.tag.TagKey",
+    "NAUTILUS_FOOD: io.papermc.paper.registry.tag.TagKey",
+    "NAUTILUS_TAMING_ITEMS: io.papermc.paper.registry.tag.TagKey",
+    "SPEARS: io.papermc.paper.registry.tag.TagKey",
+    "ZOMBIE_HORSE_FOOD: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "ENCHANTABLE_SWORD: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ZombieNautilusVariantKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryKey",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "GAME_RULE: io.papermc.paper.registry.RegistryKey",
+    "ZOMBIE_NAUTILUS_VARIANT: io.papermc.paper.registry.RegistryKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.DecoratedPot",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "startWobble(org.bukkit.block.DecoratedPot$WobbleStyle)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.DecoratedPot$WobbleStyle",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.damage.DamageType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "SPEAR: org.bukkit.damage.DamageType"
+   ]
+  },
+  {
+   "name": "org.bukkit.enchantments.Enchantment",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "LUNGE: org.bukkit.enchantments.Enchantment"
+   ]
+  },
+  {
+   "name": "org.bukkit.enchantments.EnchantmentWrapper",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "displayName(int): net.kyori.adventure.text.Component",
+    "getActiveSlots(): java.util.Set",
+    "getDamageIncrease(int, org.bukkit.entity.EntityCategory): float",
+    "getMaxModifiedCost(int): int",
+    "getMinModifiedCost(int): int",
+    "getRarity(): io.papermc.paper.enchantments.EnchantmentRarity",
+    "isDiscoverable(): boolean",
+    "isTradeable(): boolean",
+    "translationKey(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.AbstractNautilus",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.entity.CamelHusk",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getGolemState(): org.bukkit.entity.CopperGolem$State",
+    "setGolemState(org.bukkit.entity.CopperGolem$State)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem$State",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CAMEL_HUSK: org.bukkit.entity.EntityType",
+    "NAUTILUS: org.bukkit.entity.EntityType",
+    "PARCHED: org.bukkit.entity.EntityType",
+    "ZOMBIE_NAUTILUS: org.bukkit.entity.EntityType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getWaypointColor(): org.bukkit.Color",
+    "getWaypointStyle(): net.kyori.adventure.key.Key",
+    "setWaypointColor(org.bukkit.Color)",
+    "setWaypointStyle(net.kyori.adventure.key.Key)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Mannequin",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "validPoses(): java.util.Set"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.memory.MemoryKey",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ATTACK_TARGET_COOLDOWN: org.bukkit.entity.memory.MemoryKey",
+    "CHARGE_COOLDOWN_TICKS: org.bukkit.entity.memory.MemoryKey",
+    "SPEAR_ENGAGE_TIME: org.bukkit.entity.memory.MemoryKey",
+    "SPEAR_FLEEING_TIME: org.bukkit.entity.memory.MemoryKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Nautilus",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Parched",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "applySkinToPlayerHeadContents(net.kyori.adventure.text.object.PlayerHeadObjectContents$Builder)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Skeleton$SkeletonType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "PARCHED: org.bukkit.entity.Skeleton$SkeletonType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.ZombieNautilus",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.ZombieNautilus$Variant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.EntityEffect",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "HIT: org.bukkit.EntityEffect"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityExhaustionEvent$ExhaustionReason",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ENCHANTMENT_EFFECT: org.bukkit.event.entity.EntityExhaustionEvent$ExhaustionReason"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityPotionEffectEvent$Cause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "NAUTILUS: org.bukkit.event.entity.EntityPotionEffectEvent$Cause"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.FurnaceExtractEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, org.bukkit.inventory.ItemStack, int, int)",
+    "getItemStack(): org.bukkit.inventory.ItemStack"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, org.bukkit.Material, int, int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerBedEnterEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, org.bukkit.event.player.PlayerBedEnterEvent$BedEnterResult, io.papermc.paper.block.bed.BedEnterAction)",
+    "enterAction(): io.papermc.paper.block.bed.BedEnterAction"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block)",
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, org.bukkit.event.player.PlayerBedEnterEvent$BedEnterResult)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerBedEnterEvent$BedEnterResult",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "EXPLOSION: org.bukkit.event.player.PlayerBedEnterEvent$BedEnterResult"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameRule",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT"
+   ],
+   "added": [
+    "<init>()"
+   ],
+   "removed": [
+    "equals(java.lang.Object): boolean",
+    "toString(): java.lang.String"
+   ],
+   "changed": [
+    "getType(): java.lang.Class (modified)",
+    "translationKey(): java.lang.String (modified)"
+   ],
+   "deprecated": [
+    "ALLOW_ENTERING_NETHER_USING_PORTALS: org.bukkit.GameRule [for removal]",
+    "ALLOW_FIRE_TICKS_AWAY_FROM_PLAYER: org.bukkit.GameRule [for removal]",
+    "ANNOUNCE_ADVANCEMENTS: org.bukkit.GameRule [for removal]",
+    "BLOCK_EXPLOSION_DROP_DECAY: org.bukkit.GameRule [for removal]",
+    "COMMAND_BLOCKS_ENABLED: org.bukkit.GameRule [for removal]",
+    "COMMAND_BLOCK_OUTPUT: org.bukkit.GameRule [for removal]",
+    "COMMAND_MODIFICATION_BLOCK_LIMIT: org.bukkit.GameRule [for removal]",
+    "DISABLE_ELYTRA_MOVEMENT_CHECK: org.bukkit.GameRule [for removal]",
+    "DISABLE_PLAYER_MOVEMENT_CHECK: org.bukkit.GameRule [for removal]",
+    "DISABLE_RAIDS: org.bukkit.GameRule [for removal]",
+    "DO_DAYLIGHT_CYCLE: org.bukkit.GameRule [for removal]",
+    "DO_ENTITY_DROPS: org.bukkit.GameRule [for removal]",
+    "DO_FIRE_TICK: org.bukkit.GameRule [for removal]",
+    "DO_IMMEDIATE_RESPAWN: org.bukkit.GameRule [for removal]",
+    "DO_INSOMNIA: org.bukkit.GameRule [for removal]",
+    "DO_LIMITED_CRAFTING: org.bukkit.GameRule [for removal]",
+    "DO_MOB_LOOT: org.bukkit.GameRule [for removal]",
+    "DO_MOB_SPAWNING: org.bukkit.GameRule [for removal]",
+    "DO_PATROL_SPAWNING: org.bukkit.GameRule [for removal]",
+    "DO_TILE_DROPS: org.bukkit.GameRule [for removal]",
+    "DO_TRADER_SPAWNING: org.bukkit.GameRule [for removal]",
+    "DO_VINES_SPREAD: org.bukkit.GameRule [for removal]",
+    "DO_WARDEN_SPAWNING: org.bukkit.GameRule [for removal]",
+    "DO_WEATHER_CYCLE: org.bukkit.GameRule [for removal]",
+    "DROWNING_DAMAGE: org.bukkit.GameRule [for removal]",
+    "ENDER_PEARLS_VANISH_ON_DEATH: org.bukkit.GameRule [for removal]",
+    "FALL_DAMAGE: org.bukkit.GameRule [for removal]",
+    "FIRE_DAMAGE: org.bukkit.GameRule [for removal]",
+    "FORGIVE_DEAD_PLAYERS: org.bukkit.GameRule [for removal]",
+    "FREEZE_DAMAGE: org.bukkit.GameRule [for removal]",
+    "GLOBAL_SOUND_EVENTS: org.bukkit.GameRule [for removal]",
+    "KEEP_INVENTORY: org.bukkit.GameRule [for removal]",
+    "LAVA_SOURCE_CONVERSION: org.bukkit.GameRule [for removal]",
+    "LOCATOR_BAR: org.bukkit.GameRule [for removal]",
+    "LOG_ADMIN_COMMANDS: org.bukkit.GameRule [for removal]",
+    "MAX_COMMAND_CHAIN_LENGTH: org.bukkit.GameRule [for removal]",
+    "MAX_COMMAND_FORK_COUNT: org.bukkit.GameRule [for removal]",
+    "MAX_ENTITY_CRAMMING: org.bukkit.GameRule [for removal]",
+    "MINECART_MAX_SPEED: org.bukkit.GameRule [for removal]",
+    "MOB_EXPLOSION_DROP_DECAY: org.bukkit.GameRule [for removal]",
+    "MOB_GRIEFING: org.bukkit.GameRule [for removal]",
+    "NATURAL_REGENERATION: org.bukkit.GameRule [for removal]",
+    "PLAYERS_NETHER_PORTAL_CREATIVE_DELAY: org.bukkit.GameRule [for removal]",
+    "PLAYERS_NETHER_PORTAL_DEFAULT_DELAY: org.bukkit.GameRule [for removal]",
+    "PLAYERS_SLEEPING_PERCENTAGE: org.bukkit.GameRule [for removal]",
+    "PROJECTILES_CAN_BREAK_BLOCKS: org.bukkit.GameRule [for removal]",
+    "PVP: org.bukkit.GameRule [for removal]",
+    "RANDOM_TICK_SPEED: org.bukkit.GameRule [for removal]",
+    "REDUCED_DEBUG_INFO: org.bukkit.GameRule [for removal]",
+    "SEND_COMMAND_FEEDBACK: org.bukkit.GameRule [for removal]",
+    "SHOW_DEATH_MESSAGES: org.bukkit.GameRule [for removal]",
+    "SNOW_ACCUMULATION_HEIGHT: org.bukkit.GameRule [for removal]",
+    "SPAWNER_BLOCKS_ENABLED: org.bukkit.GameRule [for removal]",
+    "SPAWN_MONSTERS: org.bukkit.GameRule [for removal]",
+    "SPAWN_RADIUS: org.bukkit.GameRule [for removal]",
+    "SPECTATORS_GENERATE_CHUNKS: org.bukkit.GameRule [for removal]",
+    "TNT_EXPLODES: org.bukkit.GameRule [for removal]",
+    "TNT_EXPLOSION_DROP_DECAY: org.bukkit.GameRule [for removal]",
+    "UNIVERSAL_ANGER: org.bukkit.GameRule [for removal]",
+    "WATER_SOURCE_CONVERSION: org.bukkit.GameRule [for removal]",
+    "getByName(java.lang.String): org.bukkit.GameRule [for removal]",
+    "getName(): java.lang.String [for removal]",
+    "values(): org.bukkit.GameRule[] [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameRules",
+   "status": "NEW",
+   "kind": "class",
+   "members": 59
+  },
+  {
+   "name": "org.bukkit.inventory.AbstractHorseInventory",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.inventory.ArmoredHorseInventory",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.inventory.ArmoredMountInventory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.inventory.ArmoredSaddledMountInventory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.inventory.ItemType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "CAMEL_HUSK_SPAWN_EGG: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_NAUTILUS_ARMOR: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_SPEAR: org.bukkit.inventory.ItemType$Typed",
+    "DIAMOND_NAUTILUS_ARMOR: org.bukkit.inventory.ItemType$Typed",
+    "DIAMOND_SPEAR: org.bukkit.inventory.ItemType$Typed",
+    "GOLDEN_NAUTILUS_ARMOR: org.bukkit.inventory.ItemType$Typed",
+    "GOLDEN_SPEAR: org.bukkit.inventory.ItemType$Typed",
+    "IRON_NAUTILUS_ARMOR: org.bukkit.inventory.ItemType$Typed",
+    "IRON_SPEAR: org.bukkit.inventory.ItemType$Typed",
+    "NAUTILUS_SPAWN_EGG: org.bukkit.inventory.ItemType$Typed",
+    "NETHERITE_HORSE_ARMOR: org.bukkit.inventory.ItemType$Typed",
+    "NETHERITE_NAUTILUS_ARMOR: org.bukkit.inventory.ItemType$Typed",
+    "NETHERITE_SPEAR: org.bukkit.inventory.ItemType$Typed",
+    "PARCHED_SPAWN_EGG: org.bukkit.inventory.ItemType$Typed",
+    "STONE_SPEAR: org.bukkit.inventory.ItemType$Typed",
+    "WOODEN_SPEAR: org.bukkit.inventory.ItemType$Typed",
+    "ZOMBIE_NAUTILUS_SPAWN_EGG: org.bukkit.inventory.ItemType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.BookMeta",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "toBuilder(): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.BookMeta$BookMetaBuilder",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "addPage(net.kyori.adventure.text.Component): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]",
+    "author(net.kyori.adventure.text.Component): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]",
+    "build(): org.bukkit.inventory.meta.BookMeta [for removal]",
+    "pages(java.util.Collection): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]",
+    "pages(net.kyori.adventure.text.Component[]): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]",
+    "title(net.kyori.adventure.text.Component): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.MountInventory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.inventory.RecipeChoice",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "itemType(io.papermc.paper.registry.set.RegistryKeySet): org.bukkit.inventory.RecipeChoice$ItemTypeChoice",
+    "itemType(org.bukkit.inventory.ItemType, org.bukkit.inventory.ItemType[]): org.bukkit.inventory.RecipeChoice$ItemTypeChoice"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.RecipeChoice$ExactChoice",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_NOW_NOT_EXTENDABLE"
+   ],
+   "deprecated": [
+    "getItemStack(): org.bukkit.inventory.ItemStack"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.RecipeChoice$ItemTypeChoice",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.inventory.RecipeChoice$MaterialChoice",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>()"
+   ],
+   "deprecated": [
+    "getItemStack(): org.bukkit.inventory.ItemStack"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.SaddledMountInventory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CAMEL_HUSK_SPAWN_EGG: org.bukkit.Material",
+    "COPPER_NAUTILUS_ARMOR: org.bukkit.Material",
+    "COPPER_SPEAR: org.bukkit.Material",
+    "DIAMOND_NAUTILUS_ARMOR: org.bukkit.Material",
+    "DIAMOND_SPEAR: org.bukkit.Material",
+    "GOLDEN_NAUTILUS_ARMOR: org.bukkit.Material",
+    "GOLDEN_SPEAR: org.bukkit.Material",
+    "IRON_NAUTILUS_ARMOR: org.bukkit.Material",
+    "IRON_SPEAR: org.bukkit.Material",
+    "NAUTILUS_SPAWN_EGG: org.bukkit.Material",
+    "NETHERITE_HORSE_ARMOR: org.bukkit.Material",
+    "NETHERITE_NAUTILUS_ARMOR: org.bukkit.Material",
+    "NETHERITE_SPEAR: org.bukkit.Material",
+    "PARCHED_SPAWN_EGG: org.bukkit.Material",
+    "STONE_SPEAR: org.bukkit.Material",
+    "WOODEN_SPEAR: org.bukkit.Material",
+    "ZOMBIE_NAUTILUS_SPAWN_EGG: org.bukkit.Material"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectType",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BREATH_OF_THE_NAUTILUS: org.bukkit.potion.PotionEffectType"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectTypeWrapper",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getAttributeModifierAmount(org.bukkit.attribute.Attribute, int): double",
+    "getColor(): org.bukkit.Color",
+    "getEffectAttributes(): java.util.Map",
+    "getEffectCategory(): org.bukkit.potion.PotionEffectType$Category",
+    "getKey(): org.bukkit.NamespacedKey",
+    "isInstant(): boolean",
+    "translationKey(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.Raid",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "setTotalWaves(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "GAME_RULE: org.bukkit.Registry"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ENTITY_BABY_NAUTILUS_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BABY_NAUTILUS_AMBIENT_LAND: org.bukkit.Sound",
+    "ENTITY_BABY_NAUTILUS_DEATH: org.bukkit.Sound",
+    "ENTITY_BABY_NAUTILUS_DEATH_LAND: org.bukkit.Sound",
+    "ENTITY_BABY_NAUTILUS_EAT: org.bukkit.Sound",
+    "ENTITY_BABY_NAUTILUS_HURT: org.bukkit.Sound",
+    "ENTITY_BABY_NAUTILUS_HURT_LAND: org.bukkit.Sound",
+    "ENTITY_BABY_NAUTILUS_SWIM: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_AMBIENT: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_DASH: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_DASH_READY: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_DEATH: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_EAT: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_HURT: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_SADDLE: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_SIT: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_STAND: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_STEP: org.bukkit.Sound",
+    "ENTITY_CAMEL_HUSK_STEP_SAND: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_AMBIENT: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_AMBIENT_LAND: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_DASH: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_DASH_LAND: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_DASH_READY: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_DASH_READY_LAND: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_DEATH: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_DEATH_LAND: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_EAT: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_HURT: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_HURT_LAND: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_RIDING: org.bukkit.Sound",
+    "ENTITY_NAUTILUS_SWIM: org.bukkit.Sound",
+    "ENTITY_PARCHED_AMBIENT: org.bukkit.Sound",
+    "ENTITY_PARCHED_DEATH: org.bukkit.Sound",
+    "ENTITY_PARCHED_HURT: org.bukkit.Sound",
+    "ENTITY_PARCHED_STEP: org.bukkit.Sound",
+    "ENTITY_PARROT_IMITATE_CAMEL_HUSK: org.bukkit.Sound",
+    "ENTITY_PARROT_IMITATE_PARCHED: org.bukkit.Sound",
+    "ENTITY_PARROT_IMITATE_ZOMBIE_HORSE: org.bukkit.Sound",
+    "ENTITY_PARROT_IMITATE_ZOMBIE_NAUTILUS: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_HORSE_ANGRY: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_HORSE_EAT: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_AMBIENT: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_AMBIENT_LAND: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH_LAND: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH_READY: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_DASH_READY_LAND: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_DEATH: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_DEATH_LAND: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_EAT: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_HURT: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_HURT_LAND: org.bukkit.Sound",
+    "ENTITY_ZOMBIE_NAUTILUS_SWIM: org.bukkit.Sound",
+    "ITEM_ARMOR_EQUIP_NAUTILUS: org.bukkit.Sound",
+    "ITEM_ARMOR_UNEQUIP_NAUTILUS: org.bukkit.Sound",
+    "ITEM_NAUTILUS_SADDLE_EQUIP: org.bukkit.Sound",
+    "ITEM_NAUTILUS_SADDLE_UNDERWATER_EQUIP: org.bukkit.Sound",
+    "ITEM_SPEAR_ATTACK: org.bukkit.Sound",
+    "ITEM_SPEAR_HIT: org.bukkit.Sound",
+    "ITEM_SPEAR_LUNGE_1: org.bukkit.Sound",
+    "ITEM_SPEAR_LUNGE_2: org.bukkit.Sound",
+    "ITEM_SPEAR_LUNGE_3: org.bukkit.Sound",
+    "ITEM_SPEAR_USE: org.bukkit.Sound",
+    "ITEM_SPEAR_WOOD_ATTACK: org.bukkit.Sound",
+    "ITEM_SPEAR_WOOD_HIT: org.bukkit.Sound",
+    "ITEM_SPEAR_WOOD_USE: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Statistic",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "NAUTILUS_ONE_CM: org.bukkit.Statistic"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "CAN_GLIDE_THROUGH: org.bukkit.Tag",
+    "ENTITY_TYPES_BURN_IN_DAYLIGHT: org.bukkit.Tag",
+    "ENTITY_TYPES_CAN_FLOAT_WHILE_RIDDEN: org.bukkit.Tag",
+    "ENTITY_TYPES_CAN_WEAR_NAUTILUS_ARMOR: org.bukkit.Tag",
+    "ENTITY_TYPES_NAUTILUS_HOSTILES: org.bukkit.Tag",
+    "ITEMS_CAMEL_HUSK_FOOD: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_LUNGE: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_MELEE_WEAPON: org.bukkit.Tag",
+    "ITEMS_ENCHANTABLE_SWEEPING: org.bukkit.Tag",
+    "ITEMS_NAUTILUS_BUCKET_FOOD: org.bukkit.Tag",
+    "ITEMS_NAUTILUS_FOOD: org.bukkit.Tag",
+    "ITEMS_NAUTILUS_TAMING_ITEMS: org.bukkit.Tag",
+    "ITEMS_SPEARS: org.bukkit.Tag",
+    "ITEMS_ZOMBIE_HORSE_FOOD: org.bukkit.Tag"
+   ],
+   "removed": [
+    "ITEMS_ENCHANTABLE_SWORD: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.UnsafeValues",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "deserializeItemHover(net.kyori.adventure.text.event.HoverEvent$ShowItem): org.bukkit.inventory.ItemStack"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "isNatural(): boolean",
+    "isUltraWarm(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.WorldBorder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "changeSize(double, long)",
+    "getWarningTimeTicks(): int",
+    "setWarningTimeTicks(int)"
+   ],
+   "deprecated": [
+    "getWarningTime(): int [for removal]",
+    "setSize(double, java.util.concurrent.TimeUnit, long) [for removal]",
+    "setSize(double, long) [for removal]",
+    "setWarningTime(int) [for removal]"
+   ]
+  }
+ ]
+}

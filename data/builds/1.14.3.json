@@ -1,0 +1,371 @@
+[
+ {
+  "id": 108,
+  "time": "2019-06-25T02:53:13.786Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "73983e4c16ce627caed4accbbf6f251a02512b15",
+    "time": "2019-06-25T02:46:54Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 3dc4cdcd Update to Minecraft 1.14.3-pre4 88b25a8c\nSPIGOT-5098: Add a method to allow colored sign changes 6d913552 Update\nto Minecraft 1.14.3-pre4\nCraftBukkit Changes: f1f33559 Update to Minecraft 1.14.3 8a3d3f49\nSPIGOT-5098: Add a method to allow colored sign changes 533290e2\nSPIGOT-5100: Console warning from pig zombie targeting 6dde4b9f\nSPIGOT-5094: Allow opening merchant for wandering traders and hide the\nxp bar for custom merchants 9af90077 SPIGOT-5097: Bukkit.clearRecipes()\nno longer working 38fa220f Fix setting game rules via the API fe3930ce\nUpdate to Minecraft 1.14.3-pre4 da071ec5 Remove outdated build delay.\nSpigot Changes: 4d2f30f1 Update to Minecraft 1.14.3 f16400e3 Update to\nMinecraft 1.14.3-pre4"
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "time": "2019-06-25T03:26:13.920Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "56ee5647abdf74c4b85d0f555a43850d805f6753",
+    "time": "2019-06-25T03:24:57Z",
+    "message": "Update VersionFetcher regex for upstream versioning changes\nSpigot dropped the -R0.1 from their version.\n`1.14.2-R0.1-SNAPSHOT` -> `1.14.3-SNAPSHOT`\nIf this is changed upstream this commit can be reverted."
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "time": "2019-06-25T04:20:44.508Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "844eb92abf40d0fc8891c882473c3d976305dd63",
+    "time": "2019-06-25T04:14:30Z",
+    "message": "Revert \"Optimize Persistent Data loading\" (Fixes #2229)"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "time": "2019-06-25T14:01:13.057Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "304244232f37bd0feceb7d29b4662a5cece0ea89",
+    "time": "2019-06-25T13:55:44Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: aba2aaaf Correct pom.xml version\nCraftBukkit Changes: e8b39d43 SPIGOT-5103: World.save does not save\ngamerules 3164e531 Correct pom.xml version\nSpigot Changes: 595711b0 Correct pom.xml version"
+   },
+   {
+    "sha": "269e1e95d9a0080bd411a666d7231eb8bc62b482",
+    "time": "2019-06-25T13:40:54Z",
+    "message": "Revert \"Update VersionFetcher regex for upstream versioning changes\"\nThis reverts commit 56ee5647abdf74c4b85d0f555a43850d805f6753."
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "time": "2019-06-25T19:25:08.155Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6048122e23d7a425ea8923023b9a795c805b67a0",
+    "time": "2019-06-25T19:18:50Z",
+    "message": "Revert \"Optimize Pathfinding\"\nThis patch appears to be causing some issues with 1.14.3 entity AI"
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "time": "2019-06-26T00:32:14.073Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dc841f3379881af6b25ccdbe2073a2bf5799f69a",
+    "time": "2019-06-26T00:31:26Z",
+    "message": "Fix CME from raids\nUse the iterator to remove elements"
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "time": "2019-06-26T02:27:20.727Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2ff772263046d0a624c560360ecd740707a2a6ce",
+    "time": "2019-06-26T02:11:29Z",
+    "message": "Fix raids throwing an UnsupportedOperationException"
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "time": "2019-06-26T14:22:37.742Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aa8483ea7e4d75f51f19d91175ee1b2d483eede3",
+    "time": "2019-06-26T14:21:16Z",
+    "message": "Only save world data during a full save (Fixes #2243)"
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "time": "2019-06-28T10:33:33.526Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1019a87c2c7f9f73d9eff45c9d5ad1c21b0c4442",
+    "time": "2019-06-28T10:33:17Z",
+    "message": "Fix #2232 - Passive mobs don't move (#2253)"
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "time": "2019-06-28T13:03:23.925Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a51823a7325d3bd04a516ae02f22f0a015061509",
+    "time": "2019-06-28T13:02:49Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: c6997924 SPIGOT-5110: Zombies converting to drowned\ntoo quickly 0c575603 SPIGOT-5101: Raids crash"
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "time": "2019-06-29T19:32:32.986Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8f5b96ccc9976d4a6876b7ae62ae4758bfdd9367",
+    "time": "2019-06-29T17:04:38Z",
+    "message": "Queue log events when log buffer is full\nThis should resolve out of order logs when the buffer is full"
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "time": "2019-06-30T04:10:15.748Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "511a6a1228a939afb300408e334191871472ec59",
+    "time": "2019-06-30T03:38:27Z",
+    "message": "Actually use our log full policy"
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "time": "2019-06-30T20:18:44.075Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "edd3e778c4d4d742ac85b3587b35bb91c93fc1c1",
+    "time": "2019-06-30T20:18:10Z",
+    "message": "Don't double-start the tickEntities Timing"
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "time": "2019-07-02T04:51:40.194Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dafc3dbcd56d7e3a98cf376a47c4c83c2237a64b",
+    "time": "2019-07-02T04:51:06Z",
+    "message": "Update upstream B/CB/S\n--- work/Bukkit Submodule work/Bukkit aba2aaaf..949124e0:\n > SPIGOT-5121: Method to set PierceLevel of arrows\n--- work/CraftBukkit Submodule work/CraftBukkit c6997924..bf329334:\n > SPIGOT-5133: Throwing items into secondary end world portal causes\ncrash\n > SPIGOT-5121: Method to set PierceLevel of arrows\n > SPIGOT-5122: Skip world#notify if sign has no world.\n > SPIGOT-5105: The EntityTag nbt tag disappears from preset armor_stand\nitems.\n > SPIGOT-5106: Config option to prevent plugins with incompatible API's\nfrom loading\n--- work/Spigot Submodule work/Spigot 595711b0..935adb34:\n > SPIGOT-5088: Additional growth modifiers"
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "time": "2019-07-02T18:51:58.551Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1bacdbd1694a47cbd3271a3c266a2b447645e45b",
+    "time": "2019-07-02T18:50:07Z",
+    "message": "use a Queue in ChunkMapDistance\nAn oversight in this patch may be to blame for several issues in certain \ncases, we'll opt to using a queue as this will fall in line with what is \nexpected and may help some issues where chunks remain loaded or fail to \nload"
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "time": "2019-07-03T20:44:23.683Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0d079188ea0f7edd2413e0de0410cac5bdd487d3",
+    "time": "2019-07-03T20:44:07Z",
+    "message": "Remove unused fire-physics-event-for-redstone config option (#2277)"
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "time": "2019-07-05T02:24:34.676Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c8bc57c71946aa8bde7088a5753d931d6a9adf21",
+    "time": "2019-07-05T02:23:33Z",
+    "message": "Cleanup ChunkMapDistance patch"
+   },
+   {
+    "sha": "276afaa2ea5b201df88e173c249d87866fa9e9fa",
+    "time": "2019-07-05T02:13:38Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: c2d72c82 SPIGOT-3102: Add EXPLOSION SpawnReason\nCraftBukkit Changes: fca41573 SPIGOT-5136: EntityPortalEvent getting\ncalled on interdimensional entity teleports 604c8bf0 SPIGOT-3102: Add\nEXPLOSION SpawnReason 375969a6 Re-add chunk GC for plugin chunk loads \n58151368 SPIGOT-5123: Snapshot tile entities can end up with a non-null\nworld 491c8482 SPIGOT-5130: PersistentDataContainer not removing values\non TileEntities\nSpigot Changes: d05d3c1f Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "time": "2019-07-08T02:55:34.859Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0a8afdacb6b9d1ef05314f283b314cc01a970882",
+    "time": "2019-07-08T02:54:40Z",
+    "message": "Fix more issues with timings\n- fixed usage of timings IDs (fixes region view)\n- fixed more duplicated tick handlers"
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "time": "2019-07-08T13:29:36.824Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef7202b9c250d474d3b85fb4e9393967b5a5815e",
+    "time": "2019-07-08T13:29:22Z",
+    "message": "Fix entity count in timings graph (#2293)"
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "time": "2019-07-10T01:11:50.076Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e679a7c11d58364573055ec3047d6a97382ca55b",
+    "time": "2019-07-01T21:53:51Z",
+    "message": "Config migrations"
+   },
+   {
+    "sha": "0a667728c8288bf54d560bd1df68d02b7f2ae80f",
+    "time": "2019-07-01T21:36:31Z",
+    "message": "Resolve crash issue by shoving chunk loads onto the next tick"
+   },
+   {
+    "sha": "5ffa0dae250c6adf48985f729e7dbc708681f5e0",
+    "time": "2019-06-28T15:05:52Z",
+    "message": "Do not force load chunks for plugin constructed packets"
+   },
+   {
+    "sha": "9a4a185fc1acdf9365a846ecfeb998f317bc7be3",
+    "time": "2019-06-27T02:04:28Z",
+    "message": "Keep neighbour chunks loaded while obfuscating"
+   },
+   {
+    "sha": "f1f8060a4e703732863b297e8f1ebb21194992b4",
+    "time": "2019-06-26T05:27:22Z",
+    "message": "Fix build?"
+   },
+   {
+    "sha": "76eb2a5e5cc73b41c55b0ef7792ae90c4275d0d2",
+    "time": "2019-06-26T05:20:20Z",
+    "message": "Use getChunkIfLoadedImmediately not getChunkIfCachedImmediately"
+   },
+   {
+    "sha": "ad757f967d110a57b71d6b7207e766b50ca85e0d",
+    "time": "2019-06-26T05:14:23Z",
+    "message": "Delete 0335-Anti-Xray.patch"
+   },
+   {
+    "sha": "46a6f1b2c5e7ee1c9d7098851054a258c02c2951",
+    "time": "2019-06-26T04:56:19Z",
+    "message": "Re-Add Anti-Xray"
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "time": "2019-07-11T17:15:08.127Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7e8ae207bd1ee40e4cb8086877b8f19cd2b6520e",
+    "time": "2019-07-11T16:59:21Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: e99c9444 Add Plugin Chunk Ticket API 6a235f06 Fix\nincorrect nullability annotations for PlayerJoinEvent's join message\nCraftBukkit Changes: 5f889388 Tweak build expiration to 7 days 572c02b0\nMC-155077, SPIGOT-5113: EntityTracker desync 7ad3a1f4 SPIGOT-5146:\nBlockDataMeta does not work 60860983 SPIGOT-5155: Setting\nEntityExplodeEvent yield to 0 still causes blocks to drop 087a2cf4 Print\nnumber of force loaded chunks per plugin in crash reports 07b5b06d Add\nPlugin Chunk Ticket API 7ffb2a27 SPIGOT-5149: resetRecipes does nothing \na2275f19 SPIGOT-5141: World.generateTree() causes ClassCastException\nwith huge mushrooms 31d4a777 SPIGOT-5142: Ignore invalid firework\neffects\nSpigot Changes: 5e4e7f32 BUILDTOOLS-471: Rebuild patches 6e944739\nSPIGOT-5159: Raider activation range overridden by Monster range"
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "time": "2019-07-12T04:14:00.221Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ff085b8e8e3ba212880e2651e7bda753a148ded7",
+    "time": "2019-07-12T04:13:15Z",
+    "message": "Improve timings around chunk loading\nTimers such as syncChunkLoad are hit persistently due to changes in how \nthis mechanism works which impacts the usablity of timings"
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "time": "2019-07-13T20:22:08.444Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "36c483161908a9701e004fc0fce039c58407910c",
+    "time": "2019-07-13T20:18:54Z",
+    "message": "Fix loadChunk(x, z, false)\nI was not correctly checking if the status was even cached.\nActually fix it this time\nDo not forget about the async chunk placeholder\nActually fix it this time I hope\nNo plugin tickets for getChunkAtGen(x, z, boolean)\nChange ChunkStatus ABI\nThis is required for asynchronous IO. async io will require calls to\ngetChunkStatusIfCached to return the chunk status for a chunk currently\nqueued to save - this cannot be reasonably done with current ABI"
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "time": "2019-07-13T20:43:08.507Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fa726c3f7686298013f64de453707e9037d42cf2",
+    "time": "2019-07-13T20:38:22Z",
+    "message": "Create 0402-Only-count-Natural-Spawned-mobs-towards-natural-spaw.patch\ndelete old patch\nComment didn't make sense\nUse original header\nuse original date in header"
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "time": "2019-07-16T22:34:07.190Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0708fa363b83f2ba47d858c9bfb94ffeb11b5ba1",
+    "time": "2019-07-16T22:09:32Z",
+    "message": "Updated Upstream (CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: eb2e6578 SPIGOT-5116: Fix concurrent modification\nexception inside ChunkMapDistance 989f9b3d SPIGOT-4849: Fix server crash\nwhen accessing chunks during chunk load/unload/populate events f554183c\nSPIGOT-5171: Don't fire PlayerTeleportEvent if not actually moving \n2349feb8 SPIGOT-5163: Cancelling PlayerBucketFillEvent visually removes\nthe targeted block\nSpigot Changes: 9a643a6a Remove DataWatcher Locking"
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "time": "2019-07-18T04:41:37.911Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "920ad7c742190f4e90500c457e0b026326a2ae5d",
+    "time": "2019-07-18T04:41:24Z",
+    "message": "Use getChunkIfLoadedImmediately in places (#2297)\n* Use getChunkIfLoadedImmediately in places\n This prevents us from hitting chunk loads for chunks at or less-than\nticket level 33 (yes getChunkIfLoaded will actually perform a chunk\nload in that case).\n\n* Resolve issue #2301\n\n* Also target World#getChunkIfLoaded"
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "time": "2019-07-18T07:59:03.823Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a41d51f098820e61c2d3a4337cca5e8d23cfe33c",
+    "time": "2019-07-18T07:58:23Z",
+    "message": "ServerExceptionEvent can be fired off main"
+   }
+  ]
+ }
+]

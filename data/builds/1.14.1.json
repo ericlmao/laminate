@@ -1,0 +1,378 @@
+[
+ {
+  "id": 18,
+  "time": "2019-05-14T02:22:41.255Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d84080e6d14235a1f649a328ab968d9fbc48a141",
+    "time": "2019-05-14T02:20:58Z",
+    "message": "MC 1.14.1"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2019-05-14T04:19:06.764Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6c2a2f2dd2dc1d47d492225ec18cbfbfd1ea4ab5",
+    "time": "2019-05-14T04:17:05Z",
+    "message": "Re-add dropped keep alive disconnect\nShould fix the terminal spam"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2019-05-14T04:22:25.470Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1672ac6fc11d38dc76e0c7c92ceba1cc1a170bf5",
+    "time": "2019-05-14T04:19:48Z",
+    "message": "Fix CraftServer#isPrimaryThread\nmd_5 changed it so he could shut down the server asynchronously from\nwatchdog, although we have patches that prevent that type of behavior\nfor this exact reason."
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2019-05-14T22:20:11.849Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "89a1469d3f74061b350f846caf9a929243a94a2b",
+    "time": "2019-05-14T22:19:58Z",
+    "message": "Resolve memory leak involving TileEntities\nTheir chunk is set to null before removal, so we kept them around."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2019-05-15T08:13:24.855Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "05d074d5571bdf39bb4264c7f26b9cec417acf42",
+    "time": "2019-05-14T03:37:18Z",
+    "message": "Optimize DataWatcher\nThe lock in DataWatcher is used to prevent concurrent modifications to\nthe 'd' field (entries in MCP). However any modifications to this map\nonly occur on initialization of an Entity in its constructor. This\nmodification is write-locked.\nEvery other access is through a readlock, which allows the threads to\npass if there is no thread holding the writelock.\nSince the writelock is only obtained in the constructor of the Entity,\nthe further readlocks are actually useless (which get obtained on set,\nget, etc calls).\nThe entries field ('d' currently) has also been declared as \nInt2ObjectOpenHashMap to avoid autoboxing on put(), get(), etc calls."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2019-05-15T18:13:32.310Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2f4fe0962b30fd9f94e5458c52429c46ca95cfa5",
+    "time": "2019-05-15T18:12:22Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: f6909573 SPIGOT-4935: Lore deserializes incorrectly\nfrom previous versions dd99c5bb SPIGOT-4929: Beacon inventory getType()\nreturns CHEST"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2019-05-16T21:57:32.807Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "24a5bfb9cb059b42d5b90f305a2bfd5858f27403",
+    "time": "2019-05-16T21:53:17Z",
+    "message": "Fix logic issue with no save proto chunks patch\nShould be returning true as a no-op \"yes it was saved\" rather than false \nas a \"there was an issue saving\""
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2019-05-16T22:04:58.905Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "37431d2867d0a2a3a32f07d86cba5a0297a0f33a",
+    "time": "2019-05-16T22:04:14Z",
+    "message": "Update upstream CB\n--- work/CraftBukkit Submodule work/CraftBukkit f6909573..02b466cc:\n > SPIGOT-4940: Fletcher villager gifts sometimes crash server"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2019-05-16T22:27:49.045Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2e18e54a838d1f06022a81f75f45278c92af7682",
+    "time": "2019-05-16T22:27:36Z",
+    "message": "Fix MinecraftServer#isMainThread  (#2046)\nSee patch notes"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2019-05-19T02:51:39.014Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "da3b503596a1ca291ed4b5922b573f6d1bdea67d",
+    "time": "2019-05-18T05:01:44Z",
+    "message": "Restore some entity duplication fix patches"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2019-05-19T03:29:48.176Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "060bc7bbee1cfa8e777aefe0b28e7f85e98be9a9",
+    "time": "2019-05-19T03:16:22Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: 4543fb40 SPIGOT-4943: Zombie villager conversion player\nAPI.\nCraftBukkit Changes: 585b2ebd Tweak thresholds for can't keep up message \n91ada5c2 SPIGOT-4956: EntityTameEvent not triggered when taming a Cat \n9bda4134 SPIGOT-4943: Zombie villager conversion player API. 5a027071\nSPIGOT-4947: Allow setting the content on a lectern 09d00e9f\nSPIGOT-4938: Call EntityPickupItemEvent for dolphins a278e445\nSPIGOT-4948: Lectern.getInventory should return a LecternInventory\nSpigot Changes: 4f661b22 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2019-05-19T19:49:41.211Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "25621957f1563c480242a04bc425c160516a9ce0",
+    "time": "2019-05-19T19:48:54Z",
+    "message": "Don't run death logic on dupe entity removals"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2019-05-19T23:56:50.870Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e16dd85327c29250538de2f28766d44d1b3f6fa0",
+    "time": "2019-05-19T23:56:19Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: d06991d9 SPIGOT-4953: Crafting table inventory\nreturns player location, not block location"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2019-05-20T01:34:31.170Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6b05c3f8d690922b5d236f9a9b525e73335e64d8",
+    "time": "2019-05-20T01:32:41Z",
+    "message": "try-with-resources on populate timer (Fixes #2061)\nLets also ignore the fixup patch, that never existed, right? Right."
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2019-05-20T02:26:32.531Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d189ac1db34ff109bc5a2cbd31ff8fba10479e9e",
+    "time": "2019-05-20T02:26:17Z",
+    "message": "Fix RegionFileCache#hasRegionFile (#2062)\nalso remove the pointless synchronization on\nRegionFileCache#getRegionFileName"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2019-05-21T01:46:27.136Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "034fefceb7c614073aeab40b4856ac8562fc668a",
+    "time": "2019-05-21T01:37:47Z",
+    "message": "stop CraftWorld#isChunkLoaded from loading chunks"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2019-05-21T20:37:11.337Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4800d2da2a420a85f069569c00f4675b2dc6a548",
+    "time": "2019-05-21T20:32:47Z",
+    "message": "improve CraftWorld#isChunkLoaded to use the chunk status\nvs just checking that it exists as an updating chunk, as this appears to \nbe a \"the chunk should be loaded, but might not be\""
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "time": "2019-05-22T04:24:31.902Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1956e5a5f40e8142ec74bdc0b40bd45e4fa3f76d",
+    "time": "2019-05-22T04:21:49Z",
+    "message": "Actually fix compilation"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2019-05-22T19:27:37.035Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "27731ddb323a81282fbdb44abe656be707276389",
+    "time": "2019-05-22T18:57:27Z",
+    "message": "Fix /tps (#2066)"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2019-05-22T19:31:13.246Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 40,
+  "time": "2019-05-24T03:13:14.505Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c47f54dc88c3759421829a13c3cc7c6bbdf3056d",
+    "time": "2019-05-24T03:12:57Z",
+    "message": "Add configurable spawn loaded range back (#2051)"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2019-05-24T03:51:49.629Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b3aa7dadcdaa90777689b7b1fb6655bb6dfd06a8",
+    "time": "2019-05-24T03:49:27Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: c45c0a98 SPIGOT-4972: Cannot add contextual data to\nloot table API"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2019-05-24T10:23:00.995Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c2aec55dceec71f1c37f97ba0d0683a1e29db61e",
+    "time": "2019-05-24T10:21:50Z",
+    "message": "remove old patch from removed"
+   },
+   {
+    "sha": "ddab5b61a8bb741713680408eee451631f1d53fe",
+    "time": "2019-05-24T10:16:03Z",
+    "message": "Fix some concurrency issues around world generation (Fixes #2052, #2037)"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2019-05-26T01:57:13.978Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d627cfa11033bb04c4f72ed85d4c18cea470631f",
+    "time": "2019-05-26T01:56:30Z",
+    "message": "Updated Upstream (CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nCraftBukkit Changes: 17da3420 Fix reading custom persistent entity data \n83783357 SPIGOT-4980: Shields will not be put on cooldown when hit with\nan axe 8d0f3722 SPIGOT-4752: Fixed inconsistency between isChunkLoaded\nand chunk load/unload events 3f9f31c3 SPIGOT-4982: Armor disappearing\nwhile breaking the armor stand"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2019-05-27T00:49:48.910Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "07762fc610e0d2c116e81278e728a786f70a7cf0",
+    "time": "2019-05-26T17:40:12Z",
+    "message": "Revert Don-t-recheck-type-after-setting-a-block.patch"
+   },
+   {
+    "sha": "17fe7a1b43e2bf409fe761760a943e385c6d0e5f",
+    "time": "2019-05-15T21:53:13Z",
+    "message": "Remove leftover line from spigots tick limiters\nLooking over the code, this appears to be one \"high risk but hopefully \nunlikely that plugins are causing this to break\", this line is however \nredundant leftovers from spigots tick limiter patch, which should be \ndoing nothing as-is."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2019-05-27T04:43:06.938Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7fe6e643d185e8c78ea3c3934f070dc554cb13f8",
+    "time": "2019-05-27T04:42:39Z",
+    "message": "Check property exists before playing chest close sound\nThere is an artificial delay added to chest close sounds (of 10 ticks) \nto make them \"feel\" more true to vanilla. The problem is that because of \nthis delay it is possible for the block to be removed by the time the \nsound plays.\nWith 1.14 in the state it is the timing necessary to encounter this \nissue has increased.\nThe correct fix is to just return early if the property checked for in \nthe TileEntityChest sound method does not exist for the block at the \ncurrent location.\nFixes GH-2074"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2019-05-27T05:17:28.041Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "90141ff41110eee9bd65e6e3fe64f9f3cf5fc4d3",
+    "time": "2019-05-27T05:17:12Z",
+    "message": "Handle gen flag for placeholder getChunkAtAsync (#2079)\nAlso fix a loadChunk call in heightmap api"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2019-05-27T06:14:30.679Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5dc46cd3b2baf952d764fd66d4425e42550e4b43",
+    "time": "2019-05-27T06:14:14Z",
+    "message": "Move getTypeIfLoaded and friends to IBlockAccess (#2077)"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2019-05-27T06:18:05.691Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7fb12d787e21eb5861094fbc5ffcdfa628b39eec",
+    "time": "2019-05-27T06:17:50Z",
+    "message": "Improve MT-Safety of UserCache (#2080)\nWe were missing a synchronize on a get if cached method, however\nappears that using a ConcurrentHashMap is a better solution\ncan avoid locking if they just want a cached value.\n Existing synchronization for writers remains untouched, the\nConcurrentHashMap is just so readers can safely read without\nsynchronization"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2019-05-27T09:17:31.352Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "70ce6ce8314b9268cb5985cf2ebbd2115e9d9f11",
+    "time": "2019-05-27T09:13:41Z",
+    "message": "Move version command update checking to the implementation\nThis makes it easier for downstream projects (forks) to replace the \nversion fetching system with their own. It is as simple as implementing \nan interface and overriding the default implementation of \norg.bukkit.UnsafeValues#getVersionFetcher()\nIt also makes it easier for us to organize things like the version \nhistory feature.\nLastly I have updated the paper implementation to check against the site \nAPI rather than against jenkins."
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2019-05-27T16:16:18.177Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "01670a510369f94ee3f1c02dcba6cf53effc6564",
+    "time": "2019-05-27T10:57:28Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\nUpstream has released updates that appears to apply and compile\ncorrectly. This update has not been tested by PaperMC and as with ANY\nupdate, please do your own testing\nBukkit Changes: e041de28 SPIGOT-4946: Add VillagerCareerChangeEvent\nCraftBukkit Changes: fcb9f90b SPIGOT-4946: Add VillagerCareerChangeEvent \na4a2f679 SPIGOT-4987: Shulkerbox does not save empty slots"
+   }
+  ]
+ }
+]

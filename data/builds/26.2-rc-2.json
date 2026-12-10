@@ -1,0 +1,123 @@
+[
+ {
+  "id": 2,
+  "time": "2026-06-12T18:21:03Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a737972b75f16f6656cf1db675ef1a88b05c149a",
+    "time": "2026-06-12T18:20:34Z",
+    "message": "Fix isAllowedInPeaceful call\n"
+   },
+   {
+    "sha": "bb676e22673112127df4130b4b5b4115c094d153",
+    "time": "2026-06-12T17:37:14Z",
+    "message": "actual 26.2-rc-2\n"
+   },
+   {
+    "sha": "7b66699b70792643d6a89ca6d72b1ba46effb179",
+    "time": "2026-06-12T17:13:02Z",
+    "message": "26.2-rc-2\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>\nCo-authored-by: Pedro <3602279+Doc94@users.noreply.github.com>\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2026-06-12T18:53:49Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e5643cd4d7cf18a2f6ce255a7a4c681f5d0cefe0",
+    "time": "2026-06-12T18:51:06Z",
+    "message": "Update Vex#getSummoner return type\n"
+   },
+   {
+    "sha": "c35810c3fcf74bd41c2e83e113fbf36340ce6e53",
+    "time": "2026-06-12T18:46:15Z",
+    "message": "Update deps to match Vanilla\n"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2026-06-12T19:57:57Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "eb5df78ffa996c447f4d507d59264c0035f5cf3e",
+    "time": "2026-06-12T19:49:36Z",
+    "message": "fix wither spawning parity and remove openSign var\n\nThe wither now spawn again when the last placed skull replace a block\nsuch as a snow layer.\n"
+   },
+   {
+    "sha": "e00936a32e6fd819e86b88831f62a9ae7a862ecb",
+    "time": "2026-06-12T19:12:41Z",
+    "message": "[ci skip] update log4j for the api\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2026-06-12T20:26:46Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d1aca9a6c1057bd291255d3e2252dbf04992e410",
+    "time": "2026-06-12T19:31:05Z",
+    "message": "Apply most remaining feature patches\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2026-06-13T10:25:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c04c71b2b64da9ac9c9c87c3ebd3728b5d786a2b",
+    "time": "2026-06-13T10:19:25Z",
+    "message": "fix folia entity scheduler\n\nAdd back dropped hunk in ServerEntityLookup\n"
+   },
+   {
+    "sha": "f40a3f671908efec49ff50ede4852e7bf5686200",
+    "time": "2026-06-13T09:49:08Z",
+    "message": "Update README version badge for 26.2 [ci skip] (#13953)"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2026-06-13T11:30:55Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "fe1b210d18e86e34433a9f1aac554c307a257064",
+    "time": "2026-06-13T11:27:39Z",
+    "message": "don't break Vex#getSummoner\n\nThis is always a mob in vanilla unless someone use command which\ndoesn't warrant this break.\n"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2026-06-13T18:20:50Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d16f5ccc910b20b5dd7075e03da608a525022537",
+    "time": "2026-06-13T17:57:43Z",
+    "message": "Use more accurate placed sound for block item\n\npart 2 of f1735f44400e25f028750a010b3eba557071200e\n"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2026-06-14T07:01:33Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "03b30e077aee14c7fb639583cab46a446ef69d73",
+    "time": "2026-06-14T06:59:50Z",
+    "message": "Reset updatingMinecraft\n"
+   }
+  ]
+ }
+]

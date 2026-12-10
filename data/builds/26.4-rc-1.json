@@ -1,0 +1,276 @@
+[
+ {
+  "id": 29,
+  "time": "2026-12-06T17:35:53Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "49fefed24418a64fee4582c86955cea7ac942c2c",
+    "time": "2026-12-06T17:30:14Z",
+    "message": "Start publishing 26.4-rc-1 builds\n"
+   },
+   {
+    "sha": "c1d8e97b24895ee8722544dec29077413015fc3c",
+    "time": "2026-12-06T16:31:50Z",
+    "message": "Merge Spigot/Bukkit configs into Paper configs\n\nCo-authored-by: Jake Potrebic <jake.m.potrebic@gmail.com>\n"
+   },
+   {
+    "sha": "e434d1ecaf732669961bb9150fceba187bf5417d",
+    "time": "2026-12-06T16:41:54Z",
+    "message": "Update for 26.3 holder sets (#14152)"
+   },
+   {
+    "sha": "e53c6697fd035879938140912d2b955a8b296c37",
+    "time": "2026-12-06T16:12:11Z",
+    "message": "26.4 work\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Doc <git@mrdoc.dev>\nCo-authored-by: Nassim Jahnke <nassim@njahnke.dev>\n"
+   },
+   {
+    "sha": "d03ab77e914d61aa060b81646b40ac4221391ba9",
+    "time": "2026-12-01T12:01:09Z",
+    "message": "[ci skip] Update reference for exploit Discord channel (#14488)"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2026-12-06T18:19:15Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "cdabe1758bdbdd0c61ded62835db745f9d8c987d",
+    "time": "2026-12-06T18:18:57Z",
+    "message": "Rename option for plugin-loaded chunk timeout\n"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2026-12-06T18:32:24Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "83a21f53eef56ef4f8468e562b041ed4dfe9ed20",
+    "time": "2026-12-06T18:30:11Z",
+    "message": "Rename more merged config options, warn on high hopper-check\n\n- messages.shutdown -> messages.kick.shutdown\n- tick-rates.hanging-tick-frequency -> tick-rates.hanging-entity-check\n- players.connection-shuffle -> players.connection-shuffle-interval\n\nCo-authored-by: CanIGetaPR <45294513+CanIGetaPR@users.noreply.github.com>\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2026-12-06T19:36:12Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "905acabe34a3e94bc402fda83b31f7041eab5c68",
+    "time": "2026-12-06T19:34:20Z",
+    "message": "Port config comments from docs\n\nIncludes a few fixes; not everything has comments yet\n"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2026-12-07T01:12:30Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8dcd1c5a6dfd303c5ad5c4d15e57c1fd34062c61",
+    "time": "2026-12-07T01:11:57Z",
+    "message": "Fix empty fallback configuration reference\n\nThe object mapper and the fallback serializer must share the same instance, otherwise fallbacks read an unpopulated config (Fixes #14542)\n"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2026-12-07T01:39:08Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5e568bdf3444024ee539b6283ac08f57acc0ee62",
+    "time": "2026-12-07T01:38:44Z",
+    "message": "Call BlockFadeEvent for Dirt Path\n"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2026-12-07T02:23:59Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7ea39017868d868cdc506c7853ac098570558060",
+    "time": "2026-12-07T02:23:32Z",
+    "message": "Fix TriggerGate never shuffling behaviours\n"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2026-12-07T04:54:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0b1dd40cee1206d6af7cd21aa30cd431e452d532",
+    "time": "2026-12-07T04:45:23Z",
+    "message": "Block#breakNaturally plays the break sound again\n"
+   },
+   {
+    "sha": "e19bff8014f9f008725d40fd269de86daf05010a",
+    "time": "2026-12-07T04:05:39Z",
+    "message": "Keep world config fallbacks working after /paper reload\n"
+   },
+   {
+    "sha": "abeabe8b0f39636b87aa5b3013d1ae07ee35f174",
+    "time": "2026-12-07T04:03:56Z",
+    "message": "Sulfur cubes take vanilla's knockback\n"
+   },
+   {
+    "sha": "0a3e6e2808003b8fcaacff757951d44ba9a3093a",
+    "time": "2026-12-07T04:03:35Z",
+    "message": "Dispensers keep the item when equipping a chest or sulfur cube fails\n"
+   },
+   {
+    "sha": "f7339fa5547f5a7b3f6f0eb30d224169cff4818b",
+    "time": "2026-12-07T04:03:08Z",
+    "message": "Charged creepers drop one head per explosion again\n"
+   },
+   {
+    "sha": "497c793c47656f6584356763c4dd85b8e9d0bfc4",
+    "time": "2026-12-07T03:39:54Z",
+    "message": "Silencing a command block stops its feedback and admin broadcast\n"
+   },
+   {
+    "sha": "a46bd218682b3a6cf92daf77df2ab6d51d146cc4",
+    "time": "2026-12-07T03:20:34Z",
+    "message": "Dragging items into an armor slot equips them\n"
+   },
+   {
+    "sha": "b83d26a321691a2909894b2edb1d6e3e61770739",
+    "time": "2026-12-07T02:48:09Z",
+    "message": "Update sleep status when the last sleeper wakes up\n"
+   },
+   {
+    "sha": "9bc437699a03d57ecc2072e5eb6f1a774926286c",
+    "time": "2026-12-07T02:38:16Z",
+    "message": "Replace outdated entity tracker desync fix with teleport sync\n\nThe remaining case is a teleport leaving the tracker's position base\nstale until the next update interval. The tracker now syncs and resets\nits base on teleport instead.\n"
+   },
+   {
+    "sha": "12446aede8f9a5ffa4914a4e19e17e1b9a854ea9",
+    "time": "2026-12-07T02:33:42Z",
+    "message": "Bells re-resonate instead of sitting on a 60-tick cooldown\n"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "time": "2026-12-07T05:09:06Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d9886d826a44f004a3082a562aa81f1fcf68ba3e",
+    "time": "2026-12-07T05:08:34Z",
+    "message": "oop\n"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2026-12-07T08:10:52Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "759b022c993cad1c6a555036f4dc22fec2d66b33",
+    "time": "2026-12-07T08:04:15Z",
+    "message": "Cut structure seeds to ints in config migration\n\nFixes #14541\n"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2026-12-07T08:29:04Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3c42084a6ffe84ea13f8009b86178a28a90f9076",
+    "time": "2026-12-07T08:28:16Z",
+    "message": "Replace jline shutdown hook patch with property\n\nCloses #14540\n"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2026-12-07T10:33:28Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "36537b943ca8b6392edb78ff8f5462541fc48f8b",
+    "time": "2026-12-07T10:32:48Z",
+    "message": "Rename Iceball interface to IceBall\n"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2026-12-07T10:45:33Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6f39b5ad845735cf69f20a2243b3f46ba21f3495",
+    "time": "2026-12-07T10:43:02Z",
+    "message": "Add missing block type interfaces\n"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2026-12-07T12:57:10Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c61da71f56eb977926a3148dad1a074fb7650fbb",
+    "time": "2026-12-07T12:56:49Z",
+    "message": "Update Vanilla dependencies\n"
+   },
+   {
+    "sha": "2c7a2da697ddb4d23ddbd9820b8f9e436e5f833c",
+    "time": "2026-12-07T12:54:25Z",
+    "message": "Cleanup paper.at [ci skip]\n"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2026-12-07T13:43:15Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "44c5ce2482cb66efe7e3fa1d8ff233d386d4b134",
+    "time": "2026-12-07T13:26:21Z",
+    "message": "Update netty-codec-haproxy to match Netty Vanilla version\n"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2026-12-07T13:47:50Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0b2eba8cdcf8787d5bc40c70fae4e7853f167304",
+    "time": "2026-12-07T13:42:14Z",
+    "message": "Drop code for fixed MC-308621\n"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2026-12-07T13:51:21Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "eb0e78fe2c758c811e0b8dd399fea334aa203817",
+    "time": "2026-12-07T13:50:33Z",
+    "message": "Add custom float serializer; show empty maps\n"
+   }
+  ]
+ }
+]

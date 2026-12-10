@@ -1,0 +1,832 @@
+{
+ "from": "1.21.11",
+ "to": "26.1.1",
+ "fromArtifact": "1.21.11-R0.1-20260511.115010-91",
+ "toArtifact": "26.1.1.build.29-alpha",
+ "stats": {
+  "classesAdded": 10,
+  "classesRemoved": 1,
+  "classesChanged": 49,
+  "membersAdded": 338,
+  "membersRemoved": 25,
+  "deprecations": 19,
+  "breaking": 1
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "FOLLOW_PLAYER_RIDDEN_ENTITY: com.destroystokyo.paper.entity.ai.GoalKey"
+   ],
+   "removed": [
+    "FOLLOW_BOAT: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.DataComponentTypes",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CAT_SOUND_VARIANT: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "CHICKEN_SOUND_VARIANT: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "COW_SOUND_VARIANT: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "DYE: io.papermc.paper.datacomponent.DataComponentType$Valued",
+    "PIG_SOUND_VARIANT: io.papermc.paper.datacomponent.DataComponentType$Valued"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BlocksAttacks",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "bypassedBy(): io.papermc.paper.registry.set.RegistryKeySet (return io.papermc.paper.registry.tag.TagKey → io.papermc.paper.registry.set.RegistryKeySet)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.BlocksAttacks$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "bypassedBy(io.papermc.paper.registry.set.RegistryKeySet): io.papermc.paper.datacomponent.item.BlocksAttacks$Builder"
+   ],
+   "removed": [
+    "bypassedBy(io.papermc.paper.registry.tag.TagKey): io.papermc.paper.datacomponent.item.BlocksAttacks$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.DamageResistant",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "damageResistant(io.papermc.paper.registry.set.RegistryKeySet): io.papermc.paper.datacomponent.item.DamageResistant"
+   ],
+   "removed": [
+    "damageResistant(io.papermc.paper.registry.tag.TagKey): io.papermc.paper.datacomponent.item.DamageResistant"
+   ],
+   "changed": [
+    "types(): io.papermc.paper.registry.set.RegistryKeySet (return io.papermc.paper.registry.tag.TagKey → io.papermc.paper.registry.set.RegistryKeySet)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerSwapWithEquipmentSlotEvent",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerToggleEntityAgeLockEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CatTypeRegistryEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(): io.papermc.paper.registry.data.client.ClientTextureAsset"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CatTypeRegistryEntry$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(io.papermc.paper.registry.data.client.ClientTextureAsset): io.papermc.paper.registry.data.CatTypeRegistryEntry$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ChickenVariantRegistryEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(): io.papermc.paper.registry.data.client.ClientTextureAsset"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.ChickenVariantRegistryEntry$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(io.papermc.paper.registry.data.client.ClientTextureAsset): io.papermc.paper.registry.data.ChickenVariantRegistryEntry$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CowVariantRegistryEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(): io.papermc.paper.registry.data.client.ClientTextureAsset"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.CowVariantRegistryEntry$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(io.papermc.paper.registry.data.client.ClientTextureAsset): io.papermc.paper.registry.data.CowVariantRegistryEntry$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.PigVariantRegistryEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(): io.papermc.paper.registry.data.client.ClientTextureAsset"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.PigVariantRegistryEntry$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyClientTextureAsset(io.papermc.paper.registry.data.client.ClientTextureAsset): io.papermc.paper.registry.data.PigVariantRegistryEntry$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.WolfVariantRegistryEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyAngryClientTextureAsset(): io.papermc.paper.registry.data.client.ClientTextureAsset",
+    "babyTameClientTextureAsset(): io.papermc.paper.registry.data.client.ClientTextureAsset",
+    "babyWildClientTextureAsset(): io.papermc.paper.registry.data.client.ClientTextureAsset"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.data.WolfVariantRegistryEntry$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "babyAngryClientTextureAsset(io.papermc.paper.registry.data.client.ClientTextureAsset): io.papermc.paper.registry.data.WolfVariantRegistryEntry$Builder",
+    "babyTameClientTextureAsset(io.papermc.paper.registry.data.client.ClientTextureAsset): io.papermc.paper.registry.data.WolfVariantRegistryEntry$Builder",
+    "babyWildClientTextureAsset(io.papermc.paper.registry.data.client.ClientTextureAsset): io.papermc.paper.registry.data.WolfVariantRegistryEntry$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BlockTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "GOLDEN_DANDELION: io.papermc.paper.registry.TypedKey",
+    "POTTED_GOLDEN_DANDELION: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.CatSoundVariantKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ChickenSoundVariantKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.CowSoundVariantKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.DataComponentTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ADDITIONAL_TRADE_COST: io.papermc.paper.registry.TypedKey",
+    "CAT_SOUND_VARIANT: io.papermc.paper.registry.TypedKey",
+    "CHICKEN_SOUND_VARIANT: io.papermc.paper.registry.TypedKey",
+    "COW_SOUND_VARIANT: io.papermc.paper.registry.TypedKey",
+    "DYE: io.papermc.paper.registry.TypedKey",
+    "PIG_SOUND_VARIANT: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ItemTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "GOLDEN_DANDELION: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.PigSoundVariantKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SoundEventKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLOCK_NOTE_BLOCK_TRUMPET: io.papermc.paper.registry.TypedKey",
+    "BLOCK_NOTE_BLOCK_TRUMPET_EXPOSED: io.papermc.paper.registry.TypedKey",
+    "BLOCK_NOTE_BLOCK_TRUMPET_OXIDIZED: io.papermc.paper.registry.TypedKey",
+    "BLOCK_NOTE_BLOCK_TRUMPET_WEATHERED: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_BEG_FOR_FOOD: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_HISS: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_PURR: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_PURREOW: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CAT_STRAY_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CHICKEN_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CHICKEN_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CHICKEN_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_CHICKEN_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_ANGRY: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_BREATHE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_LAND: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_HORSE_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_PIG_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_PIG_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_PIG_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_PIG_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_PIG_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_WOLF_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_WOLF_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_WOLF_GROWL: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_WOLF_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_WOLF_PANT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_WOLF_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_BABY_WOLF_WHINE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_BEG_FOR_FOOD: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_HISS: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_PURR: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_PURREOW: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CAT_ROYAL_STRAY_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CHICKEN_PICKY_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CHICKEN_PICKY_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_CHICKEN_PICKY_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COW_MOODY_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COW_MOODY_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COW_MOODY_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COW_MOODY_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_BIG_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_BIG_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_BIG_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_BIG_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_MINI_AMBIENT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_MINI_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_MINI_EAT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_PIG_MINI_HURT: io.papermc.paper.registry.TypedKey",
+    "ITEM_GOLDEN_DANDELION_UNUSE: io.papermc.paper.registry.TypedKey",
+    "ITEM_GOLDEN_DANDELION_USE: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BlockTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BENEATH_BAMBOO_PODZOL_REPLACEABLE: io.papermc.paper.registry.tag.TagKey",
+    "BENEATH_TREE_PODZOL_REPLACEABLE: io.papermc.paper.registry.tag.TagKey",
+    "CANNOT_REPLACE_BELOW_TREE_TRUNK: io.papermc.paper.registry.tag.TagKey",
+    "CANNOT_SUPPORT_KELP: io.papermc.paper.registry.tag.TagKey",
+    "CANNOT_SUPPORT_SEAGRASS: io.papermc.paper.registry.tag.TagKey",
+    "CANNOT_SUPPORT_SNOW_LAYER: io.papermc.paper.registry.tag.TagKey",
+    "ENABLES_BUBBLE_COLUMN_DRAG_DOWN: io.papermc.paper.registry.tag.TagKey",
+    "ENABLES_BUBBLE_COLUMN_PUSH_UP: io.papermc.paper.registry.tag.TagKey",
+    "FOREST_ROCK_CAN_PLACE_ON: io.papermc.paper.registry.tag.TagKey",
+    "GRASS_BLOCKS: io.papermc.paper.registry.tag.TagKey",
+    "GROWS_CROPS: io.papermc.paper.registry.tag.TagKey",
+    "HUGE_BROWN_MUSHROOM_CAN_PLACE_ON: io.papermc.paper.registry.tag.TagKey",
+    "HUGE_RED_MUSHROOM_CAN_PLACE_ON: io.papermc.paper.registry.tag.TagKey",
+    "ICE_SPIKE_REPLACEABLE: io.papermc.paper.registry.tag.TagKey",
+    "MOSS_BLOCKS: io.papermc.paper.registry.tag.TagKey",
+    "MUD: io.papermc.paper.registry.tag.TagKey",
+    "OVERRIDES_MUSHROOM_LIGHT_REQUIREMENT: io.papermc.paper.registry.tag.TagKey",
+    "PREVENTS_NEARBY_LEAF_DECAY: io.papermc.paper.registry.tag.TagKey",
+    "SUBSTRATE_OVERWORLD: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_AZALEA: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_BAMBOO: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_BIG_DRIPLEAF: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_CACTUS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_CHORUS_FLOWER: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_CHORUS_PLANT: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_COCOA: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_CRIMSON_FUNGUS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_CRIMSON_ROOTS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_CROPS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_DRY_VEGETATION: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_FROGSPAWN: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_HANGING_MANGROVE_PROPAGULE: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_LILY_PAD: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_MANGROVE_PROPAGULE: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_MELON_STEM: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_MELON_STEM_FRUIT: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_NETHER_SPROUTS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_NETHER_WART: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_PUMPKIN_STEM: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_PUMPKIN_STEM_FRUIT: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_SMALL_DRIPLEAF: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_STEM_CROPS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_STEM_FRUIT: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_SUGAR_CANE: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_SUGAR_CANE_ADJACENTLY: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_VEGETATION: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_WARPED_FUNGUS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_WARPED_ROOTS: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_WITHER_ROSE: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORT_OVERRIDE_CACTUS_FLOWER: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORT_OVERRIDE_SNOW_LAYER: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "BAMBOO_PLANTABLE_ON: io.papermc.paper.registry.tag.TagKey",
+    "BIG_DRIPLEAF_PLACEABLE: io.papermc.paper.registry.tag.TagKey",
+    "DRY_VEGETATION_MAY_PLACE_ON: io.papermc.paper.registry.tag.TagKey",
+    "MUSHROOM_GROW_BLOCK: io.papermc.paper.registry.tag.TagKey",
+    "SMALL_DRIPLEAF_PLACEABLE: io.papermc.paper.registry.tag.TagKey",
+    "SNOW_LAYER_CANNOT_SURVIVE_ON: io.papermc.paper.registry.tag.TagKey",
+    "SNOW_LAYER_CAN_SURVIVE_ON: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.EnchantmentTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "TRADES_DESERT_SPECIAL: io.papermc.paper.registry.tag.TagKey",
+    "TRADES_JUNGLE_SPECIAL: io.papermc.paper.registry.tag.TagKey",
+    "TRADES_PLAINS_SPECIAL: io.papermc.paper.registry.tag.TagKey",
+    "TRADES_SAVANNA_SPECIAL: io.papermc.paper.registry.tag.TagKey",
+    "TRADES_SNOW_SPECIAL: io.papermc.paper.registry.tag.TagKey",
+    "TRADES_SWAMP_SPECIAL: io.papermc.paper.registry.tag.TagKey",
+    "TRADES_TAIGA_SPECIAL: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.EntityTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CANNOT_BE_AGE_LOCKED: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.FluidTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BUBBLE_COLUMN_CAN_OCCUPY: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_FROGSPAWN: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_LILY_PAD: io.papermc.paper.registry.tag.TagKey",
+    "SUPPORTS_SUGAR_CANE_ADJACENTLY: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.ItemTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "CAT_COLLAR_DYES: io.papermc.paper.registry.tag.TagKey",
+    "CAULDRON_CAN_REMOVE_DYE: io.papermc.paper.registry.tag.TagKey",
+    "DYES: io.papermc.paper.registry.tag.TagKey",
+    "GRASS_BLOCKS: io.papermc.paper.registry.tag.TagKey",
+    "LOOM_DYES: io.papermc.paper.registry.tag.TagKey",
+    "LOOM_PATTERNS: io.papermc.paper.registry.tag.TagKey",
+    "METAL_NUGGETS: io.papermc.paper.registry.tag.TagKey",
+    "MOSS_BLOCKS: io.papermc.paper.registry.tag.TagKey",
+    "MUD: io.papermc.paper.registry.tag.TagKey",
+    "WOLF_COLLAR_DYES: io.papermc.paper.registry.tag.TagKey"
+   ],
+   "removed": [
+    "DYEABLE: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.PotionTypeTagKeys",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.registry.RegistryKey",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "CAT_SOUND_VARIANT: io.papermc.paper.registry.RegistryKey",
+    "CHICKEN_SOUND_VARIANT: io.papermc.paper.registry.RegistryKey",
+    "COW_SOUND_VARIANT: io.papermc.paper.registry.RegistryKey",
+    "PIG_SOUND_VARIANT: io.papermc.paper.registry.RegistryKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getBlockPower(): int (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.BlockType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "GOLDEN_DANDELION: org.bukkit.block.BlockType$Typed",
+    "POTTED_GOLDEN_DANDELION: org.bukkit.block.BlockType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.enchantments.EnchantmentWrapper",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "displayName(int): net.kyori.adventure.text.Component",
+    "getActiveSlots(): java.util.Set",
+    "getDamageIncrease(int, org.bukkit.entity.EntityCategory): float",
+    "getMaxModifiedCost(int): int",
+    "getMinModifiedCost(int): int",
+    "getRarity(): io.papermc.paper.enchantments.EnchantmentRarity",
+    "isDiscoverable(): boolean",
+    "isTradeable(): boolean",
+    "translationKey(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Breedable",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "getAgeLock(): boolean",
+    "setAgeLock(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Cat",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSoundVariant(): org.bukkit.entity.Cat$SoundVariant",
+    "setSoundVariant(org.bukkit.entity.Cat$SoundVariant)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Cat$SoundVariant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.Chicken",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSoundVariant(): org.bukkit.entity.Chicken$SoundVariant",
+    "setSoundVariant(org.bukkit.entity.Chicken$SoundVariant)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Chicken$SoundVariant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.Cow",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSoundVariant(): org.bukkit.entity.Cow$SoundVariant",
+    "setSoundVariant(org.bukkit.entity.Cow$SoundVariant)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Cow$SoundVariant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.Pig",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSoundVariant(): org.bukkit.entity.Pig$SoundVariant",
+    "setSoundVariant(org.bukkit.entity.Pig$SoundVariant)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Pig$SoundVariant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.entity.Zombie",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "supportsBreakingDoors(): boolean (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.BlockPlaceEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "replacedState: org.bukkit.block.BlockState"
+   ],
+   "removed": [
+    "replacedBlockState: org.bukkit.block.BlockState"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerInteractAtEntityEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getHandlerList(): org.bukkit.event.HandlerList",
+    "getHandlers(): org.bukkit.event.HandlerList"
+   ]
+  },
+  {
+   "name": "org.bukkit.Instrument",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "TRUMPET: org.bukkit.Instrument",
+    "TRUMPET_EXPOSED: org.bukkit.Instrument",
+    "TRUMPET_OXIDIZED: org.bukkit.Instrument",
+    "TRUMPET_WEATHERED: org.bukkit.Instrument"
+   ],
+   "deprecated": [
+    "getByType(byte): org.bukkit.Instrument",
+    "getType(): byte"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ItemType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "GOLDEN_DANDELION: org.bukkit.inventory.ItemType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.components.EquippableComponent",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "canBeSheared(): boolean",
+    "getShearingSound(): org.bukkit.Sound",
+    "setCanBeSheared(boolean)",
+    "setShearingSound(org.bukkit.Sound)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.ItemMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getDamageResistantTypes(): io.papermc.paper.registry.set.RegistryKeySet",
+    "setDamageResistantTypes(io.papermc.paper.registry.set.RegistryKeySet)"
+   ],
+   "deprecated": [
+    "getDamageResistant(): org.bukkit.Tag",
+    "setDamageResistant(org.bukkit.Tag)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.StonecuttingRecipe",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "getGroup(): java.lang.String",
+    "setGroup(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "GOLDEN_DANDELION: org.bukkit.Material",
+    "POTTED_GOLDEN_DANDELION: org.bukkit.Material"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "PAUSE_MOB_GROWTH: org.bukkit.Particle",
+    "RESET_MOB_GROWTH: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.java.LibraryLoader",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "REMAPPER: java.util.function.Function"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectTypeWrapper",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getAttributeModifierAmount(org.bukkit.attribute.Attribute, int): double",
+    "getColor(): org.bukkit.Color",
+    "getEffectAttributes(): java.util.Map",
+    "getEffectCategory(): org.bukkit.potion.PotionEffectType$Category",
+    "getKey(): org.bukkit.NamespacedKey",
+    "isInstant(): boolean",
+    "translationKey(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getLevelDirectory(): java.nio.file.Path"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BLOCK_NOTE_BLOCK_TRUMPET: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_TRUMPET_EXPOSED: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_TRUMPET_OXIDIZED: org.bukkit.Sound",
+    "BLOCK_NOTE_BLOCK_TRUMPET_WEATHERED: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_BEG_FOR_FOOD: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_DEATH: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_EAT: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_HISS: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_HURT: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_PURR: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_PURREOW: org.bukkit.Sound",
+    "ENTITY_BABY_CAT_STRAY_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BABY_CHICKEN_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BABY_CHICKEN_DEATH: org.bukkit.Sound",
+    "ENTITY_BABY_CHICKEN_HURT: org.bukkit.Sound",
+    "ENTITY_BABY_CHICKEN_STEP: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_ANGRY: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_BREATHE: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_DEATH: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_EAT: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_HURT: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_LAND: org.bukkit.Sound",
+    "ENTITY_BABY_HORSE_STEP: org.bukkit.Sound",
+    "ENTITY_BABY_PIG_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BABY_PIG_DEATH: org.bukkit.Sound",
+    "ENTITY_BABY_PIG_EAT: org.bukkit.Sound",
+    "ENTITY_BABY_PIG_HURT: org.bukkit.Sound",
+    "ENTITY_BABY_PIG_STEP: org.bukkit.Sound",
+    "ENTITY_BABY_WOLF_AMBIENT: org.bukkit.Sound",
+    "ENTITY_BABY_WOLF_DEATH: org.bukkit.Sound",
+    "ENTITY_BABY_WOLF_GROWL: org.bukkit.Sound",
+    "ENTITY_BABY_WOLF_HURT: org.bukkit.Sound",
+    "ENTITY_BABY_WOLF_PANT: org.bukkit.Sound",
+    "ENTITY_BABY_WOLF_STEP: org.bukkit.Sound",
+    "ENTITY_BABY_WOLF_WHINE: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_AMBIENT: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_BEG_FOR_FOOD: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_DEATH: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_EAT: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_HISS: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_HURT: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_PURR: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_PURREOW: org.bukkit.Sound",
+    "ENTITY_CAT_ROYAL_STRAY_AMBIENT: org.bukkit.Sound",
+    "ENTITY_CHICKEN_PICKY_AMBIENT: org.bukkit.Sound",
+    "ENTITY_CHICKEN_PICKY_DEATH: org.bukkit.Sound",
+    "ENTITY_CHICKEN_PICKY_HURT: org.bukkit.Sound",
+    "ENTITY_COW_MOODY_AMBIENT: org.bukkit.Sound",
+    "ENTITY_COW_MOODY_DEATH: org.bukkit.Sound",
+    "ENTITY_COW_MOODY_HURT: org.bukkit.Sound",
+    "ENTITY_COW_MOODY_STEP: org.bukkit.Sound",
+    "ENTITY_PIG_BIG_AMBIENT: org.bukkit.Sound",
+    "ENTITY_PIG_BIG_DEATH: org.bukkit.Sound",
+    "ENTITY_PIG_BIG_EAT: org.bukkit.Sound",
+    "ENTITY_PIG_BIG_HURT: org.bukkit.Sound",
+    "ENTITY_PIG_EAT: org.bukkit.Sound",
+    "ENTITY_PIG_MINI_AMBIENT: org.bukkit.Sound",
+    "ENTITY_PIG_MINI_DEATH: org.bukkit.Sound",
+    "ENTITY_PIG_MINI_EAT: org.bukkit.Sound",
+    "ENTITY_PIG_MINI_HURT: org.bukkit.Sound",
+    "ITEM_GOLDEN_DANDELION_UNUSE: org.bukkit.Sound",
+    "ITEM_GOLDEN_DANDELION_USE: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BENEATH_BAMBOO_PODZOL_REPLACEABLE: org.bukkit.Tag",
+    "BENEATH_TREE_PODZOL_REPLACEABLE: org.bukkit.Tag",
+    "CANNOT_REPLACE_BELOW_TREE_TRUNK: org.bukkit.Tag",
+    "CANNOT_SUPPORT_KELP: org.bukkit.Tag",
+    "CANNOT_SUPPORT_SEAGRASS: org.bukkit.Tag",
+    "CANNOT_SUPPORT_SNOW_LAYER: org.bukkit.Tag",
+    "ENABLES_BUBBLE_COLUMN_DRAG_DOWN: org.bukkit.Tag",
+    "ENABLES_BUBBLE_COLUMN_PUSH_UP: org.bukkit.Tag",
+    "ENTITY_TYPES_CANNOT_BE_AGE_LOCKED: org.bukkit.Tag",
+    "FLUIDS_BUBBLE_COLUMN_CAN_OCCUPY: org.bukkit.Tag",
+    "FLUIDS_SUPPORTS_FROGSPAWN: org.bukkit.Tag",
+    "FLUIDS_SUPPORTS_LILY_PAD: org.bukkit.Tag",
+    "FLUIDS_SUPPORTS_SUGAR_CANE_ADJACENTLY: org.bukkit.Tag",
+    "FOREST_ROCK_CAN_PLACE_ON: org.bukkit.Tag",
+    "GRASS_BLOCKS: org.bukkit.Tag",
+    "GROWS_CROPS: org.bukkit.Tag",
+    "HUGE_BROWN_MUSHROOM_CAN_PLACE_ON: org.bukkit.Tag",
+    "HUGE_RED_MUSHROOM_CAN_PLACE_ON: org.bukkit.Tag",
+    "ICE_SPIKE_REPLACEABLE: org.bukkit.Tag",
+    "ITEMS_CAT_COLLAR_DYES: org.bukkit.Tag",
+    "ITEMS_CAULDRON_CAN_REMOVE_DYE: org.bukkit.Tag",
+    "ITEMS_DYES: org.bukkit.Tag",
+    "ITEMS_GRASS_BLOCKS: org.bukkit.Tag",
+    "ITEMS_LOOM_DYES: org.bukkit.Tag",
+    "ITEMS_LOOM_PATTERNS: org.bukkit.Tag",
+    "ITEMS_METAL_NUGGETS: org.bukkit.Tag",
+    "ITEMS_MOSS_BLOCKS: org.bukkit.Tag",
+    "ITEMS_MUD: org.bukkit.Tag",
+    "ITEMS_WOLF_COLLAR_DYES: org.bukkit.Tag",
+    "MOSS_BLOCKS: org.bukkit.Tag",
+    "MUD: org.bukkit.Tag",
+    "OVERRIDES_MUSHROOM_LIGHT_REQUIREMENT: org.bukkit.Tag",
+    "PREVENTS_NEARBY_LEAF_DECAY: org.bukkit.Tag",
+    "SUBSTRATE_OVERWORLD: org.bukkit.Tag",
+    "SUPPORTS_AZALEA: org.bukkit.Tag",
+    "SUPPORTS_BAMBOO: org.bukkit.Tag",
+    "SUPPORTS_BIG_DRIPLEAF: org.bukkit.Tag",
+    "SUPPORTS_CACTUS: org.bukkit.Tag",
+    "SUPPORTS_CHORUS_FLOWER: org.bukkit.Tag",
+    "SUPPORTS_CHORUS_PLANT: org.bukkit.Tag",
+    "SUPPORTS_COCOA: org.bukkit.Tag",
+    "SUPPORTS_CRIMSON_FUNGUS: org.bukkit.Tag",
+    "SUPPORTS_CRIMSON_ROOTS: org.bukkit.Tag",
+    "SUPPORTS_CROPS: org.bukkit.Tag",
+    "SUPPORTS_DRY_VEGETATION: org.bukkit.Tag",
+    "SUPPORTS_FROGSPAWN: org.bukkit.Tag",
+    "SUPPORTS_HANGING_MANGROVE_PROPAGULE: org.bukkit.Tag",
+    "SUPPORTS_LILY_PAD: org.bukkit.Tag",
+    "SUPPORTS_MANGROVE_PROPAGULE: org.bukkit.Tag",
+    "SUPPORTS_MELON_STEM: org.bukkit.Tag",
+    "SUPPORTS_MELON_STEM_FRUIT: org.bukkit.Tag",
+    "SUPPORTS_NETHER_SPROUTS: org.bukkit.Tag",
+    "SUPPORTS_NETHER_WART: org.bukkit.Tag",
+    "SUPPORTS_PUMPKIN_STEM: org.bukkit.Tag",
+    "SUPPORTS_PUMPKIN_STEM_FRUIT: org.bukkit.Tag",
+    "SUPPORTS_SMALL_DRIPLEAF: org.bukkit.Tag",
+    "SUPPORTS_STEM_CROPS: org.bukkit.Tag",
+    "SUPPORTS_STEM_FRUIT: org.bukkit.Tag",
+    "SUPPORTS_SUGAR_CANE: org.bukkit.Tag",
+    "SUPPORTS_SUGAR_CANE_ADJACENTLY: org.bukkit.Tag",
+    "SUPPORTS_VEGETATION: org.bukkit.Tag",
+    "SUPPORTS_WARPED_FUNGUS: org.bukkit.Tag",
+    "SUPPORTS_WARPED_ROOTS: org.bukkit.Tag",
+    "SUPPORTS_WITHER_ROSE: org.bukkit.Tag",
+    "SUPPORT_OVERRIDE_CACTUS_FLOWER: org.bukkit.Tag",
+    "SUPPORT_OVERRIDE_SNOW_LAYER: org.bukkit.Tag"
+   ],
+   "removed": [
+    "ITEMS_DYEABLE: org.bukkit.Tag"
+   ],
+   "deprecated": [
+    "BAMBOO_PLANTABLE_ON: org.bukkit.Tag [for removal]",
+    "BIG_DRIPLEAF_PLACEABLE: org.bukkit.Tag [for removal]",
+    "DRY_VEGETATION_MAY_PLACE_ON: org.bukkit.Tag [for removal]",
+    "MUSHROOM_GROW_BLOCK: org.bukkit.Tag [for removal]",
+    "SMALL_DRIPLEAF_PLACEABLE: org.bukkit.Tag [for removal]",
+    "SNOW_LAYER_CANNOT_SURVIVE_ON: org.bukkit.Tag [for removal]",
+    "SNOW_LAYER_CAN_SURVIVE_ON: org.bukkit.Tag [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "setFullTime(long)"
+   ]
+  }
+ ]
+}

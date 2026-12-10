@@ -1,0 +1,13 @@
+[
+ {
+  "sha": "ab9e48b010f9658c96fdca68b711714bedb42e82",
+  "build": 2025,
+  "channel": "STABLE",
+  "time": "2025-08-10T04:09:56Z",
+  "title": "Fixes to build in 2025 and paperclip distribution",
+  "pr": null,
+  "author": null,
+  "repo": null,
+  "kind": "server"
+ }
+]

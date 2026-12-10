@@ -1,0 +1,38 @@
+[
+ {
+  "id": 773,
+  "time": "2016-06-09T00:41:58.667Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "171a079cd27da50d67ab4d5c68bbc672e7080e9d",
+    "time": "2016-06-09T00:41:10Z",
+    "message": "Fix Potion Equals Bug\nWill be in Spigot 1.10, but getting it in for 1.9 users"
+   }
+  ]
+ },
+ {
+  "id": 774,
+  "time": "2021-12-11T04:23:09.588Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "95cbaf19c84ec4b26b341ca7ae93d78f8c084049",
+    "time": "2021-12-11T03:33:23Z",
+    "message": "Update Upstream (Craftbukkit)"
+   }
+  ]
+ },
+ {
+  "id": 775,
+  "time": "2021-12-20T00:10:49.338Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4572ef9d91d69f240c8a54321b9885e45ddcb140",
+    "time": "2021-12-18T19:00:53Z",
+    "message": "Update"
+   }
+  ]
+ }
+]

@@ -1,0 +1,277 @@
+[
+ {
+  "id": 37,
+  "time": "2025-09-30T15:24:02.233Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6950f05d115d196f98aa9a81c90ac06630593403",
+    "time": "2025-09-30T15:11:04Z",
+    "message": "Update to 1.21.9\n"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2025-10-01T00:06:58.543Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "27f926e7ecbcfd9c3fe24d53c79a59a141974824",
+    "time": "2025-09-30T23:55:07Z",
+    "message": "Expose Copper Golem weathering state to API (#13089)\n\n"
+   },
+   {
+    "sha": "dad730f2948e4ed0cb42f2af79009ffea4541ba5",
+    "time": "2025-09-30T15:22:58Z",
+    "message": "[ci skip] Update README\n"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2025-10-01T15:58:59.493Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "00bf1284d33104ca80f3e6c1f3b0efc313108574",
+    "time": "2025-10-01T15:55:11Z",
+    "message": "remove old test\n"
+   },
+   {
+    "sha": "ce3fe65457c4f2353fb5c439635fa665195c9c47",
+    "time": "2025-10-01T15:40:57Z",
+    "message": "fix NPE in legacy profiles\n\nCloses https://github.com/PaperMC/Paper/issues/13120\n"
+   },
+   {
+    "sha": "36e0c0ab4ed3b1bfbae2e28fdb4336b4e24fe27d",
+    "time": "2025-10-01T14:52:03Z",
+    "message": "update enchantment target and rework some component impl\n"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2025-10-01T16:52:23.019Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "311810fa82df6e86dec6e26a72d1a629bda19d09",
+    "time": "2025-10-01T16:39:45Z",
+    "message": "fix copper chest inventory\n\nCloses https://github.com/PaperMC/Paper/issues/13117\n"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2025-10-02T04:58:46.252Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ec686f7a3919139d5231a1a691ffc12173395b51",
+    "time": "2025-10-02T04:46:45Z",
+    "message": "Add ItemTransportingEntityValidateTargetEvent closes #13114 (#13115)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2025-10-02T16:13:24.350Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0102872d87fb6e63b2283db88ac270f39836aa7c",
+    "time": "2025-10-02T15:58:21Z",
+    "message": "validate mannequin pose\n"
+   },
+   {
+    "sha": "2d7f5ea8a30df5e3c654eb8be67a1da6ad3523f1",
+    "time": "2025-10-02T15:32:38Z",
+    "message": "add shelf inventory type\n"
+   },
+   {
+    "sha": "5e42ae950c7449cbf0909aeb99161b1d3571a080",
+    "time": "2025-10-02T14:28:37Z",
+    "message": "Correctly reset quick crafting state on out of order packet\n\nCorrectly emit a inventory click event for out-of-order click packets to\nprevent ghost items.\n"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2025-10-02T16:45:15.167Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a3f247c258c4ade42011cbc6f4e2024298e673cf",
+    "time": "2025-10-02T16:36:05Z",
+    "message": "Fix command-block-overrides from commands.yml\n"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2025-10-03T18:09:45.001Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e0ba395d37cdc4da0bd0c9061189570aefbb944f",
+    "time": "2025-10-03T17:56:39Z",
+    "message": "Add missing plugin ticket comparator fixes #13130\n"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2025-10-03T18:17:47.909Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "21b49306abd838773e6db7e55ae566ac33212056",
+    "time": "2025-10-03T18:08:41Z",
+    "message": "Fix diff in FlowingFluid#canPassThroughWall\n\nThe function should not be returning false if the block states\nare uncachable.\n"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2025-10-04T18:51:24.501Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "dcd7847dc0f5c08e7f3f9cd2e77c2e89eae170f0",
+    "time": "2025-10-04T18:34:59Z",
+    "message": "Improve server tick loop\n\nSee https://github.com/Tuinity/Moonrise/commit/0b842a906ce0cc22bbb3f5c5f228a7dc22a623c4\n"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2025-10-04T18:54:19.646Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a4a7461cefdeaa6d230c411e54ae0c26a5a942e3",
+    "time": "2025-10-04T18:41:00Z",
+    "message": "Rebase fixups\n\nOops\n"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2025-10-05T02:34:52.743Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "dc66e8cf6bdea5983b2d4628e6f202d24b3736e4",
+    "time": "2025-10-05T02:21:23Z",
+    "message": "Return Server#getTPS over minute intervals instead of seconds\n"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2025-10-05T18:10:50.342Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b63dc92e2cb2afdf0f7319b8f8c93999da86a47a",
+    "time": "2025-10-05T17:51:42Z",
+    "message": "Restore currentTick counter increment as temp feature patch\n"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2025-10-05T22:39:40.143Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "523efa416f0e534564d1339cf08356be09e01014",
+    "time": "2025-10-05T22:18:09Z",
+    "message": "Flatten currentTick incr into file patches\n"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2025-10-05T22:43:43.160Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4dcd8377a2cd24c15ad646814b665abd595455c1",
+    "time": "2025-10-05T22:20:51Z",
+    "message": "Add CommandSourceStack to UnknownCommandEvent (#13083)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2025-10-06T17:11:39.026Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b3d215831aa102dd432e25a2eb487877d62337a3",
+    "time": "2025-10-06T17:04:03Z",
+    "message": "Disable javadoc.io links\n\nrevert me when jd.io comes back, maybe\n"
+   },
+   {
+    "sha": "b4b1f11f40b7b1e0e99c2b67a2647481294f5dea",
+    "time": "2025-10-06T16:55:32Z",
+    "message": "[ci skip] Add docs for virtual createMerchant in MerchantInventoryViewBuilder#merchant (#13125)\n\n"
+   },
+   {
+    "sha": "ffd5158a9310ab5c4940e48859c1eee065b06c04",
+    "time": "2025-10-06T16:52:40Z",
+    "message": "Update 1.21.9 reobf mappings data (#13135)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "time": "2025-10-06T19:03:17.005Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8483163895efbe6d71812c1e2e456330c1aa7859",
+    "time": "2025-10-06T18:49:10Z",
+    "message": "Yield millis from Bukkit#getAverageTickTime\n"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2025-10-06T20:22:42.185Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "914fb084ef60514e74febc0bfd0eadf478d5cd7c",
+    "time": "2025-10-06T20:08:03Z",
+    "message": "Fix Entity#updateFluidHeightAndDoFluidPushing inconsistency with Vanilla\n\nSee https://github.com/Tuinity/Moonrise/commit/57982e273e560ca4799eefe8247dfee19902852f\n"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2025-10-07T04:21:21.940Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e9fa3a73930d6a8dc10325fd3d75e31bfb1facdd",
+    "time": "2025-10-07T03:59:42Z",
+    "message": "Use correct queue when blocking on futures\n\nSee https://github.com/Tuinity/Moonrise/commit/a3ac9c7d2e8d264ffa2a1500dcc23ef357ac8c62\n"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2025-10-07T11:51:44.734Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0ff899dae303f986b86ae9c520e477d9a02f5b92",
+    "time": "2025-10-07T11:32:34Z",
+    "message": "Prevent world mutation on copper golem spawn cancel (#13152)\n\n"
+   }
+  ]
+ }
+]

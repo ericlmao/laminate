@@ -1,0 +1,109 @@
+{
+ "from": "1.21.9",
+ "to": "1.21.10",
+ "fromArtifact": "1.21.9-R0.1-20251007.115206-20",
+ "toArtifact": "1.21.10-R0.1-20260104.211118-51",
+ "stats": {
+  "classesAdded": 0,
+  "classesRemoved": 0,
+  "classesChanged": 10,
+  "membersAdded": 10,
+  "membersRemoved": 0,
+  "deprecations": 11,
+  "breaking": 0
+ },
+ "classes": [
+  {
+   "name": "io.papermc.paper.connection.PlayerConnection",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isConnected(): boolean"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.entity.TeleportFlag$EntityState",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": [
+    "RETAIN_OPEN_INVENTORY: io.papermc.paper.entity.TeleportFlag$EntityState [for removal]",
+    "RETAIN_PASSENGERS: io.papermc.paper.entity.TeleportFlag$EntityState [for removal]",
+    "RETAIN_VEHICLE: io.papermc.paper.entity.TeleportFlag$EntityState [for removal]"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.persistence.PersistentDataContainerView",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSize(): int"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.BlockData",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isReplaceable(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Entity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "teleportAsync(org.bukkit.Location, io.papermc.paper.entity.TeleportFlag[]): java.util.concurrent.CompletableFuture"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getArrowsStuck(): int (modified)",
+    "setArrowsStuck(int) (modified)"
+   ],
+   "deprecated": [
+    "getNextArrowRemoval(): int",
+    "getNextBeeStingerRemoval(): int",
+    "setNextArrowRemoval(int)",
+    "setNextBeeStingerRemoval(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.CreatureSpawnEvent$SpawnReason",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "REANIMATE: org.bukkit.event.entity.CreatureSpawnEvent$SpawnReason"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.InventoryCloseEvent$Reason",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": [
+    "TELEPORT: org.bukkit.event.inventory.InventoryCloseEvent$Reason"
+   ]
+  },
+  {
+   "name": "org.bukkit.JukeboxSong",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getComparatorOutput(): int",
+    "getDescription(): net.kyori.adventure.text.Component",
+    "getLengthInSeconds(): float",
+    "getSound(): org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.map.MapPalette",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getNearestColor(java.awt.Color): java.awt.Color"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "time": "2023-06-09T13:49:34.001Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "648c000fb2330ca1f9b7833a275e70f06c1fce83",
+    "time": "2023-06-09T12:23:38Z",
+    "message": "Add pitcher plant api (#9286)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "time": "2023-06-09T18:39:18.118Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0284b272d323cd056816b2e34d7e7dad53e70b84",
+    "time": "2023-06-09T18:32:20Z",
+    "message": "Add API for waxed signs (#9291)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2023-06-09T18:57:16.500Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "dc30ee591d52a55ac1f6dfce6e731a583cc21fad",
+    "time": "2023-06-09T18:50:00Z",
+    "message": "Properly remove the experimental smithing inventory type (#9290)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2023-06-10T06:20:43.750Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2ffb704efaf9811b9da286011e9c4b8f682620a9",
+    "time": "2023-06-10T06:13:42Z",
+    "message": "Don't use event to get block position (#9295)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2023-06-10T15:40:20.694Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3d06377b24681c64301bffc3f81816166c6a8688",
+    "time": "2023-06-10T15:27:23Z",
+    "message": "Allow double removal from player chunk loader\n\nUnlike Folia, players may be incorrectly be double-removed\n\nFixes https://github.com/PaperMC/Paper/issues/9299\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2023-06-10T20:53:47.282Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "bc3496ea58f8f66c8d0af8ceff317d28f18ab0f6",
+    "time": "2023-06-10T20:42:03Z",
+    "message": "Fix incorrect collision shape for hopper item suck\n\nIt shouldn't cost too much more to check the correct shape,\nprovided that it is cached and we use the overall AABB\nto collect possible entities to check against.\n\nThe issues with the old check code is that it will use two\ngetEntitiesOfClass calls plus the addition of streams\n_and_ the toAabbs() logic on VoxelShape. The new code\ncaches toAabbs, uses one getEntitiesOfClass call, and\ndoes not use streams. Then compared to 1.12, we are\nonly performing two additional AABB checks per item.\n"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2023-06-11T01:07:05.139Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e2e874f5491b76606b50e319d0bdfbb17fb80466",
+    "time": "2023-06-11T01:01:10Z",
+    "message": "Add back the source uuid on exp orb for animals breeding (#9289)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2023-06-11T01:22:25.336Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3722877c3c16e4e88c45a5133ec7a0e9efdd1f92",
+    "time": "2023-06-11T01:15:43Z",
+    "message": "correctly hide players from entity argument suggestions (#9245)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2023-06-11T18:01:50.511Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 10,
+  "time": "2023-06-11T20:59:50.753Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f4dfdcbb5b287b1f42b31cb3a2ddada9bbf81703",
+    "time": "2023-06-11T20:53:28Z",
+    "message": "Fix sendSignChange0's usage of SignText (#9310)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2023-06-12T17:21:51.706Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "eb0693fff78f57402e4cd9eb313146a4eb052589",
+    "time": "2023-06-12T17:03:51Z",
+    "message": "Fix EntityDeathEvent cancellation (#9323)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2023-06-12T17:31:50.031Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8cfdd4ba979c95703c51684cd305ad5a7e13cdd",
+    "time": "2023-06-12T17:04:53Z",
+    "message": "Fix SmithingInventory helper slot methods for 1.20 (#9325)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2023-06-12T18:32:56.664Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "de19eb8c4a490ff4f427e9ad8b8bbe181c368cc1",
+    "time": "2023-06-12T18:26:43Z",
+    "message": "fix incorrectly updated move vector checking patch (#9328)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2023-06-12T21:50:33.022Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "87dfff4cfabefe329d6b6f6b8e2985e4778bd8d3",
+    "time": "2023-06-12T21:43:39Z",
+    "message": "Implement BossBarViewer on Player (#9332)\n\n* Implement BossBarViewer on Player\r\n\r\nAuthor: Riley Park <rileysebastianpark@gmail.com>\r\n\r\n* Implement BossBar#viewers"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2023-06-12T23:50:59.463Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2d09115b3a73b27a760dfe7debdbd88b279b29e2",
+    "time": "2023-06-12T22:00:12Z",
+    "message": "Use net.kyori.ansi for console logging (#9313)\n\nUses the new ANSIComponentSerializer introduced in Adventure 4.14.0 to\r\nserialize components when logging them via the ComponentLogger, or when\r\nsending messages to the console.\r\n\r\nThis replaces the old solution which uses legacy jank and custom color\r\nconversions, with a new library that handles the conversion and config\r\n"
+   },
+   {
+    "sha": "b48e2e352e21c56d6a9e90bb8d9e548d3658a691",
+    "time": "2023-06-12T23:44:07Z",
+    "message": "Fix dev bundle generation\n"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2023-06-13T00:00:32.351Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c287e921a96438964f32f3c4e394d6809e0d06fa",
+    "time": "2023-06-12T23:51:45Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot) (#9301)\n\n"
+   }
+  ]
+ }
+]

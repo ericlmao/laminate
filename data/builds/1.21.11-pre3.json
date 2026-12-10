@@ -1,0 +1,70 @@
+[
+ {
+  "id": 1,
+  "time": "2025-11-26T17:26:16Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a2c9f58a8a2f12196db2d137f915b05827b6ebab",
+    "time": "2025-11-26T17:18:28Z",
+    "message": "Update to 1.21.11-pre3 (#13194)\n\nCo-authored-by: roro1506HD <roro1506MCpro@gmail.com>\nCo-authored-by: Owen1212055 <23108066+Owen1212055@users.noreply.github.com>\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: Pedro <3602279+Doc94@users.noreply.github.com>\nCo-authored-by: Doc <nachito94@msn.com>\nCo-authored-by: Miles <81843550+Y2Kwastaken@users.noreply.github.com>\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   },
+   {
+    "sha": "f8cf03d68ccd498cc7c5be434f1269ead112aaf4",
+    "time": "2025-11-22T18:24:31Z",
+    "message": "[ci skip] Mention damage behavior for Server#createWorldBorder (#13338)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "time": "2025-11-26T17:48:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "168287b27ba75efa3ee57430fb46a20cc8df059e",
+    "time": "2025-11-26T17:48:04Z",
+    "message": "Update exact choice recipe patch (#13346)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2025-11-30T22:26:17Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "fdfdec6600eba7f86fdaca8656ff59d0c8bcaa3a",
+    "time": "2025-11-30T22:25:15Z",
+    "message": "Trigger build after merge commit\n"
+   },
+   {
+    "sha": "2efb4e7a5a636b5c0ec324452ca62b8fb51312f9",
+    "time": "2025-11-30T21:48:24Z",
+    "message": "Merge branch 'ver/1.21.10'\n"
+   },
+   {
+    "sha": "df4b6681174a955495c919627a773d05fd184beb",
+    "time": "2025-11-30T21:39:57Z",
+    "message": "Restore legacy command restrictions\n"
+   },
+   {
+    "sha": "354a5d5491fb55870af7ef439a5446d7a0ea296b",
+    "time": "2025-11-26T19:38:16Z",
+    "message": "[ci skip] Add missing Nullable annotation for KineticWeapon.Builder methods (#13347)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2025-11-30T23:13:19Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6348ac89dfb126a8e8fb414f70415f087be38433",
+    "time": "2025-11-30T23:00:12Z",
+    "message": "Schedule PlayerSpawnFinder chunk callbacks to mainThreadProcessor instead of server queue fixes #13354\n"
+   }
+  ]
+ }
+]

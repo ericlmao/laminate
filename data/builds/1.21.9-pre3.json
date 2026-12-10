@@ -1,0 +1,44 @@
+[
+ {
+  "id": 8,
+  "time": "2025-09-22T17:28:35.745Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e6f14832db9576c510901c23235dbb5948e94dc8",
+    "time": "2025-09-22T17:10:08Z",
+    "message": "Update to 1.21.9-pre3\n"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2025-09-22T17:35:15.369Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 10,
+  "time": "2025-09-23T18:39:57.144Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "44259ea5299f18907d8423cd1e8ce1fe6dfc4d71",
+    "time": "2025-09-23T18:28:10Z",
+    "message": "Add ResolvableProfile.SkinPatch (#13091)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2025-09-23T19:07:11.125Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 12,
+  "time": "2025-09-23T19:27:39.335Z",
+  "channel": "ALPHA",
+  "commits": []
+ }
+]

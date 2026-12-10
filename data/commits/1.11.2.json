@@ -1,0 +1,36 @@
+[
+ {
+  "sha": "ee2ec9feacd037cba5340bde689f63a0a141db1d",
+  "build": 1104,
+  "channel": "STABLE",
+  "time": "2017-05-18T20:15:47Z",
+  "title": "Actually exit the JVM after stopping the server when /restart is ran",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "fa4900c8dbc1108d51e0f9b273076825490bf4c1",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2021-12-11T03:47:01Z",
+  "title": "Update Upstream (Craftbukkit)",
+  "pr": null,
+  "author": null,
+  "repo": null,
+  "kind": "upstream"
+ },
+ {
+  "sha": "7373692e7c208612207058cf9d95e92d23704e7a",
+  "build": 1106,
+  "channel": "STABLE",
+  "time": "2021-12-19T23:48:36Z",
+  "title": "Update",
+  "pr": null,
+  "author": null,
+  "repo": null,
+  "kind": "server"
+ }
+]

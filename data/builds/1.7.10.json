@@ -1,0 +1,14 @@
+[
+ {
+  "id": 2025,
+  "time": "2025-08-10T17:15:13.536Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ab9e48b010f9658c96fdca68b711714bedb42e82",
+    "time": "2025-08-10T04:09:56Z",
+    "message": "Fixes to build in 2025 and paperclip distribution"
+   }
+  ]
+ }
+]

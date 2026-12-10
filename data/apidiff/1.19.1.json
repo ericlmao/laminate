@@ -1,0 +1,126 @@
+{
+ "from": "1.19",
+ "to": "1.19.1",
+ "fromArtifact": "1.19-R0.1-20220725.172700-79",
+ "toArtifact": "1.19.1-R0.1-20220805.141753-30",
+ "stats": {
+  "classesAdded": 4,
+  "classesRemoved": 0,
+  "classesChanged": 9,
+  "membersAdded": 20,
+  "membersRemoved": 0,
+  "deprecations": 1,
+  "breaking": 0
+ },
+ "classes": [
+  {
+   "name": "io.papermc.paper.chat.ChatRenderer$Default",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.event.player.AsyncChatCommandDecorateEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.event.player.AsyncChatDecorateEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 10
+  },
+  {
+   "name": "org.bukkit.block.Bed",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "undeprecated": true,
+   "added": [
+    "getColor(): org.bukkit.DyeColor",
+    "setColor(org.bukkit.DyeColor)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "randomTick()",
+    "tick()"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.BlockData",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isRandomlyTicked(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Entity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "collidesAt(org.bukkit.Location): boolean",
+    "wouldCollideUsing(org.bukkit.util.BoundingBox): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "addAdditionalChatCompletions(java.util.Collection)",
+    "getName(): java.lang.String",
+    "removeAdditionalChatCompletions(java.util.Collection)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.AsyncPlayerChatPreviewEvent",
+   "status": "NEW",
+   "kind": "class",
+   "deprecated": true,
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerKickEvent$Cause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "CHAT_VALIDATION_FAILED: org.bukkit.event.player.PlayerKickEvent$Cause",
+    "OUT_OF_ORDER_CHAT: org.bukkit.event.player.PlayerKickEvent$Cause",
+    "TOO_MANY_PENDING_CHATS: org.bukkit.event.player.PlayerKickEvent$Cause",
+    "UNSIGNED_CHAT: org.bukkit.event.player.PlayerKickEvent$Cause"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "JUKEBOX_PLAY: org.bukkit.GameEvent",
+    "JUKEBOX_STOP_PLAY: org.bukkit.GameEvent"
+   ]
+  },
+  {
+   "name": "org.bukkit.RegionAccessor",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "hasCollisionsIn(org.bukkit.util.BoundingBox): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.WorldBorder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getMaxCenterCoordinate(): double",
+    "getMaxSize(): double",
+    "setSize(double, java.util.concurrent.TimeUnit, long)"
+   ]
+  }
+ ]
+}

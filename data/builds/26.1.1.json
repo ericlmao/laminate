@@ -1,0 +1,295 @@
+[
+ {
+  "id": 4,
+  "time": "2026-04-03T21:05:00Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 7,
+  "time": "2026-04-03T21:29:08Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 8,
+  "time": "2026-04-03T21:37:22Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 9,
+  "time": "2026-04-03T22:18:12Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "bb7ff8f0eb757a7fd318e2abef18206532050645",
+    "time": "2026-04-03T22:07:16Z",
+    "message": "Update \"Optimise general POI access\"\n\nMoved into Moonrise, where it really should have already been.\n"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2026-04-03T22:20:25Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ac42a07e3e6897c982cca7b504d857723bc827e0",
+    "time": "2026-04-03T22:18:40Z",
+    "message": "Update \"Flush regionfiles on save configuration option\"\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2026-04-03T22:40:12Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "14357cc58754bbd6689034cf2e50f80d53bcbd42",
+    "time": "2026-04-03T22:38:30Z",
+    "message": "Avoid using the regionfile directory name to determine if it is chunk data\n\nThe directory name is not always obtainable and may possibly not\nbe correct in the future. Instead, use the data fixer type - which\nshould be present for chunk and poi data.\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2026-04-03T23:07:37Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a2f4d34963fb4fe9eda1b61791785ef4147f8e56",
+    "time": "2026-04-03T23:04:21Z",
+    "message": "Update \"Optimise collision checking in player move packet handling\"\n"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2026-04-03T23:12:07Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "50303a0eb6e953d549f824ab07cc311259bfa0a5",
+    "time": "2026-04-03T23:10:56Z",
+    "message": "Update \"Add explicit flush support to Log4j AsyncAppender\"\n"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2026-04-03T23:27:00Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f6d27019a96211cbb2b9b006fb1c0a7625ecdab8",
+    "time": "2026-04-03T23:25:59Z",
+    "message": "Update \"Optimise EntityScheduler ticking\"\n"
+   },
+   {
+    "sha": "62ba2c4f544b1a3047b978e3e6160985b19de708",
+    "time": "2026-04-03T23:18:55Z",
+    "message": "Update \"Improve keepalive ping system\"\n"
+   },
+   {
+    "sha": "7bc4f895befbd52b01b6a24c6e45970f9dea31de",
+    "time": "2026-04-03T23:12:07Z",
+    "message": "Shift unapplied patches\n"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2026-04-04T11:27:10Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4d8d06c70ab5b3ecfdb15e519c0ae426a0f6ed6c",
+    "time": "2026-04-04T11:26:15Z",
+    "message": "Fix WorldBorder#setCenter ignoring new values on 26.1.1 (#13741)"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2026-04-04T20:32:36Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f9da803511aabba6b593d929cf893eb90deaddd7",
+    "time": "2026-04-04T20:21:00Z",
+    "message": "update unpick definitions\n"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2026-04-05T00:04:16Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4c91cd34ec69400b35ad3e6b12e764df05705857",
+    "time": "2026-04-05T00:03:09Z",
+    "message": "Lazy set Entity.projectileSource in AbstractProjectile#getShooter\n\nFixes #13475\nSupersedes #13643\nSupersedes 13481\n"
+   },
+   {
+    "sha": "fc71a133c9b4f9be4829a243198ea96fb4b3c7f2",
+    "time": "2026-04-04T20:45:48Z",
+    "message": "[ci skip] fixup previous commit\n"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2026-04-05T00:18:12Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3d1da60ce005180f372a7c85a1fd8120caac7245",
+    "time": "2026-04-05T00:17:51Z",
+    "message": "Cache the climbing check in activation range (#12764)"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2026-04-05T04:53:13Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d29063da90eb578a8586eed60349e3eb21644abf",
+    "time": "2026-04-05T04:52:24Z",
+    "message": "Rebuild patches\n"
+   },
+   {
+    "sha": "742daf02f48b2c175e8d6194e92ee37c7a9d1601",
+    "time": "2026-04-05T02:19:22Z",
+    "message": "[ci skip] fixup previous commit\n"
+   },
+   {
+    "sha": "575630f304ddb276430d74dd6ad79e06a8658224",
+    "time": "2026-04-05T02:14:19Z",
+    "message": "feat: Optimize ServerWaypointManager when locator bar is disabled\n\nThe waypoint system  iterates over each player for running waypoint calculations. This, most notably, is done on setPosRaw which is executed twice for each player (one for non players).\nThis results in every time a player moves, it iterates over each player twice.\n\nSo instead, we cache the game rule and instead use this to prevent iterating over all the players and avoid the redundant connection logic checks.\n\nThis performance issue is most noticeable with many players on the same level.\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2026-04-05T18:33:53Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ce581c3c5d1fc7fc9ae71b6d9948abd1c7ac96bc",
+    "time": "2026-04-05T18:33:14Z",
+    "message": "Bump deps to match Vanilla versions (#13744)"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2026-04-05T18:45:08Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f3e9a9344561665f16308045765f6485c362e4ec",
+    "time": "2026-04-05T18:44:42Z",
+    "message": "Fix attack check\n"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2026-04-05T18:48:17Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b4743b584850822f61760e8f713bed17649ed7c9",
+    "time": "2026-04-05T18:47:28Z",
+    "message": "Fix gamerule loading in Management Protocol (#13753)"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2026-04-05T18:50:48Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c53ac8a19887504e2a0eb1076c33ce1cda13c7c1",
+    "time": "2026-04-05T18:50:23Z",
+    "message": "Add PlayerToggleEntityAgeLockEvent (#13742)"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2026-04-05T21:16:05Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "59081719475a1e6d74e45db851b92f21d1760906",
+    "time": "2026-04-05T21:11:28Z",
+    "message": "fixup previous event\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2026-04-05T21:52:44Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1fae14c26a7272e31b603bf6562f2e9d9cfcbd61",
+    "time": "2026-04-05T21:47:17Z",
+    "message": "Update \"Improve cancelling PreCreatureSpawnEvent with per player mob spawns\"\n"
+   },
+   {
+    "sha": "7b49b5868d1e663ccf7d63838e3f2e78c70cefd5",
+    "time": "2026-04-05T21:42:35Z",
+    "message": "Update \"Optional per player mob spawns\"\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2026-04-05T22:18:48Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c40cb75bbbe7bbef2f2faf464a0fd11f12796117",
+    "time": "2026-04-05T22:15:55Z",
+    "message": "Update \"Optimize Hoppers\"\n"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2026-04-05T23:13:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "edad1e4c0766f3d8b9826e29ad73dfc93e453492",
+    "time": "2026-04-05T23:12:39Z",
+    "message": "Update \"Anti-Xray\"\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2026-04-06T17:01:17Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "77c0866f5f60a74f475e94612a391b22df5cefe3",
+    "time": "2026-04-06T17:00:13Z",
+    "message": "handle legacy uid in vanilla migration and always write metadata during migration\n"
+   },
+   {
+    "sha": "106a934df2f892f5895b239f80c12bf13c164657",
+    "time": "2026-04-06T05:53:15Z",
+    "message": "[ci skip] Drop stale TODO\n\nThis is no longer needed as we explicitly add the correct gen settings to the SavedDataStorage for custom dimensions in CraftServer. We no longer have multiple PrimaryLevelData, and WorldGenSettings is saved in its own file.\n"
+   }
+  ]
+ }
+]

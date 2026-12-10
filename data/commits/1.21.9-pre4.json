@@ -1,0 +1,79 @@
+[
+ {
+  "sha": "634f51e3fcae728b83a195c7423bcb54b2e53b3d",
+  "build": 13,
+  "channel": "ALPHA",
+  "time": "2025-09-23T20:26:05Z",
+  "title": "Update to 1.21.9-pre4",
+  "body": "includes parchment update",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "fada3a7ffb758a661e436b46dbd1fc1086e2929e",
+  "build": 14,
+  "channel": "ALPHA",
+  "time": "2025-09-23T22:37:54Z",
+  "title": "Update DataConverter to 1.21.9-pre4",
+  "body": "https://github.com/PaperMC/DataConverter/commit/a3321c9b42d8a5f546ea99adcf047ad6e75a80a0\nhttps://github.com/PaperMC/DataConverter/commit/9c1546f41101ab2b32f9d11a41d1a4742cd96df6",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "037179fa883eccb48e6676d69dea8ba0cfbbbbbe",
+  "build": 15,
+  "channel": "ALPHA",
+  "time": "2025-09-23T22:53:19Z",
+  "title": "Update Starlight stored version",
+  "body": "https://github.com/Tuinity/Moonrise/commit/d2d297b804b98faeb5aab80c73aa247afe3806df",
+  "pr": null,
+  "author": "Spottedleaf",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "6b0b29a9b7b9661e5ce328267e080b8fd80b7a77",
+  "build": 16,
+  "channel": "ALPHA",
+  "time": "2025-09-25T04:31:50Z",
+  "title": "Update publishing endpoint",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "build",
+  "apiFiles": []
+ },
+ {
+  "sha": "f6fabc5f4f4d2959a2a607b412b8cef90eab65bd",
+  "build": 21,
+  "channel": "ALPHA",
+  "time": "2025-09-25T06:04:19Z",
+  "title": "Call EntityChangeBlockEvent for copper golem statue changes (#13090)",
+  "pr": 13090,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "1d6ee7dbcc71ac928739fc1c05c440e92a923f0a",
+  "build": 22,
+  "channel": "ALPHA",
+  "time": "2025-09-25T06:15:54Z",
+  "title": "Update adventure",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/build.gradle.kts"
+  ]
+ }
+]

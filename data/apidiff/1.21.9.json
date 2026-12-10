@@ -1,0 +1,1449 @@
+{
+ "from": "1.21.8",
+ "to": "1.21.9",
+ "fromArtifact": "1.21.8-R0.1-20250906.215025-55",
+ "toArtifact": "1.21.9-R0.1-20251007.115206-20",
+ "stats": {
+  "classesAdded": 23,
+  "classesRemoved": 7,
+  "classesChanged": 75,
+  "membersAdded": 521,
+  "membersRemoved": 16,
+  "deprecations": 320,
+  "breaking": 7
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.event.profile.LookupProfileEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getId(): java.util.UUID",
+    "getName(): java.lang.String"
+   ],
+   "deprecated": [
+    "getPlayerProfile(): com.destroystokyo.paper.profile.PlayerProfile [for removal]"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.event.profile.PreLookupProfileEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "addProfileProperties(java.util.Set) [for removal]",
+    "getProfileProperties(): java.util.Set [for removal]",
+    "setProfileProperties(java.util.Set) [for removal]"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.MaterialTags",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "COPPER_TOOLS: com.destroystokyo.paper.MaterialSetTag",
+    "COPPER_TORCH: com.destroystokyo.paper.MaterialSetTag"
+   ],
+   "deprecated": [
+    "LANTERNS: com.destroystokyo.paper.MaterialSetTag"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.profile.PlayerProfile",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "applySkinToPlayerHeadContents(net.kyori.adventure.text.object.PlayerHeadObjectContents$Builder)"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.SkinParts",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "allParts(): com.destroystokyo.paper.SkinParts$Mutable",
+    "mutableCopy(): com.destroystokyo.paper.SkinParts$Mutable"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.SkinParts$Mutable",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 8
+  },
+  {
+   "name": "com.destroystokyo.paper.utils.CachedSizeConcurrentLinkedQueue",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.annotation.GeneratedClass",
+   "status": "NEW",
+   "kind": "annotation",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ResolvableProfile",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "dynamic(): boolean",
+    "skinPatch(): io.papermc.paper.datacomponent.item.ResolvableProfile$SkinPatch"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ResolvableProfile$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "skinPatch(io.papermc.paper.datacomponent.item.ResolvableProfile$SkinPatch): io.papermc.paper.datacomponent.item.ResolvableProfile$Builder",
+    "skinPatch(java.util.function.Consumer): io.papermc.paper.datacomponent.item.ResolvableProfile$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ResolvableProfile$SkinPatch",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.ResolvableProfile$SkinPatchBuilder",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityPushedByEntityAttackEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "isCancelled(): boolean",
+    "setCancelled(boolean)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.entity.ItemTransportingEntityValidateTargetEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.event.player.AsyncPlayerSpawnLocationEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.generated.GeneratedFrom",
+   "status": "REMOVED",
+   "kind": "annotation",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.InternalAPIBridge",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "allSkinParts(): com.destroystokyo.paper.SkinParts$Mutable",
+    "defaultMannequinDescription(): net.kyori.adventure.text.Component",
+    "defaultMannequinProfile(): io.papermc.paper.datacomponent.item.ResolvableProfile"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryEventProvider",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "removed": [
+    "freeze(): io.papermc.paper.plugin.lifecycle.event.types.LifecycleEventType$Prioritizable"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.event.RegistryFreezeEvent",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.BlockTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ACACIA_SHELF: io.papermc.paper.registry.TypedKey",
+    "BAMBOO_SHELF: io.papermc.paper.registry.TypedKey",
+    "BIRCH_SHELF: io.papermc.paper.registry.TypedKey",
+    "CHERRY_SHELF: io.papermc.paper.registry.TypedKey",
+    "COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "COPPER_TORCH: io.papermc.paper.registry.TypedKey",
+    "COPPER_WALL_TORCH: io.papermc.paper.registry.TypedKey",
+    "CRIMSON_SHELF: io.papermc.paper.registry.TypedKey",
+    "DARK_OAK_SHELF: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "IRON_CHAIN: io.papermc.paper.registry.TypedKey",
+    "JUNGLE_SHELF: io.papermc.paper.registry.TypedKey",
+    "MANGROVE_SHELF: io.papermc.paper.registry.TypedKey",
+    "OAK_SHELF: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SHELF: io.papermc.paper.registry.TypedKey",
+    "SPRUCE_SHELF: io.papermc.paper.registry.TypedKey",
+    "WARPED_SHELF: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WAXED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey"
+   ],
+   "removed": [
+    "CHAIN: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.ItemTypeKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ACACIA_SHELF: io.papermc.paper.registry.TypedKey",
+    "BAMBOO_SHELF: io.papermc.paper.registry.TypedKey",
+    "BIRCH_SHELF: io.papermc.paper.registry.TypedKey",
+    "CHERRY_SHELF: io.papermc.paper.registry.TypedKey",
+    "COPPER_AXE: io.papermc.paper.registry.TypedKey",
+    "COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "COPPER_BOOTS: io.papermc.paper.registry.TypedKey",
+    "COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "COPPER_CHESTPLATE: io.papermc.paper.registry.TypedKey",
+    "COPPER_GOLEM_SPAWN_EGG: io.papermc.paper.registry.TypedKey",
+    "COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "COPPER_HELMET: io.papermc.paper.registry.TypedKey",
+    "COPPER_HOE: io.papermc.paper.registry.TypedKey",
+    "COPPER_HORSE_ARMOR: io.papermc.paper.registry.TypedKey",
+    "COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "COPPER_LEGGINGS: io.papermc.paper.registry.TypedKey",
+    "COPPER_NUGGET: io.papermc.paper.registry.TypedKey",
+    "COPPER_PICKAXE: io.papermc.paper.registry.TypedKey",
+    "COPPER_SHOVEL: io.papermc.paper.registry.TypedKey",
+    "COPPER_SWORD: io.papermc.paper.registry.TypedKey",
+    "COPPER_TORCH: io.papermc.paper.registry.TypedKey",
+    "CRIMSON_SHELF: io.papermc.paper.registry.TypedKey",
+    "DARK_OAK_SHELF: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "EXPOSED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "IRON_CHAIN: io.papermc.paper.registry.TypedKey",
+    "JUNGLE_SHELF: io.papermc.paper.registry.TypedKey",
+    "MANGROVE_SHELF: io.papermc.paper.registry.TypedKey",
+    "OAK_SHELF: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "OXIDIZED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "PALE_OAK_SHELF: io.papermc.paper.registry.TypedKey",
+    "SPRUCE_SHELF: io.papermc.paper.registry.TypedKey",
+    "WARPED_SHELF: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_EXPOSED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WAXED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_OXIDIZED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WAXED_WEATHERED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_BARS: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_CHAIN: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_CHEST: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_GOLEM_STATUE: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_COPPER_LANTERN: io.papermc.paper.registry.TypedKey",
+    "WEATHERED_LIGHTNING_ROD: io.papermc.paper.registry.TypedKey"
+   ],
+   "removed": [
+    "CHAIN: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.SoundEventKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BLOCK_COPPER_CHEST_CLOSE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_CHEST_OPEN: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_CHEST_OXIDIZED_CLOSE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_CHEST_OXIDIZED_OPEN: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_CHEST_WEATHERED_CLOSE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_CHEST_WEATHERED_OPEN: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_GOLEM_STATUE_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_GOLEM_STATUE_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_GOLEM_STATUE_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_GOLEM_STATUE_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_COPPER_GOLEM_STATUE_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_ACTIVATE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_BREAK: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_DEACTIVATE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_FALL: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_HIT: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_MULTI_SWAP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_PLACE: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_PLACE_ITEM: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_SINGLE_SWAP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_STEP: io.papermc.paper.registry.TypedKey",
+    "BLOCK_SHELF_TAKE_ITEM: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_BECOME_STATUE: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_ITEM_DROP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_ITEM_NO_DROP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_NO_ITEM_GET: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_NO_ITEM_NO_GET: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_SPIN: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_SHEAR: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_SPAWN: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_SPIN: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_STEP: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_WEATHERED_DEATH: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_WEATHERED_HURT: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_WEATHERED_SPIN: io.papermc.paper.registry.TypedKey",
+    "ENTITY_COPPER_GOLEM_WEATHERED_STEP: io.papermc.paper.registry.TypedKey",
+    "ITEM_ARMOR_EQUIP_COPPER: io.papermc.paper.registry.TypedKey",
+    "WEATHER_END_FLASH: io.papermc.paper.registry.TypedKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.BlockTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BARS: io.papermc.paper.registry.tag.TagKey",
+    "CHAINS: io.papermc.paper.registry.tag.TagKey",
+    "COPPER: io.papermc.paper.registry.tag.TagKey",
+    "COPPER_CHESTS: io.papermc.paper.registry.tag.TagKey",
+    "COPPER_GOLEM_STATUES: io.papermc.paper.registry.tag.TagKey",
+    "INCORRECT_FOR_COPPER_TOOL: io.papermc.paper.registry.tag.TagKey",
+    "LANTERNS: io.papermc.paper.registry.tag.TagKey",
+    "LIGHTNING_RODS: io.papermc.paper.registry.tag.TagKey",
+    "WOODEN_SHELVES: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.EntityTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ACCEPTS_IRON_GOLEM_GIFT: io.papermc.paper.registry.tag.TagKey",
+    "CANDIDATE_FOR_IRON_GOLEM_GIFT: io.papermc.paper.registry.tag.TagKey",
+    "CANNOT_BE_PUSHED_ONTO_BOATS: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.registry.keys.tags.ItemTypeTagKeys",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "BARS: io.papermc.paper.registry.tag.TagKey",
+    "CHAINS: io.papermc.paper.registry.tag.TagKey",
+    "COPPER: io.papermc.paper.registry.tag.TagKey",
+    "COPPER_CHESTS: io.papermc.paper.registry.tag.TagKey",
+    "COPPER_GOLEM_STATUES: io.papermc.paper.registry.tag.TagKey",
+    "COPPER_TOOL_MATERIALS: io.papermc.paper.registry.tag.TagKey",
+    "LANTERNS: io.papermc.paper.registry.tag.TagKey",
+    "LIGHTNING_RODS: io.papermc.paper.registry.tag.TagKey",
+    "REPAIRS_COPPER_ARMOR: io.papermc.paper.registry.tag.TagKey",
+    "SHEARABLE_FROM_COPPER_GOLEM: io.papermc.paper.registry.tag.TagKey",
+    "WOODEN_SHELVES: io.papermc.paper.registry.tag.TagKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.world.WeatheringCopperState",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.block.BlockType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ACACIA_SHELF: org.bukkit.block.BlockType$Typed",
+    "BAMBOO_SHELF: org.bukkit.block.BlockType$Typed",
+    "BIRCH_SHELF: org.bukkit.block.BlockType$Typed",
+    "CHERRY_SHELF: org.bukkit.block.BlockType$Typed",
+    "COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "COPPER_TORCH: org.bukkit.block.BlockType$Typed",
+    "COPPER_WALL_TORCH: org.bukkit.block.BlockType$Typed",
+    "CRIMSON_SHELF: org.bukkit.block.BlockType$Typed",
+    "DARK_OAK_SHELF: org.bukkit.block.BlockType$Typed",
+    "EXPOSED_COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "EXPOSED_COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "EXPOSED_COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "EXPOSED_COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "EXPOSED_COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "EXPOSED_LIGHTNING_ROD: org.bukkit.block.BlockType$Typed",
+    "IRON_CHAIN: org.bukkit.block.BlockType$Typed",
+    "JUNGLE_SHELF: org.bukkit.block.BlockType$Typed",
+    "MANGROVE_SHELF: org.bukkit.block.BlockType$Typed",
+    "OAK_SHELF: org.bukkit.block.BlockType$Typed",
+    "OXIDIZED_COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "OXIDIZED_COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "OXIDIZED_COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "OXIDIZED_COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "OXIDIZED_COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "OXIDIZED_LIGHTNING_ROD: org.bukkit.block.BlockType$Typed",
+    "PALE_OAK_SHELF: org.bukkit.block.BlockType$Typed",
+    "SPRUCE_SHELF: org.bukkit.block.BlockType$Typed",
+    "WARPED_SHELF: org.bukkit.block.BlockType$Typed",
+    "WAXED_COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "WAXED_COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "WAXED_COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "WAXED_COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "WAXED_COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "WAXED_EXPOSED_COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "WAXED_EXPOSED_COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "WAXED_EXPOSED_COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "WAXED_EXPOSED_COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "WAXED_EXPOSED_COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "WAXED_EXPOSED_LIGHTNING_ROD: org.bukkit.block.BlockType$Typed",
+    "WAXED_LIGHTNING_ROD: org.bukkit.block.BlockType$Typed",
+    "WAXED_OXIDIZED_COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "WAXED_OXIDIZED_COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "WAXED_OXIDIZED_COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "WAXED_OXIDIZED_COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "WAXED_OXIDIZED_COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "WAXED_OXIDIZED_LIGHTNING_ROD: org.bukkit.block.BlockType$Typed",
+    "WAXED_WEATHERED_COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "WAXED_WEATHERED_COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "WAXED_WEATHERED_COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "WAXED_WEATHERED_COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "WAXED_WEATHERED_COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "WAXED_WEATHERED_LIGHTNING_ROD: org.bukkit.block.BlockType$Typed",
+    "WEATHERED_COPPER_BARS: org.bukkit.block.BlockType$Typed",
+    "WEATHERED_COPPER_CHAIN: org.bukkit.block.BlockType$Typed",
+    "WEATHERED_COPPER_CHEST: org.bukkit.block.BlockType$Typed",
+    "WEATHERED_COPPER_GOLEM_STATUE: org.bukkit.block.BlockType$Typed",
+    "WEATHERED_COPPER_LANTERN: org.bukkit.block.BlockType$Typed",
+    "WEATHERED_LIGHTNING_ROD: org.bukkit.block.BlockType$Typed"
+   ],
+   "removed": [
+    "CHAIN: org.bukkit.block.BlockType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.CopperGolemStatue",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.SideChaining",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.data.SideChaining$ChainPart",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.block.data.type.CopperGolemStatue",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.data.type.CopperGolemStatue$Pose",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.block.data.type.Shelf",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.Shelf",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.Skull",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getProfile(): io.papermc.paper.datacomponent.item.ResolvableProfile",
+    "setProfile(io.papermc.paper.datacomponent.item.ResolvableProfile)"
+   ],
+   "deprecated": [
+    "getOwningPlayer(): org.bukkit.OfflinePlayer",
+    "getPlayerProfile(): com.destroystokyo.paper.profile.PlayerProfile",
+    "hasOwner(): boolean",
+    "setOwningPlayer(org.bukkit.OfflinePlayer)",
+    "setPlayerProfile(com.destroystokyo.paper.profile.PlayerProfile)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getDataPackManager(): org.bukkit.packs.DataPackManager"
+   ]
+  },
+  {
+   "name": "org.bukkit.Chunk",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getChunkSnapshot(): org.bukkit.ChunkSnapshot (modified)",
+    "getChunkSnapshot(boolean, boolean, boolean): org.bukkit.ChunkSnapshot (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.conversations.BooleanPrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.Conversable",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.Conversation",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ConversationAbandonedEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ConversationAbandonedListener",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ConversationCanceller",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ConversationContext",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ConversationFactory",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ConversationPrefix",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ExactMatchConversationCanceller",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.FixedSetPrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.InactivityConversationCanceller",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ManuallyAbandonedConversationCanceller",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.MessagePrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.NullConversationPrefix",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.NumericPrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.PlayerNamePrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.PluginNameConversationPrefix",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.Prompt",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.RegexPrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.StringPrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.conversations.ValidatingPrompt",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem$Oxidizing",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem$Oxidizing$AtTime",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem$Oxidizing$AtTimeImpl",
+   "status": "NEW",
+   "kind": "class",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem$Oxidizing$Unset",
+   "status": "NEW",
+   "kind": "class",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.CopperGolem$Oxidizing$Waxed",
+   "status": "NEW",
+   "kind": "class",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "COPPER_GOLEM: org.bukkit.entity.EntityType",
+    "MANNEQUIN: org.bukkit.entity.EntityType"
+   ],
+   "removed": [
+    "isEnabledByFeature(org.bukkit.World): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.HumanEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "discoverRecipe(org.bukkit.NamespacedKey): boolean (modified)",
+    "openMerchant(org.bukkit.entity.Villager, boolean): org.bukkit.inventory.InventoryView (modified)",
+    "setCooldown(org.bukkit.Material, int) (modified)",
+    "undiscoverRecipe(org.bukkit.NamespacedKey): boolean (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "addPotionEffect(org.bukkit.potion.PotionEffect): boolean (modified)",
+    "getTargetBlockExact(int): org.bukkit.block.Block (modified)",
+    "rayTraceBlocks(double): org.bukkit.util.RayTraceResult (modified)"
+   ],
+   "deprecated": [
+    "getShieldBlockingDelay(): int",
+    "setShieldBlockingDelay(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Mannequin",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 13
+  },
+  {
+   "name": "org.bukkit.entity.memory.MemoryKey",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "TRANSPORT_ITEMS_COOLDOWN_TICKS: org.bukkit.entity.memory.MemoryKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "hidePlayer(org.bukkit.plugin.Plugin, org.bukkit.entity.Player) (modified)",
+    "kick() (modified)",
+    "openSign(org.bukkit.block.Sign) (modified)",
+    "playNote(org.bukkit.Location, byte, byte) (modified)",
+    "playSound(org.bukkit.Location, java.lang.String, float, float) (modified)",
+    "playSound(org.bukkit.Location, org.bukkit.Sound, float, float) (modified)",
+    "playSound(org.bukkit.entity.Entity, java.lang.String, float, float) (modified)",
+    "playSound(org.bukkit.entity.Entity, org.bukkit.Sound, float, float) (modified)",
+    "sendBlockDamage(org.bukkit.Location, float) (modified)",
+    "setBedSpawnLocation(org.bukkit.Location) (modified)",
+    "setBedSpawnLocation(org.bukkit.Location, boolean) (modified)",
+    "setResourcePack(java.lang.String) (modified)",
+    "setResourcePack(java.lang.String, byte[]) (modified)",
+    "setResourcePack(java.lang.String, byte[], boolean) (modified)",
+    "setResourcePack(java.lang.String, byte[], java.lang.String) (modified)",
+    "setRespawnLocation(org.bukkit.Location) (modified)",
+    "setTexturePack(java.lang.String) (modified)",
+    "showPlayer(org.bukkit.plugin.Plugin, org.bukkit.entity.Player) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, double, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, double, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, double, java.lang.Object, boolean) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, java.lang.Object) (modified)",
+    "stopSound(java.lang.String) (modified)",
+    "stopSound(org.bukkit.Sound) (modified)",
+    "stopSound(org.bukkit.Sound, org.bukkit.SoundCategory) (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.command.UnknownCommandEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(io.papermc.paper.command.brigadier.CommandSourceStack, java.lang.String, net.kyori.adventure.text.Component)",
+    "getCommandSource(): io.papermc.paper.command.brigadier.CommandSourceStack"
+   ],
+   "removed": [
+    "<init>(org.bukkit.command.CommandSender, java.lang.String, net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.CreatureSpawnEvent$SpawnReason",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BUILD_COPPERGOLEM: org.bukkit.event.entity.CreatureSpawnEvent$SpawnReason"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.InventoryType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "SHELF: org.bukkit.event.inventory.InventoryType"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerGameModeChangeEvent$Cause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "GAMEMODE_SWITCHER: org.bukkit.event.player.PlayerGameModeChangeEvent$Cause"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameRule",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "ALLOW_ENTERING_NETHER_USING_PORTALS: org.bukkit.GameRule",
+    "COMMAND_BLOCKS_ENABLED: org.bukkit.GameRule",
+    "PVP: org.bukkit.GameRule",
+    "SPAWNER_BLOCKS_ENABLED: org.bukkit.GameRule",
+    "SPAWN_MONSTERS: org.bukkit.GameRule"
+   ],
+   "removed": [
+    "SPAWN_CHUNK_RADIUS: org.bukkit.GameRule"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ItemType",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ACACIA_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "BAMBOO_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "BIRCH_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "CHERRY_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_AXE: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_BOOTS: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_CHESTPLATE: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_GOLEM_SPAWN_EGG: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_HELMET: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_HOE: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_HORSE_ARMOR: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_LEGGINGS: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_NUGGET: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_PICKAXE: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_SHOVEL: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_SWORD: org.bukkit.inventory.ItemType$Typed",
+    "COPPER_TORCH: org.bukkit.inventory.ItemType$Typed",
+    "CRIMSON_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "DARK_OAK_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "EXPOSED_COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "EXPOSED_COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "EXPOSED_COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "EXPOSED_COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "EXPOSED_COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "EXPOSED_LIGHTNING_ROD: org.bukkit.inventory.ItemType$Typed",
+    "IRON_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "JUNGLE_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "MANGROVE_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "OAK_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "OXIDIZED_COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "OXIDIZED_COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "OXIDIZED_COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "OXIDIZED_COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "OXIDIZED_COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "OXIDIZED_LIGHTNING_ROD: org.bukkit.inventory.ItemType$Typed",
+    "PALE_OAK_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "SPRUCE_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "WARPED_SHELF: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_EXPOSED_COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_EXPOSED_COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_EXPOSED_COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_EXPOSED_COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_EXPOSED_COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_EXPOSED_LIGHTNING_ROD: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_LIGHTNING_ROD: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_OXIDIZED_COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_OXIDIZED_COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_OXIDIZED_COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_OXIDIZED_COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_OXIDIZED_COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_OXIDIZED_LIGHTNING_ROD: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_WEATHERED_COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_WEATHERED_COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_WEATHERED_COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_WEATHERED_COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_WEATHERED_COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "WAXED_WEATHERED_LIGHTNING_ROD: org.bukkit.inventory.ItemType$Typed",
+    "WEATHERED_COPPER_BARS: org.bukkit.inventory.ItemType$Typed",
+    "WEATHERED_COPPER_CHAIN: org.bukkit.inventory.ItemType$Typed",
+    "WEATHERED_COPPER_CHEST: org.bukkit.inventory.ItemType$Typed",
+    "WEATHERED_COPPER_GOLEM_STATUE: org.bukkit.inventory.ItemType$Typed",
+    "WEATHERED_COPPER_LANTERN: org.bukkit.inventory.ItemType$Typed",
+    "WEATHERED_LIGHTNING_ROD: org.bukkit.inventory.ItemType$Typed"
+   ],
+   "removed": [
+    "CHAIN: org.bukkit.inventory.ItemType$Typed"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ShelfInventory",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "org.bukkit.loot.LootTables",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BRUSH_ARMADILLO: org.bukkit.loot.LootTables",
+    "CARVE_PUMPKIN: org.bukkit.loot.LootTables",
+    "CHARGED_CREEPER: org.bukkit.loot.LootTables",
+    "CHARGED_CREEPER_CREEPER: org.bukkit.loot.LootTables",
+    "CHARGED_CREEPER_PIGLIN: org.bukkit.loot.LootTables",
+    "CHARGED_CREEPER_SKELETON: org.bukkit.loot.LootTables",
+    "CHARGED_CREEPER_WITHER_SKELETON: org.bukkit.loot.LootTables",
+    "CHARGED_CREEPER_ZOMBIE: org.bukkit.loot.LootTables",
+    "HARVEST_BEEHIVE: org.bukkit.loot.LootTables",
+    "HARVEST_CAVE_VINE: org.bukkit.loot.LootTables",
+    "HARVEST_SWEET_BERRY_BUSH: org.bukkit.loot.LootTables",
+    "TURTLE_GROW: org.bukkit.loot.LootTables"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "ACACIA_SHELF: org.bukkit.Material",
+    "BAMBOO_SHELF: org.bukkit.Material",
+    "BIRCH_SHELF: org.bukkit.Material",
+    "CHERRY_SHELF: org.bukkit.Material",
+    "COPPER_AXE: org.bukkit.Material",
+    "COPPER_BARS: org.bukkit.Material",
+    "COPPER_BOOTS: org.bukkit.Material",
+    "COPPER_CHAIN: org.bukkit.Material",
+    "COPPER_CHEST: org.bukkit.Material",
+    "COPPER_CHESTPLATE: org.bukkit.Material",
+    "COPPER_GOLEM_SPAWN_EGG: org.bukkit.Material",
+    "COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "COPPER_HELMET: org.bukkit.Material",
+    "COPPER_HOE: org.bukkit.Material",
+    "COPPER_HORSE_ARMOR: org.bukkit.Material",
+    "COPPER_LANTERN: org.bukkit.Material",
+    "COPPER_LEGGINGS: org.bukkit.Material",
+    "COPPER_NUGGET: org.bukkit.Material",
+    "COPPER_PICKAXE: org.bukkit.Material",
+    "COPPER_SHOVEL: org.bukkit.Material",
+    "COPPER_SWORD: org.bukkit.Material",
+    "COPPER_TORCH: org.bukkit.Material",
+    "COPPER_WALL_TORCH: org.bukkit.Material",
+    "CRIMSON_SHELF: org.bukkit.Material",
+    "DARK_OAK_SHELF: org.bukkit.Material",
+    "EXPOSED_COPPER_BARS: org.bukkit.Material",
+    "EXPOSED_COPPER_CHAIN: org.bukkit.Material",
+    "EXPOSED_COPPER_CHEST: org.bukkit.Material",
+    "EXPOSED_COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "EXPOSED_COPPER_LANTERN: org.bukkit.Material",
+    "EXPOSED_LIGHTNING_ROD: org.bukkit.Material",
+    "IRON_CHAIN: org.bukkit.Material",
+    "JUNGLE_SHELF: org.bukkit.Material",
+    "MANGROVE_SHELF: org.bukkit.Material",
+    "OAK_SHELF: org.bukkit.Material",
+    "OXIDIZED_COPPER_BARS: org.bukkit.Material",
+    "OXIDIZED_COPPER_CHAIN: org.bukkit.Material",
+    "OXIDIZED_COPPER_CHEST: org.bukkit.Material",
+    "OXIDIZED_COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "OXIDIZED_COPPER_LANTERN: org.bukkit.Material",
+    "OXIDIZED_LIGHTNING_ROD: org.bukkit.Material",
+    "PALE_OAK_SHELF: org.bukkit.Material",
+    "SPRUCE_SHELF: org.bukkit.Material",
+    "WARPED_SHELF: org.bukkit.Material",
+    "WAXED_COPPER_BARS: org.bukkit.Material",
+    "WAXED_COPPER_CHAIN: org.bukkit.Material",
+    "WAXED_COPPER_CHEST: org.bukkit.Material",
+    "WAXED_COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "WAXED_COPPER_LANTERN: org.bukkit.Material",
+    "WAXED_EXPOSED_COPPER_BARS: org.bukkit.Material",
+    "WAXED_EXPOSED_COPPER_CHAIN: org.bukkit.Material",
+    "WAXED_EXPOSED_COPPER_CHEST: org.bukkit.Material",
+    "WAXED_EXPOSED_COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "WAXED_EXPOSED_COPPER_LANTERN: org.bukkit.Material",
+    "WAXED_EXPOSED_LIGHTNING_ROD: org.bukkit.Material",
+    "WAXED_LIGHTNING_ROD: org.bukkit.Material",
+    "WAXED_OXIDIZED_COPPER_BARS: org.bukkit.Material",
+    "WAXED_OXIDIZED_COPPER_CHAIN: org.bukkit.Material",
+    "WAXED_OXIDIZED_COPPER_CHEST: org.bukkit.Material",
+    "WAXED_OXIDIZED_COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "WAXED_OXIDIZED_COPPER_LANTERN: org.bukkit.Material",
+    "WAXED_OXIDIZED_LIGHTNING_ROD: org.bukkit.Material",
+    "WAXED_WEATHERED_COPPER_BARS: org.bukkit.Material",
+    "WAXED_WEATHERED_COPPER_CHAIN: org.bukkit.Material",
+    "WAXED_WEATHERED_COPPER_CHEST: org.bukkit.Material",
+    "WAXED_WEATHERED_COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "WAXED_WEATHERED_COPPER_LANTERN: org.bukkit.Material",
+    "WAXED_WEATHERED_LIGHTNING_ROD: org.bukkit.Material",
+    "WEATHERED_COPPER_BARS: org.bukkit.Material",
+    "WEATHERED_COPPER_CHAIN: org.bukkit.Material",
+    "WEATHERED_COPPER_CHEST: org.bukkit.Material",
+    "WEATHERED_COPPER_GOLEM_STATUE: org.bukkit.Material",
+    "WEATHERED_COPPER_LANTERN: org.bukkit.Material",
+    "WEATHERED_LIGHTNING_ROD: org.bukkit.Material"
+   ],
+   "removed": [
+    "CHAIN: org.bukkit.Material",
+    "isEnabledByFeature(org.bukkit.World): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.material.PressureSensor",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": "for-removal"
+  },
+  {
+   "name": "org.bukkit.metadata.FixedMetadataValue",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.LazyMetadataValue",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.Metadatable",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.MetadataConversionException",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.MetadataEvaluationException",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.MetadataStore",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.MetadataStoreBase",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.MetadataValue",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.metadata.MetadataValueAdapter",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.OfflinePlayer",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "applySkinToPlayerHeadContents(net.kyori.adventure.text.object.PlayerHeadObjectContents$Builder)"
+   ]
+  },
+  {
+   "name": "org.bukkit.packs.DataPack",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 10
+  },
+  {
+   "name": "org.bukkit.packs.DataPack$Compatibility",
+   "status": "REMOVED",
+   "kind": "enum",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.packs.DataPack$Source",
+   "status": "REMOVED",
+   "kind": "enum",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.packs.DataPackManager",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 8
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "COPPER_FIRE_FLAME: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle$Spell",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.projectiles.ProjectileSource",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "launchProjectile(java.lang.Class): org.bukkit.entity.Projectile (modified)",
+    "launchProjectile(java.lang.Class, org.bukkit.util.Vector): org.bukkit.entity.Projectile (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.RegionAccessor",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getBiome(org.bukkit.Location): org.bukkit.block.Biome (modified)",
+    "getBlockData(org.bukkit.Location): org.bukkit.block.data.BlockData (modified)",
+    "getBlockState(org.bukkit.Location): org.bukkit.block.BlockState (modified)",
+    "getType(org.bukkit.Location): org.bukkit.Material (modified)",
+    "setBiome(org.bukkit.Location, org.bukkit.block.Biome) (modified)",
+    "setBlockData(org.bukkit.Location, org.bukkit.block.data.BlockData) (modified)",
+    "setType(int, int, int, org.bukkit.Material) (modified)",
+    "setType(org.bukkit.Location, org.bukkit.Material) (modified)",
+    "spawn(org.bukkit.Location, java.lang.Class): org.bukkit.entity.Entity (modified)",
+    "spawnEntity(org.bukkit.Location, org.bukkit.entity.EntityType): org.bukkit.entity.Entity (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getRespawnWorld(): org.bukkit.World",
+    "setRespawnWorld(org.bukkit.World)"
+   ],
+   "removed": [
+    "getDataPackManager(): org.bukkit.packs.DataPackManager"
+   ],
+   "changed": [
+    "addRecipe(org.bukkit.inventory.Recipe): boolean (modified)",
+    "craftItem(org.bukkit.inventory.ItemStack[], org.bukkit.World): org.bukkit.inventory.ItemStack (modified)",
+    "craftItem(org.bukkit.inventory.ItemStack[], org.bukkit.World, org.bukkit.entity.Player): org.bukkit.inventory.ItemStack (modified)",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.StructureType): org.bukkit.inventory.ItemStack (modified)",
+    "getAmbientSpawnLimit(): int (modified)",
+    "getAnimalSpawnLimit(): int (modified)",
+    "getMonsterSpawnLimit(): int (modified)",
+    "getTicksPerAmbientSpawns(): int (modified)",
+    "getTicksPerAnimalSpawns(): int (modified)",
+    "getTicksPerMonsterSpawns(): int (modified)",
+    "getTicksPerWaterAmbientSpawns(): int (modified)",
+    "getTicksPerWaterSpawns(): int (modified)",
+    "getTicksPerWaterUndergroundCreatureSpawns(): int (modified)",
+    "getWaterAmbientSpawnLimit(): int (modified)",
+    "getWaterAnimalSpawnLimit(): int (modified)",
+    "getWaterUndergroundCreatureSpawnLimit(): int (modified)",
+    "removeRecipe(org.bukkit.NamespacedKey): boolean (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BLOCK_COPPER_CHEST_CLOSE: org.bukkit.Sound",
+    "BLOCK_COPPER_CHEST_OPEN: org.bukkit.Sound",
+    "BLOCK_COPPER_CHEST_OXIDIZED_CLOSE: org.bukkit.Sound",
+    "BLOCK_COPPER_CHEST_OXIDIZED_OPEN: org.bukkit.Sound",
+    "BLOCK_COPPER_CHEST_WEATHERED_CLOSE: org.bukkit.Sound",
+    "BLOCK_COPPER_CHEST_WEATHERED_OPEN: org.bukkit.Sound",
+    "BLOCK_COPPER_GOLEM_STATUE_BREAK: org.bukkit.Sound",
+    "BLOCK_COPPER_GOLEM_STATUE_FALL: org.bukkit.Sound",
+    "BLOCK_COPPER_GOLEM_STATUE_HIT: org.bukkit.Sound",
+    "BLOCK_COPPER_GOLEM_STATUE_PLACE: org.bukkit.Sound",
+    "BLOCK_COPPER_GOLEM_STATUE_STEP: org.bukkit.Sound",
+    "BLOCK_SHELF_ACTIVATE: org.bukkit.Sound",
+    "BLOCK_SHELF_BREAK: org.bukkit.Sound",
+    "BLOCK_SHELF_DEACTIVATE: org.bukkit.Sound",
+    "BLOCK_SHELF_FALL: org.bukkit.Sound",
+    "BLOCK_SHELF_HIT: org.bukkit.Sound",
+    "BLOCK_SHELF_MULTI_SWAP: org.bukkit.Sound",
+    "BLOCK_SHELF_PLACE: org.bukkit.Sound",
+    "BLOCK_SHELF_PLACE_ITEM: org.bukkit.Sound",
+    "BLOCK_SHELF_SINGLE_SWAP: org.bukkit.Sound",
+    "BLOCK_SHELF_STEP: org.bukkit.Sound",
+    "BLOCK_SHELF_TAKE_ITEM: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_BECOME_STATUE: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_DEATH: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_HURT: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_ITEM_DROP: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_ITEM_NO_DROP: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_NO_ITEM_GET: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_NO_ITEM_NO_GET: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_DEATH: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_HURT: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_SPIN: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_OXIDIZED_STEP: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_SHEAR: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_SPAWN: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_SPIN: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_STEP: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_WEATHERED_DEATH: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_WEATHERED_HURT: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_WEATHERED_SPIN: org.bukkit.Sound",
+    "ENTITY_COPPER_GOLEM_WEATHERED_STEP: org.bukkit.Sound",
+    "ITEM_ARMOR_EQUIP_COPPER: org.bukkit.Sound",
+    "WEATHER_END_FLASH: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "BARS: org.bukkit.Tag",
+    "CHAINS: org.bukkit.Tag",
+    "COPPER: org.bukkit.Tag",
+    "COPPER_CHESTS: org.bukkit.Tag",
+    "COPPER_GOLEM_STATUES: org.bukkit.Tag",
+    "ENTITY_TYPES_ACCEPTS_IRON_GOLEM_GIFT: org.bukkit.Tag",
+    "ENTITY_TYPES_CANDIDATE_FOR_IRON_GOLEM_GIFT: org.bukkit.Tag",
+    "ENTITY_TYPES_CANNOT_BE_PUSHED_ONTO_BOATS: org.bukkit.Tag",
+    "INCORRECT_FOR_COPPER_TOOL: org.bukkit.Tag",
+    "ITEMS_BARS: org.bukkit.Tag",
+    "ITEMS_CHAINS: org.bukkit.Tag",
+    "ITEMS_COPPER: org.bukkit.Tag",
+    "ITEMS_COPPER_CHESTS: org.bukkit.Tag",
+    "ITEMS_COPPER_GOLEM_STATUES: org.bukkit.Tag",
+    "ITEMS_COPPER_TOOL_MATERIALS: org.bukkit.Tag",
+    "ITEMS_LANTERNS: org.bukkit.Tag",
+    "ITEMS_LIGHTNING_RODS: org.bukkit.Tag",
+    "ITEMS_REPAIRS_COPPER_ARMOR: org.bukkit.Tag",
+    "ITEMS_SHEARABLE_FROM_COPPER_GOLEM: org.bukkit.Tag",
+    "ITEMS_WOODEN_SHELVES: org.bukkit.Tag",
+    "LANTERNS: org.bukkit.Tag",
+    "LIGHTNING_RODS: org.bukkit.Tag",
+    "WOODEN_SHELVES: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "createExplosion(double, double, double, float): boolean (modified)",
+    "createExplosion(double, double, double, float, boolean): boolean (modified)",
+    "createExplosion(double, double, double, float, boolean, boolean): boolean (modified)",
+    "createExplosion(org.bukkit.Location, float): boolean (modified)",
+    "createExplosion(org.bukkit.Location, float, boolean): boolean (modified)",
+    "createExplosion(org.bukkit.Location, float, boolean, boolean): boolean (modified)",
+    "dropItem(org.bukkit.Location, org.bukkit.inventory.ItemStack): org.bukkit.entity.Item (modified)",
+    "dropItemNaturally(org.bukkit.Location, org.bukkit.inventory.ItemStack): org.bukkit.entity.Item (modified)",
+    "getAmbientSpawnLimit(): int (modified)",
+    "getAnimalSpawnLimit(): int (modified)",
+    "getBiome(int, int): org.bukkit.block.Biome (modified)",
+    "getBlockAt(org.bukkit.Location): org.bukkit.block.Block (modified)",
+    "getChunkAt(org.bukkit.Location): org.bukkit.Chunk (modified)",
+    "getHighestBlockAt(int, int): org.bukkit.block.Block (modified)",
+    "getHighestBlockAt(int, int, org.bukkit.HeightMap): org.bukkit.block.Block (modified)",
+    "getHighestBlockAt(org.bukkit.Location): org.bukkit.block.Block (modified)",
+    "getHighestBlockAt(org.bukkit.Location, org.bukkit.HeightMap): org.bukkit.block.Block (modified)",
+    "getHumidity(int, int): double (modified)",
+    "getKeepSpawnInMemory(): boolean (modified)",
+    "getMonsterSpawnLimit(): int (modified)",
+    "getNearbyEntities(org.bukkit.Location, double, double, double): java.util.Collection (modified)",
+    "getNearbyEntities(org.bukkit.util.BoundingBox): java.util.Collection (modified)",
+    "getTemperature(int, int): double (modified)",
+    "getTicksPerAmbientSpawns(): long (modified)",
+    "getTicksPerAnimalSpawns(): long (modified)",
+    "getTicksPerMonsterSpawns(): long (modified)",
+    "getTicksPerWaterAmbientSpawns(): long (modified)",
+    "getTicksPerWaterSpawns(): long (modified)",
+    "getTicksPerWaterUndergroundCreatureSpawns(): long (modified)",
+    "getWaterAmbientSpawnLimit(): int (modified)",
+    "getWaterAnimalSpawnLimit(): int (modified)",
+    "getWaterUndergroundCreatureSpawnLimit(): int (modified)",
+    "loadChunk(int, int) (modified)",
+    "locateNearestBiome(org.bukkit.Location, int, org.bukkit.block.Biome[]): org.bukkit.util.BiomeSearchResult (modified)",
+    "playEffect(org.bukkit.Location, org.bukkit.Effect, int) (modified)",
+    "playEffect(org.bukkit.Location, org.bukkit.Effect, java.lang.Object) (modified)",
+    "playNote(org.bukkit.Location, org.bukkit.Instrument, org.bukkit.Note) (modified)",
+    "playSound(org.bukkit.Location, java.lang.String, float, float) (modified)",
+    "playSound(org.bukkit.Location, org.bukkit.Sound, float, float) (modified)",
+    "playSound(org.bukkit.entity.Entity, java.lang.String, float, float) (modified)",
+    "playSound(org.bukkit.entity.Entity, org.bukkit.Sound, float, float) (modified)",
+    "rayTrace(org.bukkit.Location, org.bukkit.util.Vector, double, org.bukkit.FluidCollisionMode, boolean, double, java.util.function.Predicate): org.bukkit.util.RayTraceResult (modified)",
+    "rayTraceBlocks(org.bukkit.Location, org.bukkit.util.Vector, double): org.bukkit.util.RayTraceResult (modified)",
+    "rayTraceBlocks(org.bukkit.Location, org.bukkit.util.Vector, double, org.bukkit.FluidCollisionMode): org.bukkit.util.RayTraceResult (modified)",
+    "rayTraceBlocks(org.bukkit.Location, org.bukkit.util.Vector, double, org.bukkit.FluidCollisionMode, boolean): org.bukkit.util.RayTraceResult (modified)",
+    "rayTraceEntities(org.bukkit.Location, org.bukkit.util.Vector, double): org.bukkit.util.RayTraceResult (modified)",
+    "rayTraceEntities(org.bukkit.Location, org.bukkit.util.Vector, double, double): org.bukkit.util.RayTraceResult (modified)",
+    "rayTraceEntities(org.bukkit.Location, org.bukkit.util.Vector, double, double, java.util.function.Predicate): org.bukkit.util.RayTraceResult (modified)",
+    "rayTraceEntities(org.bukkit.Location, org.bukkit.util.Vector, double, java.util.function.Predicate): org.bukkit.util.RayTraceResult (modified)",
+    "setAmbientSpawnLimit(int) (modified)",
+    "setAnimalSpawnLimit(int) (modified)",
+    "setKeepSpawnInMemory(boolean) (modified)",
+    "setMonsterSpawnLimit(int) (modified)",
+    "setSpawnLocation(int, int, int): boolean (modified)",
+    "setTicksPerAmbientSpawns(int) (modified)",
+    "setTicksPerAnimalSpawns(int) (modified)",
+    "setTicksPerMonsterSpawns(int) (modified)",
+    "setTicksPerWaterAmbientSpawns(int) (modified)",
+    "setTicksPerWaterSpawns(int) (modified)",
+    "setTicksPerWaterUndergroundCreatureSpawns(int) (modified)",
+    "setWaterAmbientSpawnLimit(int) (modified)",
+    "setWaterAnimalSpawnLimit(int) (modified)",
+    "setWaterUndergroundCreatureSpawnLimit(int) (modified)",
+    "spawnArrow(org.bukkit.Location, org.bukkit.util.Vector, float, float): org.bukkit.entity.Arrow (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, double, java.lang.Object, boolean) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, double, double, double, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, double, double, double, int, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, double) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, double, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, double, java.lang.Object, boolean) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, double, double, double, java.lang.Object) (modified)",
+    "spawnParticle(org.bukkit.Particle, org.bukkit.Location, int, java.lang.Object) (modified)",
+    "unloadChunk(int, int): boolean (modified)",
+    "unloadChunk(org.bukkit.Chunk): boolean (modified)"
+   ],
+   "deprecated": [
+    "getPVP(): boolean",
+    "setPVP(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.WorldCreator",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "keepSpawnInMemory(): boolean",
+    "keepSpawnInMemory(boolean): org.bukkit.WorldCreator"
+   ],
+   "deprecated": [
+    "keepSpawnLoaded(): net.kyori.adventure.util.TriState [for removal]",
+    "keepSpawnLoaded(net.kyori.adventure.util.TriState): org.bukkit.WorldCreator [for removal]"
+   ]
+  },
+  {
+   "name": "org.spigotmc.event.player.PlayerSpawnLocationEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": "for-removal"
+  }
+ ]
+}

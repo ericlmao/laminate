@@ -1,0 +1,178 @@
+[
+ {
+  "id": 23,
+  "time": "2025-09-25T20:05:25.452Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "404e49fdc6493247278ccc263b43d2e253c7f42f",
+    "time": "2025-09-25T19:48:24Z",
+    "message": "Update to 1.21.9-rc1\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2025-09-26T03:23:02.874Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4055274204ce66ca66e8a551fef08b223ee3041d",
+    "time": "2025-09-26T03:12:28Z",
+    "message": "Fix empty SkinPatch initialization and swapped dynamic/static heuristic in ResolvableProfile build method\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2025-09-26T07:30:40.291Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "51fe7aaaf3286400c988ef1422d99292a703cdef",
+    "time": "2025-09-26T07:18:47Z",
+    "message": "Fixed modern forwarding support (#13098)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2025-09-26T15:49:03.398Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "673abf4b972c879b4e8f3b1fb464d873da2097c7",
+    "time": "2025-09-26T15:41:47Z",
+    "message": "use PlayerShieldDisableEvent#getCooldown\n"
+   },
+   {
+    "sha": "5613a3597233f66f6f1c496a9d25672c0b51a6bb",
+    "time": "2025-09-26T15:31:39Z",
+    "message": "fix PlayerGameModeChangeEvent#cancelMessage\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2025-09-26T17:54:02.407Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3a0dc7fabafee6d658ad55d356088084500f07fb",
+    "time": "2025-09-26T17:41:32Z",
+    "message": "Fix a couple PlayerProfile mutability issues\n"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2025-09-26T22:14:57.536Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e16b369f6e8cbd3c4cc29970b6eb11d2b9da06df",
+    "time": "2025-09-26T21:59:59Z",
+    "message": "Resize propagator queues less aggressively\n\nhttps://github.com/Tuinity/Moonrise/commit/cca38110864f65ab3dd0d7ad1a421ee639fc14fb\n"
+   },
+   {
+    "sha": "c3a60b8df219827fb56394c9cee6b44854868f0e",
+    "time": "2025-09-26T21:57:58Z",
+    "message": "Use ThreadLocal for Starlight and ticket level propagator cache\n\nhttps://github.com/Tuinity/Moonrise/commit/46d3cbf1eaa159140777a8addc5a44c874083b57\n"
+   },
+   {
+    "sha": "e97fb4044ead31a82e7827c9a07150cfa7cf1691",
+    "time": "2025-09-26T21:55:03Z",
+    "message": "Remove parallel generation config option\n\nhttps://github.com/Tuinity/Moonrise/commit/22e7dd06e87690e43619de1fe06adf349d5cca3f\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2025-09-27T15:28:03.672Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "922c85fe9d76be4b1a2e1afde588a396d4a21ea9",
+    "time": "2025-09-27T15:16:20Z",
+    "message": "Add GAMEMODE_SWITCHER gamemode change cause (#13097)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2025-09-27T17:06:56.762Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c1013989b46f5edb46232bd3f15f98f3497fc035",
+    "time": "2025-09-27T16:57:11Z",
+    "message": "remove old configs\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2025-09-29T01:45:24.647Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "79198b18b72663a259a8309fb1d92b15475c758a",
+    "time": "2025-09-29T01:34:19Z",
+    "message": "Expose ResolvableProfile for Skull blocks (#13095)\n\n"
+   },
+   {
+    "sha": "f57fd54176bb5b4f201ec6b6197e46e9e366287b",
+    "time": "2025-09-27T20:18:01Z",
+    "message": "remove api scheduled for removal\n"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2025-09-29T12:52:25.128Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9df83bc5a23743ef3a4fdcd20edc557f71866293",
+    "time": "2025-09-29T12:37:45Z",
+    "message": "Update DataConverter to 1.21.9-rc1\n\nhttps://github.com/PaperMC/DataConverter/commit/3138b268fdb26bccdb8d8c78e6549ba2807216ad\n"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2025-09-30T00:47:30.915Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0b565e96397a739ffa45150271013dbb8b985bd9",
+    "time": "2025-09-30T00:35:52Z",
+    "message": "Update Gradle wrapper to 9.1.0\n"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2025-09-30T01:14:33.425Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b61b3c9dd2f6c99b187f6702ea3b2baa0ab5ce35",
+    "time": "2025-09-30T01:05:51Z",
+    "message": "Update paperweight to 2.0.0-beta.19\n"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2025-09-30T13:38:40.064Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5b6165c48d64b4daa44ac5f498bc11ee928e4637",
+    "time": "2025-09-30T13:26:15Z",
+    "message": "Add spawnreason for building copper golems (#13112)\n\n"
+   }
+  ]
+ }
+]

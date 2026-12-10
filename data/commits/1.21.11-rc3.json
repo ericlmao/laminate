@@ -1,0 +1,39 @@
+[
+ {
+  "sha": "843cafd8bf291848231671dd4d75a51be22bc1c8",
+  "build": 30,
+  "channel": "ALPHA",
+  "time": "2025-12-08T16:28:35Z",
+  "title": "Update to 1.21.11-rc3",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "f6e937b97856bf72e7932eccf930a405859288e8",
+  "build": 31,
+  "channel": "ALPHA",
+  "time": "2025-12-08T19:50:19Z",
+  "title": "Reimplement int based gamerule access (#13372)",
+  "pr": 13372,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "7db609b00ffd5ccbe64e7a3af6af0dcc09c6784e",
+  "build": 31,
+  "channel": "ALPHA",
+  "time": "2025-12-06T23:10:50Z",
+  "title": "[ci skip] diff housekeeping",
+  "body": "Mostly removal of non-required diff introduced by bringing over old\n1.21.10 code when resolving conflicts.",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ }
+]

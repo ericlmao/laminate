@@ -1,0 +1,2071 @@
+[
+ {
+  "id": 217,
+  "time": "2022-03-04T08:52:11.807Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "719daa8bbf3848f11ed34937e5d8c2ae29117ea7",
+    "time": "2022-03-04T08:33:13Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n4ed5af5e SPIGOT-6956: Reduce differences caused by setKeepSpawnInMemory(false)\n21fe78aa SPIGOT-6957: Bad default value for WorldCreator#generatorSettings\nce373be6 PR-1022: Fix get HighestBlockAt in chunk snapshot\n"
+   }
+  ]
+ },
+ {
+  "id": 218,
+  "time": "2022-03-04T09:23:59.607Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 219,
+  "time": "2022-03-04T09:45:52.899Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b9f26bb1e9b6d528e1d92ba439362fe403924f80",
+    "time": "2022-03-04T09:41:03Z",
+    "message": "Add printPaperVersion task\n"
+   }
+  ]
+ },
+ {
+  "id": 220,
+  "time": "2022-03-04T10:28:22.152Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "63aa4d33194cae156d1bed840868336cda6bc52b",
+    "time": "2022-03-04T10:23:28Z",
+    "message": "Clarify exception messages for invalid view distances (#7510)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 221,
+  "time": "2022-03-04T18:31:06.705Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0ee6ddaf33d1332c3e861fbaaced600c81d0e7e2",
+    "time": "2022-03-04T18:27:26Z",
+    "message": "Add javadoc linking for adventure-text-minimessage (#7538)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 222,
+  "time": "2022-03-04T19:53:17.384Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b6616c8a1834a6bb0bd38298d7ca1ca5ab661804",
+    "time": "2022-03-04T19:47:30Z",
+    "message": "Fix falling block spawn methods\nFor some reason Spigot broke both behavior and the method as a whole\n"
+   }
+  ]
+ },
+ {
+  "id": 223,
+  "time": "2022-03-04T20:57:55.846Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6d4784392d765fb6d82a4d57869925852543f7e3",
+    "time": "2022-03-04T20:53:36Z",
+    "message": "replace bungeecord-chat dependency with deprecated version (#7539)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 224,
+  "time": "2022-03-04T21:50:30.122Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "42a9c3789d6f71b9641b7de5812656ef9281ba52",
+    "time": "2022-03-04T21:45:31Z",
+    "message": "Move Adventure patch up\n"
+   }
+  ]
+ },
+ {
+  "id": 225,
+  "time": "2022-03-05T05:03:44.182Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1d7a6a07321b5d3ea5b498ddd314b79c799cdcad",
+    "time": "2022-03-05T04:57:59Z",
+    "message": "Add missing glow_item_frame walkers\n\nNeeds one for ItemStack and Entity. It looks like I missed\nthe entity one because Mojang defined it as being simple,\nwhich it certainly isn't (they \"missed\" it too).\n"
+   }
+  ]
+ },
+ {
+  "id": 226,
+  "time": "2022-03-05T20:19:50.110Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f9b05cc3f1b5b09da99ba4176c8b94125b673676",
+    "time": "2022-03-05T20:15:24Z",
+    "message": "Expose furnace minecart push property. (#7548)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 227,
+  "time": "2022-03-05T20:25:27.694Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "935151388a864cc78c6b9241c90bc4a576939be3",
+    "time": "2022-03-05T20:20:52Z",
+    "message": "Fix handling message in PlayerHandshakeEvent (#7542)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 228,
+  "time": "2022-03-05T20:50:38.795Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6564f70f4c569e46f3320c284b4fead197fccd05",
+    "time": "2022-03-05T20:45:57Z",
+    "message": "Fix cancelling ProjectileHitEvent for piercing arrows (#7492)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 229,
+  "time": "2022-03-06T01:37:31.909Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "196271de4e38896c410526dfa9cfa28c041fd7ed",
+    "time": "2022-03-06T01:29:47Z",
+    "message": "Fix save problems on shutdown\n\n- Save level.dat first, in case the shutdown is killed later\n- Force run minecraftserver tasks and the chunk source tasks\n  while waiting for the chunk system to empty, as there's simply\n  too much trash that could prevent them from executing during\n  the chunk source tick (i.e \"time left in tick\" logic).\n"
+   }
+  ]
+ },
+ {
+  "id": 230,
+  "time": "2022-03-06T01:43:18.242Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1e12cf8db62dde92a4bc79300ef32e0fdc6e50a8",
+    "time": "2022-03-06T01:36:57Z",
+    "message": "Add more to the save fixes\n\n- Set forceTicks to true, so that player packets are always\n  processed so that the main process queue can be drained\n"
+   }
+  ]
+ },
+ {
+  "id": 231,
+  "time": "2022-03-06T08:18:39.144Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a36d7f64273674d013d0c0f8adc0f716f174fd86",
+    "time": "2022-03-06T08:08:26Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n808cb7ca PR-1023: Improve consistency of tag API\n"
+   }
+  ]
+ },
+ {
+  "id": 232,
+  "time": "2022-03-06T15:37:13.725Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7b9c30fb82d79599878543d7877f686678db0792",
+    "time": "2022-03-06T15:32:33Z",
+    "message": "Fix scoreboard objective name length limit\n"
+   }
+  ]
+ },
+ {
+  "id": 233,
+  "time": "2022-03-06T21:23:42.479Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d9bf5e740bb7c9d726d01ab4a3cfb558ff1d8a85",
+    "time": "2022-03-06T21:19:08Z",
+    "message": "Add method to set noclip on arrows (#7263)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 234,
+  "time": "2022-03-06T21:28:24.021Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c34fb0942a73b932dc182c063e398ed47182fa61",
+    "time": "2022-03-06T21:20:38Z",
+    "message": "Add ghast api (#7554)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 235,
+  "time": "2022-03-07T22:45:03.990Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e0b3f3f8cbcce581cc3cc3334b09f6165f964270",
+    "time": "2022-03-07T22:39:52Z",
+    "message": "Adventure 4.10.1\n"
+   }
+  ]
+ },
+ {
+  "id": 236,
+  "time": "2022-03-09T09:13:50.213Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "718fab1f6bbbb83882fbbe7009e94bd140140b44",
+    "time": "2022-03-09T09:06:58Z",
+    "message": "Add CPU name and JVM vendor info in timings (#7490)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 237,
+  "time": "2022-03-09T09:18:38.870Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7a2133301955b637bb84e0080583d12e6ad004e8",
+    "time": "2022-03-09T09:09:20Z",
+    "message": "Fix setting the view distance to 32 (#7503)\n\n"
+   },
+   {
+    "sha": "4423e1221aead3dc6c603bea78800efd1ca4ef23",
+    "time": "2022-03-09T09:10:53Z",
+    "message": "Update docs link in paper.yml (#7562)\n\n"
+   },
+   {
+    "sha": "b55ba19ad321c3dfe5589ffd016aa2847101e55a",
+    "time": "2022-03-09T09:10:59Z",
+    "message": "Update README for new docs (#7561)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 238,
+  "time": "2022-03-11T02:46:11.598Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "657d163740cce1ff53494438e42cc215d30891f0",
+    "time": "2022-03-11T02:39:11Z",
+    "message": "Prevent despawned navigators being readded (#7574)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 239,
+  "time": "2022-03-11T14:30:19.972Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d714682f8fbcf87edada17b513cf76f499c9b355",
+    "time": "2022-03-11T14:24:45Z",
+    "message": "Add more entity api (#7564)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 240,
+  "time": "2022-03-11T16:43:17.955Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1790528a6104c7c801e02a6f6d2ec0dda70e2af9",
+    "time": "2022-03-11T16:37:08Z",
+    "message": "More projectile API (#5731)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 241,
+  "time": "2022-03-11T20:18:14.978Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ea1efef1164aa7653119eb4be000749930e5b4da",
+    "time": "2022-03-11T20:13:46Z",
+    "message": "Remove Patches (#7541)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 242,
+  "time": "2022-03-12T14:38:04.496Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "aab1f8a74e33d051573ece81e1138f4da3525c82",
+    "time": "2022-03-12T14:32:31Z",
+    "message": "Fix swamp hut cat generation deadlock\n\nThe worldgen thread will attempt to get structure references\nvia the world's getChunkAt method, which is fine if the gen is\nnot cancelled - but if the chunk was unloaded, the call will block\nindefinitely. Instead of using the world state, we use the already\nsupplied generatoraccess which will always have the chunk available.\n\nMissed patch from tuinity merge\n"
+   }
+  ]
+ },
+ {
+  "id": 243,
+  "time": "2022-03-12T20:38:24.175Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dc96bba6ded6147e386dbdcb13a1c636e5e8a3b8",
+    "time": "2022-03-12T20:34:03Z",
+    "message": "Ensure the item sent isn't air (#7584)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 244,
+  "time": "2022-03-12T21:35:46.106Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bfa33d955c1cd72226aed07efabdab7f22975a79",
+    "time": "2022-03-12T21:31:21Z",
+    "message": "Various improvements to console color formatting (#7560)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 245,
+  "time": "2022-03-12T23:37:02.171Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "87927e176c29082164e15104e4c28e31feaca29c",
+    "time": "2022-03-12T23:32:42Z",
+    "message": "Fix CreativeCategory API (#7586)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 246,
+  "time": "2022-03-13T01:51:32.818Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ab03538fa1af67a941ad0a9de75d367f13046c8d",
+    "time": "2022-03-13T01:47:04Z",
+    "message": "Fix colors in some console messages\n"
+   }
+  ]
+ },
+ {
+  "id": 247,
+  "time": "2022-03-13T07:54:09.575Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1358d1e9146ca80d0ff84a644c7796d20b39765c",
+    "time": "2022-03-13T07:47:54Z",
+    "message": "Updated Upstream (CraftBukkit/Spigot) (#7580)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n881e06e5 PR-725: Add Item Unlimited Lifetime APIs\r\n\r\nCraftBukkit Changes:\r\n74c08312 SPIGOT-6962: Call EntityChangeBlockEvent when when FallingBlockEntity starts to fall\r\n64db5126 SPIGOT-6959: Make /loot command ignore empty items for spawn\r\n2d760831 Increase outdated build delay\r\n9ed7e4fb SPIGOT-6138, SPIGOT-6415: Don't call CreatureSpawnEvent after cross-dimensional travel\r\nfc4ad813 SPIGOT-6895: Trees grown with applyBoneMeal() don't fire the StructureGrowthEvent\r\n59733a2e SPIGOT-6961: Actually return a copy of the ItemMeta\r\n\r\nSpigot Changes:\r\nffceeae3 SPIGOT-6956: Drop unload queue patch as attempt at fixing stop issue\r\ne19ddabd PR-1011: Add Item Unlimited Lifetime APIs\r\n34d40b0e SPIGOT-2942: give command fires PlayerDropItemEvent, cancelling it causes Item Duplication"
+   }
+  ]
+ },
+ {
+  "id": 248,
+  "time": "2022-03-13T21:49:54.049Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b65b48fd318218898e5ec04e56abfecffaadb9be",
+    "time": "2022-03-13T21:25:04Z",
+    "message": "[ci skip] Update gradle wrapper\n"
+   },
+   {
+    "sha": "1ce3555adadfa6a5cca028591f71c9ead065cfe0",
+    "time": "2022-03-13T21:41:05Z",
+    "message": "[ci-skip] Fix typo in feature request issue template (#7593)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 249,
+  "time": "2022-03-13T22:39:04.934Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c8e49cc53e6f15ebc2e26a9a595f31890ee2b7af",
+    "time": "2022-03-13T22:33:01Z",
+    "message": "Add get/set wait time for fish hooks. (#5595)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 250,
+  "time": "2022-03-14T19:54:15.970Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a5be178ac34b26c80dae2c6b7c1f9a685190c2b8",
+    "time": "2022-03-14T19:44:36Z",
+    "message": "Use correct toX/Y/Z in player move packet handling\n"
+   }
+  ]
+ },
+ {
+  "id": 251,
+  "time": "2022-03-15T18:46:20.768Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0ca80c7ee874d7244749e831070541500510ba9e",
+    "time": "2022-03-15T18:38:36Z",
+    "message": "Add getComputedBiome API (#5668)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 252,
+  "time": "2022-03-15T18:50:53.799Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2d3e8f772905fd0e77abf90857962033e5d211f2",
+    "time": "2022-03-15T18:44:25Z",
+    "message": "Properly lookup random-ticked precipitation blocks (#7606)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 253,
+  "time": "2022-03-16T13:16:46.335Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f35a0ceb93b726c89539ee01d6b2819692e4feec",
+    "time": "2022-03-16T13:10:32Z",
+    "message": "Remove Java version check once and for all (#7612)\n\nCloses #7611"
+   }
+  ]
+ },
+ {
+  "id": 254,
+  "time": "2022-03-16T16:06:30.145Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1c5f8b0fcecd4352d7a9ec80bee97b322ba8c8e4",
+    "time": "2022-03-16T15:57:51Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#7604)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n33a2b476 PR-734: Make PlayerInventory#getItem Nullable\r\n\r\nCraftBukkit Changes:\r\n953d3ddc SPIGOT-3034: PlayerKickEvent.setLeaveMessage(String) doesn't actually do anything\r\n2c47af0c SPIGOT-6963: CraftMetaBlockState#getBlockState applied TileEntity ids without the minecraft namespace prefix."
+   }
+  ]
+ },
+ {
+  "id": 255,
+  "time": "2022-03-16T20:38:27.772Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f0d0078debda4e6b306cf53a697e798cc2cd084d",
+    "time": "2022-03-16T20:34:09Z",
+    "message": "Add debug for invalid GameProfiles on skull blocks/items (#7512)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 256,
+  "time": "2022-03-17T00:59:54.855Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8788bf74415b127f1cb11ccb0b9f34a6f3ddc14d",
+    "time": "2022-03-17T00:54:52Z",
+    "message": "fix datapacks not being able to modify nether/end (#7588)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 257,
+  "time": "2022-03-17T01:32:29.902Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b8c90d2428570d2e8b4af05cdbbbec321795bb3e",
+    "time": "2022-03-17T01:28:06Z",
+    "message": "Added method to check snapshot state of TileStates (#7325)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 258,
+  "time": "2022-03-17T08:57:41.827Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8897cea0b05d9b5f110ed5f153a00daee32875c4",
+    "time": "2022-03-17T08:51:43Z",
+    "message": "Add enchantWithLevels API (#7615)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 259,
+  "time": "2022-03-17T12:28:31.542Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2eeca6f108e9c130c47e8259d92124e5e36580e8",
+    "time": "2022-03-17T12:24:02Z",
+    "message": "Fix world saving in unloadWorld\n"
+   }
+  ]
+ },
+ {
+  "id": 260,
+  "time": "2022-03-18T04:26:15.017Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "319d5fa29fae83a85ca939793a7e2e34acfb4948",
+    "time": "2022-03-18T04:21:01Z",
+    "message": "Fix state locking for getTopMRUProfiles & getProfileIfCached\n\nAlso add missing last access update in getProfileIfCached\n"
+   },
+   {
+    "sha": "bc68ee09be9606437f1263746d46d2632bcf08f6",
+    "time": "2022-03-18T04:21:01Z",
+    "message": "Remove redundant GameProfileCache diff\n"
+   }
+  ]
+ },
+ {
+  "id": 261,
+  "time": "2022-03-19T09:42:04.202Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "855637f967742784c30559a55e4551f47498cee2",
+    "time": "2022-03-19T09:33:49Z",
+    "message": "Updated Upstream (CraftBukkit) (#7624)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nCraftBukkit Changes:\r\ne9f972d6 Improve CreativeCategory conversion\r\nc2698249 PR-1034: Fix exception on init of CraftCreativeCategory\r\nf48739ca Add tests for material creative categories"
+   }
+  ]
+ },
+ {
+  "id": 262,
+  "time": "2022-03-19T12:40:32.051Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5eb61dd432650bc816bc49374a00e6bd794667ff",
+    "time": "2022-03-19T12:35:56Z",
+    "message": "Buffer OOB setBlock calls\n\nlets debug mode throw a trace in order to potentially see where\nsuch calls are cascading from easier, but, generally, if you see one setBlock\ncall, you're gonna see more, and this just potentially causes a flood of logs\nwhich can cause issues for slower terminals, etc.\n\nWe can limit the flood by just allowing one for a single gen region,\nwe'll also only gen a trace for the first one, I see no real pressing need\nto generate more, given that that would *massively* negate this patch otherwise\n"
+   }
+  ]
+ },
+ {
+  "id": 263,
+  "time": "2022-03-19T13:43:52.715Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7b46444bead82f38b01b4577ebaf00a28dff599c",
+    "time": "2022-03-19T13:39:38Z",
+    "message": "Properly create profiles with custom name/uuid (#7558)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 264,
+  "time": "2022-03-19T14:36:08.435Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a686ff56704ef17c384b661cddd044c5d871991a",
+    "time": "2022-03-19T14:30:16Z",
+    "message": "Add more missing entity API (#7592)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 265,
+  "time": "2022-03-20T00:55:04.905Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "993f8288fa1c20a5942908da1b08022f2cd0599e",
+    "time": "2022-03-20T00:50:33Z",
+    "message": "Add TameableDeathMessageEvent (#5392)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 266,
+  "time": "2022-03-21T18:13:49.841Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a939d6e08ec9ff4538d10a5058f49d72c59cbf2d",
+    "time": "2022-03-21T18:06:26Z",
+    "message": "Fix generator settings string for flat-type worlds (#7568)\n\n"
+   },
+   {
+    "sha": "ab666a48ee96a785751f1786a22dfc5e8fb96398",
+    "time": "2022-03-21T18:06:42Z",
+    "message": "Deprecating remaining blockkey methods (#7638)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 267,
+  "time": "2022-03-21T18:48:08.773Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e7d928a8e169360c31c8539d0ddb0d376a87f358",
+    "time": "2022-03-21T18:43:52Z",
+    "message": "Fix EntityChangeBlockEvent#getBlockData for when sheep eats grass block (#7646)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 268,
+  "time": "2022-03-27T17:59:49.612Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e2f743d9145920319197ba3f4946e335fc3bee1c",
+    "time": "2022-03-27T17:51:39Z",
+    "message": "Fix PalettedContainer synchronization (#7663)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 269,
+  "time": "2022-03-29T08:41:19.926Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7fa88700431093064d324745c3227c6544c0c7b3",
+    "time": "2022-03-29T08:32:18Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#7672)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n7902647a PR-737: Update WorldCreator#generatorSettings docs\r\n67556a50 PR-736: Update README\r\n\r\nCraftBukkit Changes:\r\n10922194 Java 18 support\r\nd53c4fb6 PR-1039: Use correct ops in GeneratorSettings\r\na567e4ae PR-1038: Removed the no longer needed getChunkUnchecked method from ChunkProviderServer.\r\n4ac8fcce SPIGOT-6980: Since 1.18.2, World#isChunkLoaded returned false for chunks that have just been loaded (e.g. inside ChunkLoadEvent).\r\ne6cc7c70 PR-1035: Update README\r\n3ec79a27 SPIGOT-5140: Call EntityChangeBlockEvent when a ChorusFlower is destroyed by a projectile"
+   }
+  ]
+ },
+ {
+  "id": 270,
+  "time": "2022-03-29T08:47:32.427Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fa68bb1e816d8c7013dd2ce512724d8b4c8135a5",
+    "time": "2022-03-29T08:42:46Z",
+    "message": "Fix entity position desync for hanging entities (#7659)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 271,
+  "time": "2022-03-29T20:19:40.135Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d3c102373f90cffa1be2a19ce671d99d563ff9ca",
+    "time": "2022-03-29T20:15:26Z",
+    "message": "fix player loottables running when mob loot gamerule is false (#7651)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 272,
+  "time": "2022-03-30T20:34:37.795Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7f47b9b7f84f9bee31b3e046a8dcbd28ec012fe0",
+    "time": "2022-03-30T20:28:38Z",
+    "message": "Remove KeyedObject interface (#7680)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 273,
+  "time": "2022-03-31T13:40:52.655Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7bf9446d9e620f6177635ecfb712f75c1944210d",
+    "time": "2022-03-31T13:33:13Z",
+    "message": "Add per player chunk loading limits\n\nConfigurable under \"settings.chunk-loading.player-max-chunk-load-rate\",\ndefaults to -1. This commit also changes the chunk loading to be\ndistributed equally for all players, rather than distance based. This is\nto ensure players flying around do not take priority over everyone else.\nThe exception to this new rule is the min-load-radius, which still has\npriority over everything else.\n"
+   }
+  ]
+ },
+ {
+  "id": 274,
+  "time": "2022-03-31T16:17:37.607Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "04c7b16bde362abe8faeb32383b346c3e4c51f76",
+    "time": "2022-03-31T16:13:19Z",
+    "message": "Undeprecate Material#isLegacy (#7679)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 275,
+  "time": "2022-04-02T03:22:04.138Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "443c5062c1b636e169707c2dcd7eb3ab5d6c7ed9",
+    "time": "2022-04-02T03:14:56Z",
+    "message": "Fix Nullability Annotations for PrepareItemEnchantEvent (#7681)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 276,
+  "time": "2022-04-02T07:20:43.457Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ea2c81e4b9232447f9896af2aac4cd0bf62386fd",
+    "time": "2022-04-02T07:15:39Z",
+    "message": "Fix lectern quick move\n"
+   }
+  ]
+ },
+ {
+  "id": 277,
+  "time": "2022-04-03T01:14:43.039Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "87e11bf7fdf48ecdf3e1cae383c368b9b61d7df9",
+    "time": "2022-04-03T01:10:13Z",
+    "message": "Cache resource keys instead of trying to create them (#7643)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 278,
+  "time": "2022-04-05T18:05:32.777Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "820e9ca70bbf4b60f77d670aa3ad98f4f485c2c4",
+    "time": "2022-04-05T17:37:36Z",
+    "message": "Update decompiler & param mappings\n"
+   },
+   {
+    "sha": "92426e39be092a712385e4586e073a808a55797d",
+    "time": "2022-04-05T17:37:45Z",
+    "message": "Update Gradle wrapper\n"
+   },
+   {
+    "sha": "62dcff3e8d82b5782b5c1a2daee0eb45f6b2c649",
+    "time": "2022-04-05T17:44:21Z",
+    "message": "Update actions\n"
+   }
+  ]
+ },
+ {
+  "id": 279,
+  "time": "2022-04-07T08:42:48.840Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "29144573e697aac0235f00e185195166058081d2",
+    "time": "2022-04-07T08:31:30Z",
+    "message": "Allow seting custom podium location for ender dragon (#7695)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 280,
+  "time": "2022-04-07T08:49:55.052Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "11e0dcdf864efd8516f5146dbf2d5602daff86d8",
+    "time": "2022-04-07T08:42:20Z",
+    "message": "Fix NBT pieces overriding a block entity during worldgen deadlock (#7692)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 281,
+  "time": "2022-04-07T09:08:24.492Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2f16393ad93a2e4d0e9eead329053de003802889",
+    "time": "2022-04-07T08:56:36Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n2542945e Remove broken quickMoveStack implementation\n5631e8bf SPIGOT-6973: Setting biome calls String#intern for every biome placed\n"
+   }
+  ]
+ },
+ {
+  "id": 282,
+  "time": "2022-04-07T16:40:00.762Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4322c05f0281c288a95da25d6e374695ef749217",
+    "time": "2022-04-07T16:36:19Z",
+    "message": "Use patched spigot decompiler (#7706)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 283,
+  "time": "2022-04-08T00:56:50.860Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8e8d6c3cd8bfd48d9df5d8877619b81c88c1e88",
+    "time": "2022-04-08T00:52:25Z",
+    "message": "Strip enderpearl owners when they are no longer ticked (#7559)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 284,
+  "time": "2022-04-12T23:49:16.161Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e42d683d754e6f2fdb7581beb68e61d85084cb8f",
+    "time": "2022-04-12T23:40:30Z",
+    "message": "Fix StructureGrowEvent species for RED_MUSHROOM\n"
+   }
+  ]
+ },
+ {
+  "id": 285,
+  "time": "2022-04-13T07:33:55.368Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a9ee1046a50d6ca53b056fa5ef5a0bbb1206964f",
+    "time": "2022-04-13T07:27:16Z",
+    "message": "Prevent tile entity copies loading chunks\n"
+   }
+  ]
+ },
+ {
+  "id": 286,
+  "time": "2022-04-13T08:19:56.597Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d4a712d957804a01eae35f3a970c134f69938731",
+    "time": "2022-04-13T08:15:28Z",
+    "message": "[CI-SKIP] Remove unused import from last patch\n"
+   }
+  ]
+ },
+ {
+  "id": 287,
+  "time": "2022-04-14T03:04:05.820Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a9f252e56a9ae25679852c6598c32bb5ad63bda6",
+    "time": "2022-04-14T02:58:48Z",
+    "message": "Replace third party repos with Paper repo (#7733)\n\nwe now mirror Fabric, Forge, and Mojang"
+   }
+  ]
+ },
+ {
+  "id": 288,
+  "time": "2022-04-15T22:30:52.669Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b8fa41ecdf955cb26a6c44892de53b1154c6b94b",
+    "time": "2022-04-14T03:16:14Z",
+    "message": "[ci skip] Remove Mojang repo from test-plugin\n"
+   },
+   {
+    "sha": "c6e631aacb3a418e39a59d22a73deb404be6fe94",
+    "time": "2022-04-15T22:23:10Z",
+    "message": "Use username instead of display name in PlayerList#getPlayerStats (#7740)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 289,
+  "time": "2022-04-16T08:42:53.766Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1cfd363d326102b77b278c9ff96968794ac1f8a0",
+    "time": "2022-04-16T08:29:50Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\nfc460d1b PR-735: Add Villager#zombify\nc8c8331e PR-690: Add method to read ItemStack input\n62845f2f SPIGOT-6829: Add per-player world border API\n\nCraftBukkit Changes:\na459f4d4 PR-1033: Add Villager#zombify\nd65d1430 PR-975: Add method to read ItemStack input\nb5559f8c SPIGOT-6990: Fix setRepairCost(0) in Anvil\n6c308e1b SPIGOT-6829: Add per-player world border API\n\nSpigot Changes:\n42b61526 SPIGOT-7000: Generation and /locate issues when using custom structure seeds\n"
+   }
+  ]
+ },
+ {
+  "id": 290,
+  "time": "2022-04-16T18:36:41.260Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "af943641e2c017b952554841d12bde5fcc4672ea",
+    "time": "2022-04-16T18:32:20Z",
+    "message": "Fix slime spawners not spawning outside slime chunks (#7741)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 291,
+  "time": "2022-04-18T09:32:02.566Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6b9f7a073e01869506d74aedb44b8b740f6058c5",
+    "time": "2022-04-18T09:26:18Z",
+    "message": "Don't fire worldborder events for virtual borders (#7749)\n\nFixes #7748"
+   }
+  ]
+ },
+ {
+  "id": 292,
+  "time": "2022-04-18T09:51:22.565Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8bfb1d22f83921e6c26bae80530fef7f4d3ea8e6",
+    "time": "2022-04-18T09:46:21Z",
+    "message": "Pass ServerLevel for gamerule callbacks (#7668)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 293,
+  "time": "2022-04-18T09:58:16.178Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c66b0f99f230ac752840c1604fc886873b72467c",
+    "time": "2022-04-18T09:51:45Z",
+    "message": "Add pre-unbreaking amount to PlayerItemDamageEvent (#7724)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 294,
+  "time": "2022-04-18T10:27:57.013Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "86fb3d201df362705523c1774179689f1e36acff",
+    "time": "2022-04-18T10:23:37Z",
+    "message": "Don't send itemmeta for books with the hide option enabled (#7734)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 295,
+  "time": "2022-04-18T16:16:48.921Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c642d25f6373ab1c65273d8a607ebd5c140a6b04",
+    "time": "2022-04-18T16:12:39Z",
+    "message": "Improve update folder behavior (#7687)\n\nCloses #6570"
+   }
+  ]
+ },
+ {
+  "id": 296,
+  "time": "2022-04-20T09:16:24.258Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c7d4c0188e2f2513148194eabe3ec42fbfc809aa",
+    "time": "2022-04-20T09:11:35Z",
+    "message": "Ignore invalid jars inside of the updates folder (Fixes #7751)\n\nThis really needs a deeper look here, the way updates are handled is\nfairly immature, but, this wasn't ever intended to be a large scale thing\n\nIdeally, imho, we'd collect the list of update files into some form of Map,\nthat way we just have a reference of Name > File refs, and can filter out\ncases where there are two versions of a plugin in there and warn expectidely,\nbut, that creates some complications, you would need to fall back to a dir\nscan in the case of a plugin calling loadPlugin, but, it would at least\ngive us more defined behavior, as well as improve performance here vs\nrepeatidely trying to deserialise the plugin.yml defs for every file\nin there on every load\n"
+   }
+  ]
+ },
+ {
+  "id": 297,
+  "time": "2022-04-20T09:30:59.067Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4ecc338e09caf3e9e8046c6360e9309642092532",
+    "time": "2022-04-20T09:26:09Z",
+    "message": "WorldCreator#keepSpawnLoaded (#7673)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 298,
+  "time": "2022-04-20T09:35:42.377Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "873bfa6000de9651bfaa353f977ebae39d77f0c4",
+    "time": "2022-04-20T09:28:53Z",
+    "message": "Remove World#refreshChunk deprecation (#7684)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 299,
+  "time": "2022-04-20T09:40:26.651Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "76ed1567647011e23266b9da97624200ebe7639d",
+    "time": "2022-04-20T09:34:00Z",
+    "message": "Grant temporary immunity from EAR to moving entities (Fixes #7637) (#7644)\n\nCo-authored-by: Peter Svensson <petersv@psv.nu>"
+   }
+  ]
+ },
+ {
+  "id": 300,
+  "time": "2022-04-22T00:13:01.164Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "567fce6c76809eee37c24eddc8b1a93f24691fd5",
+    "time": "2022-04-22T00:07:56Z",
+    "message": "Don't apply previous potion when item is potion (fixes #7756) (#7757)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 301,
+  "time": "2022-04-22T02:37:51.216Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c449f6a1f712b81b50e250a2e258ef3e37fd6b9b",
+    "time": "2022-04-22T02:27:56Z",
+    "message": "Build updates\n\n- update paperweight to 1.3.6\n- update tiny-remapper to 0.8.2\n"
+   }
+  ]
+ },
+ {
+  "id": 302,
+  "time": "2022-04-22T18:59:18.178Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef6a1a5f99e364a2509219716097beaa511c51fb",
+    "time": "2022-04-22T18:54:08Z",
+    "message": "Revert to old createProfile(UUID, String) logic (#7723)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 303,
+  "time": "2022-04-23T00:26:08.149Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0f8aa4e6fdd71571ee6bd22e7d9fdbb0228605ca",
+    "time": "2022-04-23T00:21:38Z",
+    "message": "Fix NPE for BlockDataMeta#getBlockData (#7670)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 304,
+  "time": "2022-04-23T01:21:40.889Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "16f224a79a456fbcf6e419b6b7097df89da536dd",
+    "time": "2022-04-23T01:17:14Z",
+    "message": "Trigger bee_nest_destroyed trigger in the correct place (#7436)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 305,
+  "time": "2022-04-23T09:29:53.878Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "caf4a6f0d64153a481b16e37ce273e3bc956a807",
+    "time": "2022-04-23T09:25:30Z",
+    "message": "Remove or replace a few dumb deprecations (#7760)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 306,
+  "time": "2022-04-23T14:45:05.956Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "47f43da438e1ea5e758974b913840c9c13aa38f1",
+    "time": "2022-04-23T14:40:37Z",
+    "message": "Add missing javadoc deprecation msgs for PlayerProfile (#7688)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 307,
+  "time": "2022-04-23T19:43:37.911Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fbbc03a7400673cf257f30d485502b2aacf409ba",
+    "time": "2022-04-23T19:38:42Z",
+    "message": "Add EntityDyeEvent and CollarColorable interface (#7625)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 308,
+  "time": "2022-04-23T20:45:00.262Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5b85ee37e20de15e0798391085b01229e4e0d6fd",
+    "time": "2022-04-23T20:40:34Z",
+    "message": "Fire CauldronLevelChange on initial fill (#7678)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 309,
+  "time": "2022-04-24T01:42:06.348Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4dc78ae8b98fb90ba5c72fd0f1346b62221ce7c3",
+    "time": "2022-04-24T01:37:10Z",
+    "message": "Fix some team color docs and added hasColor (#7602)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 310,
+  "time": "2022-04-24T01:52:18.167Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0bf7c95c8d8144c4f9ee1ec7b70f00ea7b9c5bf9",
+    "time": "2022-04-24T01:48:00Z",
+    "message": "Fix opening inv in PlayerRecipeBookClickEvent handler (#7552)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 311,
+  "time": "2022-04-24T18:40:33.189Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d70ac039e8daca4672a3705b45f27f596c660c20",
+    "time": "2022-04-24T18:35:24Z",
+    "message": "fix powder snow cauldrons not turning to water (#7229)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 312,
+  "time": "2022-04-25T16:15:26.185Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ce059b4f993faf1327f5acb6745e469215009808",
+    "time": "2022-04-25T16:06:04Z",
+    "message": "Fix V1451 dataconverter stat types\n"
+   }
+  ]
+ },
+ {
+  "id": 313,
+  "time": "2022-04-29T03:15:56.949Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6f5e6c60d397058d89892862bd194773d1695315",
+    "time": "2022-04-29T03:08:08Z",
+    "message": "Use setMessage instead of arraycopy\n\nsetMessage affects messages, filteredMessage, and renderMessages, we were only doing an arraycopy for messages\n\nfixes #7774\n"
+   }
+  ]
+ },
+ {
+  "id": 314,
+  "time": "2022-04-30T15:57:52.832Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "608482d512bdb0a23e3e25d00bec1bb7e066ed4d",
+    "time": "2022-04-30T15:49:57Z",
+    "message": "cleanup filtered sign text (#7777)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 315,
+  "time": "2022-04-30T16:33:31.297Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "41666323335e16c3f41ed4ce5bb6be01f90b6a1e",
+    "time": "2022-04-30T16:27:41Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#7776)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 316,
+  "time": "2022-04-30T20:30:24.199Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e564110f9ee0ff59ce9990e302f687e434dda943",
+    "time": "2022-04-30T20:24:47Z",
+    "message": "Couple fixes/improvements to PlayerSetSpawnEvent (#6754)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 317,
+  "time": "2022-04-30T20:48:53.056Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e5da93a6083218421bd4e4c6e9bf7a2492bd70ff",
+    "time": "2022-04-30T20:44:22Z",
+    "message": "Deprecate duplicate SoundGroup API (#7509)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 318,
+  "time": "2022-05-04T22:38:00.296Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2ab0258b5ab985da6d8fe3728c994b325c08ada0",
+    "time": "2022-05-04T22:29:15Z",
+    "message": "Use mojang item ids for alternative item despawn rate (#6997)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 319,
+  "time": "2022-05-06T12:28:55.319Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f6a69dedb9ecde16a1177e8eec44663dc2fc72cb",
+    "time": "2022-05-06T12:21:58Z",
+    "message": "Undeprecate getOfflinePlayer (#7773)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 320,
+  "time": "2022-05-06T15:18:40.369Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a117da6b268fff7213ac7e293e058bedb3ecadec",
+    "time": "2022-05-06T15:14:06Z",
+    "message": "Add PlayerStopUsingItemEvent (#7787)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 321,
+  "time": "2022-05-06T15:26:07.607Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f3a8a0b953a835501d530177e088939c1db48e46",
+    "time": "2022-05-06T15:21:24Z",
+    "message": "FallingBlock auto expire setting (#7037)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 322,
+  "time": "2022-05-06T15:37:25.236Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "421938915c8a914949985e4d0c0a1598ea3757a8",
+    "time": "2022-05-06T15:33:07Z",
+    "message": "Don't tick markers (#7299)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 323,
+  "time": "2022-05-06T15:56:32.795Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2515bc4751c5243c298f582920be89043c187d34",
+    "time": "2022-05-06T15:52:14Z",
+    "message": "Improve configurable door difficulty (#6985)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 324,
+  "time": "2022-05-07T06:03:15.291Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8c9d98e100b425142177553405c22accb7261a1f",
+    "time": "2022-05-07T05:57:41Z",
+    "message": "Clean unused field for Configurable door breaking difficulty (#7793)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 325,
+  "time": "2022-05-07T15:54:41.782Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b831784aedb7979e111f550198ef22ac29cae7a6",
+    "time": "2022-05-07T15:48:29Z",
+    "message": "Only log for passenger / vehicle world mismatch\n\nException thrown may corrupt passenger/vehicle state\n"
+   }
+  ]
+ },
+ {
+  "id": 326,
+  "time": "2022-05-07T16:51:40.854Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7a6163b41def87c559f74dba84d79a21a78e3955",
+    "time": "2022-05-07T16:47:28Z",
+    "message": "Add Alternate Current's redstone implementation as an alternative to Vanilla and Eigencraft's. (#7701)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 327,
+  "time": "2022-05-07T18:01:40.561Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1a17a83f8a624b7610333cf9c5fc57878cfa8b2c",
+    "time": "2022-05-07T17:52:32Z",
+    "message": "Move redstone config changes to Eigencraft patch\n"
+   }
+  ]
+ },
+ {
+  "id": 328,
+  "time": "2022-05-07T18:42:38.406Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "87d2eb2d3b3e51683fb8467a64a9fb15cdaaefcc",
+    "time": "2022-05-07T18:38:15Z",
+    "message": "Fix door breaking difficulty defaults for vindicator (#7795)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 329,
+  "time": "2022-05-07T22:10:42.687Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e3997543203bc1d86b58b6f1e751b0593228ca7b",
+    "time": "2022-05-07T21:59:20Z",
+    "message": "Do not accept invalid client settings\n"
+   }
+  ]
+ },
+ {
+  "id": 330,
+  "time": "2022-05-08T16:29:37.080Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "268476bba3f1796fffff13a213e3ffa81ff76cc6",
+    "time": "2022-05-08T16:25:34Z",
+    "message": "Fix whitespace error in Alternate Current patch\n"
+   }
+  ]
+ },
+ {
+  "id": 331,
+  "time": "2022-05-09T09:10:44.419Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "18f0f8d1cad34c3d1566defcc94e5536e3260d41",
+    "time": "2022-05-09T09:03:07Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n312281ea PR-742: Make World implement Keyed\r\n\r\nCraftBukkit Changes:\r\n2ac7fa7a SPIGOT-7014: getLootTable API should not persistently update loot table\r\n7fdd7941 PR-1046: Make World implement Keyed\r\n7bc728a6 PR-1045: Revert changes to persistence required checks\r\n\r\nSpigot Changes:\r\nb6d12d17 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 332,
+  "time": "2022-05-09T18:27:27.265Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5928327f90a46e067cfa1b4b9612213e62b803ff",
+    "time": "2022-05-09T18:22:43Z",
+    "message": "Remove unneeded patch (#7806)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 333,
+  "time": "2022-05-10T00:27:14.044Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9fd870db0b681b9840706aea4958376492e725b5",
+    "time": "2022-05-10T00:22:57Z",
+    "message": "Fix cancelling PlayerItemFrameChangeEvent (#7761)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 334,
+  "time": "2022-05-16T02:42:10.170Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8d1de8de8d2d529fe992e5fb363141d380dd6922",
+    "time": "2022-05-16T02:33:03Z",
+    "message": "deprecate old MaterialData api (#7585)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 335,
+  "time": "2022-05-16T10:43:29.693Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0116751101d8d1cbdb373b33a06ac265aa4e4e28",
+    "time": "2022-05-16T10:38:14Z",
+    "message": "List world on tile entity placement exception (#7709)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 336,
+  "time": "2022-05-17T10:02:59.743Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "73bd35d07624fde87498e6e5151b2a13baae25b1",
+    "time": "2022-05-17T09:51:46Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n218294b1 PR-743: Support setting individual Wither head targets\n\nCraftBukkit Changes:\nd48f2d1a PR-1047: Support setting individual Wither head targets\n518f1bee SPIGOT-6948: Motion from Explosion after Respawn\nf3c7a6ac SPIGOT-7019: Add yaw in World#getSpawnLocation\n"
+   }
+  ]
+ },
+ {
+  "id": 337,
+  "time": "2022-05-18T07:29:09.940Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7045f18469e3424da3cd5c2c3baa3c2127f2d8b5",
+    "time": "2022-05-18T07:25:43Z",
+    "message": "Change link to screamingsandals"
+   }
+  ]
+ },
+ {
+  "id": 338,
+  "time": "2022-05-18T20:21:29.622Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ca623865b0244a6cb217820dc2cd9bed21cea5cd",
+    "time": "2022-05-18T20:16:12Z",
+    "message": "Hide ores with deepslate at Y=4 and below (#7792)\n\nFixes #7771\r\n\r\nCo-authored-by: stonar96 <minecraft.stonar96@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 339,
+  "time": "2022-05-19T00:50:35.460Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9b492cff368f2606e769f90e814e7ed378c0b52a",
+    "time": "2022-05-19T00:46:01Z",
+    "message": "Deprecate set/doesBounce from Projectile (#7800)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 340,
+  "time": "2022-05-20T15:17:58.043Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ed4e9163efc88a02675fd957af6bf68d02262a83",
+    "time": "2022-05-20T15:12:30Z",
+    "message": "[ci-skip] Update repository and API urls (#7835)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 341,
+  "time": "2022-05-20T19:17:38.285Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fc1752ff15f442eb4488ac78e4728b91223d3e2d",
+    "time": "2022-05-20T16:57:07Z",
+    "message": "Fix more upstream javadocs (#7837)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 342,
+  "time": "2022-05-24T04:15:10.523Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "123cad5d3ea5d87746d36caff38fbff9f3823de1",
+    "time": "2022-05-24T04:09:20Z",
+    "message": "Remove incorrect parent perm from debugstick.always (#7846)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 343,
+  "time": "2022-05-24T04:32:28.657Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d8108b5416ff5482546c380d2cf5eae9cfda9eed",
+    "time": "2022-05-24T04:27:24Z",
+    "message": "team color parameter may be null, causing NPE\n"
+   }
+  ]
+ },
+ {
+  "id": 344,
+  "time": "2022-05-24T05:01:49.505Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "31ccc579b5cab625b8e0c4ee4d521ffb6bf984b2",
+    "time": "2022-05-24T04:56:58Z",
+    "message": "Add support for Proxy Protocol (#7710)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 345,
+  "time": "2022-05-25T19:31:35.109Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a90092e7580b32293891acee1f9426f4d2a9ec36",
+    "time": "2022-05-25T19:21:51Z",
+    "message": "Updated Upstream (CraftBukkit/Spigot) (#7848)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nCraftBukkit Changes:\r\n95d233dc SPIGOT-1807: PlayerTeleportEvent is called twice\r\n\r\nSpigot Changes:\r\nb0819150 PR-116: Slightly reduce item merge radius in Y-direction\r\nef2aa765 PR-119: Fix off-by-one and allow disabling max-tnt-per-tick option"
+   }
+  ]
+ },
+ {
+  "id": 346,
+  "time": "2022-05-26T01:08:09.187Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "79e07f34ac7c41174d423303c73f3f1438be7031",
+    "time": "2022-05-26T01:00:47Z",
+    "message": "Fix addPassenger for Marker (#7762)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 347,
+  "time": "2022-05-26T02:19:14.257Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 348,
+  "time": "2022-05-26T18:11:13.788Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "182a609b85b8a711b04cae45ea03bad19367ea21",
+    "time": "2022-05-26T17:59:53Z",
+    "message": "Fix duplicate world keys via createWorld (#7614)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 349,
+  "time": "2022-05-26T19:18:43.001Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b6a6544ad128a5ed5579342ea673edf48b51c46f",
+    "time": "2022-05-26T19:12:14Z",
+    "message": "Provide ComponentSerializer services (#7527)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 350,
+  "time": "2022-05-27T15:49:39.172Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3f7fbe316d85040cde5e0694861a5b1675170efb",
+    "time": "2022-05-27T15:42:36Z",
+    "message": "Fix cb's janky level name in WorldCreator (#7851)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 351,
+  "time": "2022-05-29T20:03:39.180Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "af3b3778f6de06af48de08d41a43565d3ff19976",
+    "time": "2022-05-29T19:54:25Z",
+    "message": "Update ForgeFlower (#7857)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 352,
+  "time": "2022-05-30T10:31:44.658Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 353,
+  "time": "2022-05-31T01:49:40.713Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9667181d1d1061ae6a185461342e3fe6a8f922ee",
+    "time": "2022-05-31T01:42:51Z",
+    "message": "Fix OfflinePlayer#getBedSpawnLocation (#7861)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 354,
+  "time": "2022-05-31T02:09:39.815Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c123915afcf9b830f1302a3a29f11a722cdeae98",
+    "time": "2022-05-31T02:03:18Z",
+    "message": "Fix FurnaceInventory for smokers and blast furnaces (#7249)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 355,
+  "time": "2022-05-31T02:42:24.062Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f7382f5f4b4a003f68a8791bfd9320e890b77718",
+    "time": "2022-05-31T02:35:46Z",
+    "message": "Remove unneeded UOE when copying biome sources (#7629)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 356,
+  "time": "2022-05-31T05:04:07.994Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6b035fd9a14861bf42726eca6074f37bc15e669f",
+    "time": "2022-05-31T04:57:32Z",
+    "message": "Update default vanilla command perms (#7386)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 357,
+  "time": "2022-05-31T05:25:06.396Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f210f67c4ad1560685e4354dfa242c120e42efe3",
+    "time": "2022-05-31T05:18:45Z",
+    "message": "Update the rewriteForIde for new cb package version (#7242)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 358,
+  "time": "2022-05-31T20:47:16.916Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3f7111d4e12c57991eca10161a36827890602c0d",
+    "time": "2022-05-31T20:40:21Z",
+    "message": "Fix EntityEquipment and related javadocs (#7380)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 359,
+  "time": "2022-06-01T06:26:31.873Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "78e6431008d7d896f3b979feb897eecb09f69568",
+    "time": "2022-06-01T06:20:12Z",
+    "message": "Add default kick msg component (#6886)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 360,
+  "time": "2022-06-01T22:05:58.052Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "04e1b070ef27c6f575e780635b834d2f6f4b15c7",
+    "time": "2022-06-01T21:58:22Z",
+    "message": "Check HAProxyMessage type is PROXY (#7864)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 361,
+  "time": "2022-06-02T00:13:26.967Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "00c6ae8419560bec77216f4db7bd710a16a8239e",
+    "time": "2022-06-02T00:07:10Z",
+    "message": "Implement Translatable on CreativeCategory (#7587)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 362,
+  "time": "2022-06-02T01:34:00.107Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7602dd20144d3ea62794edefa8085f387baa8fc0",
+    "time": "2022-06-02T01:27:36Z",
+    "message": "Sanitize Sent BlockEntity NBT (#7010)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 363,
+  "time": "2022-06-02T01:40:33.748Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2d17a50b8bc04b10a7dac14d725610155496dccf",
+    "time": "2022-06-02T01:30:29Z",
+    "message": "Add translation keys to GameMode enum (#7081)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 364,
+  "time": "2022-06-02T01:47:02.959Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c5caee307e1dde9a9afc0fb3b401218dbbe901b2",
+    "time": "2022-06-02T01:35:57Z",
+    "message": "Prevent entity loading causing async lookups (#7553)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 365,
+  "time": "2022-06-02T02:12:16.019Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "71fe3c64f0321143dd61a9e7b3a99d966a459cae",
+    "time": "2022-06-02T01:56:24Z",
+    "message": "Add numeric string completion suggestions as int suggestions (#6360)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 366,
+  "time": "2022-06-02T02:20:09.427Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b1ac25fdb8e2c011cc0b006d0b478e11879a29d8",
+    "time": "2022-06-02T02:08:51Z",
+    "message": "Respect x-ray permission in World#refreshChunk (#7214)\n\nCo-authored-by: stonar96 <minecraft.stonar96@gmail.com>\r\n"
+   }
+  ]
+ },
+ {
+  "id": 367,
+  "time": "2022-06-02T18:56:10.022Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1d08ce85832f301b2ee350469f64473c57c836b3",
+    "time": "2022-06-02T18:40:24Z",
+    "message": "Disable book selector resolving by default\n"
+   },
+   {
+    "sha": "80d5e71908d7a555289b2e478245879f9e3bcb55",
+    "time": "2022-06-02T18:47:09Z",
+    "message": "Updated Upstream (Bukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\nd565a710 SPIGOT-7027: Documentation for ItemMeta#getCustomModelData is incorrect\n"
+   }
+  ]
+ },
+ {
+  "id": 368,
+  "time": "2022-06-03T03:40:14.891Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2033dba4fa16d2f9081c5c6aff54255b3b4717a8",
+    "time": "2022-06-03T03:31:18Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appear to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n9d46b56e2 SPIGOT-7009: Stuck on \"Loading terrain...\" after disconnecting on respawn screen\n"
+   }
+  ]
+ },
+ {
+  "id": 369,
+  "time": "2022-06-03T04:33:34.807Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a3ad72074951c5f2fd27f41f7cb9b8ae46241d30",
+    "time": "2022-06-03T04:26:56Z",
+    "message": "Remove ChatColor usages (#7543)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 370,
+  "time": "2022-06-03T04:48:54.252Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8fc0999b0905738ac62b822f7850275487305cdd",
+    "time": "2022-06-03T04:42:00Z",
+    "message": "Fix some nullability things (#7275)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 371,
+  "time": "2022-06-03T05:12:08.429Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fd069dd5af1d9c06deced69bf40a0ff9bdf13338",
+    "time": "2022-06-03T05:05:42Z",
+    "message": "Remove incorrect throws javadoc in Team (#7869)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 372,
+  "time": "2022-06-03T14:13:41.383Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bed5cb2b81033f30be5a3edace00534a13ad2631",
+    "time": "2022-06-03T14:06:05Z",
+    "message": "Limit resolved selectors when enabled\n"
+   }
+  ]
+ },
+ {
+  "id": 373,
+  "time": "2022-06-04T21:55:02.463Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4d83ed0ae112f4b704f7447d4f738be7878997e3",
+    "time": "2022-06-03T15:34:54Z",
+    "message": "[ci skip] Changing the order of the rebase with autosquash command in the contributing.md (#6974)\n\n"
+   },
+   {
+    "sha": "071a4a2444477433765cf31783eb222f8c9ec939",
+    "time": "2022-06-04T21:48:24Z",
+    "message": "throw exception if worlds are created while being ticked (#7653)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 374,
+  "time": "2022-06-05T07:50:32.610Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5b6397af2c989580698d766f7d967c392d2c5cad",
+    "time": "2022-06-05T07:43:35Z",
+    "message": "Make leave messages for kicks the same as for quitting (#7874)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 375,
+  "time": "2022-06-05T08:50:49.162Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5befb5586eb50a42da6d800956f0b2c5ae562a86",
+    "time": "2022-06-05T08:43:06Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit) (#7875)\n\nUpstream has released updates that appear to apply and compile correctly.\r\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\r\n\r\nBukkit Changes:\r\n6a039faf PR-745: Expose more information about advancements\r\n52148c47 PR-749: Various javadoc improvements\r\n23c2d841 PR-748: Remove permissible recalculation from Permission constructor\r\n\r\nCraftBukkit Changes:\r\na59dc59e SPIGOT-7025: Use existing item in hand for ranged Drowned attack\r\ne4cca0ca PR-1050: Expose more information about advancements"
+   }
+  ]
+ },
+ {
+  "id": 376,
+  "time": "2022-06-05T20:59:10.410Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b3deb2589e76380aa6ecf62d48dd76063335f8f7",
+    "time": "2022-06-05T20:51:44Z",
+    "message": "Move some methods to RegionAccessor (#7635)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 377,
+  "time": "2022-06-05T21:57:15.175Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d8ef841114b988b8e12de7b389b78914450f5f75",
+    "time": "2022-06-05T21:49:42Z",
+    "message": "[DataConverter] Fix generator options parsing\n"
+   }
+  ]
+ },
+ {
+  "id": 378,
+  "time": "2022-06-06T00:23:56.223Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4b27254e6a27c6429eb26c66212c150ad4a10b7c",
+    "time": "2022-06-06T00:17:27Z",
+    "message": "Fix treasure maps discovered settings (#7627)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 379,
+  "time": "2022-06-07T00:58:24.560Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "276d830d223ddf68611beacc248285ae5a4e8a1f",
+    "time": "2022-06-07T00:51:12Z",
+    "message": "Fix campfire walker in V1920\n"
+   }
+  ]
+ },
+ {
+  "id": 383,
+  "time": "2022-06-13T15:22:48.283Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3925a53dd0fbe6bb99c15228b618dddd67017dcd",
+    "time": "2022-06-12T08:07:35Z",
+    "message": "Make timings link clickable (#7944)\n\n"
+   },
+   {
+    "sha": "38c13b27c946c1b468512f599e258fd4a5df0f4c",
+    "time": "2022-06-13T02:01:46Z",
+    "message": "Update Adventure to 4.11.0 and implement ComponentLogger\n"
+   },
+   {
+    "sha": "c6e6beef6ad12e7190144bd07f66365034fe3bf4",
+    "time": "2022-06-13T02:01:46Z",
+    "message": "Ensure that Log4J is shutdown when stopping the server (Fixes #7932)\n"
+   },
+   {
+    "sha": "3eaf3a8f5e7ecd5d797ecc33445bd31c7cba6047",
+    "time": "2022-06-13T02:01:46Z",
+    "message": "Update paperweight to 1.3.7\n"
+   }
+  ]
+ },
+ {
+  "id": 384,
+  "time": "2022-06-13T15:28:47.346Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 385,
+  "time": "2022-06-14T09:53:05.927Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ef5d95f9fbb38cfa03d64188f6fab13a15598c93",
+    "time": "2022-06-14T09:41:05Z",
+    "message": "Update alternate current patch (#7971)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 386,
+  "time": "2022-06-14T23:09:11.535Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "072f54c5f995de56e1c97dc15a4db4b97d688454",
+    "time": "2022-06-14T23:03:29Z",
+    "message": "Add ARMOR tag to MaterialTags (1.18.2) (#7880)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 387,
+  "time": "2022-07-03T18:22:19.992Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "df630a27cc2d0b3731bf5dd311c4119c9c5b43f6",
+    "time": "2022-07-03T18:11:37Z",
+    "message": "Don't print component in resource pack rejection message (#8085)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 388,
+  "time": "2022-09-20T01:01:55.294Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fc9ee65a32622d03a91db39364b6f106cf88335b",
+    "time": "2022-09-20T00:52:01Z",
+    "message": "Make WorldCreator#keepSpawnLoaded return the WorldCreator (Fixes #8321) (#8371)\n\n* Make WorldCreator#keepSpawnLoaded return the WorldCreator (Fixes #8321)\n\nThought that I fixed this before push/merge, apparently not, hence, fix\nthe return type and add mitigation for this.\n\n* Fix patch/build\n\n* Rebuild patches\n"
+   }
+  ]
+ }
+]

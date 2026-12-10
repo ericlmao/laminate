@@ -1,0 +1,367 @@
+[
+ {
+  "id": 1,
+  "time": "2025-09-19T19:47:44.152Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f43641f86f13f0297d83a545ad90f16f625a0a86",
+    "time": "2025-09-19T18:53:28Z",
+    "message": "Use ConcurrentUtil 0.0.5\n\nFor\nhttps://github.com/Tuinity/ConcurrentUtil/commit/c3293d1d16b0196cbc8dc7ee8e813fbfbe9caa30\n"
+   },
+   {
+    "sha": "121ac2eb297b3e7ef6ffe8001a5074e8399ec1f7",
+    "time": "2025-09-19T18:31:32Z",
+    "message": "Port the last Anti-XRay hunk\n"
+   },
+   {
+    "sha": "4a8e88dcb250462e85f840fdcfd7d325c21dfabd",
+    "time": "2025-09-19T18:14:04Z",
+    "message": "Disable oldPaperCommit to fix CI build\n"
+   },
+   {
+    "sha": "90b29c4ccf0abb665e128e1f369424fb7fbda330",
+    "time": "2025-09-19T18:12:45Z",
+    "message": "Port most of the anti-xray patch\n"
+   },
+   {
+    "sha": "f2cb073aad49a2d78fd172d9891c14430e3461bb",
+    "time": "2025-09-19T17:58:38Z",
+    "message": "Set build channel to alpha\n"
+   },
+   {
+    "sha": "4025289290a9bef5ae4981518d1d5ba0978c198f",
+    "time": "2025-09-19T17:43:33Z",
+    "message": "Add pre2 to api version\n\nThis is similar to what we did with 1.18-rc3 builds\n"
+   },
+   {
+    "sha": "60cb0dfc7fa227c8b25f18b0b1bdb5a95aed2f28",
+    "time": "2025-09-19T15:13:07Z",
+    "message": "generate ClientOption enums and mark CraftBlockData impl as null marked\n"
+   },
+   {
+    "sha": "cf78f2a2880b941e45a7af4dcbaa2a8bba39ce7c",
+    "time": "2025-09-19T13:59:34Z",
+    "message": "bump api-version/datapack format and add a copper torch tag\n"
+   },
+   {
+    "sha": "0ea15c97a0d0f79c696a97388aa7821d694bfcae",
+    "time": "2025-09-19T13:54:52Z",
+    "message": "Drop no longer applicable ATs\n"
+   },
+   {
+    "sha": "22ad451907a7cd1861ff022f856919d93a8ee63b",
+    "time": "2025-09-19T13:45:03Z",
+    "message": "Move some stuff to ATs\n"
+   },
+   {
+    "sha": "5d3aa5374827ffc6af008d5b07a239628815464a",
+    "time": "2025-09-19T12:41:14Z",
+    "message": "Some diff improvements in prepare spawn task\n"
+   },
+   {
+    "sha": "9360ba426a33dacb472decd0c067330c73a39a46",
+    "time": "2025-09-19T12:40:32Z",
+    "message": "Identifying comments for MinecraftServer\n"
+   },
+   {
+    "sha": "0249204303e555a20515e0c25db5a4a8eb80491f",
+    "time": "2025-09-19T12:22:20Z",
+    "message": "1.21.9-pre2 feature patches\n"
+   },
+   {
+    "sha": "bb017458ff95cbd28d067c18a9593a0f2c1d6319",
+    "time": "2025-09-19T12:15:47Z",
+    "message": "1.21.9-pre2\n"
+   },
+   {
+    "sha": "eb421583b41b36e19be36f7ee5608d952b545c93",
+    "time": "2025-09-19T04:55:54Z",
+    "message": "Use 0.0.4 release of ConcurrentUtil\n\nhttps://github.com/Tuinity/Moonrise/commit/bab92354c01990ae54d734bc4395873918a330ca\n"
+   },
+   {
+    "sha": "bc2ae1075bd8e877adbc5efb8c1e5202e3a45935",
+    "time": "2025-09-19T02:39:30Z",
+    "message": "Fix default respawn dimension being null for new worlds\n"
+   },
+   {
+    "sha": "24874e5369ba91b58cb9dd926c1ac5f356aac696",
+    "time": "2025-09-19T00:43:40Z",
+    "message": "Also rename Mannequin profile getter/setters for consistency\n"
+   },
+   {
+    "sha": "6f9957e82bfe1408c4acd894fade5e1f104ee438",
+    "time": "2025-09-19T00:40:55Z",
+    "message": "Mannequin#createDefaultProfile -> Mannequin#defaultProfile\n\nResolvableProfile is immutable\n"
+   },
+   {
+    "sha": "2779a538bb06ae02704532de52bcd718a709359b",
+    "time": "2025-09-18T19:32:09Z",
+    "message": "deprecate #lanterns material tag in favour of vanilla tag\n"
+   },
+   {
+    "sha": "6b7bf0141ca942139d44d01a6bb9bc034d6e6c96",
+    "time": "2025-09-18T18:38:20Z",
+    "message": "bump built-in datapack version\n"
+   },
+   {
+    "sha": "03eb18bb32ba691601cce6aac9e2b1f0eec9f369",
+    "time": "2025-09-18T18:09:54Z",
+    "message": "replace requireNonNull by checkArgument and deprecate MCUtil#toLocation\n"
+   },
+   {
+    "sha": "fcc763adaf0fd80d37124ddccd20e33f9f4ec79c",
+    "time": "2025-09-18T16:50:49Z",
+    "message": "Call BlockRedstoneEvent for the shelf\n"
+   },
+   {
+    "sha": "a3c89a8f9510fd4c7bbe5201dd6ef26a17a00104",
+    "time": "2025-09-18T16:07:14Z",
+    "message": "add javadocs for new api\n\nand fix some typos\n"
+   },
+   {
+    "sha": "388e6936ea5afeb24230680ed6d5605bc04ec380",
+    "time": "2025-09-18T14:51:09Z",
+    "message": "update generator\n\nCouple of changes coming from the other branch/PRs:\n- add support for defining registry constants out\nof their value class (already required by at least 4 PRs).\n- remove version hint in the generated annotation (to avoid noise during updates)\n- basic support for parameterized types in API\n- tweaks bootstrap to allow usage of dimension registries\n"
+   },
+   {
+    "sha": "b6d955746fd5e43a6317a9ebe45f1ae32bcc1d30",
+    "time": "2025-09-18T01:46:17Z",
+    "message": "Apply \"Optimize Hoppers\"\n"
+   },
+   {
+    "sha": "2f4211edf2860d4dfe40ee58ccd228837b447ab8",
+    "time": "2025-09-18T01:41:12Z",
+    "message": "Apply \"Improve cancelling PreCreatureSpawnEvent with per player mob spawns\"\n"
+   },
+   {
+    "sha": "086b4fd4f690a5d927a0c97371053041b6bea235",
+    "time": "2025-09-18T01:28:34Z",
+    "message": "Apply \"Optional per player mob spawns\"\n"
+   },
+   {
+    "sha": "8f659478cd68c9b546c4e9a7bd21ef198eced4a8",
+    "time": "2025-09-18T01:22:13Z",
+    "message": "Apply \"Optimise EntityScheduler ticking\"\n"
+   },
+   {
+    "sha": "ec492d3fa5fcd5a517219570f5d630bb982e9409",
+    "time": "2025-09-18T01:18:47Z",
+    "message": "Apply \"Improve keepalive ping system\"\n"
+   },
+   {
+    "sha": "920e8d35a93f310c865c8be1bb453d8a1d56971a",
+    "time": "2025-09-18T01:10:35Z",
+    "message": "Apply \"Optimise collision checking in player move packet handling\"\n"
+   },
+   {
+    "sha": "55d56d9138b810a4ebfdce836acc8a3494c3ccb9",
+    "time": "2025-09-18T01:02:07Z",
+    "message": "Apply \"Flush regionfiles on save configuration option\"\n"
+   },
+   {
+    "sha": "65250cbe30bbe0c59637361fbb7a8a3d0605d4f0",
+    "time": "2025-09-18T01:00:36Z",
+    "message": "Drop \"Optimize Collision to not load chunks\"\n\nCovered by Moonrise\n"
+   },
+   {
+    "sha": "9a626dd7edf38cbc0239ef539038541fa86e7120",
+    "time": "2025-09-18T00:54:25Z",
+    "message": "Rewrite ticket counter system\n\nThe old method of tracking the counts was to copy a\nLong2IntOpenHashMap each time a count was removed or added. This\nwas under the assumption that tickets with counter types were not\nbeing added or removed frequently.\n\nThe new system uses ConcurrentLong2LongChainedHashTable instead\nto support concurrently updating ticket counters for different\npositions.\nWe copy the map when retrieving the forced chunks, however this\nappears to only be used in the ForceLoad command so this shouldn't\nbe an issue.\n\nAdditionally, the ticket counts were not updated if the ticket\nwere to expire or if the ticket was UNKNOWN and added during\nChunkHolderManager#removeTicket(). These issues are now resolved.\n"
+   },
+   {
+    "sha": "e3aca9211dd4e0b4886095268865ee0b98754b69",
+    "time": "2025-09-17T22:51:34Z",
+    "message": "Replace ConcurrentUtil's Validate with Objects\n\nValidate will be removed, and the methods in Objects are a\nsuitable replacement.\n"
+   },
+   {
+    "sha": "8bb12cbd3570dc8cfc6b0318cc2ace0a70a50784",
+    "time": "2025-09-17T19:36:53Z",
+    "message": "Fix compile\n"
+   },
+   {
+    "sha": "9b69cc5a8f263325713f19f6d06336d707717aed",
+    "time": "2025-09-17T19:34:14Z",
+    "message": "Add some more Mannequin API\n"
+   },
+   {
+    "sha": "b31ca18cfce39689c6449b1bcbc45d0fd06138ee",
+    "time": "2025-09-17T18:48:43Z",
+    "message": "Update 'Incremental chunk and player saving', 'Optimise general POI access'\n"
+   },
+   {
+    "sha": "181f9bbc08a3c5cf94f78cf46884b8b45df15317",
+    "time": "2025-09-17T18:45:16Z",
+    "message": "Update 'Entity load/save limit per chunk', 'Attempt to recalculate regionfile header if it is corrupt'\n"
+   },
+   {
+    "sha": "35e973d38714965f604eb1e4add03867a74f04ac",
+    "time": "2025-09-17T18:43:49Z",
+    "message": "Update 'Improve exact choice recipe ingredients', 'Only write chunk data to disk if it serializes without throwing'\n"
+   },
+   {
+    "sha": "87e05257b692850ef698e8ad85c0e20bd63197ec",
+    "time": "2025-09-17T18:40:46Z",
+    "message": "Update alternate redstone impls\n"
+   },
+   {
+    "sha": "49e49d057bceb778202567fbdb4caec970fe3b6c",
+    "time": "2025-09-17T18:33:11Z",
+    "message": "Update 'Fix entity tracker desync when new players are added to the tracker'\n"
+   },
+   {
+    "sha": "98e745a0a894b92a69b81e0e5aa07e76b1bc04cf",
+    "time": "2025-09-17T18:32:15Z",
+    "message": "Update 'Optimize Pathfinder - Remove Streams / Optimized collections'\n"
+   },
+   {
+    "sha": "92f822d4ee621ed4ba75ba732611a924a0a1068a",
+    "time": "2025-09-17T18:22:54Z",
+    "message": "Update 'Optimize Bit Operations by inlining', 'Remove streams from hot code'\n"
+   },
+   {
+    "sha": "f0b3d62594814c2c9404c59caeb8dd13c2f0d045",
+    "time": "2025-09-17T18:17:05Z",
+    "message": "Update 'optimize dirt and snow spreading' and drop 'Optimise getChunkAt calls for loaded chunks' patch to code replaced by Moonrise\n"
+   },
+   {
+    "sha": "5aac8b4893d2f373c53abcf939cea85c2fa74820",
+    "time": "2025-09-17T18:12:38Z",
+    "message": "Update 'Handle Oversized block entities in chunks'\n"
+   },
+   {
+    "sha": "532348681ebf85d8f0f492ecac50dbd30157b08d",
+    "time": "2025-09-17T18:09:25Z",
+    "message": "Update 'Optimize Voxel Shape Merging'\n"
+   },
+   {
+    "sha": "87f3e2f00f0f76414afb88361a48b7fa970cd9f1",
+    "time": "2025-09-17T18:08:29Z",
+    "message": "Update 'Optimize GoalSelector Goal.Flag Set operations'\n"
+   },
+   {
+    "sha": "6b44820108a8e0876d6ec7f1edc0d8f43727c405",
+    "time": "2025-09-17T18:05:59Z",
+    "message": "Update 'Use Velocity compression and cipher natives'\n"
+   },
+   {
+    "sha": "bcd75d8518f60e1720533f8722901d1d590939d5",
+    "time": "2025-09-17T17:58:32Z",
+    "message": "Update EAR 2.0 patch and enable oldPaperCommit for better 3-way merges\n"
+   },
+   {
+    "sha": "89cc24a8638e903703aabde66de23726f474c507",
+    "time": "2025-09-17T17:18:29Z",
+    "message": "Update 'Allow Saving of Oversized Chunks'\n"
+   },
+   {
+    "sha": "510aa9b421454ba8882472772baf2c28a9186b8e",
+    "time": "2025-09-17T17:13:08Z",
+    "message": "Update 'Optimize Network Manager and add advanced packet support'\n"
+   },
+   {
+    "sha": "114105815d3a765d8f85d175a0b0fb0b7a99e8db",
+    "time": "2025-09-17T17:03:18Z",
+    "message": "Shift feature patch #s for Moonrise being first\n"
+   },
+   {
+    "sha": "18702617628c6553f9f94935cf95dcb4c4ae54e2",
+    "time": "2025-09-17T04:27:58Z",
+    "message": "Update Moonrise to 1.21.9-pre1\n"
+   },
+   {
+    "sha": "810b3c6cd67f66343c119bc348266b9b77c297eb",
+    "time": "2025-09-17T03:41:19Z",
+    "message": "Deprecate the Conversation API (for removal), Metadata API, and PlayerSpawnLocationEvent (for removal)\n\nThe Conversation API has been left to rot for the past few years and is considered dead. It does not support components and has had functionality ripped out over the years. Because of this, it is being deprecated for removal.\n\nThe metadata API is extremely misleading and causes memory leaks on every server I have seen use it. It just promotes bad practices and is misleading. The PDC system and just having their own solutions is better for developers.\n\nLastly deprecate PlayerSpawnLocationEvent for removal as events using this hack will be aggressively removed as we move towards better supporting the config API.\n"
+   },
+   {
+    "sha": "f9434d2cf0fad0f4ec09040c263533d8bc785ba2",
+    "time": "2025-09-17T02:38:06Z",
+    "message": "Use pitch when setting spawn position with Location\n"
+   },
+   {
+    "sha": "68f26a1ba69100f7c3a589cd5a97007d3b8d800f",
+    "time": "2025-09-17T02:34:45Z",
+    "message": "Drop no-longer-needed packet diffs\n\nWe don't need to scale this anymore as vanilla has per-level world borders\n"
+   },
+   {
+    "sha": "b67fa6ddf64f29e6f2dcce71b7232b96f6c20289",
+    "time": "2025-09-17T01:54:41Z",
+    "message": "move todos txt content into tracking issue\n"
+   },
+   {
+    "sha": "0a2881674eaff6f9f0718d6d4c7c3bae2c12cee8",
+    "time": "2025-09-17T01:48:59Z",
+    "message": "Add Server#getRespawnWorld and Server#setRespawnWorld(World)\n"
+   },
+   {
+    "sha": "7e706369b4d70c131fce9ea21e9044307c0ac002",
+    "time": "2025-09-17T01:27:24Z",
+    "message": "Initial 1.21.9 update (squashed)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>\nCo-authored-by: Josh Roy <10731363+JRoy@users.noreply.github.com>\nCo-authored-by: Spottedleaf <Spottedleaf@users.noreply.github.com>\n"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "time": "2025-09-19T22:32:56.357Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1f79388dddc55f849527e10bc7eda9ae5c24d691",
+    "time": "2025-09-19T21:42:08Z",
+    "message": "fix end portal teleportation\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2025-09-20T17:25:47.964Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "cb9fc05d6d11e695a7bb8df48cc3d92af8eb5093",
+    "time": "2025-09-20T17:10:19Z",
+    "message": "simplify overloads\n"
+   },
+   {
+    "sha": "2efb400a1336d110f5a68a674b822efa2d2b17b5",
+    "time": "2025-09-19T22:49:41Z",
+    "message": "[ci skip] Adjust spawn location event docs\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2025-09-20T19:21:43.977Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "dc474a894640f163d65d424a41f12087a9731f97",
+    "time": "2025-09-20T19:13:47Z",
+    "message": "Fixup vanilla code for Anti-Xray changes\n"
+   },
+   {
+    "sha": "4d7185f6ab39a95eef03a2db5341c24b21e67a40",
+    "time": "2025-09-20T19:01:34Z",
+    "message": "Add AsyncPlayerSpawnLocationEvent#isNewPlayer (#13081)\n\n"
+   },
+   {
+    "sha": "25ecc59009e28d97cdb201a2b95678d475fdf5ea",
+    "time": "2025-09-20T18:40:04Z",
+    "message": "Enable Anti-Xray\n"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2025-09-21T19:29:13.119Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0e23b0242c3a72df13f7bbb297ab024d4dc545b6",
+    "time": "2025-09-21T19:16:59Z",
+    "message": "Add back null check for chunkPacketBlockController\n\nThis is needed due to a circular reference during controller init\n"
+   }
+  ]
+ }
+]

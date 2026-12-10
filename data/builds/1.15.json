@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "time": "2019-12-13T18:37:19.490Z",
+  "channel": "STABLE",
+  "commits": []
+ },
+ {
+  "id": 2,
+  "time": "2019-12-13T20:12:09.748Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "788e0338175f94273bcf111e8a0d839ccf5651c0",
+    "time": "2019-12-13T20:11:45Z",
+    "message": "Don't set the count on already empty items in hopper moves (Fixes #2735)"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2019-12-13T20:41:24.829Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "31bc07cb658c55937439fd9c23cae5a594a360af",
+    "time": "2019-12-13T20:41:01Z",
+    "message": "Drop hopper optimization patch"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2019-12-13T21:54:00.247Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3b93c5b112ea1afe2eebe45c89895753303b72aa",
+    "time": "2019-12-13T21:53:20Z",
+    "message": "Drop fix zero-tick farms (Fixes #2736)\n\nFixed by mojang in 1.15, farm blocks are no longer in the next tick list\n\nAlso, add hopper optimization patch to the removed folder"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2019-12-13T22:49:35.572Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7dbceea208291dcc05485bd4d60073b4b2fe53b9",
+    "time": "2019-12-13T22:48:40Z",
+    "message": "Restore zero-tick farms fix\n\nThey no longer directly call the tick method, so, one step forward..."
+   },
+   {
+    "sha": "55944bc6ff14271cc154a0ddd6038fa189a4755b",
+    "time": "2019-12-13T22:41:00Z",
+    "message": "Revert \"Drop fix zero-tick farms (Fixes #2736)\"\n\nThis reverts commit 3b93c5b112ea1afe2eebe45c89895753303b72aa."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2019-12-13T22:56:25.593Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bc447dc137470e37c7fe27a0445b61a10fcbb7e7",
+    "time": "2019-12-13T22:56:02Z",
+    "message": "Track correct branch for /version"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2019-12-14T01:03:21.196Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "12051feb767a2cf9775beeb1c654085a8ce3eb7f",
+    "time": "2019-12-14T01:02:52Z",
+    "message": "Updated Upstream (CraftBukkit/Spigot)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n61d4b090 SPIGOT-5428: Better handling of some ItemMeta\n\nSpigot Changes:\n047b6f86 SPIGOT-5421: Add separate trident despawn rate\nc1047ed9 SPIGOT-5445: Add log-villager-deaths option"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2019-12-14T01:15:26.234Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0585f99b0522761871fb714f4a64f39acc1451b2",
+    "time": "2019-12-14T01:15:01Z",
+    "message": "Prevent TRAP while loading Fireballs"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2019-12-15T18:17:30.315Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f3c55f239ad1b4904d5afd6d92f47d6aaaee6c06",
+    "time": "2019-12-15T18:17:16Z",
+    "message": "port TE chunk lookup patch to 1.15 (#2757)"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2019-12-15T18:25:25.340Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a133980223604935c49692230243241c5fbeda4e",
+    "time": "2019-12-15T18:25:10Z",
+    "message": "port PlayerLaunchProjectileEvent patch to 1.15 (#2758)"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2019-12-15T18:29:00.362Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ff8a48b9d1128d4daef2041bd4d4ee1d322c522c",
+    "time": "2019-12-15T18:28:44Z",
+    "message": "Don't show 1.15 plugins as legacy in plugins command (#2755)\n\n* Don't show 1.15 plugins as legacy in plugins command\n\n* Use CraftMagicNumbers.SUPPORTED_API"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2019-12-15T19:40:50.654Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c36cf2aff4155292a0b36d2e5fe71e1dbefbf4da",
+    "time": "2019-12-15T19:40:28Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\ne43416a3 SPIGOT-5455: Mobs do not ignite due to sun in extra worlds"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2019-12-15T19:44:00.165Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7d8117083f8c38146f5f99cab0d330143b5ed7d3",
+    "time": "2019-12-15T19:42:35Z",
+    "message": "Fix spawn radius being treated as 0 (Fixes #2742)"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2019-12-15T20:20:15.758Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "443ffb450b8e7445e171bcc326bc0459f08fe851",
+    "time": "2019-12-15T20:19:52Z",
+    "message": "Fix spectator teleport target (#2743)"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2019-12-15T23:06:16.288Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1c384362669bd7636dfa341bcabdf7a523e287c9",
+    "time": "2019-12-15T22:45:17Z",
+    "message": "attempt to allow timings to continue with janky plugin classes"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2019-12-16T01:41:01.744Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9e58f226409be1ec7b717e19825a45184c5cb308",
+    "time": "2019-12-16T01:38:00Z",
+    "message": "Address gen concurrency issue causing crashes (Fixes #2746)"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2019-12-16T01:44:13.038Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7986f57e5d313049bd36d56994622c2eae57a83b",
+    "time": "2019-12-16T01:43:21Z",
+    "message": "Bring back Reduce-sync-loads.patch (#2761)"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2019-12-16T02:58:56.976Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c47cf32c7cb520be19b60041cb1b8bea7efded6c",
+    "time": "2019-12-16T02:58:14Z",
+    "message": "Restore 0129-Optimize-World.isLoaded-BlockPosition-Z.patch"
+   },
+   {
+    "sha": "16071c7e1a336840633ea919a287688444dd97e1",
+    "time": "2019-12-16T02:50:21Z",
+    "message": "Remove applied oversized chunks patch"
+   },
+   {
+    "sha": "cd499c92a10480429981d24376dff779cc38df26",
+    "time": "2019-12-16T02:47:46Z",
+    "message": "Restore Use-getChunkIfLoadedImmediately-in-places.patch"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2019-12-16T19:02:50.398Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3cd952e22578d6710e2620a95e158255a85bd22b",
+    "time": "2019-12-16T19:02:26Z",
+    "message": "Yank 0417-Avoid-Chunk-Lookups-for-Entity-TileEntity-Current-Ch.patch\n\nCurrently causing leaks"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2019-12-17T04:09:12.295Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4cf63749d58c70ee6fd1665eac66813cc50d6cbd",
+    "time": "2019-12-17T04:08:50Z",
+    "message": "Updated Upstream (CraftBukkit/Spigot)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\ne631456c SPIGOT-5458: Riptide tridents don't lose durability\n\nSpigot Changes:\n3b314f59 SPIGOT-5459: Add minecraft.debugstick.always permission to allow use in survival etc"
+   }
+  ]
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "sha": "e6f14832db9576c510901c23235dbb5948e94dc8",
+  "build": 8,
+  "channel": "ALPHA",
+  "time": "2025-09-22T17:10:08Z",
+  "title": "Update to 1.21.9-pre3",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "44259ea5299f18907d8423cd1e8ce1fe6dfc4d71",
+  "build": 10,
+  "channel": "ALPHA",
+  "time": "2025-09-23T18:28:10Z",
+  "title": "Add ResolvableProfile.SkinPatch (#13091)",
+  "pr": 13091,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/ItemComponentTypesBridge.java",
+   "paper-api/src/main/java/io/papermc/paper/datacomponent/item/ResolvableProfile.java"
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": 14,
+  "time": "2025-12-03T16:51:42Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ec0ad8b907cc2b31c05dc392eded1a8f88d9f8b1",
+    "time": "2025-12-03T16:49:33Z",
+    "message": "Update to 1.21.11-pre5\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2025-12-04T16:34:52Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ffce96cf3e9231b5efe1d93aa0df4e25ab309dd8",
+    "time": "2025-12-03T17:47:56Z",
+    "message": "Fix wrong translation key in /give command (#13364)\n\nSee: MC-151857"
+   }
+  ]
+ }
+]

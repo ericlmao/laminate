@@ -1,0 +1,609 @@
+[
+ {
+  "id": 1,
+  "time": "2025-06-17T14:15:08.937Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "457a0a69bfa046fa12f95dd3d721c0c82f5d971c",
+    "time": "2025-06-17T13:54:23Z",
+    "message": "Bump version string and protocol version to 1.21.6 release\nNotably, this does not bump the world data version. This will be left for when the actual Vanilla base is updated, just in case. This early bump will likely be the exception for more ironed out update previews in the future.\n"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "time": "2025-06-17T15:29:12.330Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "245b5473a02d2e3910f3821ae96a11ce59c2a937",
+    "time": "2025-06-17T15:17:44Z",
+    "message": "Update base to 1.21.6\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2025-06-17T16:57:45.142Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b28d77b3e3f0222362dedd32c72cdb2a54c7ffe1",
+    "time": "2025-06-17T16:46:59Z",
+    "message": "Update Moonrise to 1.21.6\n\nhttps://github.com/Tuinity/Moonrise/commit/0451444abfd5f0011afe13054347c11a8f57de59\n"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2025-06-17T17:08:17.965Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8318dcb74b18243caadc1b2824fdef2a2dba7a96",
+    "time": "2025-06-17T17:00:54Z",
+    "message": "Update DataConverter to 1.21.6-rc1\n\nhttps://github.com/PaperMC/DataConverter/commit/b388a85809b1af6a762339d33c6afa6a4bd45d50\n\nThe 1.21.6 update will include better handling of legacy\nhover events.\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2025-06-17T19:46:04.057Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d2b1158e6c3563960f22579a0189a257711971e3",
+    "time": "2025-06-17T19:38:39Z",
+    "message": "Set correct world access on BSL snapshots\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2025-06-17T21:51:09.435Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "023e6c2953d5f0d1479e9cb0f17e40401560fa92",
+    "time": "2025-06-17T21:43:05Z",
+    "message": "Ensure waypoints are per world\n"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "time": "2025-06-17T23:46:03.628Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "40d5d31c83169419f25e618f5a0f731e67952ced",
+    "time": "2025-06-17T23:38:01Z",
+    "message": "Fix recursively converting JSON Text Components\n\nSee https://github.com/PaperMC/DataConverter/commit/142ec80d2892a1978ccd0a85a8f99e704e4b3a8d\n"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2025-06-18T01:03:09.452Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1fcc4162d11613d1a0ceff0657e966aa0a6ec3d3",
+    "time": "2025-06-18T00:47:50Z",
+    "message": "Implement FeatureHooks#isChunkSent for Moonrise chunk system\n\nNeed to use the player chunk loader, as that will contain the\nsent chunks.\n"
+   },
+   {
+    "sha": "e4d7178a3c7cfc28a13d345d29e79a5040ebd9f5",
+    "time": "2025-06-18T00:53:12Z",
+    "message": "Implement WaypointTransmitter#isChunkVisible\n\nThe Vanilla chunk tracker on Moonrise always returns false. We need\nto redirect to Moonrise's chunk loader.\n\nhttps://github.com/Tuinity/Moonrise/commit/aef2b81d6e805f6af7d12d904fb88cdca1f721ca\n"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2025-06-18T02:09:21.323Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8980ead7ea8dddf4a1a37de7fc5d0d6fe7f86a37",
+    "time": "2025-06-18T02:02:35Z",
+    "message": "Directly walk text component after converting from JSON\n\nIt's important to convert the ItemStack present inside\nthe text component. The ItemStack nests TEXT_COMPONENT (written\nbook pages, custom name, ...) which would otherwise not be walked\nsince we have set a breakpoint at the version and moved the walker\nto the next version step.\n\nThis fixes item names for hover events inside written book pages\nfailing to convert to NBT. This issue is also present on DFU.\n"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2025-06-18T10:17:06.593Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5613ed6dfbb0211326a3f6b2f7f18edcadc9f3e0",
+    "time": "2025-06-18T10:04:48Z",
+    "message": "Provide env environment variable and copy spigots sys prop for overriding default repository\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2025-06-18T17:56:59.864Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "62b7f86dae659deb2fc450285452d7c1439f92dc",
+    "time": "2025-06-18T17:47:21Z",
+    "message": "Avoid and discourage use of Maven Central as a CDN (#12689)\n\n* Default LibraryLoader to Google's Maven Central mirror, add MavenLibraryResolver.MAVEN_CENTRAL_DEFAULT_MIRROR, and warn on use of Maven Central with MavenLibraryResolver\n\n* Account for both Maven Central URLs\n\n* Update Javadoc"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2025-06-19T01:38:43.283Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f5534cb7c72733f193b535c9ff5eeacfae44992b",
+    "time": "2025-06-18T18:05:50Z",
+    "message": "[ci skip] Run generators (#12691)\n\n"
+   },
+   {
+    "sha": "4781d28b4b23839c125075c6f0d323e9585338e6",
+    "time": "2025-06-19T01:31:59Z",
+    "message": "Re-add Log4j Javadocs (#12693)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2025-06-20T14:52:40.994Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "74fbcce5aefccddae474614ddfce50f3b9de769d",
+    "time": "2025-06-20T14:45:40Z",
+    "message": "Check type of Material in get/set stats (#12607)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2025-06-20T20:09:50.009Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4b3f967e49f069ca94535f1ef5c2695cc8eadc4a",
+    "time": "2025-06-20T20:02:24Z",
+    "message": "Improve Fix MC-44654 (#12703)\n\nThis more properly implement spigot's fix for teleportation area effect clouds, now however supporting many other entity types specified in this bug report.\n\nCurrently, this is not an issue for (all) hanging blocks since they have a fix identical to this inside of setPos. Note however the client does not nicely support moving these entities anyways."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2025-06-20T21:18:57.964Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a7dd2635666ed3d138642676ea18b66c99c6213c",
+    "time": "2025-06-20T21:11:33Z",
+    "message": "Enable spigot obfuscation support (#12695)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2025-06-20T22:30:14.350Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6a51c44ec28830094de58528fd8107c4be5cefe0",
+    "time": "2025-06-20T22:22:37Z",
+    "message": "Cleanup Primed TNT Fix (#12704)\n\nThis option should probably be removed as its a descendant of an option that allows \"old tnt cannon\" behavior before ~1.9 But this improves the fix so properly update the velocity/position rather than the questionable way it was doing it before."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2025-06-20T23:29:24.361Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "839c6a184586c00a97c9a1892aa7384e33d8984f",
+    "time": "2025-06-20T23:22:27Z",
+    "message": "Fix #11169 (#12706)\n\nThis technically fixes the improperly updated patch, and also no longer checks canPickUpLoot."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2025-06-21T04:24:28.165Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c77d5f99f919ddc8a1a4b18fe38d00e458a6e5e2",
+    "time": "2025-06-21T03:53:01Z",
+    "message": "Fix MC-297591\n\nVanilla does not increment ticket timeouts if the chunk is\nprogressing in generation. They made this change in 1.21.6\nso that the ender pearl ticket does not expire if the chunk\nfails to generate before the timeout expires. Rather than\nblindly adjusting the entire system behavior to fix this\nsmall issue, we instead add non-expirable tickets to keep\nender pearls ticking.\n"
+   },
+   {
+    "sha": "219f86ee06175973a1e9ba035dda7b278b158a7e",
+    "time": "2025-06-21T04:07:21Z",
+    "message": "Implement chunk unload delay config option\n\nFixes https://github.com/PaperMC/Paper/issues/12056\n"
+   },
+   {
+    "sha": "e4eb69b8a189e2167dc04e9e05706cc01e5c4d8b",
+    "time": "2025-06-21T04:10:09Z",
+    "message": "Do not allow ticket level decreases to be processed asynchronously\n\nNote: This cannot happen on the Fabric/NeoForge versions since\nasync ticket level processing is not allowed, but can happen on\nPaper. This change is made here so that Paper can\nremain in sync.\n\nTicket level decreases may be handled asynchronously when the\noff-thread invokes processTicketUpdates() when the main thread\nis running ChunkHolderManager#tick(). This is because the ticket\nupdate is queued during tick(), but not executed (invoking\nprocessTicketUpdates) until after releasing the ticket lock.\nThis creates a small window for an off-thread to invoke\nprocessTicketUpdates() and steal the update.\n\nWhen the update is stolen, the full chunk status update (if any)\nwill be eventually queued to execute via the chunk task queue.\nIf the chunk queue is processed during the server tick at any\npoint other than the ChunkHolderManager tick, then any ticket\nlevel decrease will violate an important invariant in the\nMoonrise chunk system: ticket level decreases only occur during\nChunkHolderManager tick. This invariant exists to make interfacing\nwith the chunk system easier, especially working with off-thread\ncontexts.\n\nThis change is specifically made to work towards fixing\nhttps://github.com/PaperMC/Folia/issues/363\n"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "time": "2025-06-21T05:02:16.004Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "71b0c76861769c207980b86aff700dc3de2dba2a",
+    "time": "2025-06-21T04:54:53Z",
+    "message": "Adds support for vanilla negative explosions (#12705)\n\nFixes #10460"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2025-06-21T06:04:08.902Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3750927a067adfbe97901f0ffbf5a2931d40e8f7",
+    "time": "2025-06-21T05:01:11Z",
+    "message": "[ci skip] Fix PermissionManager#clearPermissions() docs bad wording (#12657)\n\n"
+   },
+   {
+    "sha": "d61a51e81ebe25091b20742b0caa8cc2515b1dbc",
+    "time": "2025-06-21T05:54:29Z",
+    "message": "Add ItemType#getBurnDuration() (#12604)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2025-06-21T06:13:13.706Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "29fc853271347f74d468fabb7daae240bc84f71e",
+    "time": "2025-06-21T05:56:45Z",
+    "message": "Allow empty paths in namespaced keys (#12687)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2025-06-21T11:07:27.824Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "4419afb9c90155d61df9df5cbc00a216cf53c1ba",
+    "time": "2025-06-21T10:58:46Z",
+    "message": "fix: Safely handle nanosecond overflow in ClickCallback (#12686)\n\nIf you are creating a click callback using e.g. ChronoUnit.FOREVER.getDuration() this code will throw an ArithmeticException because toNanos overflows. The only way toNanos throws this exception is if the nanos overflow, so we can just safely cap it here as the max value for a long."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2025-06-21T11:17:44.917Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5652882134eb30c47e61a1a99847c40940b7acc8",
+    "time": "2025-06-21T11:09:44Z",
+    "message": "Add `isProxyEnabled` method to ServerConfiguration (#12664)\n\n"
+   },
+   {
+    "sha": "c0dda0ea147d3de5ba67b3e7aff2c90842f114bb",
+    "time": "2025-06-21T11:10:11Z",
+    "message": "Add `isForceDefaultGameMode` method (#12673)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2025-06-21T11:25:51.837Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e714de636543d61fcd3682705484c8a15f4f3ca6",
+    "time": "2025-06-21T11:16:55Z",
+    "message": "Fix excess slot updates\n\nBy: AJ Ferguson <fergusonjva@gmail.com>\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2025-06-21T18:39:36.673Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6d0821d2b5f42f40c6a18479ad68416c7a508dba",
+    "time": "2025-06-21T15:54:24Z",
+    "message": "[ci skip] Fix docs for Spawner class and cleanup (#12710)\n\n"
+   },
+   {
+    "sha": "cceffe3d985ac6e1580b12bfc04b172a2d543990",
+    "time": "2025-06-21T18:27:46Z",
+    "message": "Release ItemType and BlockType (#12708)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2025-06-21T18:52:29.631Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "186e9e331b51ce359411a0a48f326d99af3348c2",
+    "time": "2025-06-21T18:44:07Z",
+    "message": "Relocate CommandMap#registerServerAliases() call to after lifecycle events have been run (#12601)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2025-06-22T01:54:29.988Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5edcf6ddf6a3c279fce5a4feca58e9679a140aec",
+    "time": "2025-06-22T01:44:07Z",
+    "message": "Cleanup/command dispatching (#12713)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2025-06-22T17:52:50.591Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "803baf0ba697630802f8b7a85666463e6092e6c0",
+    "time": "2025-06-22T17:42:06Z",
+    "message": "Support hidden entities in Waypoints (#12715)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2025-06-23T23:11:17.003Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1814d8b47ad8c174ab5c5b5c22a06ffb7de20ab3",
+    "time": "2025-06-23T21:13:13Z",
+    "message": "build: publish to fill (#12717)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2025-06-24T03:01:13.784Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e454fef40e1e1e7a889327d3371fc7b5ff2b68df",
+    "time": "2025-06-24T02:50:59Z",
+    "message": "Add support for private constructors in plugin main classes (#12652)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2025-06-24T12:28:19.566Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2f083acbedfc895a8fe611a8be4bc5723d84b4e1",
+    "time": "2025-06-24T12:10:19Z",
+    "message": "Ensure player entity schedulers are ticked when they are dead\n\nIf the player dies, then they are removed from the world and\nas a result are not present in the world entity map.\n\nTo guarantee that the player entity scheduler is ticked, we can\ntick all schedulers for players in the server player list, and\nthen skip all players we find in the world entity map.\n\nThis problem is not present on Folia since Folia must guarantee\nthat the player remains in the world.\n"
+   },
+   {
+    "sha": "38c1ddb52abf11c8a72fb91a104e520962d2b53a",
+    "time": "2025-06-24T11:55:58Z",
+    "message": "Add and use FeatureHooks.getAllEntities\n\nThe ServerLevel#getAllEntities function only returns entities which\nare accessible. FeatureHooks#getAllEntities will return all\nentities, whether or not they are accessible.\n\nUse the new hook in the EntityCommand, which allows server admins\nto inspect entities in unloaded chunks.\n\nUse the hook as well for ticking the EntityScheduler. This fixes\nan issue whether unloaded entities did not have their scheduler ticked.\n"
+   },
+   {
+    "sha": "46b4b0b8d5dde6de7c6d5dc8b36eba101c3156d9",
+    "time": "2025-06-24T11:14:24Z",
+    "message": "Improve keepalive ping system\n\nSend more keepalives, record all transactions within the last minute.\nWe send more keepalives so that the latency calculation is more\naccurate. Since we send more keepalives, we track all pending\nkeepalives in case multiple end up in flight.\n\nAdditionally, replace the latency calculation with a true\naverage over the last 5 seconds of keepalive transactions.\n"
+   },
+   {
+    "sha": "d0e808f44c78434fd10b31cf37aac932306f8dd0",
+    "time": "2025-06-24T09:09:39Z",
+    "message": "Move player to correct position in vehicle move packet handler\n\nWe add the change to guarantee that the player position moves\nin-sync with the vehicle's. As a result, it should be teleporting\nthe player using the new position of the vehicle rather than the\nold.\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2025-06-24T14:47:04.865Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "7c90c7c4970b44b8bcaebd1b3f4f124e9757dc3c",
+    "time": "2025-06-24T14:19:33Z",
+    "message": "Optimise EntityScheduler ticking\n\nThe vast majority of the time, there are no tasks scheduled to\nthe EntityScheduler. We can avoid iterating the entire entity list\nby tracking which schedulers have any tasks scheduled.\n"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2025-06-24T15:22:29.568Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "aa6ee44a7ae18c7659d3a2aab897f43675fb459c",
+    "time": "2025-06-24T15:14:29Z",
+    "message": "Re-add global region scheduler tick erroneously removed in last commit\n"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2025-06-24T19:36:35.520Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "d7510efc16a586a732f6718963b555f649181a9b",
+    "time": "2025-06-24T19:26:37Z",
+    "message": "Fix #12722 (#12726)\n\nUse our getRegistryAccess to null check against world"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2025-06-25T18:26:16.570Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "0caf75f8392e4ad4c4c7189d1b1f4922b18133b6",
+    "time": "2025-06-25T18:16:03Z",
+    "message": "Fix #12721 (#12725)\n\n* Fix #12721\n\nTrack when knots are created and only fire the event then\n\n* Use mutable boolean + check if actually spawned"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2025-06-25T19:26:46.239Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "bee287927c5d688570635f3a7ca6b57d298a4382",
+    "time": "2025-06-25T19:16:18Z",
+    "message": "Adventure 4.23.0 (#12690)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "time": "2025-06-25T19:37:14.546Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "692e93a91f48924cc46a908f6f1e097815ed373e",
+    "time": "2025-06-25T19:23:05Z",
+    "message": "Fix MC-299110\n\nWhen converting entity/poi data (SimpleRegionStorage),\nwe need to insert the new data version so that force upgrading\nwill write the data back with the correct version.\n"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2025-06-25T19:58:38.529Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "ea10fa4a7958eb904b4c8f9bfd9f33f0a89013c6",
+    "time": "2025-06-25T19:51:26Z",
+    "message": "Don't mutate the position of Items for MC-4 Fix (#12702)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "time": "2025-06-25T20:17:42.519Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "aa6cd74c037d3607f92deec485e133324b80272a",
+    "time": "2025-06-25T20:09:11Z",
+    "message": "Remove unnecesary item check for ServerboundPlayerActionPacket RELEASE_USE_ITEM (#12668)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2025-06-25T20:23:25.810Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c9e89f49b0ed47899823be6cf95e17035056ac65",
+    "time": "2025-06-25T20:11:18Z",
+    "message": "Expose arrow velocity in EntityShootBowEvent for mobs (#12688)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2025-06-25T20:27:37.765Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "7ec3174a332e4a51868685e2d948533e5335e418",
+    "time": "2025-06-25T20:14:20Z",
+    "message": "Jump out of experimental phase\n"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2025-06-25T20:49:58.008Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4e1a2555be7ff1e6960714ee7fbabc13fa25d4c2",
+    "time": "2025-06-25T20:42:38Z",
+    "message": "Update try catch for command handling\nFixes #12729\n"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2025-06-26T15:08:10.833Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e382e6872ca9613c26697909ebeb7f0f6902614c",
+    "time": "2025-06-26T14:58:05Z",
+    "message": "Fix 0 yield on explosion events\nFixes #12745\n\nThat cooked is mildly cooked and should be fixed differently, e.g. a custom loot context param, but reverting the recent change in this line works for now\n"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2025-06-26T18:54:33.827Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "35b2c6ece4a8e9a2f4b9d3c21dc06d7b94dcc604",
+    "time": "2025-06-26T18:44:29Z",
+    "message": "Use dropped item for stats info (#12747)\n\nWe are already using the dropped stack to determine the type, we\nmight as well also use it for the count, given that plugins can already\nmutate the type, might as well let them mess with the amount."
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2025-06-28T20:15:59.956Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "57c202e01516b653aea9c7e050eaded1448863e5",
+    "time": "2025-06-28T20:05:31Z",
+    "message": "Allow adventure nbt codec to parse all tags\n"
+   },
+   {
+    "sha": "bd79e20c6627faadad184bd2e6dbea31b35d32d0",
+    "time": "2025-06-26T19:17:20Z",
+    "message": "[ci skip] PluginManager#getPlugin and PluginManager#isPluginEnabled are case-insensitive (#12723)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2025-06-30T09:49:31.805Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4d854e66b80dad9898d71a0f0b1f83cd39b97119",
+    "time": "2025-06-30T09:39:07Z",
+    "message": "Disable MC-163962 fix by default\nIt changes restocking behavior pretty drastically compared to Vanilla, keep it as a config option for those that want it\n\nFixes #12761\n"
+   }
+  ]
+ }
+]

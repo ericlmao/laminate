@@ -1,0 +1,451 @@
+[
+ {
+  "id": 22,
+  "time": "2019-12-17T22:39:35.856Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "8e972bf5aa47978a28fc23e64ba400dcf2842f6b",
+    "time": "2019-12-17T22:39:07Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\nbf1fa3e3 Update to Minecraft 1.15.1\n\nCraftBukkit Changes:\n30a1b691 Update to Minecraft 1.15.1\ne2790ae2 Remove outdated build delay.\n\nSpigot Changes:\n2ee05fef Update to Minecraft 1.15.1"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2019-12-18T05:38:07.807Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dfd740cd7ca66b20d46882507fe3a26055af4f14",
+    "time": "2019-12-18T05:37:44Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\nd31f05fb SPIGOT-5462: Cancelling EntitySpawnEvent takes Ender Eye from inventory"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2019-12-19T19:03:31.680Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "539543ca9afc834ff6013925f1d69e30e59e47a2",
+    "time": "2019-12-19T19:03:16Z",
+    "message": "MC-145656 Fix Follow Range Initial Target (#2778)"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2019-12-19T19:18:01.724Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "26dfbc8046912e53f899a172fccb171ff6c46487",
+    "time": "2019-12-19T19:17:36Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n3aa8286b SPIGOT-794: Add boats to EntityPlaceEvent\nc36d90a6 SPIGOT-5464: Add BEEHIVE SpawnReason for when a bee leaves a beehive\n\nCraftBukkit Changes:\n90ef74ef SPIGOT-794: Add boats to EntityPlaceEvent\nfb7abcb3 SPIGOT-5466: Bees still get angry even if damage event cancelled\n4499fec5 SPIGOT-5464: Add BEEHIVE SpawnReason for when a bee leaves a beehive"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2019-12-22T02:28:48.275Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3f5564f1bcc7058b16865a1a74ed4aade513c931",
+    "time": "2019-12-22T02:28:35Z",
+    "message": "Port Optimize-Hoppers.patch to 1.15 (#2765)\n\n* port patch\n\n* fix hoppers eating items"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2019-12-23T02:51:37.881Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f8fd607e04c42261cb5b79769c751b523b21b93a",
+    "time": "2019-12-23T02:37:47Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\nbbfd13dd Hyperlink 'Events' in raid event package documentation\nb2095bed SPIGOT-5413: Add TrustedPlayer API for foxes\n1bf1f3f4 Block trace methods do not require hash sets\nabf0cfdc Javadoc improvements per checkstyle\nc4a2b425 Add TimeSkipEvent\n\nCraftBukkit Changes:\n817116de SPIGOT-5413: Add TrustedPlayer API for foxes\n062680a8 SPIGOT-5467: Calm down bees that cannot exit hive\n75fac431 SPIGOT-5472: Spurious warning when using clone command on tile entities\n85106731 SPIGOT-5471: Allow empty title/author for books\n2d9db47f Add TimeSkipEvent\n384225c2 Add thread name to TerminalConsoleWriterThread\n\nSpigot Changes:\n05bb8bcf Postpone stopping the watchdog until the server is completely stopped\n18e2b9be Add package-info.java for Spigot APIs"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2019-12-24T00:42:17.325Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c32f8e132c843b92c3d287f24f68af78dc6ed4e8",
+    "time": "2019-12-24T00:36:24Z",
+    "message": "PlayerDeathEvent#shouldDropExperience"
+   },
+   {
+    "sha": "05ecc314d2acc226b5f596b6dcb47d4228d4eb23",
+    "time": "2019-12-23T03:59:27Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n8073dbec SPIGOT-5474: Just ignore bugged fireball data"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2019-12-24T00:47:52.343Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9205b75c86c5bd52af5ac642de1326c8572909a6",
+    "time": "2019-12-24T00:47:27Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n297ff400 SPIGOT-5467: Don't play sound or increase honey level if bee leaving hive is cancelled\n7d677e7b SPIGOT-5476: Fix trading empty items"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2019-12-27T03:20:36.903Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4ed5ab7c792586ef022528322f09967d734f60a3",
+    "time": "2019-12-27T03:18:27Z",
+    "message": "Update upstream CB/S\n\n--- work/CraftBukkit\nSubmodule work/CraftBukkit 297ff400..83af86db:\n  > SPIGOT-5457: Downgrade 'Mismatch in destroy block pos' message to debug\n  > SPIGOT-5481: PlayerBedLeaveEvent returns wrong bed location\n  > SPIGOT-5482: Structure Block setUsageMode encounters NullpointerException\n  > SPIGOT-5426: isSimilar for player heads fails\n  > SPIGOT-5478: XP not dropping when a player dies\n\n--- work/Spigot\nSubmodule work/Spigot 05bb8bcf..492a7792:\n  > Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2019-12-27T03:28:31.931Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "92933b162cb92d64ecb9d99ba82f0654a3128beb",
+    "time": "2019-12-27T03:28:02Z",
+    "message": "Fix double dropping xp now that Spigot fixed it"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2019-12-30T12:50:24.226Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "75301414686d66d7ff86381ce62b9e8b712ca436",
+    "time": "2019-12-30T12:49:48Z",
+    "message": "remove burtned TNT blocks (Fixes #2808)"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "time": "2020-01-01T23:45:40.271Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b74fe8ea113f37f056f160717986c22c480c1e58",
+    "time": "2020-01-01T23:44:53Z",
+    "message": "Update upstream B/CB\n\n--- work/Bukkit\nSubmodule work/Bukkit bbfd13dd..72e3dfd4:\n  > SPIGOT-5486: Raider CanJoinRaid\n\n--- work/CraftBukkit\nSubmodule work/CraftBukkit 83af86db..731e819c:\n  > SPIGOT-5486: Raider CanJoinRaid\n  > SPIGOT-5487: Increase outdated build delay"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "time": "2020-01-05T23:10:07.625Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bd1e1ad1aab0b79f62f05aaf6622cfb0dbb5976f",
+    "time": "2020-01-05T23:08:18Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n5d4de46e Fix checkstyle.xml formatting\nadf331f1 SPIGOT-5496: API to create and manipulate hardcore worlds\n\nCraftBukkit Changes:\nc727dc2a Fix checkstyle.xml formatting\ne7202cd4 SPIGOT-5496: API to create and manipulate hardcore worlds\n9820cd2d MC-151364, SPIGOT-5494: Feeding dolphin hangs if generate-structures=false"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "time": "2020-01-07T22:06:26.080Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5888f2bb792fd723af5a1440caa0ad936e76ecd1",
+    "time": "2020-01-07T22:05:48Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n34f6e645 Add example to WorldCreator.generatorSettings documentation.\n\nCraftBukkit Changes:\nb98e2def SPIGOT-5502: Fix command block successcount being set to return value rather than actual count\n2fd79645 SPIGOT-5500: Lectern cannot be replaced using /setblock and other commands"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "time": "2020-01-10T01:28:44.923Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9aeba7c95ad118f70cf74fd5285c59f61d1477fb",
+    "time": "2020-01-10T01:28:29Z",
+    "message": "Prevent bees loading chunks checking hive position (#2828)"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "time": "2020-01-10T01:42:49.968Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "db3af11cea1a58ac9e8a4836d5938a65df2ee2b1",
+    "time": "2020-01-10T01:42:33Z",
+    "message": "Fix race condition with regionfile being closed right after getting one (#2812)\n\nOccurs when 1 thread retrieves a regionfile, and then the\nregionfile is closed due to it being thrown out of cache."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "time": "2020-01-10T03:11:35.303Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4151617d29aa88afe3696dfa091bc72cee004a1a",
+    "time": "2020-01-10T03:11:19Z",
+    "message": "Update no chunk loads for hoppers and double chests patch (#2777)"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "time": "2020-01-10T03:26:05.351Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2f527126772b5781120e063021ab5492a779c78e",
+    "time": "2020-01-10T03:25:27Z",
+    "message": "Update upstream CB\n\n--- work/CraftBukkit\nSubmodule work/CraftBukkit b98e2def..99cf10e4:\n  > SPIGOT-5504: cancelling InventoryMoveItemEvent on composter doesn't properly cancel\n  > SPIGOT-5506: CustomChunkGenerator is processing Phantoms in the Nether and The End"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "time": "2020-01-10T18:07:48.138Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f5569fd3d8a458c276e376016e2bcda1613e5d1d",
+    "time": "2020-01-10T18:07:29Z",
+    "message": "Fix SkullMeta.setPlayerProfile() (#2833)"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "time": "2020-01-11T13:34:26.572Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c1f57657eec169c0ad592339cd42fdaa189d5d40",
+    "time": "2020-01-11T13:34:00Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\nd208733e SPIGOT-5509: Sleeping player does not eject bed when teleported"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "time": "2020-01-12T06:32:59.820Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4237539e5877dcc0a59f66a56b002fb17b6ff85e",
+    "time": "2020-01-12T06:32:44Z",
+    "message": "Guard against serializing mismatching chunk coordinate (#2844)\n\nShould help if something dumb happens"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "time": "2020-01-12T06:36:44.832Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d94d6a2970674fe5628f87044e72050ed3327624",
+    "time": "2020-01-12T06:36:31Z",
+    "message": "Optimise IEntityAccess#getPlayerByUUID (#2842)\n\nUse the world entity map instead of iterating over all players"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "time": "2020-01-12T21:06:23.141Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "654a1316207fce9e1887df34e94c75b0f6afe898",
+    "time": "2020-01-12T21:06:05Z",
+    "message": "Add more chunk debug to watchdog (#2851)\n\nprint chunk holder status, useful for indicating what steps the\nserver has gone through after loading chunks from disk\n\nAlso rebuild patches (cat...)"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "time": "2020-01-13T22:39:38.751Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bd0337b7a9e134c6da5a35e84c732a2feff30d11",
+    "time": "2020-01-13T22:36:41Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit/Spigot)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n7dd1cfcd PortalEvent additions\n\nCraftBukkit Changes:\ne8cb2f51 SPIGOT-5252: Nether portal fixes and additions\nfde78ef3 SPIGOT-5477: Server not shutting down\n\nSpigot Changes:\n037559e7 Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "time": "2020-01-14T09:16:40.642Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1d5bd44d1322ff20bf8c2cb8f44fef86a462915f",
+    "time": "2020-01-14T09:14:12Z",
+    "message": "Fix entity teleportation exceptions"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "time": "2020-01-14T21:49:02.919Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0f795c3e8ab6174c41de4848882fa5bf28cbd5ec",
+    "time": "2020-01-14T21:43:50Z",
+    "message": "Updated Upstream (CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nCraftBukkit Changes:\n01334e7d #616: Fix exception on entity portal teleport attempt"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "time": "2020-01-15T00:16:18.354Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5dc6bd450e00491b857994ba5d8da9ec8e8cbb8c",
+    "time": "2020-01-15T00:16:04Z",
+    "message": "Optimize call to getFluid for explosions (#2859)\n\nSigned-off-by: BrodyBeckwith <brody@beckwith.dev>"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "time": "2020-01-17T02:08:07.919Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "701114058cf52477ec8b88ad2fe6035237e4fb08",
+    "time": "2020-01-17T02:07:50Z",
+    "message": "Fix dupe with Eigencraft redstone implementation (#2864)"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "time": "2020-01-18T17:28:50.148Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "dd8b8df0cab3ca02709b4f1122d0ac022820749e",
+    "time": "2020-01-18T17:28:32Z",
+    "message": "Ensure portal search radius is used when teleporting players (#2877)\n\nAlso add the create search radius mojang recently introduced\nto config"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "time": "2020-01-18T17:32:18.188Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c2954557e7cc3b2c20322cf186d769d52066b1f3",
+    "time": "2020-01-18T17:31:05Z",
+    "message": "Fix last firework in stack not having effects when dispensed - #2871 (#2876)\n\nCB used the resulting item in the dispenser rather than the item\ndispensed. The resulting item would have size == 0 and therefore\nbe convertered to air, hence why the effects disappeared."
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "time": "2020-01-18T17:50:40.200Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f177f878a8841e3a30455c83cfe7281ea0c4407e",
+    "time": "2020-01-18T17:50:23Z",
+    "message": "Full chunk debug on incremental watchdog (#2868)"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "time": "2020-01-18T17:54:50.214Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3d51966885cacec6c2194613a2478ed9c5aecd39",
+    "time": "2020-01-18T17:54:33Z",
+    "message": "Prevent sync chunk loads when villagers try to find beds (#2855)"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "time": "2020-01-18T19:09:05.155Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f63cfe000cb9a9c48df8d33749903b38c036f6c3",
+    "time": "2020-01-18T19:08:45Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\na721c4ff Revert \"SPIGOT-5515: Add basic validation against creating non-item itemstacks\"\n98369302 SPIGOT-5516: Correct EnchantmentTarget values\na11aad21 SPIGOT-5515: Add basic validation against creating non-item itemstacks\n\nCraftBukkit Changes:\n752cf95e SPIGOT-5510: VehicleBlockCollisionEvent returns the wrong block\nec4b2b5e SPIGOT-5516: Correct EnchantmentTarget values"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "time": "2020-01-19T02:10:19.635Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "617f6033e79993800a088fe32c4d5103fbbdc099",
+    "time": "2020-01-19T02:10:06Z",
+    "message": "Add effect to block break naturally (#2819)"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "time": "2020-01-20T15:55:12.180Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "35472de2bce22213bf6fb1fa90058be160f0d4b7",
+    "time": "2020-01-20T15:54:57Z",
+    "message": "Port activation range improvement patch (#2763)"
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "time": "2020-01-20T16:01:10.786Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "86a4b7520009318a8acae85d6ab11610d8d66c7e",
+    "time": "2020-01-20T15:57:12Z",
+    "message": "Fix items not falling correctly (Resolves #2835) (#2872)"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "time": "2020-01-21T15:13:26.470Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d4ae43fc008221c475f9938ade5ded3ea0b2badc",
+    "time": "2020-01-21T15:12:47Z",
+    "message": "Updated Upstream (Bukkit/CraftBukkit)\n\nUpstream has released updates that appears to apply and compile correctly.\nThis update has not been tested by PaperMC and as with ANY update, please do your own testing\n\nBukkit Changes:\n58d299a5 Clarify that TotalExperience (XpTotal) is not displayed anywhere\n3342ab1e #460: Add Player#sendExperienceChange\nacc05b40 SPIGOT-5525: saveResource saves files from server jars\n\nCraftBukkit Changes:\n5c6b0dc6 SPIGOT-5526: Call EntityChangeBlockEvent for bees triggering crop growth\nb91ce119 #601: Implement Player#sendExperienceChange\n661bebc6 Remove outdated build delay."
+   }
+  ]
+ }
+]

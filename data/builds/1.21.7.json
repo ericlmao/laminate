@@ -1,0 +1,378 @@
+[
+ {
+  "id": 2,
+  "time": "2025-06-30T14:42:33.889Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4045339e4c96f391c3d9832d84f8011837e8f85c",
+    "time": "2025-06-30T14:16:56Z",
+    "message": "1.21.7\n"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "time": "2025-06-30T15:38:36.928Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4c47c76ecf0530b22586bc4c639257c4dd11cfac",
+    "time": "2025-06-30T15:28:22Z",
+    "message": "Update DataConverter constants for 1.21.7\n\nhttps://github.com/PaperMC/DataConverter/commit/04b08a102a3d2473420edceed05420b5ccb3b771\n"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "time": "2025-06-30T15:42:06.296Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9686f8b34d552ca65da663d2e39454e469cda765",
+    "time": "2025-06-30T15:31:40Z",
+    "message": "Enable obfuscation mappings for 1.21.7 (#12770)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "time": "2025-06-30T17:42:40.284Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4cdcf00dca124dc8b28ed95928cf1c0465ab4d8d",
+    "time": "2025-06-30T17:27:30Z",
+    "message": "Only namespaced reload (#12773)\n\n"
+   },
+   {
+    "sha": "723510f9aa1394093cedb770cf6ffbe573828b21",
+    "time": "2025-06-30T17:27:20Z",
+    "message": "Make warning of PlayerLoginEvent use unique plugin names (#12772)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "time": "2025-06-30T17:46:51.053Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "00e79dfb22a92b33516663da221a3362a2c122ba",
+    "time": "2025-06-30T17:32:05Z",
+    "message": "Fix wrong size in InventoryType#PLAYER (#12758)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "time": "2025-06-30T18:07:02.198Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6e021c82726ae12ad95aacc23232c32ca758fcec",
+    "time": "2025-06-30T17:33:40Z",
+    "message": "Fix CraftContainer#getNotchInventoryType detection of player inventory (#12751)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "time": "2025-06-30T19:44:32.232Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "5661fbbab951899b7d1d46f70a0c567c6a429549",
+    "time": "2025-06-30T19:33:02Z",
+    "message": "Add registry builder for Instrument (#12682)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2025-07-01T13:50:53.237Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6ea679eb07209eecdd14a14c480e72bbecc87444",
+    "time": "2025-07-01T13:40:50Z",
+    "message": "Allow listening to plugin messages during configuration phase (#12775)\n\n"
+   },
+   {
+    "sha": "51d28af8fa2c60464e2f5c84810c1744be164f00",
+    "time": "2025-07-01T02:17:27Z",
+    "message": "[ci skip] Typo in CartographyInventory (#12777)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2025-07-01T19:55:21.196Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3fec37a9c1465f4c0ff586aebec5a8420e1c60ee",
+    "time": "2025-07-01T19:44:24Z",
+    "message": "Move the double call into the dispatch method\nAt some point later,\n"
+   },
+   {
+    "sha": "c3be00f0ec56316e3d60730010de08e6f02a6d1a",
+    "time": "2025-07-01T19:09:44Z",
+    "message": "Always call plugin message dispatch on PlayerConnection\n"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2025-07-01T19:58:02.732Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "108255cbbbf58a1197db5332f159f6f4426be2b0",
+    "time": "2025-07-01T19:47:37Z",
+    "message": "Reduce PlayerLoginEvent alt behavior nag for now (#12782)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "time": "2025-07-01T20:31:35.331Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2141ca5273113c71593d5f00a5c93dc9d2d841c5",
+    "time": "2025-07-01T20:24:38Z",
+    "message": "Port plugins command to brigadier (#12632)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "time": "2025-07-01T22:54:34.560Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "0cadaefc094c1d25eb19332cfebc02f9b5885c4a",
+    "time": "2025-07-01T22:44:17Z",
+    "message": "Fix quitmessage nullability issues (#12783)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "time": "2025-07-03T19:50:32.678Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6e598f852727aeb061a446e2319b8fb3a35f7609",
+    "time": "2025-07-03T19:40:19Z",
+    "message": "Fix incorrect createPath overload arguments, fixes #12043 (#12794)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: Shane Freeder <theboyetronic@gmail.com>"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "time": "2025-07-06T19:00:02.530Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "b4466ec981d104c4756d1a3b90c2ee0d6ce4e6bd",
+    "time": "2025-07-06T18:49:43Z",
+    "message": "Dialog API (#12671)\n\n"
+   },
+   {
+    "sha": "f7d5a0a01723a6dd86473c26e46cf54ece39b0f5",
+    "time": "2025-07-04T20:12:45Z",
+    "message": "[ci skip] Add remote build cache configuration through Gradle properties (#12797)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "time": "2025-07-11T15:54:51.638Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a9399451481e3f8b376484e63909ff6c274f03db",
+    "time": "2025-07-06T19:59:50Z",
+    "message": "Fixup sendAllDataToRemote calls\nReduces unnecessary item copies by a lot\n"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "time": "2025-07-12T01:15:58.340Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "40764534a2ecb8cd479e278f3ec83ef0265b8fed",
+    "time": "2025-07-12T01:05:07Z",
+    "message": "Specify the class loader when loading services (#12829)\n\n"
+   },
+   {
+    "sha": "cb47e018232734ce465666d464d046e8e92a3320",
+    "time": "2025-07-11T20:24:20Z",
+    "message": "Remove more dead code, fix pre-existing desync when cancelling and closing container\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2025-07-12T01:18:21.148Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1bf6364b97de3202348df8b3c0c522cc54be5bbb",
+    "time": "2025-07-12T01:07:23Z",
+    "message": "Update Mache for horse decompile fix\n"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2025-07-12T09:25:47.997Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "76fb5060c1f02993d4448cae3b19116ae4f0b053",
+    "time": "2025-07-12T09:15:48Z",
+    "message": "Add vanilla error message to precondition for DialogBaseImpl (#12831)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2025-07-12T15:52:14.172Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fcfc6c3fe8d6a037bf3f6ae4fc098c1d196c42aa",
+    "time": "2025-07-12T15:41:21Z",
+    "message": "Expose HexColor argument type (#12833)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2025-07-12T15:54:38.919Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "4000fcc3d76dba10176dbfdb66e347fab1626124",
+    "time": "2025-07-12T15:43:49Z",
+    "message": "Fix typo in PluginBootstrap javadocs (#12821)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2025-07-12T16:08:00.353Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "ba7c9826050d8d0c492eb85219c645de49b88b84",
+    "time": "2025-07-12T16:01:09Z",
+    "message": "Add missing Range annotations to dialog types\n\nCloses #12825\n"
+   },
+   {
+    "sha": "25d358cf01c23817e30ebb46d10c47c867a55b78",
+    "time": "2025-07-12T15:44:23Z",
+    "message": "[ci skip] javadoc: Fix grammatical error for getState (#12817)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2025-07-12T19:14:02.360Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "533d93c758e248207a5f0134ed51b83e0b07f472",
+    "time": "2025-07-12T19:03:48Z",
+    "message": "Don't consume anchor charge if loc changes (#12835)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "time": "2025-07-14T16:06:54.565Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d9b5003fa1eaf2306acc953d50e0fd0f254fa64b",
+    "time": "2025-07-14T15:56:44Z",
+    "message": "Dried Ghast events and Happy Ghast spawn reason (#12788)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "time": "2025-07-14T21:14:38.309Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "94d60e15b330d22f232194aec618746407ecac41",
+    "time": "2025-07-14T21:04:02Z",
+    "message": "Copy thrown pearls list for removal (#12840)\n\n"
+   },
+   {
+    "sha": "bda84069b4bd97f08255ea0206313113654264e4",
+    "time": "2025-07-14T15:57:12Z",
+    "message": "[ci skip] fix typo in AttributeInstance (#12843)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2025-07-16T00:19:42.728Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "21fb54246e5cb0492076d4ef608a4e41ab312a48",
+    "time": "2025-07-16T00:09:06Z",
+    "message": "Do not write fall_distance tag unless it already existed before\n\nIt looks like BaseSpawner will not run natural spawn finalization\nunless the entire data tag only contains the ID.\n\nThis only fixes converting old data, we need a fix for already\nconverted data.\n"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "time": "2025-07-16T17:43:46.601Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "04f95191f13c3c721f43e6aa06fc8b51a3952699",
+    "time": "2025-07-16T17:32:24Z",
+    "message": "Fix spawners converted from 1.21.4 not running finalisation logic\n\nDataConverter incorrectly placed a fall_distance value with 0.0\nif the entity did not have a FallDistance entry. This results in the\nentity spawn data having 2 entries, which prevents finalisation\nlogic from running.\n\nWe can fix this by removing the fall_distance entry if it is 0.0.\n\nIn 1.21.8 there will be a proper fix for this and the patch can be\ndropped.\n"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "time": "2025-07-16T20:02:21.160Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a6e0c08fdfbf506673bbc0566227a2a3051e57f9",
+    "time": "2025-07-16T19:52:05Z",
+    "message": "Add getRotation to Location (#12799)\n\n"
+   },
+   {
+    "sha": "22d80a3b3bbce4e91f7ace6df5fdc7b984f19297",
+    "time": "2025-07-16T18:00:29Z",
+    "message": "[ci skip] Update Gradle wrapper and Fill plugin (#12846)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "time": "2025-07-16T20:11:08.497Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "e792779dd8d8ba06d6448ca34bdd98da1daed481",
+    "time": "2025-07-16T20:00:54Z",
+    "message": "Allow AreaEffectCloud#setColor to reset color for null (#12760)\n\n"
+   }
+  ]
+ }
+]

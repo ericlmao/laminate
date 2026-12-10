@@ -1,0 +1,916 @@
+{
+ "from": "1.20",
+ "to": "1.20.1",
+ "fromArtifact": "1.20-R0.1-20230613.000034-20",
+ "toArtifact": "1.20.1-R0.1-20230921.165944-178",
+ "stats": {
+  "classesAdded": 22,
+  "classesRemoved": 0,
+  "classesChanged": 62,
+  "membersAdded": 151,
+  "membersRemoved": 17,
+  "deprecations": 88,
+  "breaking": 5
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.event.player.PlayerUseUnknownEntityEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, int, boolean, org.bukkit.inventory.EquipmentSlot, org.bukkit.util.Vector)",
+    "getClickedRelativePosition(): org.bukkit.util.Vector"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, int, boolean, org.bukkit.inventory.EquipmentSlot)"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.loottable.LootableInventory",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "canPlayerLoot(java.util.UUID): boolean"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerFailMoveEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 10
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerFailMoveEvent$FailReason",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerOpenSignEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerOpenSignEvent$Cause",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerPickItemEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerTrackEntityEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "isCancelled(): boolean",
+    "setCancelled(boolean)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.server.WhitelistStateUpdateEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.event.server.WhitelistStateUpdateEvent$WhitelistStatus",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.scheduler.AsyncScheduler",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.scheduler.EntityScheduler",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.scheduler.GlobalRegionScheduler",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.scheduler.RegionScheduler",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.scheduler.ScheduledTask",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.scheduler.ScheduledTask$CancelledState",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 8
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.scheduler.ScheduledTask$ExecutionState",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.ban.IpBanList",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.ban.ProfileBanList",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.BanEntry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_GENERIC_TEMPLATE_CHANGED"
+   ],
+   "added": [
+    "getBanTarget(): java.lang.Object",
+    "remove()"
+   ],
+   "deprecated": [
+    "getTarget(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.BanList",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_GENERIC_TEMPLATE_CHANGED"
+   ],
+   "added": [
+    "addBan(java.lang.Object, java.lang.String, java.time.Duration, java.lang.String): org.bukkit.BanEntry",
+    "addBan(java.lang.Object, java.lang.String, java.time.Instant, java.lang.String): org.bukkit.BanEntry",
+    "addBan(java.lang.Object, java.lang.String, java.util.Date, java.lang.String): org.bukkit.BanEntry",
+    "getBanEntry(java.lang.Object): org.bukkit.BanEntry",
+    "getEntries(): java.util.Set",
+    "isBanned(java.lang.Object): boolean",
+    "pardon(java.lang.Object)"
+   ],
+   "deprecated": [
+    "addBan(java.lang.String, java.lang.String, java.util.Date, java.lang.String): org.bukkit.BanEntry",
+    "getBanEntries(): java.util.Set",
+    "getBanEntry(java.lang.String): org.bukkit.BanEntry",
+    "isBanned(java.lang.String): boolean",
+    "pardon(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.BanList$Type",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "PROFILE: org.bukkit.BanList$Type"
+   ],
+   "deprecated": [
+    "NAME: org.bukkit.BanList$Type"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Barrel",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getDestroySpeed(org.bukkit.inventory.ItemStack, boolean): float (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.ChiseledBookshelf",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSlot(org.bukkit.util.Vector): int"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.BlockData",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "createBlockState(): org.bukkit.block.BlockState",
+    "getDestroySpeed(org.bukkit.inventory.ItemStack): float",
+    "getDestroySpeed(org.bukkit.inventory.ItemStack, boolean): float"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.DecoratedPot",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSherd(org.bukkit.block.DecoratedPot$Side): org.bukkit.Material",
+    "getSherds(): java.util.Map",
+    "setSherd(org.bukkit.block.DecoratedPot$Side, org.bukkit.Material)"
+   ],
+   "deprecated": [
+    "getShards(): java.util.List"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.DecoratedPot$Side",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.block.SculkCatalyst",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "bloom(io.papermc.paper.math.Position, int)",
+    "bloom(org.bukkit.block.Block, int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.SculkShrieker",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "tryShriek(org.bukkit.entity.Player)"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Sign",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getInteractableSideFor(double, double): org.bukkit.block.sign.Side",
+    "getInteractableSideFor(io.papermc.paper.math.Position): org.bukkit.block.sign.Side",
+    "getInteractableSideFor(org.bukkit.entity.Entity): org.bukkit.block.sign.Side"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.sign.SignSide",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "getLine(int): java.lang.String",
+    "getLines(): java.lang.String[]",
+    "setLine(int, java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.boss.DragonBattle",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getGatewayCount(): int",
+    "getHealingCrystals(): java.util.List",
+    "getRespawnCrystals(): java.util.List",
+    "initiateRespawn(java.util.Collection): boolean",
+    "spawnNewGateway(): boolean",
+    "spawnNewGateway(io.papermc.paper.math.Position)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "addRecipe(org.bukkit.inventory.Recipe, boolean): boolean",
+    "banIP(java.net.InetAddress)",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.StructureType, org.bukkit.map.MapCursor$Type): org.bukkit.inventory.ItemStack",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.StructureType, org.bukkit.map.MapCursor$Type, int, boolean): org.bukkit.inventory.ItemStack",
+    "getAsyncScheduler(): io.papermc.paper.threadedregions.scheduler.AsyncScheduler",
+    "getGlobalRegionScheduler(): io.papermc.paper.threadedregions.scheduler.GlobalRegionScheduler",
+    "getRegionScheduler(): io.papermc.paper.threadedregions.scheduler.RegionScheduler",
+    "isOwnedByCurrentRegion(org.bukkit.Location): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.Location, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, int, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, int, int, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, io.papermc.paper.math.Position): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, io.papermc.paper.math.Position, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.block.Block): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.entity.Entity): boolean",
+    "removeRecipe(org.bukkit.NamespacedKey, boolean): boolean",
+    "unbanIP(java.net.InetAddress)",
+    "updateRecipes()",
+    "updateResources()"
+   ],
+   "deprecated": [
+    "banIP(java.lang.String)",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.StructureType): org.bukkit.inventory.ItemStack",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.StructureType, int, boolean): org.bukkit.inventory.ItemStack",
+    "unbanIP(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.command.CommandSender",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "sendRichMessage(java.lang.String, net.kyori.adventure.text.minimessage.tag.resolver.TagResolver[])"
+   ]
+  },
+  {
+   "name": "org.bukkit.command.RemoteConsoleCommandSender",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getAddress(): java.net.SocketAddress"
+   ]
+  },
+  {
+   "name": "org.bukkit.Effect",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "PARTICLES_AND_SOUND_BRUSH_BLOCK_COMPLETE: org.bukkit.Effect",
+    "PARTICLES_EGG_CRACK: org.bukkit.Effect",
+    "PARTICLES_SCULK_CHARGE: org.bukkit.Effect",
+    "PARTICLES_SCULK_SHRIEK: org.bukkit.Effect",
+    "SOUND_STOP_JUKEBOX_SONG: org.bukkit.Effect",
+    "isApplicable(java.lang.Object): boolean"
+   ],
+   "deprecated": [
+    "getType(): org.bukkit.Effect$Type"
+   ]
+  },
+  {
+   "name": "org.bukkit.Effect$Type",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": true
+  },
+  {
+   "name": "org.bukkit.entity.AreaEffectCloud",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getOwnerUniqueId(): java.util.UUID",
+    "setOwnerUniqueId(java.util.UUID)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Boat$Status",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "NOT_IN_WORLD: org.bukkit.entity.Boat$Status"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Enderman",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "teleport(): boolean",
+    "teleportTowards(org.bukkit.entity.Entity): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Entity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getPitch(): float",
+    "getScheduler(): io.papermc.paper.threadedregions.scheduler.EntityScheduler",
+    "getScoreboardEntryName(): java.lang.String",
+    "getX(): double",
+    "getY(): double",
+    "getYaw(): float",
+    "getZ(): double",
+    "hasFixedPose(): boolean",
+    "setPose(org.bukkit.entity.Pose)",
+    "setPose(org.bukkit.entity.Pose, boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.FallingBlock",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getCancelDrop(): boolean",
+    "setCancelDrop(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LightningStrike",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "spigot(): org.bukkit.entity.LightningStrike$Spigot"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LightningStrike$Spigot",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "isSilent(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "clearActivePotionEffects(): boolean",
+    "getNoActionTicks(): int",
+    "playHurtAnimation(float)",
+    "setNoActionTicks(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Piglin",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isDancing(): boolean",
+    "setDancing(boolean)",
+    "setDancing(long)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ban(java.lang.String, java.time.Duration, java.lang.String, boolean): org.bukkit.BanEntry",
+    "ban(java.lang.String, java.time.Instant, java.lang.String, boolean): org.bukkit.BanEntry",
+    "ban(java.lang.String, java.util.Date, java.lang.String, boolean): org.bukkit.BanEntry",
+    "banIp(java.lang.String, java.time.Duration, java.lang.String, boolean): org.bukkit.BanEntry",
+    "banIp(java.lang.String, java.time.Instant, java.lang.String, boolean): org.bukkit.BanEntry",
+    "banIp(java.lang.String, java.util.Date, java.lang.String, boolean): org.bukkit.BanEntry",
+    "isListed(org.bukkit.entity.Player): boolean",
+    "listPlayer(org.bukkit.entity.Player): boolean",
+    "sendBlockUpdate(org.bukkit.Location, org.bukkit.block.TileState)",
+    "unlistPlayer(org.bukkit.entity.Player): boolean"
+   ],
+   "deprecated": [
+    "addAdditionalChatCompletions(java.util.Collection)",
+    "removeAdditionalChatCompletions(java.util.Collection)",
+    "sendSignChange(org.bukkit.Location, java.util.List)",
+    "sendSignChange(org.bukkit.Location, java.util.List, boolean)",
+    "sendSignChange(org.bukkit.Location, java.util.List, org.bukkit.DyeColor)",
+    "sendSignChange(org.bukkit.Location, java.util.List, org.bukkit.DyeColor, boolean)",
+    "setResourcePack(java.lang.String, byte[])"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Raider",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getRaid(): org.bukkit.Raid",
+    "getTicksOutsideRaid(): int",
+    "getWave(): int",
+    "setRaid(org.bukkit.Raid)",
+    "setTicksOutsideRaid(int)",
+    "setWave(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Trident",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getDamage(): double",
+    "setDamage(double)"
+   ]
+  },
+  {
+   "name": "org.bukkit.EntityEffect",
+   "status": "UNCHANGED",
+   "kind": "enum",
+   "deprecated": [
+    "HURT: org.bukkit.EntityEffect"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.BlockCanBuildEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.block.Block, org.bukkit.entity.Player, org.bukkit.block.data.BlockData, boolean, org.bukkit.inventory.EquipmentSlot)",
+    "getHand(): org.bukkit.inventory.EquipmentSlot"
+   ],
+   "deprecated": [
+    "<init>(org.bukkit.block.Block, org.bukkit.entity.Player, org.bukkit.block.data.BlockData, boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.BlockDamageEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, org.bukkit.block.BlockFace, org.bukkit.inventory.ItemStack, boolean)",
+    "getBlockFace(): org.bukkit.block.BlockFace"
+   ],
+   "deprecated": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, org.bukkit.inventory.ItemStack, boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.BlockExplodeEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "<init>(org.bukkit.block.Block, java.util.List, float)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.SculkBloomEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityBreakDoorEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.LivingEntity, org.bukkit.block.Block, org.bukkit.block.data.BlockData)"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.LivingEntity, org.bukkit.block.Block)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityDamageByBlockEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.block.Block, org.bukkit.entity.Entity, org.bukkit.event.entity.EntityDamageEvent$DamageCause, double, org.bukkit.block.BlockState)",
+    "<init>(org.bukkit.block.Block, org.bukkit.entity.Entity, org.bukkit.event.entity.EntityDamageEvent$DamageCause, java.util.Map, java.util.Map, org.bukkit.block.BlockState)",
+    "getDamagerBlockState(): org.bukkit.block.BlockState"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.ClickType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "isMouseClick(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.InventoryOpenEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "titleOverride(): net.kyori.adventure.text.Component",
+    "titleOverride(net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerBedLeaveEvent",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "setSpawnLocation(boolean) [for removal]",
+    "shouldSetSpawnLocation(): boolean [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerInteractEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.event.block.Action, org.bukkit.inventory.ItemStack, org.bukkit.block.Block, org.bukkit.block.BlockFace, org.bukkit.inventory.EquipmentSlot, org.bukkit.util.Vector)",
+    "getClickedPosition(): org.bukkit.util.Vector"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.event.block.Action, org.bukkit.inventory.ItemStack, org.bukkit.block.Block, org.bukkit.block.BlockFace, org.bukkit.inventory.EquipmentSlot, org.bukkit.Location)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerRecipeBookClickEvent",
+   "status": "NEW",
+   "kind": "class",
+   "deprecated": "for-removal",
+   "members": 8
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerSignOpenEvent",
+   "status": "NEW",
+   "kind": "class",
+   "deprecated": "for-removal",
+   "members": 8
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerSignOpenEvent$Cause",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerTeleportEvent$TeleportCause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "EXIT_BED: org.bukkit.event.player.PlayerTeleportEvent$TeleportCause"
+   ]
+  },
+  {
+   "name": "org.bukkit.GameEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT"
+   ],
+   "added": [
+    "<init>()"
+   ],
+   "removed": [
+    "getKey(): org.bukkit.NamespacedKey"
+   ],
+   "deprecated": [
+    "getByKey(org.bukkit.NamespacedKey): org.bukkit.GameEvent",
+    "values(): java.util.Collection"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.CraftingRecipe",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.inventory.ItemFactory",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getSpawnEgg(org.bukkit.entity.EntityType): org.bukkit.Material (return org.bukkit.inventory.ItemStack → org.bukkit.Material)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ItemStack",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "empty(): org.bukkit.inventory.ItemStack",
+    "isEmpty(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.MerchantRecipe",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.inventory.MerchantRecipe)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ShapedRecipe",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getCategory(): org.bukkit.inventory.recipe.CraftingBookCategory",
+    "getGroup(): java.lang.String",
+    "getKey(): org.bukkit.NamespacedKey",
+    "getResult(): org.bukkit.inventory.ItemStack",
+    "setCategory(org.bukkit.inventory.recipe.CraftingBookCategory)",
+    "setGroup(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.ShapelessRecipe",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "getCategory(): org.bukkit.inventory.recipe.CraftingBookCategory",
+    "getGroup(): java.lang.String",
+    "getKey(): org.bukkit.NamespacedKey",
+    "getResult(): org.bukkit.inventory.ItemStack",
+    "setCategory(org.bukkit.inventory.recipe.CraftingBookCategory)",
+    "setGroup(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.MusicInstrument",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_NOW_ABSTRACT"
+   ],
+   "added": [
+    "<init>()",
+    "translationKey(): java.lang.String"
+   ],
+   "removed": [
+    "getKey(): org.bukkit.NamespacedKey"
+   ],
+   "deprecated": [
+    "getByKey(org.bukkit.NamespacedKey): org.bukkit.MusicInstrument",
+    "values(): java.util.Collection"
+   ]
+  },
+  {
+   "name": "org.bukkit.OfflinePlayer",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ban(java.lang.String, java.time.Duration, java.lang.String): org.bukkit.BanEntry",
+    "ban(java.lang.String, java.time.Instant, java.lang.String): org.bukkit.BanEntry",
+    "ban(java.lang.String, java.util.Date, java.lang.String): org.bukkit.BanEntry",
+    "isConnected(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "INSTRUMENT: org.bukkit.Registry",
+    "stream(): java.util.stream.Stream"
+   ]
+  },
+  {
+   "name": "org.bukkit.Registry$SimpleRegistry",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "stream(): java.util.stream.Stream"
+   ]
+  },
+  {
+   "name": "org.bukkit.scoreboard.Objective",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "displayName(): net.kyori.adventure.text.Component (modified)",
+    "displayName(net.kyori.adventure.text.Component) (modified)",
+    "getCriteria(): java.lang.String (modified)",
+    "getDisplayName(): java.lang.String (modified)",
+    "getDisplaySlot(): org.bukkit.scoreboard.DisplaySlot (modified)",
+    "getName(): java.lang.String (modified)",
+    "getRenderType(): org.bukkit.scoreboard.RenderType (modified)",
+    "getScore(java.lang.String): org.bukkit.scoreboard.Score (modified)",
+    "getScore(org.bukkit.OfflinePlayer): org.bukkit.scoreboard.Score (modified)",
+    "getTrackedCriteria(): org.bukkit.scoreboard.Criteria (modified)",
+    "isModifiable(): boolean (modified)",
+    "setDisplayName(java.lang.String) (modified)",
+    "setDisplaySlot(org.bukkit.scoreboard.DisplaySlot) (modified)",
+    "setRenderType(org.bukkit.scoreboard.RenderType) (modified)",
+    "unregister() (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.scoreboard.Score",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "getScore(): int (modified)",
+    "isScoreSet(): boolean (modified)",
+    "setScore(int) (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.scoreboard.Scoreboard",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "clearSlot(org.bukkit.scoreboard.DisplaySlot) (modified)",
+    "getEntryTeam(java.lang.String): org.bukkit.scoreboard.Team (modified)",
+    "getObjective(java.lang.String): org.bukkit.scoreboard.Objective (modified)",
+    "getObjective(org.bukkit.scoreboard.DisplaySlot): org.bukkit.scoreboard.Objective (modified)",
+    "getObjectivesByCriteria(java.lang.String): java.util.Set (modified)",
+    "getObjectivesByCriteria(org.bukkit.scoreboard.Criteria): java.util.Set (modified)",
+    "getPlayerTeam(org.bukkit.OfflinePlayer): org.bukkit.scoreboard.Team (modified)",
+    "getScores(java.lang.String): java.util.Set (modified)",
+    "getScores(org.bukkit.OfflinePlayer): java.util.Set (modified)",
+    "getTeam(java.lang.String): org.bukkit.scoreboard.Team (modified)",
+    "registerNewObjective(java.lang.String, java.lang.String): org.bukkit.scoreboard.Objective (modified)",
+    "registerNewObjective(java.lang.String, java.lang.String, java.lang.String): org.bukkit.scoreboard.Objective (modified)",
+    "registerNewObjective(java.lang.String, java.lang.String, java.lang.String, org.bukkit.scoreboard.RenderType): org.bukkit.scoreboard.Objective (modified)",
+    "registerNewObjective(java.lang.String, java.lang.String, net.kyori.adventure.text.Component): org.bukkit.scoreboard.Objective (modified)",
+    "registerNewObjective(java.lang.String, org.bukkit.scoreboard.Criteria, java.lang.String): org.bukkit.scoreboard.Objective (modified)",
+    "registerNewObjective(java.lang.String, org.bukkit.scoreboard.Criteria, java.lang.String, org.bukkit.scoreboard.RenderType): org.bukkit.scoreboard.Objective (modified)",
+    "registerNewTeam(java.lang.String): org.bukkit.scoreboard.Team (modified)",
+    "resetScores(java.lang.String) (modified)",
+    "resetScores(org.bukkit.OfflinePlayer) (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.scoreboard.Team",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "changed": [
+    "addEntry(java.lang.String) (modified)",
+    "addPlayer(org.bukkit.OfflinePlayer) (modified)",
+    "allowFriendlyFire(): boolean (modified)",
+    "canSeeFriendlyInvisibles(): boolean (modified)",
+    "color(): net.kyori.adventure.text.format.TextColor (modified)",
+    "displayName(): net.kyori.adventure.text.Component (modified)",
+    "displayName(net.kyori.adventure.text.Component) (modified)",
+    "getColor(): org.bukkit.ChatColor (modified)",
+    "getDisplayName(): java.lang.String (modified)",
+    "getEntries(): java.util.Set (modified)",
+    "getName(): java.lang.String (modified)",
+    "getNameTagVisibility(): org.bukkit.scoreboard.NameTagVisibility (modified)",
+    "getOption(org.bukkit.scoreboard.Team$Option): org.bukkit.scoreboard.Team$OptionStatus (modified)",
+    "getPlayers(): java.util.Set (modified)",
+    "getPrefix(): java.lang.String (modified)",
+    "getSize(): int (modified)",
+    "getSuffix(): java.lang.String (modified)",
+    "hasEntry(java.lang.String): boolean (modified)",
+    "hasPlayer(org.bukkit.OfflinePlayer): boolean (modified)",
+    "prefix(): net.kyori.adventure.text.Component (modified)",
+    "prefix(net.kyori.adventure.text.Component) (modified)",
+    "removeEntry(java.lang.String): boolean (modified)",
+    "removePlayer(org.bukkit.OfflinePlayer): boolean (modified)",
+    "setAllowFriendlyFire(boolean) (modified)",
+    "setCanSeeFriendlyInvisibles(boolean) (modified)",
+    "setDisplayName(java.lang.String) (modified)",
+    "setNameTagVisibility(org.bukkit.scoreboard.NameTagVisibility) (modified)",
+    "setOption(org.bukkit.scoreboard.Team$Option, org.bukkit.scoreboard.Team$OptionStatus) (modified)",
+    "setPrefix(java.lang.String) (modified)",
+    "setSuffix(java.lang.String) (modified)",
+    "suffix(): net.kyori.adventure.text.Component (modified)",
+    "suffix(net.kyori.adventure.text.Component) (modified)",
+    "unregister() (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "addRecipe(org.bukkit.inventory.Recipe, boolean): boolean",
+    "banIP(java.net.InetAddress)",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.StructureType, org.bukkit.map.MapCursor$Type): org.bukkit.inventory.ItemStack",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.generator.structure.StructureType, org.bukkit.map.MapCursor$Type, int, boolean): org.bukkit.inventory.ItemStack",
+    "getAsyncScheduler(): io.papermc.paper.threadedregions.scheduler.AsyncScheduler",
+    "getGlobalRegionScheduler(): io.papermc.paper.threadedregions.scheduler.GlobalRegionScheduler",
+    "getRegionScheduler(): io.papermc.paper.threadedregions.scheduler.RegionScheduler",
+    "isOwnedByCurrentRegion(org.bukkit.Location): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.Location, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, int, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, int, int, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, io.papermc.paper.math.Position): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.World, io.papermc.paper.math.Position, int): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.block.Block): boolean",
+    "isOwnedByCurrentRegion(org.bukkit.entity.Entity): boolean",
+    "removeRecipe(org.bukkit.NamespacedKey, boolean): boolean",
+    "unbanIP(java.net.InetAddress)",
+    "updateRecipes()",
+    "updateResources()"
+   ],
+   "deprecated": [
+    "banIP(java.lang.String)",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.StructureType): org.bukkit.inventory.ItemStack",
+    "createExplorerMap(org.bukkit.World, org.bukkit.Location, org.bukkit.StructureType, int, boolean): org.bukkit.inventory.ItemStack",
+    "unbanIP(java.lang.String)"
+   ]
+  },
+  {
+   "name": "org.bukkit.UnsafeValues",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getStatisticCriteriaKey(org.bukkit.Statistic): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getChunkAt(long, boolean): org.bukkit.Chunk"
+   ],
+   "deprecated": [
+    "getLocationAtKey(long): org.bukkit.Location",
+    "spigot(): org.bukkit.World$Spigot"
+   ]
+  },
+  {
+   "name": "org.bukkit.World$Spigot",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "strikeLightning(org.bukkit.Location, boolean): org.bukkit.entity.LightningStrike",
+    "strikeLightningEffect(org.bukkit.Location, boolean): org.bukkit.entity.LightningStrike"
+   ]
+  }
+ ]
+}

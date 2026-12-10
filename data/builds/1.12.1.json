@@ -1,0 +1,442 @@
+[
+ {
+  "id": 1170,
+  "time": "2017-08-03T15:44:22.600Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6879328bf67e3fc00f95cccb15c3b2ab33f7bab9",
+    "time": "2017-08-03T15:27:54Z",
+    "message": "Update to 1.12.1"
+   }
+  ]
+ },
+ {
+  "id": 1171,
+  "time": "2017-08-04T15:10:42.230Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9f3f6e02a6f803094be005a672fe5d5d6698a4d2",
+    "time": "2017-08-04T07:15:09Z",
+    "message": "Update JLine to 3.4.0. Fixes #736"
+   }
+  ]
+ },
+ {
+  "id": 1172,
+  "time": "2017-08-05T03:12:04.505Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f7e23ba7fa5ced0e163ad146f320a5eef13f9562",
+    "time": "2017-08-05T03:10:30Z",
+    "message": "Update upstream CB"
+   }
+  ]
+ },
+ {
+  "id": 1173,
+  "time": "2017-08-05T23:37:47.714Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bec1253aa963116fc655d2d936ddd8d89c77b6cd",
+    "time": "2017-08-05T23:08:21Z",
+    "message": "Update B/CB/S"
+   }
+  ]
+ },
+ {
+  "id": 1174,
+  "time": "2017-08-06T15:43:55.315Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "efe49baecf1b952a37e951f498ea5c0ac2b18615",
+    "time": "2017-08-06T15:36:48Z",
+    "message": "fix construction order in CraftBanner"
+   }
+  ]
+ },
+ {
+  "id": 1175,
+  "time": "2017-08-06T22:42:51.501Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1ff893abe10d48982a7433e065ff6660ba9a8a40",
+    "time": "2017-08-06T22:18:20Z",
+    "message": "Fix this stupid bullshit"
+   }
+  ]
+ },
+ {
+  "id": 1176,
+  "time": "2017-08-08T03:09:59.391Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "52c8fc7633d1ffa403df3b420804b2e6b6bc5fee",
+    "time": "2017-08-08T03:08:50Z",
+    "message": "Fix Nether Portal Creation on cancelled event\nSpigot is manipulating the Travel Agents canCreatePortal, but forgot to\nreset it on cancel\nThis causes nether portals to not be generated if the event is ever\ncancelled"
+   },
+   {
+    "sha": "ff5bd7b03bdf2309bfec55a420ced8261f3a246f",
+    "time": "2017-08-08T03:05:16Z",
+    "message": "Upstream update"
+   }
+  ]
+ },
+ {
+  "id": 1177,
+  "time": "2017-08-08T03:27:04.444Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "128c35000b15aea3cb6c03cb7d6a939307a244b2",
+    "time": "2017-08-08T03:25:59Z",
+    "message": "Reset spawner timer when spawner event is cancelled (#819)"
+   }
+  ]
+ },
+ {
+  "id": 1178,
+  "time": "2017-08-08T03:30:15.849Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6f32c513361282baf900cfa10b833a25bf13a099",
+    "time": "2017-08-08T03:26:44Z",
+    "message": "Ocelot despawns should honor nametags and leash (#821)"
+   }
+  ]
+ },
+ {
+  "id": 1179,
+  "time": "2017-08-09T18:45:35.891Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "42faa9e529a0d7833584dd093309d1dac03fe11f",
+    "time": "2017-08-09T18:44:28Z",
+    "message": "Update CB (#846)"
+   }
+  ]
+ },
+ {
+  "id": 1180,
+  "time": "2017-08-11T01:55:36.033Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "c84dd9edfe6fe168cae4ce64eaaa161f3aace974",
+    "time": "2017-08-11T01:36:59Z",
+    "message": "MC-94186 Fix dragon egg falling in lazy chunks\nFixes falling dragon eggs in lazy chunks fall to the block below the\nlast empty block and replacing that block with them.\nSee also https://bugs.mojang.com/browse/MC-94186"
+   }
+  ]
+ },
+ {
+  "id": 1181,
+  "time": "2017-08-11T02:08:56.080Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3338148247909138455186d233234ff8ca06ebf3",
+    "time": "2017-08-11T02:07:41Z",
+    "message": "Start using Travis-CI again\nThe only way to get Paper to build, specifically past the jar remap \nstep, is to use a macOS host. Don't ask me why, I'm just the messenger."
+   },
+   {
+    "sha": "0181286eb9cdda705cdd45719f58af3833c1827d",
+    "time": "2017-08-11T02:06:53Z",
+    "message": "Fix MC-117075: TE Unload Lag Spike\nPaperMC port of\nhttps://github.com/MinecraftForge/MinecraftForge/pull/4281"
+   }
+  ]
+ },
+ {
+  "id": 1182,
+  "time": "2017-08-11T02:15:21.107Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "98d8483c7af8c94e8cbc89b217fe55eade467612",
+    "time": "2017-08-11T02:14:10Z",
+    "message": "Skip paperclip step on Travis-CI"
+   }
+  ]
+ },
+ {
+  "id": 1183,
+  "time": "2017-08-11T12:14:32.858Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "912ee23e25cad243bf54b77df977b598a8b2cb7e",
+    "time": "2017-08-11T12:05:23Z",
+    "message": "Update CB"
+   }
+  ]
+ },
+ {
+  "id": 1184,
+  "time": "2017-08-11T23:01:34.704Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a8508dc5dfc5f3b7acdcfee736666dda2a40cacc",
+    "time": "2017-08-11T22:59:44Z",
+    "message": "Remove null values in TileEntity tick list\nBecause who wouldn't want to tick a null tile entity right? Fixes GH-851"
+   }
+  ]
+ },
+ {
+  "id": 1185,
+  "time": "2017-08-11T23:17:44.741Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "bab98cf5ff65048e8e70e835d5e7dac9bfac15af",
+    "time": "2017-08-11T23:16:00Z",
+    "message": "Don't let Player#getLocale return null\nThanks for reporting @MatrixTunnel"
+   }
+  ]
+ },
+ {
+  "id": 1186,
+  "time": "2017-08-12T02:41:00.270Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "fe8ce33ef5045e4484a5179dc1fffe8087bb6f98",
+    "time": "2017-08-12T00:23:35Z",
+    "message": "I forgot the // Paper comment"
+   }
+  ]
+ },
+ {
+  "id": 1187,
+  "time": "2017-08-12T20:17:04.282Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "225bfcff56fab83d94107a75ee4c083314ee77a5",
+    "time": "2017-08-12T20:15:37Z",
+    "message": "[CI-SKIP] Travis: linux sudo vm's have more ram, also stop travis\nscrewing with the git modules"
+   }
+  ]
+ },
+ {
+  "id": 1188,
+  "time": "2017-08-12T23:17:19.870Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d77731eee2ab05a652bcc15c23aea9deafc5ca6c",
+    "time": "2017-08-12T21:51:29Z",
+    "message": "Update S"
+   }
+  ]
+ },
+ {
+  "id": 1189,
+  "time": "2017-08-12T23:29:44.904Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "cb011c365ecfc89b969f675cda7342650cf6bae0",
+    "time": "2017-08-12T23:28:14Z",
+    "message": "Hi my name is Travis-CI and I'm high maintenance"
+   }
+  ]
+ },
+ {
+  "id": 1190,
+  "time": "2017-08-12T23:58:49.971Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9ff170660b87d047112e04826269c0844d061acc",
+    "time": "2017-08-12T23:56:59Z",
+    "message": "Move mc decompile source to its own folder\nMakes caching easier, ever so slightly more organized."
+   }
+  ]
+ },
+ {
+  "id": 1191,
+  "time": "2017-08-19T10:03:11.409Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d43da9fc7083e49f628f9a040708d4341534ccea",
+    "time": "2017-08-17T23:16:44Z",
+    "message": "Allow specifying a custom \"authentication servers down\" kick message\nThanks to @phenomax in #855"
+   },
+   {
+    "sha": "4368f412c6fde55aa646979562679575bd991d0a",
+    "time": "2017-08-16T15:47:06Z",
+    "message": "Update CB"
+   },
+   {
+    "sha": "a8c70655c00e8f001c6c196cc766c47b72e051f2",
+    "time": "2017-08-13T20:44:27Z",
+    "message": "Update paperclip script for folder move"
+   }
+  ]
+ },
+ {
+  "id": 1192,
+  "time": "2017-08-20T10:52:40.731Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "48d8add66273a420cbcff5e1abf5e4c5086bc6a3",
+    "time": "2017-08-20T10:50:29Z",
+    "message": "Update B"
+   }
+  ]
+ },
+ {
+  "id": 1193,
+  "time": "2017-08-23T02:15:01.781Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "85c6f826e4889b6dd0c939c55c1a9a787e524ce2",
+    "time": "2017-08-23T02:12:34Z",
+    "message": "Deprecate usages of authlib ref #828"
+   }
+  ]
+ },
+ {
+  "id": 1194,
+  "time": "2017-08-23T15:17:48.937Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "84c2351e37694e6e5a4734e4c178cc622365785e",
+    "time": "2017-08-23T14:13:12Z",
+    "message": "Update CB and BD"
+   }
+  ]
+ },
+ {
+  "id": 1195,
+  "time": "2017-08-24T19:25:59.025Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "75cb198fd2a5f3f6a246dc4eaff07267bcea145f",
+    "time": "2017-08-24T19:19:29Z",
+    "message": "LivingEntity#setKiller"
+   }
+  ]
+ },
+ {
+  "id": 1196,
+  "time": "2017-08-26T16:46:18.121Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "40426d52adc34ea1ad329da2a826fa4e63b32c7c",
+    "time": "2017-08-26T16:27:46Z",
+    "message": "Update Bukkit"
+   }
+  ]
+ },
+ {
+  "id": 1197,
+  "time": "2017-08-31T22:47:19.023Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "d375188e1583654feacab630da8835687e8b48a0",
+    "time": "2017-08-31T22:38:48Z",
+    "message": "Update CB"
+   }
+  ]
+ },
+ {
+  "id": 1198,
+  "time": "2017-09-02T18:03:07.975Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "f520871b4ffa5e26cc9f673479e07c9983fc8407",
+    "time": "2017-09-02T18:01:45Z",
+    "message": "Update CB and B (#873)"
+   }
+  ]
+ },
+ {
+  "id": 1199,
+  "time": "2017-09-03T00:13:18.963Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3baf14a8ec54f15cf7c78463895b14431b9fe39f",
+    "time": "2017-09-03T00:09:35Z",
+    "message": "Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 1200,
+  "time": "2017-09-06T16:33:05.017Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "15a47148c78e672f01b059f2d06e077a11acf066",
+    "time": "2017-09-06T16:31:37Z",
+    "message": "Update CB & B (#876)"
+   }
+  ]
+ },
+ {
+  "id": 1201,
+  "time": "2017-09-07T03:00:57.097Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "a0cd14a34c4aca20cdceb84d66f950941a3cba44",
+    "time": "2017-09-07T02:59:08Z",
+    "message": "Rebuild patches"
+   }
+  ]
+ },
+ {
+  "id": 1202,
+  "time": "2017-09-10T04:13:56.253Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "2104c3a68373a9299fd0ed31672d5d49a3aa86da",
+    "time": "2017-09-09T07:17:12Z",
+    "message": "Update CB/S"
+   }
+  ]
+ },
+ {
+  "id": 1203,
+  "time": "2017-09-12T02:31:19.085Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "6d9375d222b45d1b1ba76784a8adbc3f92b58e27",
+    "time": "2017-09-12T02:21:57Z",
+    "message": "Fix race condition with chunks, dead tile entities\nFixes PaperMC/Paper#883 same issue as MinecraftForge/MinecraftForge#4386\nA more detailed anaylsis of what is probably going on, courtesy of\n@bs2609 and the MCForge Issue Tracker is:\nWhen a chunk is unloaded, the entities and tile entities it contains are \nmarked for removal. The actual removal (from the world) occurs later, \nwhen the world ticks its entities. Conversely, when a chunk is loaded,\nit generally adds its entities to the world promptly, without queuing.\nHere's the normal sequence of events:\nChunk unloaded Old entities removed Chunk loaded New entities added\nHowever, what can happen:\nChunk unloaded Chunk loaded New entities added Old entities removed\nThis occurs when an unloaded chunk is reloaded before its corresponding \nentities have been removed."
+   }
+  ]
+ },
+ {
+  "id": 1204,
+  "time": "2017-09-14T14:00:44.560Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "9c79dd3214ec847974ccd04e70f2c2c44abcc725",
+    "time": "2017-09-14T13:57:50Z",
+    "message": "Cache generated EventExecutors (fixes #786)\nthe first 'major' change in this PR is to cache the generated event \nexecutrs from the ASM class, by doing this we only generate a single \nclass for every method that we need an executor for, thus reducing the \nnumber of classes that are needed, especially in cases where plugins \nre/unregister events all the time.\nThe second change is to modify the generated classloader map, generated \nclassloaders are not held against the plugin itself but the classloader \nthat the event is declared in, the implication here is that we cannot \ndrop generated classloaders when a plugin disable, and so we use a guava \nweak-key'd hashmap, downfall here is that classes won't be GC'd until \nguava drops the generated classloader, however the first change should \ndeal with most of the grunt."
+   }
+  ]
+ }
+]

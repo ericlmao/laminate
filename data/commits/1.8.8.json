@@ -1,0 +1,35 @@
+[
+ {
+  "sha": "a7b53030d943c8205513e03c2bc888ba2568cf06",
+  "build": 443,
+  "channel": "STABLE",
+  "time": "2016-02-29T01:37:54Z",
+  "title": "Add exception reporting events",
+  "pr": null,
+  "author": null,
+  "repo": null,
+  "kind": "server"
+ },
+ {
+  "sha": "8230aa68ec416623fa449b82dd71e8533877563c",
+  "build": 444,
+  "channel": "STABLE",
+  "time": "2021-12-10T22:27:44Z",
+  "title": "Update Upstream (Craftbukkit)",
+  "pr": null,
+  "author": null,
+  "repo": null,
+  "kind": "upstream"
+ },
+ {
+  "sha": "2ce7ea620a6d9590a9f93b47ac45e240dac7988a",
+  "build": 445,
+  "channel": "STABLE",
+  "time": "2021-12-18T19:07:54Z",
+  "title": "Update",
+  "pr": null,
+  "author": null,
+  "repo": null,
+  "kind": "server"
+ }
+]

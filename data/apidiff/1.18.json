@@ -1,0 +1,276 @@
+{
+ "from": "1.17.1",
+ "to": "1.18",
+ "fromArtifact": "1.17.1-R0.1-20220414.034903-311",
+ "toArtifact": "1.18-R0.1-20211210.020702-61",
+ "stats": {
+  "classesAdded": 2,
+  "classesRemoved": 1,
+  "classesChanged": 15,
+  "membersAdded": 67,
+  "membersRemoved": 47,
+  "deprecations": 4,
+  "breaking": 1
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "PARROT_WANDER: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerItemFrameChangeEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 9
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerItemFrameChangeEvent$ItemFrameChangeAction",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.util.JarManifests",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "manifest(java.lang.Class): java.util.jar.Manifest"
+   ],
+   "removed": [
+    "JAR_MANIFESTS: io.papermc.paper.util.JarManifests",
+    "MANIFEST_MAP: java.util.Map",
+    "getManifestMap(): java.util.Map",
+    "getManifestStreams(): java.util.Collection"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.world.generation.ProtoWorld",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 25
+  },
+  {
+   "name": "org.bukkit.block.Biome",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "FROZEN_PEAKS: org.bukkit.block.Biome",
+    "GROVE: org.bukkit.block.Biome",
+    "JAGGED_PEAKS: org.bukkit.block.Biome",
+    "MEADOW: org.bukkit.block.Biome",
+    "OLD_GROWTH_BIRCH_FOREST: org.bukkit.block.Biome",
+    "OLD_GROWTH_PINE_TAIGA: org.bukkit.block.Biome",
+    "OLD_GROWTH_SPRUCE_TAIGA: org.bukkit.block.Biome",
+    "SNOWY_PLAINS: org.bukkit.block.Biome",
+    "SNOWY_SLOPES: org.bukkit.block.Biome",
+    "SPARSE_JUNGLE: org.bukkit.block.Biome",
+    "STONY_PEAKS: org.bukkit.block.Biome",
+    "STONY_SHORE: org.bukkit.block.Biome",
+    "WINDSWEPT_FOREST: org.bukkit.block.Biome",
+    "WINDSWEPT_GRAVELLY_HILLS: org.bukkit.block.Biome",
+    "WINDSWEPT_HILLS: org.bukkit.block.Biome",
+    "WINDSWEPT_SAVANNA: org.bukkit.block.Biome",
+    "WOODED_BADLANDS: org.bukkit.block.Biome"
+   ],
+   "removed": [
+    "BADLANDS_PLATEAU: org.bukkit.block.Biome",
+    "BAMBOO_JUNGLE_HILLS: org.bukkit.block.Biome",
+    "BIRCH_FOREST_HILLS: org.bukkit.block.Biome",
+    "DARK_FOREST_HILLS: org.bukkit.block.Biome",
+    "DEEP_WARM_OCEAN: org.bukkit.block.Biome",
+    "DESERT_HILLS: org.bukkit.block.Biome",
+    "DESERT_LAKES: org.bukkit.block.Biome",
+    "GIANT_SPRUCE_TAIGA: org.bukkit.block.Biome",
+    "GIANT_SPRUCE_TAIGA_HILLS: org.bukkit.block.Biome",
+    "GIANT_TREE_TAIGA: org.bukkit.block.Biome",
+    "GIANT_TREE_TAIGA_HILLS: org.bukkit.block.Biome",
+    "GRAVELLY_MOUNTAINS: org.bukkit.block.Biome",
+    "JUNGLE_EDGE: org.bukkit.block.Biome",
+    "JUNGLE_HILLS: org.bukkit.block.Biome",
+    "MODIFIED_BADLANDS_PLATEAU: org.bukkit.block.Biome",
+    "MODIFIED_GRAVELLY_MOUNTAINS: org.bukkit.block.Biome",
+    "MODIFIED_JUNGLE: org.bukkit.block.Biome",
+    "MODIFIED_JUNGLE_EDGE: org.bukkit.block.Biome",
+    "MODIFIED_WOODED_BADLANDS_PLATEAU: org.bukkit.block.Biome",
+    "MOUNTAINS: org.bukkit.block.Biome",
+    "MOUNTAIN_EDGE: org.bukkit.block.Biome",
+    "MUSHROOM_FIELD_SHORE: org.bukkit.block.Biome",
+    "SHATTERED_SAVANNA: org.bukkit.block.Biome",
+    "SHATTERED_SAVANNA_PLATEAU: org.bukkit.block.Biome",
+    "SNOWY_MOUNTAINS: org.bukkit.block.Biome",
+    "SNOWY_TAIGA_HILLS: org.bukkit.block.Biome",
+    "SNOWY_TAIGA_MOUNTAINS: org.bukkit.block.Biome",
+    "SNOWY_TUNDRA: org.bukkit.block.Biome",
+    "STONE_SHORE: org.bukkit.block.Biome",
+    "SWAMP_HILLS: org.bukkit.block.Biome",
+    "TAIGA_HILLS: org.bukkit.block.Biome",
+    "TAIGA_MOUNTAINS: org.bukkit.block.Biome",
+    "TALL_BIRCH_FOREST: org.bukkit.block.Biome",
+    "TALL_BIRCH_HILLS: org.bukkit.block.Biome",
+    "WOODED_BADLANDS_PLATEAU: org.bukkit.block.Biome",
+    "WOODED_HILLS: org.bukkit.block.Biome",
+    "WOODED_MOUNTAINS: org.bukkit.block.Biome"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "canPlace(org.bukkit.block.data.BlockData): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getHideOnlinePlayers(): boolean",
+    "getSimulationDistance(): int"
+   ],
+   "deprecated": [
+    "createVanillaChunkData(org.bukkit.World, int, int): org.bukkit.generator.ChunkGenerator$ChunkData [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "canSee(org.bukkit.entity.Entity): boolean",
+    "hideEntity(org.bukkit.plugin.Plugin, org.bukkit.entity.Entity)",
+    "isAllowingServerListings(): boolean",
+    "openSign(org.bukkit.block.Sign)",
+    "sendEquipmentChange(org.bukkit.entity.LivingEntity, org.bukkit.inventory.EquipmentSlot, org.bukkit.inventory.ItemStack)",
+    "sendHealthUpdate()",
+    "sendHealthUpdate(double, int, float)",
+    "showDemoScreen()",
+    "showEntity(org.bukkit.plugin.Plugin, org.bukkit.entity.Entity)"
+   ],
+   "removed": [
+    "sendChunkChange(org.bukkit.Location, int, int, int, byte[]): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.ChunkGenerator",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "generateDecorations(io.papermc.paper.world.generation.ProtoWorld)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "MUSIC_DISC_OTHERSIDE: org.bukkit.Material"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLOCK_MARKER: org.bukkit.Particle"
+   ],
+   "removed": [
+    "BARRIER: org.bukkit.Particle",
+    "LIGHT: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectType",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(int, org.bukkit.NamespacedKey)",
+    "getByKey(org.bukkit.NamespacedKey): org.bukkit.potion.PotionEffectType",
+    "getKey(): org.bukkit.NamespacedKey"
+   ],
+   "removed": [
+    "<init>(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.potion.PotionEffectTypeWrapper",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(int, java.lang.String)"
+   ],
+   "removed": [
+    "<init>(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getHideOnlinePlayers(): boolean",
+    "getSimulationDistance(): int"
+   ],
+   "deprecated": [
+    "createVanillaChunkData(org.bukkit.World, int, int): org.bukkit.generator.ChunkGenerator$ChunkData [for removal]"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLOCK_GROWING_PLANT_CROP: org.bukkit.Sound",
+    "ITEM_BUNDLE_DROP_CONTENTS: org.bukkit.Sound",
+    "ITEM_BUNDLE_INSERT: org.bukkit.Sound",
+    "ITEM_BUNDLE_REMOVE_ONE: org.bukkit.Sound",
+    "MUSIC_DISC_OTHERSIDE: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_DRIPSTONE_CAVES: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_FROZEN_PEAKS: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_GROVE: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_JAGGED_PEAKS: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_LUSH_CAVES: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_MEADOW: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_SNOWY_SLOPES: org.bukkit.Sound",
+    "MUSIC_OVERWORLD_STONY_PEAKS: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "ANIMALS_SPAWNABLE_ON: org.bukkit.Tag",
+    "AXOLOTLS_SPAWNABLE_ON: org.bukkit.Tag",
+    "AZALEA_GROWS_ON: org.bukkit.Tag",
+    "AZALEA_ROOT_REPLACEABLE: org.bukkit.Tag",
+    "BIG_DRIPLEAF_PLACEABLE: org.bukkit.Tag",
+    "FOXES_SPAWNABLE_ON: org.bukkit.Tag",
+    "GOATS_SPAWNABLE_ON: org.bukkit.Tag",
+    "MOOSHROOMS_SPAWNABLE_ON: org.bukkit.Tag",
+    "PARROTS_SPAWNABLE_ON: org.bukkit.Tag",
+    "POLAR_BEARS_SPAWNABLE_ON_IN_FROZEN_OCEAN: org.bukkit.Tag",
+    "RABBITS_SPAWNABLE_ON: org.bukkit.Tag",
+    "REPLACEABLE_PLANTS: org.bukkit.Tag",
+    "TERRACOTTA: org.bukkit.Tag",
+    "WOLVES_SPAWNABLE_ON: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSimulationDistance(): int"
+   ]
+  }
+ ]
+}

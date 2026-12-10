@@ -1,0 +1,62 @@
+[
+ {
+  "id": 9,
+  "time": "2025-12-01T17:39:21Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "b786cbe83a8bc4517e5a2e9ff2d31e4a1692a7a8",
+    "time": "2025-12-01T17:24:41Z",
+    "message": "Update to 1.21.11-pre4 (#13357)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "time": "2025-12-02T05:25:03Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "889c6617d9ad890745ed904b0a8cc90fa8892064",
+    "time": "2025-12-02T05:21:17Z",
+    "message": "Flush region storage if configured for ChunkMap#synchronize\n\nThis is just to maintain closer behaviour to Vanilla if mods\ninvoke this function.\n\nhttps://github.com/Tuinity/Moonrise/commit/adddf3cd96256285a2dffe49499b1fd3b545cf4d\n"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "time": "2025-12-03T02:02:53Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c7a138b06ca3dced220d547d5289783ab86a7ea2",
+    "time": "2025-12-03T02:01:02Z",
+    "message": "Remove ItemStack mutation on drop methods (#11831)\n\nThis caused drop methods to no longer cause mutation of the underlying ItemStack being dropped (turning it into air).\nThis caused a large amount of unintended behavior changes and broke stuff."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "time": "2025-12-03T14:25:20Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1d09b617f20410fd252001c5093edfbb503cf5d2",
+    "time": "2025-12-03T14:23:42Z",
+    "message": "Fix ItemType#isEdible to also check for DataComponents#CONSUMABLE (#13348)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "time": "2025-12-03T15:32:17Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "84a789b263ab51484ac5debf7c81a51e23bda6b2",
+    "time": "2025-12-03T15:30:29Z",
+    "message": "Add Decorated Pot wobble API (#12994)\n\n"
+   }
+  ]
+ }
+]

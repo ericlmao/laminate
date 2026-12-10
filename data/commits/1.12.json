@@ -1,0 +1,1232 @@
+[
+ {
+  "sha": "5e40806ee260d12b4b0572b366f4d9a5b53bef76",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-06-08T22:19:12Z",
+  "title": "Remove 1.12 prerelease changes patch",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0051-1.12-prerelease-versioning-change-and-warning.patch"
+  ]
+ },
+ {
+  "sha": "1f626a5ed9de2adadbd09b691eb3462ee5317983",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-06-08T18:07:00Z",
+  "title": "Do not relocate fastutil",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "3c9f2a0a2090fa919298f4e09c32ceeb7ddca51c",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-06-08T14:17:11Z",
+  "title": "Update Paper to MC 1.12",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch"
+  ]
+ },
+ {
+  "sha": "bd34f2060d8747b715310d038652a84e7ea37583",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-06-04T20:11:50Z",
+  "title": "Update upstream B/CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "04d2d3858198d975894bb76faa9cd10e45d74d31",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-06-03T04:41:05Z",
+  "title": "Update upstream B/CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0007-Entity-Origin-API.patch"
+  ]
+ },
+ {
+  "sha": "adab11a1f71d55ee4d46f93a567c3a93c0d65128",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-06-01T03:12:46Z",
+  "title": "Update to 1.12-pre6",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch"
+  ]
+ },
+ {
+  "sha": "a7d4bd3735146f12de887f3b56bdbef5bfd3c6e8",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-29T21:11:54Z",
+  "title": "Update upstream B/CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "d032cd05683d1946d26b7b130dd2ae49f42c3a70",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-28T05:06:26Z",
+  "title": "Add more info, triggers to watchdog velocity warn",
+  "body": "Adds entity name to exception message Checks that the velocity to be set\nis NaN",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "7611b62cf020bd75ee7696cabd58bac5c0e311e1",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-28T04:36:18Z",
+  "title": "Remove unnecessary doclint param on API",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch",
+   "Spigot-API-Patches/0002-add-Trove-and-FastUtil-to-Bukkit.patch",
+   "Spigot-API-Patches/0023-Use-ASM-for-event-executors.patch"
+  ]
+ },
+ {
+  "sha": "066f383b951f9d82a83e77b554d18bd845701678",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-28T04:25:17Z",
+  "title": "Update upstream B/CB/S",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0003-Timings-v2.patch",
+   "Spigot-API-Patches/0004-Player-affects-spawning-API.patch",
+   "Spigot-API-Patches/0009-Add-PlayerLocaleChangeEvent.patch",
+   "Spigot-API-Patches/0010-Add-player-view-distance-API.patch",
+   "Spigot-API-Patches/0022-Complete-resource-pack-API.patch",
+   "Spigot-API-Patches/0043-Add-String-based-Action-Bar-API.patch"
+  ]
+ },
+ {
+  "sha": "9d6bb9d4c8c33f75ee9a8a70908e44c78d5f90b3",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-27T03:46:27Z",
+  "title": "Bump outdated build notification back out to norm",
+  "body": "Merge outdated notification patch into existing branding patch",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "8e2ea2277b77ee154406ada824af454342b6d860",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-27T03:09:24Z",
+  "title": "Update upstream B/CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "720769bf30890c6cf650f18b0ead0e1047240371",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-23T22:11:28Z",
+  "title": "Update upstream B/S",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0003-Timings-v2.patch",
+   "Spigot-API-Patches/0004-Player-affects-spawning-API.patch",
+   "Spigot-API-Patches/0010-Add-player-view-distance-API.patch",
+   "Spigot-API-Patches/0022-Complete-resource-pack-API.patch",
+   "Spigot-API-Patches/0043-Add-String-based-Action-Bar-API.patch"
+  ]
+ },
+ {
+  "sha": "c1d0b4b4c674cfe7d4312b956ebfee73bdd6495f",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-21T04:49:56Z",
+  "title": "Update Paper to MC 1.12-pre5",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch",
+   "Spigot-API-Patches/0051-1.12-pre2-versioning-change-and-warning.patch",
+   "Spigot-API-Patches/0051-1.12-prerelease-versioning-change-and-warning.patch"
+  ]
+ },
+ {
+  "sha": "ce5d34a9ab49274ac9a8f74529ad83e3527b09dc",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-18T02:51:42Z",
+  "title": "Update test server JVM flags. Bad me not even using my own flags!",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "build",
+  "apiFiles": []
+ },
+ {
+  "sha": "6bfe26df49897331a6233be84af96448a701b2ab",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-17T22:24:58Z",
+  "title": "Update upstream CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "c6e0ceabd753ef01b69de6dbfbc0026348713f3b",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-17T02:34:47Z",
+  "title": "Add an option to make parrots stick to shoulders",
+  "body": "When enabled, Parrots will not fly off of a player's shoulder everytime \nthey change Y level, touch water, sneeze, etc. Instead, a player must\ntoggle shift to \"shake\" the parrots off.",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "19134fa224950766d53d6fba2fe5286065b5dcb1",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-16T22:17:58Z",
+  "title": "Update upstream B/CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "baf762a2c150b2ae995689a53943d0cfe0f85948",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-15T16:25:20Z",
+  "title": "Update upstream B/CB/S",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0003-Timings-v2.patch",
+   "Spigot-API-Patches/0007-Entity-Origin-API.patch",
+   "Spigot-API-Patches/0015-Expose-server-CommandMap.patch",
+   "Spigot-API-Patches/0020-Add-BaseComponent-sendMessage-methods-to-CommandSend.patch",
+   "Spigot-API-Patches/0026-Add-command-to-reload-permissions.yml-and-require-co.patch",
+   "Spigot-API-Patches/0035-Arrow-pickup-rule-API.patch",
+   "Spigot-API-Patches/0040-Allow-Reloading-of-Command-Aliases.patch",
+   "Spigot-API-Patches/0043-Add-String-based-Action-Bar-API.patch"
+  ]
+ },
+ {
+  "sha": "6e2332a592d0cbd3504c939e276c1a3536234a43",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-15T15:28:28Z",
+  "title": "Switch 1.12-pre2 to its own version checks",
+  "body": "Fix stream formatting issue that had been bugging me",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0051-1.12-pre2-versioning-change-and-warning.patch"
+  ]
+ },
+ {
+  "sha": "491286def4bc615c634c9649cc1237f79daf9977",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-14T21:06:27Z",
+  "title": "Update to MC 1.12-pre2",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "828d600143c982d7928f712b10118c2cae528d81",
+  "build": 1105,
+  "channel": "STABLE",
+  "time": "2017-05-14T13:46:44Z",
+  "title": "Update API patches to MC 1.12pre2",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch",
+   "Spigot-API-Patches/0003-Timings-v2.patch",
+   "Spigot-API-Patches/0004-Player-affects-spawning-API.patch",
+   "Spigot-API-Patches/0005-Add-getTPS-method.patch",
+   "Spigot-API-Patches/0010-Add-player-view-distance-API.patch",
+   "Spigot-API-Patches/0015-Expose-server-CommandMap.patch",
+   "Spigot-API-Patches/0016-Graduate-bungeecord-chat-API-from-spigot-subclasses.patch",
+   "Spigot-API-Patches/0017-Player-Tab-List-and-Title-APIs.patch",
+   "Spigot-API-Patches/0018-Add-exception-reporting-event.patch",
+   "Spigot-API-Patches/0020-Add-BaseComponent-sendMessage-methods-to-CommandSend.patch",
+   "Spigot-API-Patches/0021-Add-methods-for-working-with-arrows-stuck-in-living-.patch",
+   "Spigot-API-Patches/0022-Complete-resource-pack-API.patch",
+   "Spigot-API-Patches/0023-Use-ASM-for-event-executors.patch",
+   "Spigot-API-Patches/0026-Add-command-to-reload-permissions.yml-and-require-co.patch",
+   "Spigot-API-Patches/0040-Allow-Reloading-of-Command-Aliases.patch",
+   "Spigot-API-Patches/0043-Add-String-based-Action-Bar-API.patch"
+  ]
+ },
+ {
+  "sha": "c829f34e0c2962151af67bbd02c409e5bb903b65",
+  "build": 1106,
+  "channel": "STABLE",
+  "time": "2017-06-09T00:46:54Z",
+  "title": "Re: Actually exit the JVM after stopping the server when /restart is ran",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "19e9e0d647b1070dbf38adea314b7249566ef89b",
+  "build": 1107,
+  "channel": "STABLE",
+  "time": "2017-06-09T12:29:44Z",
+  "title": "Update upstream",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "90b2d020918a1d18df950e360edf70d62c131b6e",
+  "build": 1108,
+  "channel": "STABLE",
+  "time": "2017-06-09T14:32:12Z",
+  "title": "Add configuration option to prevent player names from being suggested",
+  "pr": null,
+  "author": "kashike",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0051-Add-configuration-option-to-prevent-player-names-fro.patch"
+  ]
+ },
+ {
+  "sha": "1df56f43698075396fc2da6489bdc636c787bae5",
+  "build": 1109,
+  "channel": "STABLE",
+  "time": "2017-06-10T00:40:41Z",
+  "title": "Go back to disabling javadoc linting for now",
+  "body": "It's breaking our maven deployments. This should be fixed properly in \nthe future when I have more time and have had less to drink.",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch",
+   "Spigot-API-Patches/0002-add-Trove-and-FastUtil-to-Bukkit.patch",
+   "Spigot-API-Patches/0023-Use-ASM-for-event-executors.patch"
+  ]
+ },
+ {
+  "sha": "8121250409a3aa9979563282b6fcdffcd0d3a968",
+  "build": 1110,
+  "channel": "STABLE",
+  "time": "2017-06-10T17:14:52Z",
+  "title": "upstream update",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "fe4678c414341f7e13f533019d0fb042ffdef16b",
+  "build": 1111,
+  "channel": "STABLE",
+  "time": "2017-06-10T22:12:48Z",
+  "title": "Properly fix JavaDoc linting issues",
+  "body": "Fixes our own, and upstream's, issues with the stricter Java 8 JavaDoc \nlinter.\nAlso removes the destroystokyo-release maven repository. I'm not sure \nwhy I added it originally, but it's unnecessary now.",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch",
+   "Spigot-API-Patches/0002-add-Trove-and-FastUtil-to-Bukkit.patch",
+   "Spigot-API-Patches/0003-Timings-v2.patch",
+   "Spigot-API-Patches/0017-Player-Tab-List-and-Title-APIs.patch",
+   "Spigot-API-Patches/0023-Use-ASM-for-event-executors.patch",
+   "Spigot-API-Patches/0027-Custom-replacement-for-eaten-items.patch",
+   "Spigot-API-Patches/0040-Allow-Reloading-of-Command-Aliases.patch",
+   "Spigot-API-Patches/0047-PlayerTeleportEndGatewayEvent.patch",
+   "Spigot-API-Patches/0049-Add-fromBottle-flag-to-Experience-Orbs.patch",
+   "Spigot-API-Patches/0051-Add-configuration-option-to-prevent-player-names-fro.patch",
+   "Spigot-API-Patches/0052-Fix-upstream-javadoc-warnings-and-errors.patch"
+  ]
+ },
+ {
+  "sha": "263bd3f539c6aa9d79b949324c6f1c0e81155bbc",
+  "build": 1112,
+  "channel": "STABLE",
+  "time": "2017-06-11T17:03:07Z",
+  "title": "Update upstream CB/S",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "de2af506f35c415345189814a08f867a70f76a4b",
+  "build": 1113,
+  "channel": "STABLE",
+  "time": "2017-06-11T12:31:21Z",
+  "title": "Improve console implementation",
+  "body": "Rewrite console improvements (console colors, tab completion, persistent\ninput line, ...) using JLine 3.x and TerminalConsoleAppender.\nNew features:\n - Support console colors for Vanilla commands\n - Add console colors for warnings and errors\n - Server can now be turned off safely using CTRL + C. JLine catches\n   the signal and the implementation shuts down the server cleanly.\n - Support console colors and persistent input line when running in\n   IntelliJ IDEA\nOther changes:\n - Update JLine to 3.3.1 (from 2.12.1)\n - Server starts 1-2 seconds faster thanks to optimizations in Log4j\n   configuration",
+  "pr": null,
+  "author": "Minecrell",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "06a34ec40aeb154c70e63d5f911756d4cbbc2f94",
+  "build": 1114,
+  "channel": "STABLE",
+  "time": "2017-06-11T20:29:04Z",
+  "title": "Provide a configurable option to disable creeper lingering effect spawns",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "1ca53dcefe49f5cbb45d5aed95880166800bed3b",
+  "build": 1116,
+  "channel": "STABLE",
+  "time": "2017-06-12T00:40:42Z",
+  "title": "Item#canEntityPickup (#680)",
+  "body": "Item#canEntityPickup",
+  "pr": 680,
+  "author": "BillyGalbreath",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0051-Item-canEntityPickup.patch"
+  ]
+ },
+ {
+  "sha": "cb887bb4f4a2bcd6e2fc22f6e7aa9653e06a7c7a",
+  "build": 1120,
+  "channel": "STABLE",
+  "time": "2017-06-12T01:02:57Z",
+  "title": "Renumber patches, fix conflicts, update for 1.12",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0051-EntityPickupItemEvent.patch",
+   "Spigot-API-Patches/0051-Item-canEntityPickup.patch",
+   "Spigot-API-Patches/0051-PlayerAttemptPickupItemEvent.patch",
+   "Spigot-API-Patches/0051-PlayerPickupItemEvent-setFlyAtPlayer.patch",
+   "Spigot-API-Patches/0053-Item-canEntityPickup.patch",
+   "Spigot-API-Patches/0054-PlayerPickupItemEvent-setFlyAtPlayer.patch",
+   "Spigot-API-Patches/0055-PlayerAttemptPickupItemEvent.patch",
+   "Spigot-API-Patches/0056-EntityPickupItemEvent.patch"
+  ]
+ },
+ {
+  "sha": "cce9b7a866d0a5fc1ce9873544098388fbd7a230",
+  "build": 1121,
+  "channel": "STABLE",
+  "time": "2017-06-12T04:25:44Z",
+  "title": "Update upstream CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "2b51986c253062d1f5a7a0553ad594e8ef35dd4f",
+  "build": 1122,
+  "channel": "STABLE",
+  "time": "2017-06-13T03:28:09Z",
+  "title": "Update upstream B/CB/S",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0007-Entity-Origin-API.patch"
+  ]
+ },
+ {
+  "sha": "56dcc3fcc7fd46c4df4ecbcb7f05440929d5fbe4",
+  "build": 1123,
+  "channel": "STABLE",
+  "time": "2017-06-13T08:36:35Z",
+  "title": "Remove unneeded WINDOWS_COMPAT ConsoleAppender",
+  "body": "It was originally added in Bukkit/CraftBukkit@6aafe7c5a10 as a \nworkaround for BUKKIT-4956 to fix console output on Windows.\nI believe the original issue was related to LOG4J2-965 and fixed in\napache/logging-log4j2@d04659c. Minecraft 1.12 finally updated the Log4J\nversion so this issue is no longer present.\nConsole output is still working fine on Windows after removing this.",
+  "pr": null,
+  "author": "Minecrell",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "ca2b4c592f4fcfbbf981e7cc5630919d329b6dde",
+  "build": 1124,
+  "channel": "STABLE",
+  "time": "2017-06-14T07:47:10Z",
+  "title": "Continue reading from console input after EOT",
+  "body": "There is usually no reason to stop reading from the console, so \npreventing console input after EOT can be extremely confusing.\nTo prevent this, we can simply ignore the exception thrown by JLine and\ncontinue reading normally.",
+  "pr": null,
+  "author": "Minecrell",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "76cede4391558bfb7983768d1033b92c0e44b844",
+  "build": 1125,
+  "channel": "STABLE",
+  "time": "2017-06-17T19:18:29Z",
+  "title": "Update upstream CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "68e877889077b247158ffa5a1447ca6009551d74",
+  "build": 1126,
+  "channel": "STABLE",
+  "time": "2017-06-17T19:21:39Z",
+  "title": "Shoulder Entities Release API",
+  "body": "Let's you eject the Parrot naturally and get the newly spawned Parrot.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0057-Shoulder-Entities-Release-API.patch"
+  ]
+ },
+ {
+  "sha": "a88fd61a23653b8c43ef4be649a7c96aa23484d3",
+  "build": 1127,
+  "channel": "STABLE",
+  "time": "2017-06-18T00:53:31Z",
+  "title": "Add UnknownCommandEvent (#746)",
+  "pr": 746,
+  "author": "sweepyoface",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0057-Add-UnknownCommandEvent.patch"
+  ]
+ },
+ {
+  "sha": "1ebe37e5a3460ffa230eb19c5225e42672accea6",
+  "build": 1128,
+  "channel": "STABLE",
+  "time": "2017-06-18T00:57:29Z",
+  "title": "Profile Lookup Events",
+  "body": "Adds a Pre Lookup Event and a Post Lookup Event so that plugins may\nprefill in profile data, and cache the responses from profiles that had\nto be looked up.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0057-Shoulder-Entities-Release-API.patch",
+   "Spigot-API-Patches/0058-Shoulder-Entities-Release-API.patch",
+   "Spigot-API-Patches/0059-Profile-Lookup-Events.patch"
+  ]
+ },
+ {
+  "sha": "272f130b5a52ec93f0aafe009af5eb3b4dfa1e29",
+  "build": 1129,
+  "channel": "STABLE",
+  "time": "2017-06-19T01:37:08Z",
+  "title": "Update upstream CB/S",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "a96a9962132f001159b1e4185693455eeedc4e83",
+  "build": 1130,
+  "channel": "STABLE",
+  "time": "2017-06-20T22:59:23Z",
+  "title": "Allow plugins to override Vanilla commands with aliases",
+  "body": "Spigot broke this in 1.12, re-adding the logic back",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0060-Allow-plugins-to-override-Vanilla-commands-with-alia.patch"
+  ]
+ },
+ {
+  "sha": "eb67c684d9373a901ca02d7abbab264e9d4b3905",
+  "build": 1130,
+  "channel": "STABLE",
+  "time": "2017-06-20T22:59:18Z",
+  "title": "Fix Lootable bug",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "825834273c996b4513cad0e6a7c63d02c82ab3d2",
+  "build": 1130,
+  "channel": "STABLE",
+  "time": "2017-06-20T22:53:55Z",
+  "title": "update upstream",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "816fa837346fea7a12071b5aa26baa7face97860",
+  "build": 1131,
+  "channel": "STABLE",
+  "time": "2017-06-21T09:04:28Z",
+  "title": "Avoid using System.out for colored messages. Fixes #757",
+  "body": "Messages written to System.out are automatically redirected to the root\nlogger by CraftBukkit. However, before the messages reach the logger,\nthey are encoded and later decoded again using the standard system\nencoding.\nOn some systems (e.g. FreeBSD), the standard system encoding is US-ASCII\nby default, which doesn't support the section sign (§) that is used for\nthe color codes. Consequently, they will never reach the formatter that\ntranslates them into ANSI escape codes.\nThere is no reason to write these messages to System.out - it just adds\nadditional overhead and the encoding problems. We can just log the\nmessages directly with the root logger.",
+  "pr": null,
+  "author": "Minecrell",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "8a45451a97802ad3b97783301f69a4c5de41ee2d",
+  "build": 1132,
+  "channel": "STABLE",
+  "time": "2017-06-22T03:12:40Z",
+  "title": "Update upstream B/CB/S",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0060-Allow-plugins-to-override-Vanilla-commands-with-alia.patch"
+  ]
+ },
+ {
+  "sha": "7daa2e11b960cbcd8eebc1abdb232059cef87928",
+  "build": 1133,
+  "channel": "STABLE",
+  "time": "2017-06-23T03:14:20Z",
+  "title": "Update upstream",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "4793368f7233688ce1f7668f024c46ec0bc739f0",
+  "build": 1134,
+  "channel": "STABLE",
+  "time": "2017-06-24T18:52:44Z",
+  "title": "Update upstream CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "dedf848bead2cf25ec28bbfa19b73d4a149f3fd6",
+  "build": 1136,
+  "channel": "STABLE",
+  "time": "2017-06-25T23:37:00Z",
+  "title": "Update upstream S",
+  "body": "Fixes build",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "b3d6ec2d265a3319db30c6eb9659b32cb3576d73",
+  "build": 1137,
+  "channel": "STABLE",
+  "time": "2017-06-25T23:40:34Z",
+  "title": "SPIGOT-3381: Alias SWEEPING to SWEEPING_EDGE",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0060-SPIGOT-3381-Alias-SWEEPING-to-SWEEPING_EDGE.patch"
+  ]
+ },
+ {
+  "sha": "3244d917f3be8268a4aada999e984341be8304bf",
+  "build": 1138,
+  "channel": "STABLE",
+  "time": "2017-06-26T00:26:00Z",
+  "title": "Update upstream",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0060-SPIGOT-3381-Alias-SWEEPING-to-SWEEPING_EDGE.patch"
+  ]
+ },
+ {
+  "sha": "7cd81967b42a8956586278f044a6b29ad46e0f0f",
+  "build": 1139,
+  "channel": "STABLE",
+  "time": "2017-06-26T01:49:58Z",
+  "title": "Update upstream, pretty important bug fix",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "a92bce595d7e1c5da3b7015d42ba38289170a05b",
+  "build": 1140,
+  "channel": "STABLE",
+  "time": "2017-06-30T23:13:06Z",
+  "title": "Update upstream",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "b1d34f6180b33db701a7426aa7087549ba981b2a",
+  "build": 1141,
+  "channel": "STABLE",
+  "time": "2017-07-03T01:54:29Z",
+  "title": "Make timings more tolerant of corrupt chunks",
+  "body": "Fixes GH-744",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0003-Timings-v2.patch"
+  ]
+ },
+ {
+  "sha": "9aae84ea434b591c4a1c0fc663cdeaccee8fa66f",
+  "build": 1142,
+  "channel": "STABLE",
+  "time": "2017-07-03T02:37:56Z",
+  "title": "Block player logins during server shutdown",
+  "body": "Adds GH-765",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "18c16a611152d95e1f419a4fd2c0134968b293da",
+  "build": 1143,
+  "channel": "STABLE",
+  "time": "2017-07-03T18:54:40Z",
+  "title": "Fix javadoc warnings",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0034-Add-handshake-event-to-allow-plugins-to-handle-clien.patch",
+   "Spigot-API-Patches/0035-Arrow-pickup-rule-API.patch",
+   "Spigot-API-Patches/0036-EntityRegainHealthEvent-isFastRegen-API.patch",
+   "Spigot-API-Patches/0040-Allow-Reloading-of-Command-Aliases.patch",
+   "Spigot-API-Patches/0057-Add-UnknownCommandEvent.patch",
+   "Spigot-API-Patches/0059-Profile-Lookup-Events.patch"
+  ]
+ },
+ {
+  "sha": "e0e23db4856db27f1f6584ad9322c17ecb45e90e",
+  "build": 1144,
+  "channel": "STABLE",
+  "time": "2017-07-09T06:39:09Z",
+  "title": "Add Entity#fromMobSpawner API",
+  "body": "Merges and closes GH-752",
+  "pr": null,
+  "author": "BillyGalbreath",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0060-Entity-fromMobSpawner.patch"
+  ]
+ },
+ {
+  "sha": "1e4d3c3106302250d3d90aa32ac44f4b87233a0c",
+  "build": 1145,
+  "channel": "STABLE",
+  "time": "2017-07-09T09:56:36Z",
+  "title": "Update C",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "18be9d24e40c56fbe019e9ac018ccc99661cd620",
+  "build": 1146,
+  "channel": "STABLE",
+  "time": "2017-07-10T13:04:41Z",
+  "title": "Update B/CB",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0003-Timings-v2.patch",
+   "Spigot-API-Patches/0026-Add-command-to-reload-permissions.yml-and-require-co.patch"
+  ]
+ },
+ {
+  "sha": "00c64f7fb7635663bfb27a1c31eb129068ffa42e",
+  "build": 1147,
+  "channel": "STABLE",
+  "time": "2017-07-12T03:23:17Z",
+  "title": "Fix Anvil Level sync to client",
+  "body": "https://hub.spigotmc.org/stash/projects/SPIGOT/repos/craftbukkit/commits/763827668e6e5cddc111f3c93a0d718fec21ff51\nWas done incorrectly and is now causing level desyncs to client.\nAlways send current level to the client, and instead make\nsetWindowProperty set the level.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "fd624f502d1d2d5fe71f6a9ef2179af5664f9360",
+  "build": 1148,
+  "channel": "STABLE",
+  "time": "2017-07-15T19:38:16Z",
+  "title": "Clear plugin metadata only after onDisable()",
+  "body": "Fixes GH-776",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "9a536c5a7bb51b1bd1ad9b93e71ef89a04432aa3",
+  "build": 1149,
+  "channel": "STABLE",
+  "time": "2017-07-15T19:57:50Z",
+  "title": "Update upstream CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "5938592845a6abcb0ecdd733ae7a3f900a4c3c81",
+  "build": 1150,
+  "channel": "STABLE",
+  "time": "2017-07-15T23:59:18Z",
+  "title": "Port Sponge's heap dump command feature to Paper",
+  "body": "To dump the server heap, run the following command:\n`/paper heap`\nThis is added with the intent that it is useful for administrators and \ndevelopers to more easily identify and resolve memory leaks. Both by\nexamining these dumps themselves and by more easily allowing them to\nsend them to knowledgable parties.\nThis is a nearly line-for-line port of the same Sponge feature. So all \ncredit for the idea and implementation belongs to the that team.\nSpecifically the following commits: \nhttps://github.com/SpongePowered/SpongeForge/commit/be08be04b06b413686c7f6c574bf89e918e1d6d3 \nhttps://github.com/SpongePowered/SpongeCommon/commit/5e10a1b7959b9c66f79fdf1a968adae536d63928",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "05a8914e8cbe77938a30a8727a9af68b1782cbb5",
+  "build": 1151,
+  "channel": "STABLE",
+  "time": "2017-07-17T00:41:30Z",
+  "title": "SPIGOT-3427: Recalculate ConsoleSender permissions after plugins have",
+  "body": "loaded\nResolves a really weird race condition where the console sender could\nlose permission to execute commands defined in plugin.yml with\ndefault=op",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "a7cb000633d608368968d5dfdd65825a427c420a",
+  "build": 1151,
+  "channel": "STABLE",
+  "time": "2017-07-17T00:36:27Z",
+  "title": "Update upstream (memory leak fix)",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0001-POM-changes.patch"
+  ]
+ },
+ {
+  "sha": "cba0fa09d17b1dd644a07881b178722584bf7fac",
+  "build": 1152,
+  "channel": "STABLE",
+  "time": "2017-07-17T00:59:39Z",
+  "title": "Remove last patch, didn't resolve issue.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "8d10a3877990105e67e59d3cd8aa1989bea0cebe",
+  "build": 1153,
+  "channel": "STABLE",
+  "time": "2017-07-19T22:02:48Z",
+  "title": "Update C",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "build",
+  "apiFiles": []
+ },
+ {
+  "sha": "c9b00ce95de2d0b80135512f16a2966b805e7242",
+  "build": 1154,
+  "channel": "STABLE",
+  "time": "2017-07-23T01:16:06Z",
+  "title": "Update upstream CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "43543c78c4f7f8da8b4827510c3d31b2ded1e4ce",
+  "build": 1155,
+  "channel": "STABLE",
+  "time": "2017-07-24T11:47:43Z",
+  "title": "Update upstream CB",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "dcd4f3710f076de5c30c743ce9f0de716d425efc",
+  "build": 1156,
+  "channel": "STABLE",
+  "time": "2017-07-27T01:12:40Z",
+  "title": "Upstream update",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": []
+ },
+ {
+  "sha": "c6c6b4f69a172cd6ee8056fa31be2530ea06d966",
+  "build": 1157,
+  "channel": "STABLE",
+  "time": "2017-07-27T01:28:56Z",
+  "title": "JDK-8176055: Fix heap dumps on Java 8u141+",
+  "body": "In Java 8u141 (1.8.0_141-b15) and newer, the \ncom.sun.management.HotSpotDiagnostic::dumpHeap API has changed and now \nrequires all heap dumps to end with the .hprof file extension.\nBefore this change, servers running 8u141 would be unable to perform a \nheap dump.\nFor more information, please see the official release notes of Java 8 \nUpdate 141, linked below. \nhttp://www.oracle.com/technetwork/java/javase/8u141-relnotes-3720385.html",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c86f61f8afd3b99d490e11690091aca5731d28b0",
+  "build": 1158,
+  "channel": "STABLE",
+  "time": "2017-07-27T03:06:56Z",
+  "title": "Allow Changing of Player Sample in ServerListPingEvent",
+  "pr": null,
+  "author": "willies952002",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0061-Allow-Changing-of-Player-Sample-in-ServerListPingEve.patch"
+  ]
+ },
+ {
+  "sha": "6177f2d61e0f9300e703f0569cd57c9e7d419475",
+  "build": 1159,
+  "channel": "STABLE",
+  "time": "2017-07-27T03:11:09Z",
+  "title": "Add missing coverages for getTileEntity in order to attempt to avoid",
+  "body": "exeptions when calling getTileEntity (#797)",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "7a8cce428f3aafca2a2e532bf9468a23d6aa4424",
+  "build": 1160,
+  "channel": "STABLE",
+  "time": "2017-07-27T03:45:03Z",
+  "title": "Rebuild patches (forgot to pull :()",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "9a7cdcec39a287942113402ef8036e3ea2361312",
+  "build": 1160,
+  "channel": "STABLE",
+  "time": "2017-07-27T03:44:29Z",
+  "title": "Add getI18NDisplayName API",
+  "body": "Gets the Display name as seen in the Client. Currently the server only\nsupports the English language. To override this, You must replace the\nlanguage file embedded in the server jar.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0064-Add-getI18NDisplayName-API.patch"
+  ]
+ },
+ {
+  "sha": "8e78124e4676ed50f1ca694b2d05fcbe2c7b25e8",
+  "build": 1160,
+  "channel": "STABLE",
+  "time": "2017-07-27T03:44:29Z",
+  "title": "Implement ensureServerConversions API",
+  "body": "This will take a Bukkit ItemStack and run it through any conversions a\nserver process would perform on it, to ensure it meets latest minecraft\nexpectations.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0063-ensureServerConversions-API.patch"
+  ]
+ },
+ {
+  "sha": "4a35e438e905ce1d68698648d5ae9e41fd699288",
+  "build": 1160,
+  "channel": "STABLE",
+  "time": "2017-07-27T03:44:29Z",
+  "title": "Improve the Saddle API for Horses",
+  "body": "Not all horses with Saddles have armor. This lets us break up the horses\nwith saddles and access their saddle state separately from an interface\nshared with Armor.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0062-Improve-the-Saddle-API-for-Horses.patch"
+  ]
+ },
+ {
+  "sha": "fabe552ae92949e482bc695b2e8ade74f9bc9982",
+  "build": 1161,
+  "channel": "STABLE",
+  "time": "2017-07-27T04:09:24Z",
+  "title": "Resolves GH-806: Respect saving disabled before unloading all chunks in",
+  "body": "a world\nThis behavior causes a save to occur even though saving was supposed to\nbe turned off.\nIt's triggered when Hell/End worlds are empty of players.",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "11f2794bbe146bf43ec4f954034ba8cb48e5dee0",
+  "build": 1162,
+  "channel": "STABLE",
+  "time": "2017-07-27T04:25:13Z",
+  "title": "Remove use of FastUtil for unload queue, very bad performance",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "7afc930c2596417f96027dcbb53d123cd870a9bc",
+  "build": 1163,
+  "channel": "STABLE",
+  "time": "2017-07-27T13:38:21Z",
+  "title": "Fix a bug in recipe books that prevented them from working as they",
+  "body": "should",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "5c5e998cded773895750eb5479542ed1bbc2f662",
+  "build": 1164,
+  "channel": "STABLE",
+  "time": "2017-07-28T02:40:07Z",
+  "title": "There is no reason to continue if we DC a player during shutdown",
+  "body": "Thanks Ice",
+  "pr": null,
+  "author": "Zach Brown",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "5b6dfbc428ecef640185c3a2dab1171a30095224",
+  "build": 1165,
+  "channel": "STABLE",
+  "time": "2017-07-28T03:42:19Z",
+  "title": "ProfileWhitelistVerifyEvent",
+  "body": "Fires when the server is validating if a player is whitelisted.\nAllows you to do dynamic whitelisting and change of kick message",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0065-ProfileWhitelistVerifyEvent.patch"
+  ]
+ },
+ {
+  "sha": "d841b8a345ea62b71112cdf58790409139e4d1a6",
+  "build": 1166,
+  "channel": "STABLE",
+  "time": "2017-07-28T04:04:01Z",
+  "title": "Further refine logic",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "fed4815fffdeee5d35999e0399a85cb4866fb03c",
+  "build": 1167,
+  "channel": "STABLE",
+  "time": "2017-07-28T14:51:46Z",
+  "title": "Update B/CB",
+  "pr": null,
+  "author": "Shane Freeder",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0054-PlayerPickupItemEvent-setFlyAtPlayer.patch",
+   "Spigot-API-Patches/0056-Add-UnknownCommandEvent.patch",
+   "Spigot-API-Patches/0056-EntityPickupItemEvent.patch",
+   "Spigot-API-Patches/0057-Add-UnknownCommandEvent.patch",
+   "Spigot-API-Patches/0057-Shoulder-Entities-Release-API.patch",
+   "Spigot-API-Patches/0058-Profile-Lookup-Events.patch",
+   "Spigot-API-Patches/0058-Shoulder-Entities-Release-API.patch",
+   "Spigot-API-Patches/0059-Entity-fromMobSpawner.patch",
+   "Spigot-API-Patches/0059-Profile-Lookup-Events.patch",
+   "Spigot-API-Patches/0060-Allow-Changing-of-Player-Sample-in-ServerListPingEve.patch",
+   "Spigot-API-Patches/0060-Entity-fromMobSpawner.patch",
+   "Spigot-API-Patches/0061-Allow-Changing-of-Player-Sample-in-ServerListPingEve.patch",
+   "Spigot-API-Patches/0061-Improve-the-Saddle-API-for-Horses.patch",
+   "Spigot-API-Patches/0062-Improve-the-Saddle-API-for-Horses.patch",
+   "Spigot-API-Patches/0062-ensureServerConversions-API.patch",
+   "Spigot-API-Patches/0063-Add-getI18NDisplayName-API.patch",
+   "Spigot-API-Patches/0063-ensureServerConversions-API.patch",
+   "Spigot-API-Patches/0064-Add-getI18NDisplayName-API.patch",
+   "Spigot-API-Patches/0064-ProfileWhitelistVerifyEvent.patch",
+   "Spigot-API-Patches/0065-ProfileWhitelistVerifyEvent.patch"
+  ]
+ },
+ {
+  "sha": "cdd6d8562ad95d336c208173f90c4c0bd2f4cdcb",
+  "build": 1168,
+  "channel": "STABLE",
+  "time": "2017-07-30T22:41:08Z",
+  "title": "Update Upstream",
+  "pr": null,
+  "author": "Aikar",
+  "repo": "Paper-archive",
+  "kind": "upstream",
+  "apiFiles": [
+   "Spigot-API-Patches/0054-PlayerPickupItemEvent-setFlyAtPlayer.patch"
+  ]
+ },
+ {
+  "sha": "2670d1f8eb57ff7cab7ffe905dc932af1147d7a0",
+  "build": 1169,
+  "channel": "STABLE",
+  "time": "2017-07-31T07:09:13Z",
+  "title": "Make /plugins list alphabetical",
+  "pr": null,
+  "author": "BillyGalbreath",
+  "repo": "Paper-archive",
+  "kind": "api",
+  "apiFiles": [
+   "Spigot-API-Patches/0065-Make-plugins-list-alphabetical.patch"
+  ]
+ }
+]

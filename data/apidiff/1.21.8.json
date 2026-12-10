@@ -1,0 +1,279 @@
+{
+ "from": "1.21.7",
+ "to": "1.21.8",
+ "fromArtifact": "1.21.7-R0.1-20250716.201120-28",
+ "toArtifact": "1.21.8-R0.1-20250906.215025-55",
+ "stats": {
+  "classesAdded": 12,
+  "classesRemoved": 0,
+  "classesChanged": 18,
+  "membersAdded": 27,
+  "membersRemoved": 2,
+  "deprecations": 31,
+  "breaking": 1
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.MaterialTags",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "ARROWS: com.destroystokyo.paper.MaterialSetTag",
+    "AXES: com.destroystokyo.paper.MaterialSetTag",
+    "BEDS: com.destroystokyo.paper.MaterialSetTag",
+    "BOOTS: com.destroystokyo.paper.MaterialSetTag",
+    "CHESTPLATES: com.destroystokyo.paper.MaterialSetTag",
+    "CHEST_EQUIPPABLE: com.destroystokyo.paper.MaterialSetTag",
+    "COALS: com.destroystokyo.paper.MaterialSetTag",
+    "CONCRETE_POWDER: com.destroystokyo.paper.MaterialSetTag",
+    "DOORS: com.destroystokyo.paper.MaterialSetTag",
+    "ENCHANTABLE: com.destroystokyo.paper.MaterialSetTag",
+    "FENCES: com.destroystokyo.paper.MaterialSetTag",
+    "FENCE_GATES: com.destroystokyo.paper.MaterialSetTag",
+    "HEAD_EQUIPPABLE: com.destroystokyo.paper.MaterialSetTag",
+    "HELMETS: com.destroystokyo.paper.MaterialSetTag",
+    "HOES: com.destroystokyo.paper.MaterialSetTag",
+    "LEGGINGS: com.destroystokyo.paper.MaterialSetTag",
+    "PICKAXES: com.destroystokyo.paper.MaterialSetTag",
+    "PRESSURE_PLATES: com.destroystokyo.paper.MaterialSetTag",
+    "RAILS: com.destroystokyo.paper.MaterialSetTag",
+    "SHOVELS: com.destroystokyo.paper.MaterialSetTag",
+    "SHULKER_BOXES: com.destroystokyo.paper.MaterialSetTag",
+    "SIGNS: com.destroystokyo.paper.MaterialSetTag",
+    "SWORDS: com.destroystokyo.paper.MaterialSetTag",
+    "TRAPDOORS: com.destroystokyo.paper.MaterialSetTag",
+    "WOODEN_DOORS: com.destroystokyo.paper.MaterialSetTag",
+    "WOODEN_FENCES: com.destroystokyo.paper.MaterialSetTag",
+    "WOODEN_GATES: com.destroystokyo.paper.MaterialSetTag",
+    "WOODEN_TRAPDOORS: com.destroystokyo.paper.MaterialSetTag"
+   ]
+  },
+  {
+   "name": "com.destroystokyo.paper.profile.PlayerProfile",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "clone(): com.destroystokyo.paper.profile.PlayerProfile"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.ArgumentTypes",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "angle(): com.mojang.brigadier.arguments.ArgumentType",
+    "axes(): com.mojang.brigadier.arguments.ArgumentType",
+    "blockInWorldPredicate(): com.mojang.brigadier.arguments.ArgumentType",
+    "columnBlockPosition(): com.mojang.brigadier.arguments.ArgumentType",
+    "columnFinePosition(): com.mojang.brigadier.arguments.ArgumentType",
+    "columnFinePosition(boolean): com.mojang.brigadier.arguments.ArgumentType"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.AxisSet",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.position.ColumnBlockPosition",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.position.ColumnFinePosition",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.predicate.BlockInWorldPredicate",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.predicate.BlockInWorldPredicate$Result",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.resolvers.AngleResolver",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 1
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.resolvers.ColumnBlockPositionResolver",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.command.brigadier.argument.resolvers.ColumnFinePositionResolver",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "io.papermc.paper.connection.PlayerCommonConnection",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.datacomponent.item.Consumable$Builder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "effects(java.util.List): io.papermc.paper.datacomponent.item.Consumable$Builder"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.dialog.Dialog",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getKey(): org.bukkit.NamespacedKey",
+    "key(): net.kyori.adventure.key.Key"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.entity.EntityAttemptSpinAttackEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "io.papermc.paper.event.world.WorldDifficultyChangeEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 5
+  },
+  {
+   "name": "io.papermc.paper.plugin.configuration.PluginMeta",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "namespace(): java.lang.String"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.tag.EntityTags",
+   "status": "UNCHANGED",
+   "kind": "class",
+   "deprecated": [
+    "UNDEADS: io.papermc.paper.tag.EntitySetTag"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.threadedregions.RegionizedServerInitEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.attribute.Attribute",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getSentiment(): org.bukkit.attribute.Attribute$Sentiment"
+   ]
+  },
+  {
+   "name": "org.bukkit.attribute.Attribute$Sentiment",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "breakNaturally(org.bukkit.inventory.ItemStack, boolean, boolean, boolean): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Bee",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getTimeSinceSting(): int",
+    "setTimeSinceSting(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Mob",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getDespawnInPeacefulOverride(): net.kyori.adventure.util.TriState",
+    "setDespawnInPeacefulOverride(net.kyori.adventure.util.TriState)",
+    "shouldDespawnInPeaceful(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.BlockDispenseLootEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, java.util.List, org.bukkit.loot.LootTable)",
+    "getLootTable(): org.bukkit.loot.LootTable"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.block.Block, java.util.List)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerRecipeDiscoverEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.NamespacedKey, boolean)",
+    "shouldShowNotification(): boolean",
+    "shouldShowNotification(boolean)"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.NamespacedKey)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerRiptideEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "isCancelled(): boolean",
+    "setCancelled(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.Plugin",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.plugin.PluginBase",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "namespace(): java.lang.String"
+   ]
+  },
+  {
+   "name": "org.bukkit.World",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getWorldPath(): java.nio.file.Path"
+   ],
+   "changed": [
+    "getWorldFolder(): java.io.File (modified)"
+   ]
+  }
+ ]
+}

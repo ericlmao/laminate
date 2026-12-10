@@ -1,0 +1,1249 @@
+{
+ "from": "1.16.5",
+ "to": "1.17",
+ "fromArtifact": "1.16.5-R0.1-20211218.082619-371",
+ "toArtifact": "1.17-R0.1-20210706.043534-75",
+ "stats": {
+  "classesAdded": 35,
+  "classesRemoved": 4,
+  "classesChanged": 44,
+  "membersAdded": 554,
+  "membersRemoved": 20,
+  "deprecations": 87,
+  "breaking": 7
+ },
+ "classes": [
+  {
+   "name": "com.destroystokyo.paper.entity.ai.VanillaGoal",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "AVOID_ENTITY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "BLAZE_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "BREATH_AIR: com.destroystokyo.paper.entity.ai.GoalKey",
+    "CAT_LIE_ON_BED: com.destroystokyo.paper.entity.ai.GoalKey",
+    "CAT_SIT_ON_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "CAT_TEMPT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DEFEND_TRUSTED: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DOLPHIN_JUMP: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DROWNED_GO_TO_BEACH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DROWNED_GO_TO_WATER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "EAT_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "ENDERMAN_LEAVE_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "ENDERMAN_LOOK_FOR_PLAYER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "ENDERMAN_TAKE_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "EVIL_RABBIT_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "EVOKER_CASTING_SPELL: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FACEPLANT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOLLOW_FLOCK_LEADER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOLLOW_MOB: com.destroystokyo.paper.entity.ai.GoalKey",
+    "GHAST_LOOK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "GHAST_SHOOT_FIREBALL: com.destroystokyo.paper.entity.ai.GoalKey",
+    "GOLEM_RANDOM_STROLL_IN_VILLAGE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "HOLD_GROUND_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "HURT_BY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "LAND_ON_OWNERS_SHOULDER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "LEAP_AT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "LLAMA_FOLLOW_CARAVAN: com.destroystokyo.paper.entity.ai.GoalKey",
+    "MOVE_BACK_TO_VILLAGE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "MOVE_TOWARDS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "NEAREST_ATTACKABLE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "NEAREST_ATTACKABLE_WITCH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "NON_TAME_RANDOM: com.destroystokyo.paper.entity.ai.GoalKey",
+    "OBTAIN_RAID_LEADER_BANNER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "OPEN_DOOR: com.destroystokyo.paper.entity.ai.GoalKey",
+    "OWNER_HURT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "OWNER_HURT_BY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "PANDA_HURT_BY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "PATHFIND_TO_RAID: com.destroystokyo.paper.entity.ai.GoalKey",
+    "PERCH_AND_SEARCH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "PLAY_WITH_ITEMS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLAR_BEAR_ATTACK_PLAYERS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLAR_BEAR_HURT_BY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLAR_BEAR_MELEE_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLAR_BEAR_PANIC: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RABBIT_AVOID_ENTITY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RAID_GARDEN: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_FLOAT_AROUND: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_LOOK_AROUND: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_SWIMMING: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANGED_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANGED_BOW_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANGED_CROSSBOW_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RESET_UNIVERSAL_ANGER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RUN_AROUND_LIKE_CRAZY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SEEK_SHELTER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SHULKER_DEFENSE_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SHULKER_NEAREST_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SILVERFISH_MERGE_WITH_STONE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SILVERFISH_WAKE_UP_FRIENDS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SIT_WHEN_ORDERED_TO: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SKELETON_TRAP: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SLEEP: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SLIME_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SLIME_FLOAT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SLIME_KEEP_ON_JUMPING: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SPELLCASTER_CASTING_SPELL: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SPIDER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SPIDER_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SQUID_RANDOM_MOVEMENT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "STALK_PREY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "STROLL_THROUGH_VILLAGE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TRADER_LLAMA_DEFEND_WANDERING_TRADER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TRY_FIND_WATER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TURTLE_GO_TO_WATER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "VEX_COPY_OWNER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "WANDER_TO_POSITION: com.destroystokyo.paper.entity.ai.GoalKey",
+    "WATER_AVOIDING_RANDOM_FLYING: com.destroystokyo.paper.entity.ai.GoalKey",
+    "WATER_AVOIDING_RANDOM_STROLL: com.destroystokyo.paper.entity.ai.GoalKey"
+   ],
+   "deprecated": [
+    "ARROW_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "AVOID_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "BLAZE_FIREBALL: com.destroystokyo.paper.entity.ai.GoalKey",
+    "BOW_SHOOT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "BREATH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "CAT_SIT_ON_BED: com.destroystokyo.paper.entity.ai.GoalKey",
+    "CROSSBOW_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DOLPHIN_PLAY_WITH_ITEMS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DOOR_OPEN: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DROWNED_GOTO_BEACH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "DROWNED_GOTO_WATER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "EAT_CARROTS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "EAT_TILE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "ENDERMAN_PICKUP_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "ENDERMAN_PLACE_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "EVOKER_CAST_SPELL: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FISH_SCHOOL: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOLLOW_ENTITY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOX_DEFEND_TRUSTED: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOX_FACEPLANT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOX_PERCH_AND_SEARCH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOX_SEEK_SHELTER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOX_SLEEP: com.destroystokyo.paper.entity.ai.GoalKey",
+    "FOX_STALK_PREY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "GHAST_ATTACK_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "GHAST_IDLE_MOVE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "GHAST_MOVE_TOWARDS_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "HORSE_TRAP: com.destroystokyo.paper.entity.ai.GoalKey",
+    "HURT_BY_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "JUMP_ON_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "KILLER_RABBIT_MELEE_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "LEAP_AT_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "LLAMATRADER_DEFENDED_WANDERING_TRADER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "LLAMA_FOLLOW: com.destroystokyo.paper.entity.ai.GoalKey",
+    "MOVE_TOWARDS_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "NEAREST_ATTACKABLE_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "NEAREST_ATTACKABLE_TARGET_WITCH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "NEAREST_VILLAGE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "OWNER_HURT_BY_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "OWNER_HURT_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "PANDA_HURT_BY_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "PERCH: com.destroystokyo.paper.entity.ai.GoalKey",
+    "PLAYER_WHO_LOOKED_AT_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLARBEAR_ATTACK_PLAYERS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLARBEAR_HURT_BY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLARBEAR_MELEE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "POLARBEAR_PANIC: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RABBIT_AVOID_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RAID: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RAIDER_HOLD_GROUND: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RAIDER_OBTAIN_BANNER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_FLY: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_LOOKAROUND: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_STROLL_LAND: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_SWIM: com.destroystokyo.paper.entity.ai.GoalKey",
+    "RANDOM_TARGET_NON_TAMED: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SHULKER_DEFENSE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SHULKER_NEAREST: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SILVERFISH_HIDE_IN_BLOCK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SILVERFISH_WAKE_OTHERS: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SIT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SLIME_IDLE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SLIME_NEAREST_PLAYER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SLIME_RANDOM_JUMP: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SPELLCASTER_CAST_SPELL: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SPIDER_MELEE_ATTACK: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SPIDER_NEAREST_ATTACKABLE_TARGET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "SQUID: com.destroystokyo.paper.entity.ai.GoalKey",
+    "STROLL_VILLAGE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "STROLL_VILLAGE_GOLEM: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TAME: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TEMPT_CHANCE: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TURTLE_GOTO_WATER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "TURTLE_TEMPT: com.destroystokyo.paper.entity.ai.GoalKey",
+    "UNIVERSAL_ANGER_RESET: com.destroystokyo.paper.entity.ai.GoalKey",
+    "VEX_COPY_TARGET_OF_OWNER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "VILLAGERTRADER_WANDER_TO_POSITION: com.destroystokyo.paper.entity.ai.GoalKey",
+    "WATER: com.destroystokyo.paper.entity.ai.GoalKey",
+    "WATER_JUMP: com.destroystokyo.paper.entity.ai.GoalKey"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.chat.ChatComposer",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.chat.ChatFormatter",
+   "status": "REMOVED",
+   "kind": "interface",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "undeprecated": true,
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.event.player.AbstractChatEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "composer(): io.papermc.paper.chat.ChatComposer",
+    "composer(io.papermc.paper.chat.ChatComposer)",
+    "formatter(): io.papermc.paper.chat.ChatFormatter",
+    "formatter(io.papermc.paper.chat.ChatFormatter)",
+    "recipients(): java.util.Set"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.AsyncChatEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "METHOD_REMOVED_IN_SUPERCLASS"
+   ],
+   "removed": [
+    "<init>(boolean, org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatComposer, net.kyori.adventure.text.Component)",
+    "<init>(boolean, org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatFormatter, net.kyori.adventure.text.Component)",
+    "<init>(boolean, org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component)",
+    "<init>(boolean, org.bukkit.entity.Player, java.util.Set, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component)",
+    "<init>(boolean, org.bukkit.entity.Player, java.util.Set, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.ChatEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "breaking": [
+    "METHOD_REMOVED_IN_SUPERCLASS"
+   ],
+   "removed": [
+    "<init>(org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatComposer, net.kyori.adventure.text.Component)",
+    "<init>(org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatFormatter, net.kyori.adventure.text.Component)",
+    "<init>(org.bukkit.entity.Player, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component)",
+    "<init>(org.bukkit.entity.Player, java.util.Set, java.util.Set, io.papermc.paper.chat.ChatRenderer, net.kyori.adventure.text.Component, net.kyori.adventure.text.Component)"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerArmSwingEvent",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.event.player.PlayerSignCommandPreprocessEvent",
+   "status": "REMOVED",
+   "kind": "class",
+   "breaking": [
+    "CLASS_REMOVED"
+   ],
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.util.JarManifests",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "io.papermc.paper.world.generation.ProtoWorld",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 21
+  },
+  {
+   "name": "org.bukkit.block.Biome",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "DRIPSTONE_CAVES: org.bukkit.block.Biome",
+    "LUSH_CAVES: org.bukkit.block.Biome"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.Block",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getBreakSpeed(org.bukkit.entity.Player): float",
+    "getCollisionShape(): org.bukkit.util.VoxelShape"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.Rail",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "breaking": [
+    "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.block.data.type.AmethystCluster",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.BigDripleaf",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.data.type.BigDripleaf$Tilt",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 6
+  },
+  {
+   "name": "org.bukkit.block.data.type.Candle",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "org.bukkit.block.data.type.CaveVines",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.CaveVinesPlant",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.data.type.Dripleaf",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.GlowLichen",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.Light",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.LightningRod",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.data.type.PointedDripstone",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.block.data.type.PointedDripstone$Thickness",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.block.data.type.SculkSensor",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.data.type.SculkSensor$Phase",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 5
+  },
+  {
+   "name": "org.bukkit.block.data.type.SmallDripleaf",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.block.SculkSensor",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.block.Sign",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isGlowingText(): boolean",
+    "setGlowingText(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Bukkit",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "getVersionMessage(): java.lang.String",
+    "isWhitelistEnforced(): boolean",
+    "setWhitelistEnforced(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.AbstractSkeleton",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.Animals",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isBreedItem(org.bukkit.Material): boolean",
+    "isBreedItem(org.bukkit.inventory.ItemStack): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Axolotl",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.entity.Axolotl$Variant",
+   "status": "NEW",
+   "kind": "enum",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.entity.Endermite",
+   "status": "UNCHANGED",
+   "kind": "interface",
+   "deprecated": [
+    "isPlayerSpawned(): boolean",
+    "setPlayerSpawned(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Entity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getFreezeTicks(): int",
+    "getMaxFreezeTicks(): int",
+    "isFrozen(): boolean",
+    "isVisualFire(): boolean",
+    "setFreezeTicks(int)",
+    "setVisualFire(boolean)"
+   ],
+   "changed": [
+    "getChunk(): org.bukkit.Chunk (modified)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.EntityType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "AXOLOTL: org.bukkit.entity.EntityType",
+    "GLOW_ITEM_FRAME: org.bukkit.entity.EntityType",
+    "GLOW_SQUID: org.bukkit.entity.EntityType",
+    "GOAT: org.bukkit.entity.EntityType",
+    "MARKER: org.bukkit.entity.EntityType"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Fox",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isDefending(): boolean",
+    "isFaceplanted(): boolean",
+    "isInterested(): boolean",
+    "isLeaping(): boolean",
+    "setDefending(boolean)",
+    "setFaceplanted(boolean)",
+    "setInterested(boolean)",
+    "setLeaping(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.GlowItemFrame",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.GlowSquid",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.Goat",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.entity.HumanEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getItemInUse(): org.bukkit.inventory.ItemStack"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.LivingEntity",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isClimbing(): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Marker",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.entity.memory.MemoryKey",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "HAS_HUNTING_COOLDOWN: org.bukkit.entity.memory.MemoryKey",
+    "IS_TEMPTED: org.bukkit.entity.memory.MemoryKey",
+    "LONG_JUMP_COOLING_DOWN: org.bukkit.entity.memory.MemoryKey",
+    "PLAY_DEAD_TICKS: org.bukkit.entity.memory.MemoryKey",
+    "RAM_COOLDOWN_TICKS: org.bukkit.entity.memory.MemoryKey",
+    "TEMPTATION_COOLDOWN_TICKS: org.bukkit.entity.memory.MemoryKey"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Ocelot",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isTrusting(): boolean",
+    "setTrusting(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "breakBlock(org.bukkit.block.Block): boolean"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Pose",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "LONG_JUMPING: org.bukkit.entity.Pose"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Skeleton",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getConversionTime(): int",
+    "isConverting(): boolean",
+    "setConversionTime(int)"
+   ],
+   "removed": [
+    "getSkeletonType(): org.bukkit.entity.Skeleton$SkeletonType",
+    "setSkeletonType(org.bukkit.entity.Skeleton$SkeletonType)"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Stray",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.entity.Villager",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "shakeHead()"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.WitherSkeleton",
+   "status": "MODIFIED",
+   "kind": "interface"
+  },
+  {
+   "name": "org.bukkit.event.block.BlockReceiveGameEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 7
+  },
+  {
+   "name": "org.bukkit.event.block.CauldronLevelChangeEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(org.bukkit.block.Block, org.bukkit.entity.Entity, org.bukkit.event.block.CauldronLevelChangeEvent$ChangeReason, org.bukkit.block.BlockState)",
+    "getNewState(): org.bukkit.block.BlockState"
+   ],
+   "removed": [
+    "<init>(org.bukkit.block.Block, org.bukkit.entity.Entity, org.bukkit.event.block.CauldronLevelChangeEvent$ChangeReason, int, int)"
+   ],
+   "deprecated": [
+    "getNewLevel(): int",
+    "getOldLevel(): int",
+    "setNewLevel(int)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.block.CauldronLevelChangeEvent$ChangeReason",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "NATURAL_FILL: org.bukkit.event.block.CauldronLevelChangeEvent$ChangeReason",
+    "SHULKER_WASH: org.bukkit.event.block.CauldronLevelChangeEvent$ChangeReason"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityDamageEvent$DamageCause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "FREEZE: org.bukkit.event.entity.EntityDamageEvent$DamageCause"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.entity.EntityPotionEffectEvent$Cause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "AXOLOTL: org.bukkit.event.entity.EntityPotionEffectEvent$Cause"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.inventory.InventoryType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "COMPOSTER: org.bukkit.event.inventory.InventoryType"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerAnimationEvent",
+   "status": "MODIFIED",
+   "kind": "class",
+   "removed": [
+    "<init>(org.bukkit.entity.Player, org.bukkit.event.player.PlayerAnimationType)"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.player.PlayerKickEvent$Cause",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "RESOURCE_PACK_REJECTION: org.bukkit.event.player.PlayerKickEvent$Cause"
+   ]
+  },
+  {
+   "name": "org.bukkit.event.world.GenericGameEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 10
+  },
+  {
+   "name": "org.bukkit.GameEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 48
+  },
+  {
+   "name": "org.bukkit.GameRule",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "FREEZE_DAMAGE: org.bukkit.GameRule",
+    "PLAYERS_SLEEPING_PERCENTAGE: org.bukkit.GameRule"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.ChunkGenerator",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "generateDecorations(io.papermc.paper.world.generation.ProtoWorld)"
+   ]
+  },
+  {
+   "name": "org.bukkit.generator.ChunkGenerator$ChunkData",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getMinHeight(): int"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.meta.BundleMeta",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.loot.LootTables",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "AXOLOTL: org.bukkit.loot.LootTables",
+    "GLOW_SQUID: org.bukkit.loot.LootTables",
+    "GOAT: org.bukkit.loot.LootTables"
+   ]
+  },
+  {
+   "name": "org.bukkit.Material",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "AMETHYST_BLOCK: org.bukkit.Material",
+    "AMETHYST_CLUSTER: org.bukkit.Material",
+    "AMETHYST_SHARD: org.bukkit.Material",
+    "AXOLOTL_BUCKET: org.bukkit.Material",
+    "AXOLOTL_SPAWN_EGG: org.bukkit.Material",
+    "AZALEA: org.bukkit.Material",
+    "AZALEA_LEAVES: org.bukkit.Material",
+    "BIG_DRIPLEAF: org.bukkit.Material",
+    "BIG_DRIPLEAF_STEM: org.bukkit.Material",
+    "BLACK_CANDLE: org.bukkit.Material",
+    "BLACK_CANDLE_CAKE: org.bukkit.Material",
+    "BLUE_CANDLE: org.bukkit.Material",
+    "BLUE_CANDLE_CAKE: org.bukkit.Material",
+    "BROWN_CANDLE: org.bukkit.Material",
+    "BROWN_CANDLE_CAKE: org.bukkit.Material",
+    "BUDDING_AMETHYST: org.bukkit.Material",
+    "BUNDLE: org.bukkit.Material",
+    "CALCITE: org.bukkit.Material",
+    "CANDLE: org.bukkit.Material",
+    "CANDLE_CAKE: org.bukkit.Material",
+    "CAVE_VINES: org.bukkit.Material",
+    "CAVE_VINES_PLANT: org.bukkit.Material",
+    "CHISELED_DEEPSLATE: org.bukkit.Material",
+    "COBBLED_DEEPSLATE: org.bukkit.Material",
+    "COBBLED_DEEPSLATE_SLAB: org.bukkit.Material",
+    "COBBLED_DEEPSLATE_STAIRS: org.bukkit.Material",
+    "COBBLED_DEEPSLATE_WALL: org.bukkit.Material",
+    "COPPER_BLOCK: org.bukkit.Material",
+    "COPPER_INGOT: org.bukkit.Material",
+    "COPPER_ORE: org.bukkit.Material",
+    "CRACKED_DEEPSLATE_BRICKS: org.bukkit.Material",
+    "CRACKED_DEEPSLATE_TILES: org.bukkit.Material",
+    "CUT_COPPER: org.bukkit.Material",
+    "CUT_COPPER_SLAB: org.bukkit.Material",
+    "CUT_COPPER_STAIRS: org.bukkit.Material",
+    "CYAN_CANDLE: org.bukkit.Material",
+    "CYAN_CANDLE_CAKE: org.bukkit.Material",
+    "DEEPSLATE: org.bukkit.Material",
+    "DEEPSLATE_BRICKS: org.bukkit.Material",
+    "DEEPSLATE_BRICK_SLAB: org.bukkit.Material",
+    "DEEPSLATE_BRICK_STAIRS: org.bukkit.Material",
+    "DEEPSLATE_BRICK_WALL: org.bukkit.Material",
+    "DEEPSLATE_COAL_ORE: org.bukkit.Material",
+    "DEEPSLATE_COPPER_ORE: org.bukkit.Material",
+    "DEEPSLATE_DIAMOND_ORE: org.bukkit.Material",
+    "DEEPSLATE_EMERALD_ORE: org.bukkit.Material",
+    "DEEPSLATE_GOLD_ORE: org.bukkit.Material",
+    "DEEPSLATE_IRON_ORE: org.bukkit.Material",
+    "DEEPSLATE_LAPIS_ORE: org.bukkit.Material",
+    "DEEPSLATE_REDSTONE_ORE: org.bukkit.Material",
+    "DEEPSLATE_TILES: org.bukkit.Material",
+    "DEEPSLATE_TILE_SLAB: org.bukkit.Material",
+    "DEEPSLATE_TILE_STAIRS: org.bukkit.Material",
+    "DEEPSLATE_TILE_WALL: org.bukkit.Material",
+    "DIRT_PATH: org.bukkit.Material",
+    "DRIPSTONE_BLOCK: org.bukkit.Material",
+    "EXPOSED_COPPER: org.bukkit.Material",
+    "EXPOSED_CUT_COPPER: org.bukkit.Material",
+    "EXPOSED_CUT_COPPER_SLAB: org.bukkit.Material",
+    "EXPOSED_CUT_COPPER_STAIRS: org.bukkit.Material",
+    "FLOWERING_AZALEA: org.bukkit.Material",
+    "FLOWERING_AZALEA_LEAVES: org.bukkit.Material",
+    "GLOW_BERRIES: org.bukkit.Material",
+    "GLOW_INK_SAC: org.bukkit.Material",
+    "GLOW_ITEM_FRAME: org.bukkit.Material",
+    "GLOW_LICHEN: org.bukkit.Material",
+    "GLOW_SQUID_SPAWN_EGG: org.bukkit.Material",
+    "GOAT_SPAWN_EGG: org.bukkit.Material",
+    "GRAY_CANDLE: org.bukkit.Material",
+    "GRAY_CANDLE_CAKE: org.bukkit.Material",
+    "GREEN_CANDLE: org.bukkit.Material",
+    "GREEN_CANDLE_CAKE: org.bukkit.Material",
+    "HANGING_ROOTS: org.bukkit.Material",
+    "INFESTED_DEEPSLATE: org.bukkit.Material",
+    "LARGE_AMETHYST_BUD: org.bukkit.Material",
+    "LAVA_CAULDRON: org.bukkit.Material",
+    "LIGHT: org.bukkit.Material",
+    "LIGHTNING_ROD: org.bukkit.Material",
+    "LIGHT_BLUE_CANDLE: org.bukkit.Material",
+    "LIGHT_BLUE_CANDLE_CAKE: org.bukkit.Material",
+    "LIGHT_GRAY_CANDLE: org.bukkit.Material",
+    "LIGHT_GRAY_CANDLE_CAKE: org.bukkit.Material",
+    "LIME_CANDLE: org.bukkit.Material",
+    "LIME_CANDLE_CAKE: org.bukkit.Material",
+    "MAGENTA_CANDLE: org.bukkit.Material",
+    "MAGENTA_CANDLE_CAKE: org.bukkit.Material",
+    "MEDIUM_AMETHYST_BUD: org.bukkit.Material",
+    "MOSS_BLOCK: org.bukkit.Material",
+    "MOSS_CARPET: org.bukkit.Material",
+    "ORANGE_CANDLE: org.bukkit.Material",
+    "ORANGE_CANDLE_CAKE: org.bukkit.Material",
+    "OXIDIZED_COPPER: org.bukkit.Material",
+    "OXIDIZED_CUT_COPPER: org.bukkit.Material",
+    "OXIDIZED_CUT_COPPER_SLAB: org.bukkit.Material",
+    "OXIDIZED_CUT_COPPER_STAIRS: org.bukkit.Material",
+    "PINK_CANDLE: org.bukkit.Material",
+    "PINK_CANDLE_CAKE: org.bukkit.Material",
+    "POINTED_DRIPSTONE: org.bukkit.Material",
+    "POLISHED_DEEPSLATE: org.bukkit.Material",
+    "POLISHED_DEEPSLATE_SLAB: org.bukkit.Material",
+    "POLISHED_DEEPSLATE_STAIRS: org.bukkit.Material",
+    "POLISHED_DEEPSLATE_WALL: org.bukkit.Material",
+    "POTTED_AZALEA_BUSH: org.bukkit.Material",
+    "POTTED_FLOWERING_AZALEA_BUSH: org.bukkit.Material",
+    "POWDER_SNOW: org.bukkit.Material",
+    "POWDER_SNOW_BUCKET: org.bukkit.Material",
+    "POWDER_SNOW_CAULDRON: org.bukkit.Material",
+    "PURPLE_CANDLE: org.bukkit.Material",
+    "PURPLE_CANDLE_CAKE: org.bukkit.Material",
+    "RAW_COPPER: org.bukkit.Material",
+    "RAW_COPPER_BLOCK: org.bukkit.Material",
+    "RAW_GOLD: org.bukkit.Material",
+    "RAW_GOLD_BLOCK: org.bukkit.Material",
+    "RAW_IRON: org.bukkit.Material",
+    "RAW_IRON_BLOCK: org.bukkit.Material",
+    "RED_CANDLE: org.bukkit.Material",
+    "RED_CANDLE_CAKE: org.bukkit.Material",
+    "ROOTED_DIRT: org.bukkit.Material",
+    "SCULK_SENSOR: org.bukkit.Material",
+    "SMALL_AMETHYST_BUD: org.bukkit.Material",
+    "SMALL_DRIPLEAF: org.bukkit.Material",
+    "SMOOTH_BASALT: org.bukkit.Material",
+    "SPORE_BLOSSOM: org.bukkit.Material",
+    "SPYGLASS: org.bukkit.Material",
+    "TINTED_GLASS: org.bukkit.Material",
+    "TUFF: org.bukkit.Material",
+    "WATER_CAULDRON: org.bukkit.Material",
+    "WAXED_COPPER_BLOCK: org.bukkit.Material",
+    "WAXED_CUT_COPPER: org.bukkit.Material",
+    "WAXED_CUT_COPPER_SLAB: org.bukkit.Material",
+    "WAXED_CUT_COPPER_STAIRS: org.bukkit.Material",
+    "WAXED_EXPOSED_COPPER: org.bukkit.Material",
+    "WAXED_EXPOSED_CUT_COPPER: org.bukkit.Material",
+    "WAXED_EXPOSED_CUT_COPPER_SLAB: org.bukkit.Material",
+    "WAXED_EXPOSED_CUT_COPPER_STAIRS: org.bukkit.Material",
+    "WAXED_OXIDIZED_COPPER: org.bukkit.Material",
+    "WAXED_OXIDIZED_CUT_COPPER: org.bukkit.Material",
+    "WAXED_OXIDIZED_CUT_COPPER_SLAB: org.bukkit.Material",
+    "WAXED_OXIDIZED_CUT_COPPER_STAIRS: org.bukkit.Material",
+    "WAXED_WEATHERED_COPPER: org.bukkit.Material",
+    "WAXED_WEATHERED_CUT_COPPER: org.bukkit.Material",
+    "WAXED_WEATHERED_CUT_COPPER_SLAB: org.bukkit.Material",
+    "WAXED_WEATHERED_CUT_COPPER_STAIRS: org.bukkit.Material",
+    "WEATHERED_COPPER: org.bukkit.Material",
+    "WEATHERED_CUT_COPPER: org.bukkit.Material",
+    "WEATHERED_CUT_COPPER_SLAB: org.bukkit.Material",
+    "WEATHERED_CUT_COPPER_STAIRS: org.bukkit.Material",
+    "WHITE_CANDLE: org.bukkit.Material",
+    "WHITE_CANDLE_CAKE: org.bukkit.Material",
+    "YELLOW_CANDLE: org.bukkit.Material",
+    "YELLOW_CANDLE_CAKE: org.bukkit.Material",
+    "getSlipperiness(): float"
+   ],
+   "removed": [
+    "GRASS_PATH: org.bukkit.Material"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "DRIPPING_DRIPSTONE_LAVA: org.bukkit.Particle",
+    "DRIPPING_DRIPSTONE_WATER: org.bukkit.Particle",
+    "DUST_COLOR_TRANSITION: org.bukkit.Particle",
+    "ELECTRIC_SPARK: org.bukkit.Particle",
+    "FALLING_DRIPSTONE_LAVA: org.bukkit.Particle",
+    "FALLING_DRIPSTONE_WATER: org.bukkit.Particle",
+    "FALLING_SPORE_BLOSSOM: org.bukkit.Particle",
+    "GLOW: org.bukkit.Particle",
+    "GLOW_SQUID_INK: org.bukkit.Particle",
+    "LIGHT: org.bukkit.Particle",
+    "SCRAPE: org.bukkit.Particle",
+    "SMALL_FLAME: org.bukkit.Particle",
+    "SNOWFLAKE: org.bukkit.Particle",
+    "SPORE_BLOSSOM_AIR: org.bukkit.Particle",
+    "VIBRATION: org.bukkit.Particle",
+    "WAX_OFF: org.bukkit.Particle",
+    "WAX_ON: org.bukkit.Particle"
+   ]
+  },
+  {
+   "name": "org.bukkit.Particle$DustTransition",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.Registry",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "GAME_EVENT: org.bukkit.Registry"
+   ]
+  },
+  {
+   "name": "org.bukkit.Server",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "isWhitelistEnforced(): boolean",
+    "setWhitelistEnforced(boolean)"
+   ]
+  },
+  {
+   "name": "org.bukkit.Sound",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "BLOCK_AMETHYST_BLOCK_BREAK: org.bukkit.Sound",
+    "BLOCK_AMETHYST_BLOCK_CHIME: org.bukkit.Sound",
+    "BLOCK_AMETHYST_BLOCK_FALL: org.bukkit.Sound",
+    "BLOCK_AMETHYST_BLOCK_HIT: org.bukkit.Sound",
+    "BLOCK_AMETHYST_BLOCK_PLACE: org.bukkit.Sound",
+    "BLOCK_AMETHYST_BLOCK_STEP: org.bukkit.Sound",
+    "BLOCK_AMETHYST_CLUSTER_BREAK: org.bukkit.Sound",
+    "BLOCK_AMETHYST_CLUSTER_FALL: org.bukkit.Sound",
+    "BLOCK_AMETHYST_CLUSTER_HIT: org.bukkit.Sound",
+    "BLOCK_AMETHYST_CLUSTER_PLACE: org.bukkit.Sound",
+    "BLOCK_AMETHYST_CLUSTER_STEP: org.bukkit.Sound",
+    "BLOCK_AZALEA_BREAK: org.bukkit.Sound",
+    "BLOCK_AZALEA_FALL: org.bukkit.Sound",
+    "BLOCK_AZALEA_HIT: org.bukkit.Sound",
+    "BLOCK_AZALEA_LEAVES_BREAK: org.bukkit.Sound",
+    "BLOCK_AZALEA_LEAVES_FALL: org.bukkit.Sound",
+    "BLOCK_AZALEA_LEAVES_HIT: org.bukkit.Sound",
+    "BLOCK_AZALEA_LEAVES_PLACE: org.bukkit.Sound",
+    "BLOCK_AZALEA_LEAVES_STEP: org.bukkit.Sound",
+    "BLOCK_AZALEA_PLACE: org.bukkit.Sound",
+    "BLOCK_AZALEA_STEP: org.bukkit.Sound",
+    "BLOCK_BIG_DRIPLEAF_BREAK: org.bukkit.Sound",
+    "BLOCK_BIG_DRIPLEAF_FALL: org.bukkit.Sound",
+    "BLOCK_BIG_DRIPLEAF_HIT: org.bukkit.Sound",
+    "BLOCK_BIG_DRIPLEAF_PLACE: org.bukkit.Sound",
+    "BLOCK_BIG_DRIPLEAF_STEP: org.bukkit.Sound",
+    "BLOCK_BIG_DRIPLEAF_TILT_DOWN: org.bukkit.Sound",
+    "BLOCK_BIG_DRIPLEAF_TILT_UP: org.bukkit.Sound",
+    "BLOCK_CAKE_ADD_CANDLE: org.bukkit.Sound",
+    "BLOCK_CALCITE_BREAK: org.bukkit.Sound",
+    "BLOCK_CALCITE_FALL: org.bukkit.Sound",
+    "BLOCK_CALCITE_HIT: org.bukkit.Sound",
+    "BLOCK_CALCITE_PLACE: org.bukkit.Sound",
+    "BLOCK_CALCITE_STEP: org.bukkit.Sound",
+    "BLOCK_CANDLE_AMBIENT: org.bukkit.Sound",
+    "BLOCK_CANDLE_BREAK: org.bukkit.Sound",
+    "BLOCK_CANDLE_EXTINGUISH: org.bukkit.Sound",
+    "BLOCK_CANDLE_FALL: org.bukkit.Sound",
+    "BLOCK_CANDLE_HIT: org.bukkit.Sound",
+    "BLOCK_CANDLE_PLACE: org.bukkit.Sound",
+    "BLOCK_CANDLE_STEP: org.bukkit.Sound",
+    "BLOCK_CAVE_VINES_BREAK: org.bukkit.Sound",
+    "BLOCK_CAVE_VINES_FALL: org.bukkit.Sound",
+    "BLOCK_CAVE_VINES_HIT: org.bukkit.Sound",
+    "BLOCK_CAVE_VINES_PICK_BERRIES: org.bukkit.Sound",
+    "BLOCK_CAVE_VINES_PLACE: org.bukkit.Sound",
+    "BLOCK_CAVE_VINES_STEP: org.bukkit.Sound",
+    "BLOCK_COPPER_BREAK: org.bukkit.Sound",
+    "BLOCK_COPPER_FALL: org.bukkit.Sound",
+    "BLOCK_COPPER_HIT: org.bukkit.Sound",
+    "BLOCK_COPPER_PLACE: org.bukkit.Sound",
+    "BLOCK_COPPER_STEP: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_BREAK: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_BRICKS_BREAK: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_BRICKS_FALL: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_BRICKS_HIT: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_BRICKS_PLACE: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_BRICKS_STEP: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_FALL: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_HIT: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_PLACE: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_STEP: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_TILES_BREAK: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_TILES_FALL: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_TILES_HIT: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_TILES_PLACE: org.bukkit.Sound",
+    "BLOCK_DEEPSLATE_TILES_STEP: org.bukkit.Sound",
+    "BLOCK_DRIPSTONE_BLOCK_BREAK: org.bukkit.Sound",
+    "BLOCK_DRIPSTONE_BLOCK_FALL: org.bukkit.Sound",
+    "BLOCK_DRIPSTONE_BLOCK_HIT: org.bukkit.Sound",
+    "BLOCK_DRIPSTONE_BLOCK_PLACE: org.bukkit.Sound",
+    "BLOCK_DRIPSTONE_BLOCK_STEP: org.bukkit.Sound",
+    "BLOCK_FLOWERING_AZALEA_BREAK: org.bukkit.Sound",
+    "BLOCK_FLOWERING_AZALEA_FALL: org.bukkit.Sound",
+    "BLOCK_FLOWERING_AZALEA_HIT: org.bukkit.Sound",
+    "BLOCK_FLOWERING_AZALEA_PLACE: org.bukkit.Sound",
+    "BLOCK_FLOWERING_AZALEA_STEP: org.bukkit.Sound",
+    "BLOCK_HANGING_ROOTS_BREAK: org.bukkit.Sound",
+    "BLOCK_HANGING_ROOTS_FALL: org.bukkit.Sound",
+    "BLOCK_HANGING_ROOTS_HIT: org.bukkit.Sound",
+    "BLOCK_HANGING_ROOTS_PLACE: org.bukkit.Sound",
+    "BLOCK_HANGING_ROOTS_STEP: org.bukkit.Sound",
+    "BLOCK_LARGE_AMETHYST_BUD_BREAK: org.bukkit.Sound",
+    "BLOCK_LARGE_AMETHYST_BUD_PLACE: org.bukkit.Sound",
+    "BLOCK_MEDIUM_AMETHYST_BUD_BREAK: org.bukkit.Sound",
+    "BLOCK_MEDIUM_AMETHYST_BUD_PLACE: org.bukkit.Sound",
+    "BLOCK_MOSS_BREAK: org.bukkit.Sound",
+    "BLOCK_MOSS_CARPET_BREAK: org.bukkit.Sound",
+    "BLOCK_MOSS_CARPET_FALL: org.bukkit.Sound",
+    "BLOCK_MOSS_CARPET_HIT: org.bukkit.Sound",
+    "BLOCK_MOSS_CARPET_PLACE: org.bukkit.Sound",
+    "BLOCK_MOSS_CARPET_STEP: org.bukkit.Sound",
+    "BLOCK_MOSS_FALL: org.bukkit.Sound",
+    "BLOCK_MOSS_HIT: org.bukkit.Sound",
+    "BLOCK_MOSS_PLACE: org.bukkit.Sound",
+    "BLOCK_MOSS_STEP: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_BREAK: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_DRIP_LAVA: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_DRIP_LAVA_INTO_CAULDRON: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_DRIP_WATER: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_DRIP_WATER_INTO_CAULDRON: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_FALL: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_HIT: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_LAND: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_PLACE: org.bukkit.Sound",
+    "BLOCK_POINTED_DRIPSTONE_STEP: org.bukkit.Sound",
+    "BLOCK_POLISHED_DEEPSLATE_BREAK: org.bukkit.Sound",
+    "BLOCK_POLISHED_DEEPSLATE_FALL: org.bukkit.Sound",
+    "BLOCK_POLISHED_DEEPSLATE_HIT: org.bukkit.Sound",
+    "BLOCK_POLISHED_DEEPSLATE_PLACE: org.bukkit.Sound",
+    "BLOCK_POLISHED_DEEPSLATE_STEP: org.bukkit.Sound",
+    "BLOCK_POWDER_SNOW_BREAK: org.bukkit.Sound",
+    "BLOCK_POWDER_SNOW_FALL: org.bukkit.Sound",
+    "BLOCK_POWDER_SNOW_HIT: org.bukkit.Sound",
+    "BLOCK_POWDER_SNOW_PLACE: org.bukkit.Sound",
+    "BLOCK_POWDER_SNOW_STEP: org.bukkit.Sound",
+    "BLOCK_ROOTED_DIRT_BREAK: org.bukkit.Sound",
+    "BLOCK_ROOTED_DIRT_FALL: org.bukkit.Sound",
+    "BLOCK_ROOTED_DIRT_HIT: org.bukkit.Sound",
+    "BLOCK_ROOTED_DIRT_PLACE: org.bukkit.Sound",
+    "BLOCK_ROOTED_DIRT_STEP: org.bukkit.Sound",
+    "BLOCK_SCULK_SENSOR_BREAK: org.bukkit.Sound",
+    "BLOCK_SCULK_SENSOR_CLICKING: org.bukkit.Sound",
+    "BLOCK_SCULK_SENSOR_CLICKING_STOP: org.bukkit.Sound",
+    "BLOCK_SCULK_SENSOR_FALL: org.bukkit.Sound",
+    "BLOCK_SCULK_SENSOR_HIT: org.bukkit.Sound",
+    "BLOCK_SCULK_SENSOR_PLACE: org.bukkit.Sound",
+    "BLOCK_SCULK_SENSOR_STEP: org.bukkit.Sound",
+    "BLOCK_SMALL_AMETHYST_BUD_BREAK: org.bukkit.Sound",
+    "BLOCK_SMALL_AMETHYST_BUD_PLACE: org.bukkit.Sound",
+    "BLOCK_SMALL_DRIPLEAF_BREAK: org.bukkit.Sound",
+    "BLOCK_SMALL_DRIPLEAF_FALL: org.bukkit.Sound",
+    "BLOCK_SMALL_DRIPLEAF_HIT: org.bukkit.Sound",
+    "BLOCK_SMALL_DRIPLEAF_PLACE: org.bukkit.Sound",
+    "BLOCK_SMALL_DRIPLEAF_STEP: org.bukkit.Sound",
+    "BLOCK_SPORE_BLOSSOM_BREAK: org.bukkit.Sound",
+    "BLOCK_SPORE_BLOSSOM_FALL: org.bukkit.Sound",
+    "BLOCK_SPORE_BLOSSOM_HIT: org.bukkit.Sound",
+    "BLOCK_SPORE_BLOSSOM_PLACE: org.bukkit.Sound",
+    "BLOCK_SPORE_BLOSSOM_STEP: org.bukkit.Sound",
+    "BLOCK_SWEET_BERRY_BUSH_PICK_BERRIES: org.bukkit.Sound",
+    "BLOCK_TUFF_BREAK: org.bukkit.Sound",
+    "BLOCK_TUFF_FALL: org.bukkit.Sound",
+    "BLOCK_TUFF_HIT: org.bukkit.Sound",
+    "BLOCK_TUFF_PLACE: org.bukkit.Sound",
+    "BLOCK_TUFF_STEP: org.bukkit.Sound",
+    "BLOCK_VINE_BREAK: org.bukkit.Sound",
+    "BLOCK_VINE_FALL: org.bukkit.Sound",
+    "BLOCK_VINE_HIT: org.bukkit.Sound",
+    "BLOCK_VINE_PLACE: org.bukkit.Sound",
+    "ENTITY_AXOLOTL_ATTACK: org.bukkit.Sound",
+    "ENTITY_AXOLOTL_DEATH: org.bukkit.Sound",
+    "ENTITY_AXOLOTL_HURT: org.bukkit.Sound",
+    "ENTITY_AXOLOTL_IDLE_AIR: org.bukkit.Sound",
+    "ENTITY_AXOLOTL_IDLE_WATER: org.bukkit.Sound",
+    "ENTITY_AXOLOTL_SPLASH: org.bukkit.Sound",
+    "ENTITY_AXOLOTL_SWIM: org.bukkit.Sound",
+    "ENTITY_GLOW_ITEM_FRAME_ADD_ITEM: org.bukkit.Sound",
+    "ENTITY_GLOW_ITEM_FRAME_BREAK: org.bukkit.Sound",
+    "ENTITY_GLOW_ITEM_FRAME_PLACE: org.bukkit.Sound",
+    "ENTITY_GLOW_ITEM_FRAME_REMOVE_ITEM: org.bukkit.Sound",
+    "ENTITY_GLOW_ITEM_FRAME_ROTATE_ITEM: org.bukkit.Sound",
+    "ENTITY_GLOW_SQUID_AMBIENT: org.bukkit.Sound",
+    "ENTITY_GLOW_SQUID_DEATH: org.bukkit.Sound",
+    "ENTITY_GLOW_SQUID_HURT: org.bukkit.Sound",
+    "ENTITY_GLOW_SQUID_SQUIRT: org.bukkit.Sound",
+    "ENTITY_GOAT_AMBIENT: org.bukkit.Sound",
+    "ENTITY_GOAT_DEATH: org.bukkit.Sound",
+    "ENTITY_GOAT_EAT: org.bukkit.Sound",
+    "ENTITY_GOAT_HURT: org.bukkit.Sound",
+    "ENTITY_GOAT_LONG_JUMP: org.bukkit.Sound",
+    "ENTITY_GOAT_MILK: org.bukkit.Sound",
+    "ENTITY_GOAT_PREPARE_RAM: org.bukkit.Sound",
+    "ENTITY_GOAT_RAM_IMPACT: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_AMBIENT: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_DEATH: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_EAT: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_HURT: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_LONG_JUMP: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_MILK: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_PREPARE_RAM: org.bukkit.Sound",
+    "ENTITY_GOAT_SCREAMING_RAM_IMPACT: org.bukkit.Sound",
+    "ENTITY_GOAT_STEP: org.bukkit.Sound",
+    "ENTITY_MINECART_INSIDE_UNDERWATER: org.bukkit.Sound",
+    "ENTITY_PLAYER_HURT_FREEZE: org.bukkit.Sound",
+    "ENTITY_SKELETON_CONVERTED_TO_STRAY: org.bukkit.Sound",
+    "ITEM_AXE_SCRAPE: org.bukkit.Sound",
+    "ITEM_AXE_WAX_OFF: org.bukkit.Sound",
+    "ITEM_BONE_MEAL_USE: org.bukkit.Sound",
+    "ITEM_BUCKET_EMPTY_AXOLOTL: org.bukkit.Sound",
+    "ITEM_BUCKET_EMPTY_POWDER_SNOW: org.bukkit.Sound",
+    "ITEM_BUCKET_FILL_AXOLOTL: org.bukkit.Sound",
+    "ITEM_BUCKET_FILL_POWDER_SNOW: org.bukkit.Sound",
+    "ITEM_DYE_USE: org.bukkit.Sound",
+    "ITEM_GLOW_INK_SAC_USE: org.bukkit.Sound",
+    "ITEM_HONEYCOMB_WAX_ON: org.bukkit.Sound",
+    "ITEM_INK_SAC_USE: org.bukkit.Sound",
+    "ITEM_SPYGLASS_STOP_USING: org.bukkit.Sound",
+    "ITEM_SPYGLASS_USE: org.bukkit.Sound"
+   ],
+   "removed": [
+    "ITEM_SWEET_BERRIES_PICK_FROM_BUSH: org.bukkit.Sound"
+   ]
+  },
+  {
+   "name": "org.bukkit.SoundCategory",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "soundSource(): net.kyori.adventure.sound.Sound$Source"
+   ]
+  },
+  {
+   "name": "org.bukkit.Statistic",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "TOTAL_WORLD_TIME: org.bukkit.Statistic"
+   ]
+  },
+  {
+   "name": "org.bukkit.Tag",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "AXOLOTL_TEMPT_ITEMS: org.bukkit.Tag",
+    "BASE_STONE_NETHER: org.bukkit.Tag",
+    "BASE_STONE_OVERWORLD: org.bukkit.Tag",
+    "CANDLES: org.bukkit.Tag",
+    "CANDLE_CAKES: org.bukkit.Tag",
+    "CAULDRONS: org.bukkit.Tag",
+    "CAVE_VINES: org.bukkit.Tag",
+    "CLUSTER_MAX_HARVESTABLES: org.bukkit.Tag",
+    "COAL_ORES: org.bukkit.Tag",
+    "COPPER_ORES: org.bukkit.Tag",
+    "CRYSTAL_SOUND_BLOCKS: org.bukkit.Tag",
+    "DEEPSLATE_ORE_REPLACEABLES: org.bukkit.Tag",
+    "DIAMOND_ORES: org.bukkit.Tag",
+    "DIRT: org.bukkit.Tag",
+    "DRIPSTONE_REPLACEABLE: org.bukkit.Tag",
+    "EMERALD_ORES: org.bukkit.Tag",
+    "FEATURES_CANNOT_REPLACE: org.bukkit.Tag",
+    "FOX_FOOD: org.bukkit.Tag",
+    "FREEZE_IMMUNE_WEARABLES: org.bukkit.Tag",
+    "GEODE_INVALID_BLOCKS: org.bukkit.Tag",
+    "IGNORED_BY_PIGLIN_BABIES: org.bukkit.Tag",
+    "INSIDE_STEP_SOUND_BLOCKS: org.bukkit.Tag",
+    "IRON_ORES: org.bukkit.Tag",
+    "LAPIS_ORES: org.bukkit.Tag",
+    "LAVA_POOL_STONE_CANNOT_REPLACE: org.bukkit.Tag",
+    "LUSH_GROUND_REPLACEABLE: org.bukkit.Tag",
+    "MINEABLE_AXE: org.bukkit.Tag",
+    "MINEABLE_HOE: org.bukkit.Tag",
+    "MINEABLE_PICKAXE: org.bukkit.Tag",
+    "MINEABLE_SHOVEL: org.bukkit.Tag",
+    "MOSS_REPLACEABLE: org.bukkit.Tag",
+    "MUSHROOM_GROW_BLOCK: org.bukkit.Tag",
+    "NEEDS_DIAMOND_TOOL: org.bukkit.Tag",
+    "NEEDS_IRON_TOOL: org.bukkit.Tag",
+    "NEEDS_STONE_TOOL: org.bukkit.Tag",
+    "OCCLUDES_VIBRATION_SIGNALS: org.bukkit.Tag",
+    "PIGLIN_FOOD: org.bukkit.Tag",
+    "REDSTONE_ORES: org.bukkit.Tag",
+    "SMALL_DRIPLEAF_PLACEABLE: org.bukkit.Tag",
+    "SNOW: org.bukkit.Tag",
+    "STONE_ORE_REPLACEABLES: org.bukkit.Tag"
+   ]
+  },
+  {
+   "name": "org.bukkit.TreeType",
+   "status": "MODIFIED",
+   "kind": "enum",
+   "added": [
+    "AZALEA: org.bukkit.TreeType"
+   ]
+  },
+  {
+   "name": "org.bukkit.util.VoxelShape",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "org.bukkit.Vibration",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.Vibration$Destination",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 0
+  },
+  {
+   "name": "org.bukkit.Vibration$Destination$BlockDestination",
+   "status": "NEW",
+   "kind": "class",
+   "members": 4
+  },
+  {
+   "name": "org.bukkit.Vibration$Destination$EntityDestination",
+   "status": "NEW",
+   "kind": "class",
+   "members": 2
+  }
+ ]
+}

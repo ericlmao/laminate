@@ -1,0 +1,119 @@
+[
+ {
+  "id": 20,
+  "time": "2025-12-05T16:03:11Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "15309f9aea0f10e9bc6ff44ebc7d20b8bf43e3c1",
+    "time": "2025-12-05T16:00:56Z",
+    "message": "Update to 1.21.11-rc2\n"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "time": "2025-12-07T00:50:46Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f34efdb7913e71e872b2be4a69c4d264dd93dfb3",
+    "time": "2025-12-07T00:47:57Z",
+    "message": "Pass SWEEP_ATTACK knockback reason\n\nDropped during the 1.21.11 update.\n"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "time": "2025-12-07T14:43:49Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "eb37433d81b3b1251745c736fc0bdebd628943da",
+    "time": "2025-12-07T14:41:33Z",
+    "message": "Re-add configurable combat exhaustion and event\n"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "time": "2025-12-07T18:46:23Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "31af44d283b80577444618a2e9b69b1ee971116a",
+    "time": "2025-12-07T18:44:00Z",
+    "message": "Re-add dropped hunk for visibility sounds\n\nPlayer#attack had some diff required to not send sounds to players that\nhad other players hidden, which got dropped in the update.\n"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "time": "2025-12-07T18:59:57Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "252cfe145074fb9187e4a934aeaaedcc69efd82c",
+    "time": "2025-12-07T18:59:14Z",
+    "message": "Fix unnecessary player info remove packets being sent when hiding players (#12587)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "time": "2025-12-07T19:03:31Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "62dc8b32f91cfcdcc5a4d991b5cca838005e09c8",
+    "time": "2025-12-07T19:01:40Z",
+    "message": "Use book packet for both methods (#13298)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "time": "2025-12-07T19:06:25Z",
+  "channel": "ALPHA",
+  "commits": []
+ },
+ {
+  "id": 27,
+  "time": "2025-12-07T19:07:54Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "bb6c2d081d43d320b1a7f1cbd73e5309a75652e7",
+    "time": "2025-12-07T19:05:58Z",
+    "message": "Use correct addresses for PlayerConnection (#13307)\n\n"
+   },
+   {
+    "sha": "7fdc16a80d73132129ec950795601322c82b028d",
+    "time": "2025-12-07T19:04:26Z",
+    "message": " Add configuration option to control fix for MC-159283 end rings (#13363)\n\n"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "time": "2025-12-07T23:38:23Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a339457c063dd9131de9b8844cfdd3ab4a217b94",
+    "time": "2025-12-07T23:35:01Z",
+    "message": "Readd dropped shulker box block hunk\n\nDiff was dropped as mojang initially removed the getDrops method from\nthe ShulkerBoxBlock, then re-added it a couple of snapshots later.\n\nThe diff implements the\nlootables.retain-unlooted-shulker-box-loot-table-on-non-player-break\noption.\n"
+   },
+   {
+    "sha": "5f03e110eb3acb48b954f3c2f4d56ff5ec285f79",
+    "time": "2025-12-07T22:53:00Z",
+    "message": "Fix isInteractable for copper chests (#13325)\n\nCo-authored-by: Bjarne Koll <git@lynxplay.dev>"
+   },
+   {
+    "sha": "f08aad23a7d029c19531c4dc1c32b5a9554a154f",
+    "time": "2025-12-07T19:12:50Z",
+    "message": "[ci skip] Clarify Metadata API deprecation message (#13371)\n\n"
+   }
+  ]
+ }
+]
