@@ -14,8 +14,8 @@ commits: ["993f8288fa"]
 ---
 
 ## What changed
-When a named, tamed animal dies, vanilla sends its owner a death message ("Rex was slain by
-Zombie"). `io.papermc.paper.event.entity.TameableDeathMessageEvent` is called for that message.
+When a tamed animal dies and its owner is online, vanilla sends the owner a death message ("Rex
+was slain by Zombie") if the `showDeathMessages` game rule is on. `io.papermc.paper.event.entity.TameableDeathMessageEvent` is called for that message.
 
 ## Before
 The message could not be changed; hiding it meant intercepting the chat packet.

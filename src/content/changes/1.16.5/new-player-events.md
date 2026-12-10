@@ -22,14 +22,14 @@ commits: ["92cea84823", "4615f58a70", "5b20df6bf0", "091e6700fe"]
 Extends `PlayerAnimationEvent` and adds `@NotNull EquipmentSlot getHand()`, so you can tell an
 off-hand swing from a main-hand swing. The `PlayerAnimationEvent(Player)` constructor is
 deprecated in favour of `PlayerAnimationEvent(Player, PlayerAnimationType)`. Backported from 1.17
-(build 785). (92cea84823)
+in 1.16.5 build 785. (92cea84823)
 
 ## PlayerSignCommandPreprocessEvent
 
 A `PlayerCommandPreprocessEvent` subclass fired when a player clicks a sign whose text has a
 `run_command` click event. `getSign()` returns the `Sign`. Such commands run with elevated
 permissions, so this is the place to block them. Backported from 1.17 together with the fix that
-routes sign commands through normal command handling (build 782). (4615f58a70)
+routes sign commands through normal command handling (1.16.5 build 782). (4615f58a70)
 
 ## PlayerNameEntityEvent
 

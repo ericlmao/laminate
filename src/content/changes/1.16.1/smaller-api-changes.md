@@ -50,9 +50,10 @@ roundup: true
 
 - `/plugins` is sorted alphabetically (case-insensitive) for players as well as the console.
   (4faf9703be)
-- With `suggest-player-names-when-null-tab-completions: false`, `Command#tabComplete` now returns
-  an empty list for every argument; before, the setting was ignored when there were no
-  arguments yet. (97f920bf19)
+- `suggest-player-names-when-null-tab-completions: false` works again. The check moved from
+  `PluginCommand#tabComplete` (which upstream changes had bypassed) into `Command#tabComplete`, the
+  default method that suggests online player names, so it now returns an empty list there when the
+  setting is off. (97f920bf19)
 
 ## Misc
 

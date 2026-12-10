@@ -1,6 +1,6 @@
 ---
-title: "BlockDestroyEvent and BlockBreakBlockEvent carry experience; breakNaturally drops XP"
-summary: "BlockDestroyEvent and BlockBreakBlockEvent now extend BlockExpEvent, BlockDestroyEvent gained a configurable break effect block, and Block#breakNaturally() now drops experience like a player break."
+title: "BlockDestroyEvent and BlockBreakBlockEvent now carry experience"
+summary: "BlockDestroyEvent and BlockBreakBlockEvent now extend BlockExpEvent, and BlockDestroyEvent gained a configurable break effect block. Despite the PR description, plain Block#breakNaturally() still drops no experience."
 version: "1.20.4"
 build: 374
 date: 2024-01-04
@@ -19,20 +19,22 @@ commits: ["19a620213f", "25a99b12e8"]
 Blocks destroyed by the world (`BlockDestroyEvent`, for example `/setblock ... destroy` or a block
 losing its support) and blocks broken by other blocks (`BlockBreakBlockEvent`, for example pistons
 and flowing water) can drop experience, such as an ore. Both events now say how much and let you
-change it. The server also rewired how experience is dropped, so that XP is dropped by default and
-can be disabled.
+change it. Internally the server also rewired how experience is dropped when a block's drops are
+spawned, so that XP is dropped by default and callers that drop a custom amount can turn it off.
 
 ## Before
-These events extended `BlockEvent`, without any experience information. `Block#breakNaturally()` did
-not drop experience.
+These events extended `BlockEvent`, without any experience information.
 
 ## Now
 - `BlockDestroyEvent extends BlockExpEvent`: `getExpToDrop()` / `setExpToDrop(int)`.
 - `BlockDestroyEvent#getEffectBlock()` / `setEffectBlock(BlockData)`: the block data whose break
   particles and sound are played (#8067; the value was not set correctly until #10131).
 - `BlockBreakBlockEvent extends BlockExpEvent`: `getExpToDrop()` / `setExpToDrop(int)`.
-- `Block#breakNaturally()` and related overloads now drop experience by default, as noted in the
-  PR. The overloads with `boolean dropExperience` control it.
+- `Block#breakNaturally()`: the PR description says it now drops experience, but the code does not.
+  `breakNaturally()` calls `breakNaturally(null)`, which calls `breakNaturally(tool, false)`, which
+  passes `dropExperience = false`, and the server now spawns the drops with experience turned off
+  and pops XP only when `dropExperience` is `true`. To drop XP, use the overloads with
+  `boolean dropExperience`, which exist since 1.19.3 (#7379).
 - The `BlockDestroyEvent` constructor now takes the effect block and the XP amount and is internal.
 
 ## How to use
@@ -49,5 +51,6 @@ block.breakNaturally(true, false); // triggerEffect, dropExperience
 ```
 
 ## Migration
-If your plugin calls `breakNaturally()` and drops its own experience orbs, you now drop experience
-twice. Pass `dropExperience = false` or remove your own drop.
+Listeners are unaffected; only code that constructs `BlockDestroyEvent` must pass the new arguments.
+If you want XP from `breakNaturally`, call `breakNaturally(triggerEffect, true)` or
+`breakNaturally(tool, triggerEffect, true)` instead of dropping orbs yourself.

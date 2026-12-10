@@ -45,5 +45,6 @@ Bukkit.spigot().broadcast(text);
 
 ## Migration
 
-In 1.16.5 these methods were deprecated in favour of Adventure: `ItemStack` and `Entity`
-implement `HoverEventSource`, so you can pass them directly to `Component#hoverEvent(...)`.
+In 1.16.5 the `Entity` overloads were deprecated in favour of Adventure (`hoverContentOf(ItemStack)`
+was not): `ItemStack` and `Entity` implement `HoverEventSource`, so you can pass them directly to
+`Component#hoverEvent(...)`.

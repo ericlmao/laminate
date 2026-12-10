@@ -42,8 +42,10 @@ boolean getWillExplode();      void setWillExplode(boolean willExplode);
 Cancelling `PlayerBedFailEnterEvent` does not put the player in bed; it suppresses the message and
 explosion. Bukkit's `PlayerBedEnterEvent` still decides whether the player may sleep.
 
-`PlayerBedLeaveEvent#shouldSetSpawnLocation()` and `setSpawnLocation(boolean)` are deprecated with
-the note "NOT IMPLEMENTED": the server ignores them (13a476e15d).
+`PlayerBedLeaveEvent#shouldSetSpawnLocation()` and `setSpawnLocation(boolean)` were deprecated with
+the note "NOT IMPLEMENTED" in build 465 (13a476e15d), because the server ignores them. The
+Adventure update in build 473 (4e958e229f) dropped that deprecation again, so the final 1.16.5 API
+does not mark them deprecated; they were deprecated again in 1.20.1.
 
 ## How to use
 

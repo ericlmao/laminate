@@ -91,8 +91,8 @@ accept `sendMessage(Component)`, `showTitle(Title)`, `sendActionBar(Component)`,
 `AsyncPlayerPreLoginEvent` / `PlayerPreLoginEvent` / `PlayerLoginEvent#kickMessage()` and
 `disallow(Result, Component)`, `BroadcastMessageEvent#message()`, `ServerListPingEvent#motd()`,
 `UnknownCommandEvent#message()`, `ProfileWhitelistVerifyEvent#kickMessage()`,
-`PlayerHandshakeEvent#failMessage()` and `PlayerLocaleChangeEvent#locale()`, each with a setter of
-the same name.
+and `PlayerHandshakeEvent#failMessage()`, each with a setter of the same name.
+`PlayerLocaleChangeEvent#locale()` returns the new `java.util.Locale` (no setter).
 
 **Interop.** `NamespacedKey` implements Adventure's `Key`; `org.bukkit.Sound` implements
 `net.kyori.adventure.sound.Sound.Type` (01f9b65f90), so `Sound.sound(org.bukkit.Sound.X, ...)`

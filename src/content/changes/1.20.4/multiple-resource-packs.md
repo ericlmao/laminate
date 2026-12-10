@@ -36,8 +36,11 @@ Bukkit/Paper on `Player`:
 - `removeResourcePack(UUID id)` and `removeResourcePacks()`.
 - `setResourcePack(UUID id, String url, String hash, Component prompt, boolean required)` (Paper,
   replaces all packs) and `setResourcePack(UUID, String, byte[], Component, boolean)`.
-- Deprecated: the `setResourcePack` overloads without a UUID that take a `String` prompt or no
-  prompt, `setResourcePack(UUID, String, byte[], String, boolean)`, and `getResourcePackHash()`.
+- Deprecated: the `byte[]`-hash `setResourcePack` overloads without a UUID that take a `String`
+  prompt or no prompt (`(String)`, `(String, byte[])`, `(String, byte[], boolean)`,
+  `(String, byte[], String)`, `(String, byte[], String, boolean)`),
+  `setResourcePack(UUID, String, byte[], String, boolean)`, and `getResourcePackHash()`. Paper's
+  `setResourcePack(String url, String hash)` and `(String, String, boolean)` are not deprecated.
 - `PlayerResourcePackStatusEvent#getID()`: which pack the status is for; new statuses `DOWNLOADED`,
   `INVALID_URL`, `FAILED_RELOAD`, `DISCARDED`.
 - `Server#getServerResourcePack()` returns the pack from `server.properties` as a `ResourcePack`

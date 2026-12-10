@@ -5,7 +5,7 @@ version: "1.16.4"
 build: 389
 date: 2021-01-04
 type: added
-breaking: false
+breaking: true
 areas: [entities, items, blocks]
 classes:
   - io.papermc.paper.tag.BaseTag
@@ -43,8 +43,9 @@ public EntitySetTag(NamespacedKey key, Collection<EntityType> values);
 - `MaterialTags`: `CORAL`, `CORAL_FANS`, `CORAL_BLOCKS` (85c906e896; `CORAL_BLOCKS` was briefly
   removed by be81b4f5c5 and re-added by 544c5c278b), `DOORS`, `WOODEN_DOORS` (975d187034) and
   `ENCHANTABLE` (be81b4f5c5).
-- `MaterialSetTag` now `extends BaseTag<Material, MaterialSetTag>`; its public builder methods
-  are unchanged and it gained `notContains(String)`.
+- `MaterialSetTag` now `extends BaseTag<Material, MaterialSetTag>`. Its builder methods are now
+  inherited from `BaseTag` (and it gained `notContains(String)`); `add(MaterialSetTag...)` and
+  `not(MaterialSetTag)` are gone, covered by the `Tag<Material>...` overloads.
 
 ## How to use
 
@@ -62,5 +63,10 @@ EntitySetTag flyers = new EntitySetTag(new NamespacedKey(plugin, "flyers"),
 ```
 
 ## Migration
+
+Source code that builds `MaterialSetTag`s compiles unchanged. Plugins compiled against the old
+class must be recompiled: the builder methods now live on `BaseTag` with an erased return type, so
+calls compiled against `MaterialSetTag#add(...)`, `not(...)` and the other builders fail with
+`NoSuchMethodError`.
 
 1.16.5 fixed `BaseTag`'s collection constructor, which ignored the passed values (e9a87b72be).

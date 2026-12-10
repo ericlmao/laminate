@@ -1,6 +1,6 @@
 ---
 title: "You can now get translation keys for materials, blocks and entity types"
-summary: "Material#getTranslationKey(), Block#getTranslationKey() and EntityType#getTranslationKey() return the vanilla language keys, so names can be sent as translatable components in the player's own language."
+summary: "Material#getTranslationKey() and Block#getTranslationKey() return the vanilla language keys, so names can be sent as translatable components in the player's own language. The EntityType variant stayed package-private until 1.17.1."
 version: "1.16.2"
 build: 171
 date: 2020-08-31
@@ -35,24 +35,24 @@ items versus blocks and for several special cases, or used NMS.
 // org.bukkit.block.Block
 @NotNull String getTranslationKey();
 
-// org.bukkit.entity.EntityType
-@Nullable public String getTranslationKey(); // null for entity types unknown to the server
+// org.bukkit.entity.EntityType (package-private until 1.17.1)
+@Nullable String getTranslationKey(); // null for entity types unknown to the server
 ```
 
 `UnsafeValues` gained the matching `getTranslationKey(Material)`, `getTranslationKey(Block)` and
 `getTranslationKey(EntityType)` implementation hooks.
 
+`EntityType#getTranslationKey()` was declared without `public` in this commit, so plugins cannot
+call it on 1.16.2 to 1.17. It was made public in 1.17.1 (`fdef125b19`). Until then the only way to
+get an entity key through the API is `Bukkit.getUnsafe().getTranslationKey(EntityType)`.
+
 ## How to use
 
 ```java
 @EventHandler
-public void onKill(EntityDeathEvent event) {
-    Player killer = event.getEntity().getKiller();
-    String key = event.getEntityType().getTranslationKey();
-    if (killer != null && key != null) {
-        TranslatableComponent mob = new TranslatableComponent(key);
-        killer.spigot().sendMessage(new TextComponent("You killed a "), mob);
-    }
+public void onBreak(BlockBreakEvent event) {
+    TranslatableComponent block = new TranslatableComponent(event.getBlock().getTranslationKey());
+    event.getPlayer().spigot().sendMessage(new TextComponent("You broke "), block);
 }
 ```
 

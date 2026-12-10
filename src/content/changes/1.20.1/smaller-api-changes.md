@@ -86,9 +86,10 @@ commits: ["2e363c73ba", "62262d73d2", "b134eb406a", "f6139de06c", "02e3b5a91a", 
   favour of `addCustomChatCompletions` / `removeCustomChatCompletions` (#9401).
 - `Effect` now accepts `BlockData` for `STEP_SOUND` and a `Color` for `POTION_BREAK`, and gains
   `SOUND_STOP_JUKEBOX_SONG`, `PARTICLES_SCULK_CHARGE`, `PARTICLES_SCULK_SHRIEK`,
-  `PARTICLES_AND_SOUND_BRUSH_BLOCK_COMPLETE`, `PARTICLES_EGG_CRACK`. `Effect#getData()`,
-  `Effect#getType()` and `Effect.Type` are deprecated as they cannot describe effects with several
-  data types (#9548).
+  `PARTICLES_AND_SOUND_BRUSH_BLOCK_COMPLETE`, `PARTICLES_EGG_CRACK`. `Effect#getType()` and
+  `Effect.Type` are deprecated ("some effects can be both or neither"). `Effect#getData()` now returns
+  only the first accepted data class; the new `Effect#isApplicable(Object)` checks a value against
+  all of them (#9548).
 - `Criteria.statistic(Statistic)` now builds the correct criteria name (backed by the new
   `UnsafeValues#getStatisticCriteriaKey`) (#9595).
 - More deprecations (#8886): `Player#setResourcePack(String, byte[])` (use an overload with a

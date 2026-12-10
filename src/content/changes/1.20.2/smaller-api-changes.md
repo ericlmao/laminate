@@ -68,7 +68,8 @@ commits: ["3cf03fc31a", "298c47857b", "38376f43a0", "1a4778d260", "2f5bb7e306", 
 - `Material#isInteractable()` is deprecated: it does not reliably say which blocks are interactable
   (#9216).
 - `Block#getDrops(ItemStack, Entity)` and `BlockState#getDrops(ItemStack, Entity)` accept a null
-  tool. `Sign#lines()` is deprecated in favour of `getSide(Side).lines()` (#9781).
+  tool. `Sign#lines()`, whose javadoc already pointed to `getSide(Side).lines()` since 1.20, now also
+  carries the `@Deprecated` annotation (#9781).
 
 ## Events
 - `PlayerFishEvent#getHand()` is now set for every player-caused state (`FISHING`, `CAUGHT_FISH`,

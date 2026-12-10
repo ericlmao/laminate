@@ -61,8 +61,9 @@ roundup: true
   `null` for it. (002f65b8b8)
 - `EntityEquipment#getDropChance(EquipmentSlot)` / `setDropChance(EquipmentSlot, float)` work for
   any slot instead of one method pair per slot. (86d684ad19)
-- `org.bukkit.Tag` gained vanilla entity type tags: `REGISTRY_ENTITIES`, `ARROWS`,
-  `BEEHIVE_INHABITORS`, `IMPACT_PROJECTILES`, `RAIDERS` and `SKELETONS`. (97d0c571b4)
+- `org.bukkit.Tag` gained the `REGISTRY_ENTITIES` registry name (`"entities"`) and vanilla entity
+  type tags `ARROWS`, `BEEHIVE_INHABITORS`, `IMPACT_PROJECTILES`, `RAIDERS` and `SKELETONS`.
+  (97d0c571b4)
 - `io.papermc.paper.tag.BaseTag`'s collection constructor ignored the values passed in; it now adds
   them. (e9a87b72be)
 

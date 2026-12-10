@@ -76,8 +76,9 @@ commits: ["166761f29f", "3434a6fc66", "b4c9e7e5d4", "ff7b9b0380", "e4ab50de34", 
 - `AsyncChatDecorateEvent` and `AsyncChatCommandDecorateEvent` constructors lost their unused `async`
   and `result` parameters (#10411). Only code that constructs these events is affected.
 - `PlayerDeathEvent` stores the death message as a component only; `getDeathMessage()` serializes it
-  with the legacy serializer, which renders vanilla translations in English. The constructors with
-  a separate `String` message were removed (#10095).
+  with the legacy serializer, which renders vanilla translations in English. Paper's constructors
+  that took both a `Component` and a separate `String` message were replaced by `Component`-only
+  ones marked `@ApiStatus.Internal`; Bukkit's `String`-only constructors remain (#10095).
 
 ## Players, text and plugins
 - `Player#chat(String)` called off the main thread now throws through the async catcher, and
