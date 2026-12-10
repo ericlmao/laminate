@@ -29,7 +29,7 @@ or read the datapack JSON yourself.
 
 ## How to use
 ```java
-for (JukeboxSong song : Registry.JUKEBOX_SONG) {
+for (JukeboxSong song : RegistryAccess.registryAccess().getRegistry(RegistryKey.JUKEBOX_SONG)) {
     getLogger().info(song.getKey() + " plays for " + song.getLengthInSeconds()
         + "s, comparator " + song.getComparatorOutput());
 }

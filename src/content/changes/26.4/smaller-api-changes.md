@@ -58,7 +58,7 @@ Kotlin callers and null-checking tools now see these as nullable:
 - `Bukkit.getSpawnLimit(SpawnCategory)` and `Bukkit.getTicksPerSpawns(SpawnCategory)` are
   deprecated for removal, matching the `Server` methods (see
   [spigot.yml and bukkit.yml were merged](/laminate/changes/26.4/spigot-bukkit-config-merge/)).
-- `RegistrySet.valueSet(...)` is deprecated since 26.4 (the first build said 26.3).
+- `RegistrySet.valueSet(...)` is deprecated for removal since 26.4 (the first build said 26.3).
 
 ## Blocks
 - `Material.ICE_CRYSTAL` and `BlockType.ICE_CRYSTAL` use the new `IceCrystal` block data (first

@@ -74,7 +74,7 @@ helmet.setData(DataComponentTypes.CONSUMABLE, Consumable.consumable()
 ```
 
 ## Migration
-Replace `Key` arguments with a `Sound` constant, `Registry.SOUNDS.getOrThrow(key)`, or
+Replace `Key` arguments with a `Sound` constant, `Registry.SOUND_EVENT.getOrThrow(key)`, or
 `Sound.create(key, null)` for sounds that are not registered. Code reading these getters must
 change its variable types from `Key` to `Sound`; call `sound.location()` if you still need the
 key. Do not use `Sound#getKey()` on inline sounds: it is deprecated because sounds can exist

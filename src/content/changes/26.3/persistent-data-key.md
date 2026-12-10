@@ -39,7 +39,7 @@ pdc.set(KILLS, PersistentDataType.INTEGER, kills + 1);
   or the value is an empty list. It cannot know about custom types: a UUID stored with your own
   type is reported as `BYTE_ARRAY`.
 
-All new methods are default methods that delegate to the existing key + type methods, so data
+The new `PersistentDataKey` methods are default methods that delegate to the existing key + type methods, so data
 written either way is interchangeable.
 
 ## How to use

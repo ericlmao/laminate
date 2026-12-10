@@ -135,12 +135,14 @@ where this page names one of those commits, its diff is only visible inside that
   `DISPENSER_FAIL`, `DISPENSER_PROJECTILE_LAUNCH`, `RECORD_STOP`, `ENDER_DRAGON_SHOOT`,
   `ENDER_DRAGON_GROWL`, `ENDER_DRAGON_BREATH`, `ZOMBIE_CONVERTED_TO_VILLAGER`, `WIND_CHARGE_SHOOT`,
   `SMOKE_SHOOT`, `WHITE_SMOKE_SHOOT`, `SCULK_CHARGE`, `SCULK_SHRIEK`, `BRUSH_BLOCK_COMPLETE`,
-  `EGG_CRACK`, and `SULFUR_SPIKE_LAND`). The old names (`STEP_SOUND`, `CLICK1`, `CLICK2`, `BOW_FIRE`,
+  `EGG_CRACK`, and `SULFUR_SPIKE_LAND`). The old names (`CLICK1`, `CLICK2`, `BOW_FIRE`,
   `SOUND_STOP_JUKEBOX_SONG`, `ENDERDRAGON_SHOOT`, `ENDERDRAGON_GROWL`, `DRAGON_BREATH`,
   `ZOMBIE_CONVERTED_VILLAGER`, `SOUND_WITH_CHARGE_SHOT`, `SMOKE`, `SHOOT_WHITE_SMOKE`,
   `PARTICLES_SCULK_CHARGE`, `PARTICLES_SCULK_SHRIEK`, `PARTICLES_AND_SOUND_BRUSH_BLOCK_COMPLETE`,
   `PARTICLES_EGG_CRACK`) are now deprecated static fields aliasing the new constants. They still
-  work as values, but cannot be used as `case` labels or with `Effect.valueOf("STEP_SOUND")`.
+  work as values, but cannot be used as `case` labels or with `Effect.valueOf("CLICK1")`.
+  `STEP_SOUND` is different: it stays a real enum constant, deprecated for removal in favour of
+  `DESTROY_BLOCK`.
 - New particles `GEYSER` (data `Particle.Geyser`, water block count), `GEYSER_BASE`
   (`Particle.GeyserBase`, water blocks and burst impulse), `GEYSER_PLUME`, `GEYSER_POOF`,
   `NOXIOUS_GAS`, `NOXIOUS_GAS_CLOUD`, `SULFUR_BUBBLES`, `SULFUR_CUBE_GOO`.

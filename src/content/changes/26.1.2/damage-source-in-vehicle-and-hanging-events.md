@@ -23,11 +23,13 @@ causing entity.
 For `HangingBreakByEntityEvent`, `getRemover()` returned the causing entity for indirect damage,
 for example the player who lit a TNT instead of the TNT itself (Paper issue #12612). It now returns
 the direct damager (`DamageSource#getDirectEntity()`); the causing entity is available through
-`getDamageSource().getCausingEntity()`.
+`getDamageSource().getCausingEntity()`. The same commit series changed `VehicleDamageEvent#getAttacker()`
+and `VehicleDestroyEvent#getAttacker()` the same way: they used to return the causing entity (the
+player who shot the arrow) and now return the direct damager (the arrow).
 
 ## Before
-- `VehicleDamageEvent` only had `getAttacker()` (nullable) and `getDamage()`.
-- `VehicleDestroyEvent` only had `getAttacker()`.
+- `VehicleDamageEvent` only had `getAttacker()` (nullable, the causing entity) and `getDamage()`.
+- `VehicleDestroyEvent` only had `getAttacker()` (the causing entity).
 - `HangingBreakByEntityEvent#getRemover()` was the causing entity when there was one (the player who
   primed the TNT or shot the arrow), otherwise the direct entity.
 
@@ -65,5 +67,6 @@ public void onBoatDamage(VehicleDamageEvent event) {
 ## Migration
 - Plugins that construct these events themselves (for example to simulate damage) must pass a
   `DamageSource`; the old constructors are gone.
-- If you relied on `HangingBreakByEntityEvent#getRemover()` returning the player behind a TNT or
-  projectile (for example for protection plugins), use `getDamageSource().getCausingEntity()` instead.
+- If you relied on `HangingBreakByEntityEvent#getRemover()` or the vehicle events' `getAttacker()`
+  returning the player behind a TNT or projectile (for example for protection plugins), use
+  `getDamageSource().getCausingEntity()` instead.

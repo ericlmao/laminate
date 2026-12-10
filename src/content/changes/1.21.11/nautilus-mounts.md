@@ -50,7 +50,7 @@ Inventories (package `org.bukkit.inventory`):
 
 Other additions: `PotionEffectType.BREATH_OF_THE_NAUTILUS`,
 `EntityPotionEffectEvent.Cause.NAUTILUS`, `Statistic.NAUTILUS_ONE_CM`, nautilus armor items in
-four materials plus `NETHERITE_HORSE_ARMOR`, and the tags `ENTITY_TYPES_CAN_WEAR_NAUTILUS_ARMOR`,
+five materials (copper, iron, gold, diamond, netherite) plus `NETHERITE_HORSE_ARMOR`, and the tags `ENTITY_TYPES_CAN_WEAR_NAUTILUS_ARMOR`,
 `ITEMS_NAUTILUS_FOOD`, `ITEMS_NAUTILUS_TAMING_ITEMS` and others.
 
 ## How to use

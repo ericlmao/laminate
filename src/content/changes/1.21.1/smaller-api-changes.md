@@ -36,7 +36,7 @@ classes:
   - io.papermc.paper.event.block.BlockLockCheckEvent
   - org.bukkit.plugin.messaging.ChannelNameTooLongException
 prs: [11218, 11238, 11182, 11254, 11230, 10637, 11199, 11291, 11325, 11309, 11308, 11302, 11371, 11365, 11420, 11300, 11427, 11424, 10895, 11439, 11444, 11406, 11180, 7305, 11436, 11456]
-commits: ["306d0dfdf0", "1cecc24cad", "dd941cc40a", "f97aff74b6", "7c9240f4a6", "9ab644ed29", "4829fbf6bd", "64c9ee6584", "dae906ba45", "a8cb8e6745", "956b3d1c4e", "e2da65c689", "374d9c85ba", "dd8c70a851", "a8e6a93aec", "971a7a5511", "593faf4fc3", "1ed64f8270", "78feecb12f", "2f50b87277", "540deb7ef7", "9c76642f99", "e17eb6be0c", "7b03141498", "355b1cbaf6", "e3c8a8eef1", "b410fe8697", "709f0f2919"]
+commits: ["306d0dfdf0", "1cecc24cad", "dd941cc40a", "f97aff74b6", "7c9240f4a6", "9ab644ed29", "4829fbf6bd", "64c9ee6584", "dae906ba45", "a8cb8e6745", "956b3d1c4e", "e2da65c689", "374d9c85ba", "dd8c70a851", "a8e6a93aec", "971a7a5511", "593faf4fc3", "1ed64f8270", "78feecb12f", "2f50b87277", "540deb7ef7", "9c76642f99", "e17eb6be0c", "7b03141498", "355b1cbaf6", "e3c8a8eef1", "b410fe8697", "709f0f2919", "d348cb88a9"]
 ---
 
 ## Events
@@ -68,8 +68,7 @@ commits: ["306d0dfdf0", "1cecc24cad", "dd941cc40a", "f97aff74b6", "7c9240f4a6", 
 ## Blocks
 - `Sign#getAllowedEditorUniqueId()` / `setAllowedEditorUniqueId(UUID)`: which player may edit the
   sign. PR 10637.
-- `DecoratedPot` block data `isCracked()` / `setCracked(boolean)`, and `Bed#setOccupied(boolean)`.
-  PR 11365.
+- `DecoratedPot` block data `isCracked()` / `setCracked(boolean)`. PR 11365.
 - `BrewingStand#getRecipeBrewTime()` / `setRecipeBrewTime(int)` (experimental) and on
   `BrewingStandView`; `BrewingStartEvent` gained `getRecipeBrewTime()`/`setRecipeBrewTime(int)` and
   `getBrewingTime()`/`setBrewingTime(int)`, deprecating `getTotalBrewTime()`/`setTotalBrewTime(int)`
@@ -92,6 +91,8 @@ commits: ["306d0dfdf0", "1cecc24cad", "dd941cc40a", "f97aff74b6", "7c9240f4a6", 
   guaranteed to work. PR 11300.
 - Upstream added `HumanEntity#startRiptideAttack(int, float, ItemStack)` and
   `LivingEntity#setRiptiding(boolean)`.
+- `BlockProjectileSource#launchProjectile` again rejects tridents, ender pearls and breeze wind
+  charges, which have no sensible dispenser behaviour (build 128).
 
 ## Items and inventory
 - `CompassMeta#isLodestoneCompass()` and `clearLodestone()` turn a lodestone compass back into a

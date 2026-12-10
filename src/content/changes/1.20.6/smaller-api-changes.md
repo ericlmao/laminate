@@ -75,8 +75,9 @@ commits: ["44ee092878", "4cfd9e25fa", "faa7aa266a", "18c201b838", "544ce20e01", 
   attribute modifiers of an item; Paper's `Material#getItemAttributes(EquipmentSlot)` is
   deprecated for removal. PR 10765.
 - `ItemType` and `BlockType` interfaces were added by upstream Bukkit with `Material#asItemType()`
-  and `asBlockType()`. They are annotated `@ApiStatus.Internal` in 1.20.6. Paper moved its
-  translation-key, rarity and collision helpers onto them (PR 10772).
+  and `asBlockType()`. They are annotated `@ApiStatus.Internal` in 1.20.6. Paper added its translation-key methods to both and
+  `hasCollision()` to `BlockType`, and routed `Material`'s rarity and collision helpers through
+  them (PR 10772).
 - `ItemMeta#getAsComponentString()` returns the item's components in command syntax (upstream).
 - `BlockStateMeta#setBlockState` javadoc now warns that it resets other item data set earlier;
   mutate the block state first, then the rest of the meta (PR 10647).

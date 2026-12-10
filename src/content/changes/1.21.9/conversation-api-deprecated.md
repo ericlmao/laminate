@@ -41,7 +41,7 @@ new ConversationFactory(plugin)
 The deprecation message recommends two replacements:
 - Listen to `io.papermc.paper.event.player.AsyncChatEvent` and capture the next message from
   players you are waiting on.
-- Show a `io.papermc.paper.dialog.Dialog` (added in 1.21.6) with input fields.
+- Show a `io.papermc.paper.dialog.Dialog` (added in Paper 1.21.7) with input fields.
 
 ## How to use
 ```java

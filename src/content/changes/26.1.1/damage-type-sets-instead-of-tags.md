@@ -24,7 +24,7 @@ follows by using `RegistryKeySet`, which can hold either explicit keys or a tag.
 ```java
 DamageResistant.damageResistant(DamageTypeTagKeys.IS_FIRE);          // TagKey<DamageType>
 TagKey<DamageType> tag = blocksAttacks.bypassedBy();
-meta.setDamageResistant(Tag.DAMAGE_TYPE_IS_FIRE);                     // Tag<DamageType>
+meta.setDamageResistant(DamageTypeTags.IS_FIRE);                       // Tag<DamageType>
 ```
 
 ## Now

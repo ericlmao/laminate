@@ -78,7 +78,6 @@ commits: ["bab31b6f55", "ccf158a817", "c38f96b0e5", "abc49bf069"]
 - `PluginManager#loadPlugins(File[])` loads an explicit list of plugin files.
 
 ## Deprecations without a direct replacement
-`NamespacedKey#randomKey()`, `MapCanvas#setPixel(int, int, byte)`,
 `EntityShootBowEvent#setConsumeItem(boolean)`, `Command#permissionMessage()` /
 `permissionMessage(Component)`, `PotionBrewer#createEffect(...)`, `Effect.GUST_DUST` and
 `Effect.VILLAGER_PLANT_GROW`, and the `Tag` constants `AXOLOTL_TEMPT_ITEMS`, `FOX_FOOD`,

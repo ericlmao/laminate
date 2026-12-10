@@ -26,7 +26,8 @@ inventories), so plugin-created stacks behave like server ones.
 Two API additions come with it:
 
 - `ItemStack.of(Material)` and `ItemStack.of(Material, int)` create stacks; the constructors still
-  work. Passing `Material.AIR` to the constructor now produces `ItemStack.empty()` (build 4).
+  work. Passing `Material.AIR` to the constructor now backs the stack with an empty
+  server item, the same as `ItemStack.empty()` (build 4).
 - `ItemStack#getPersistentDataContainer()` returns a `PersistentDataContainerView`, a read-only
   view of the item's persistent data. `ItemStack` implements the new `PersistentDataViewHolder`.
 

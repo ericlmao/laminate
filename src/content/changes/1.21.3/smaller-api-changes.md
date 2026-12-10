@@ -24,7 +24,7 @@ classes:
   - org.bukkit.block.Lockable
   - org.bukkit.MusicInstrument
 prs: [11560, 11565, 11557, 11000, 11599, 11641, 11607, 11661, 11573, 11683, 11532]
-commits: ["16d7d73bd5", "e47f79acd9", "59b79c8bbb", "52fb26524e", "8c5b837e05", "fdef6d392b", "d0dcd7d251", "55475f05d5", "f2412609a1", "860d948731", "cf956ac8d2", "4190ee7439", "f4741f22e8", "5f6a79668c", "47f2071350", "5a60ffb8b1", "ad9c58e103", "13308806ac", "02bca1e655", "d348cb88a9"]
+commits: ["16d7d73bd5", "e47f79acd9", "59b79c8bbb", "52fb26524e", "8c5b837e05", "fdef6d392b", "d0dcd7d251", "55475f05d5", "f2412609a1", "860d948731", "cf956ac8d2", "4190ee7439", "f4741f22e8", "5f6a79668c", "47f2071350", "5a60ffb8b1", "ad9c58e103", "13308806ac", "02bca1e655"]
 ---
 
 ## World and scheduling
@@ -62,16 +62,14 @@ commits: ["16d7d73bd5", "e47f79acd9", "59b79c8bbb", "52fb26524e", "8c5b837e05", 
   `Player#getEnderPearls()` returns the player's thrown pearls (upstream).
 - Paper's `TeleportFlag.Relative` now only exposes velocity flags: `VELOCITY_X`, `VELOCITY_Y`,
   `VELOCITY_Z`, `VELOCITY_ROTATION`. The old `X`, `Y`, `Z`, `YAW`, `PITCH` are deprecated for
-  removal aliases of them, because the API teleport target is always absolute and only the
-  velocity part was ever applied (PR 11532).
+  removal aliases of them: vanilla split its relative flags into position and velocity flags,
+  and API teleports always take an absolute location, so only the velocity flags apply (PR 11532).
 
 ## Entities and damage
 - `EntityDamageEvent.DamageModifier.INVULNERABILITY_REDUCTION`: when an entity that is still
   invulnerable from a recent hit takes a larger hit, vanilla applies only the difference; the
   event now reports that reduction as its own modifier instead of mishandling it (PR 11599).
 - `Minecart` implements `Frictional` (`getFrictionState()`/`setFrictionState(TriState)`).
-- `BlockProjectileSource#launchProjectile` again rejects tridents, ender pearls and breeze wind
-  charges, which have no sensible dispenser behaviour.
 - New `Creaking`, `CreakingTransient`, `Salmon.Variant` (`getVariant()`/`setVariant(...)`), and
   `EntityEffect.SHAKE`; `Zombie#supportsBreakingDoors()` is deprecated for removal (upstream).
 
