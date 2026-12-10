@@ -214,7 +214,9 @@ for (let i = 1; i < RELEASES.length; i++) {
     membersRemoved: classes.reduce((n, c) => n + (c.removed?.length ?? 0), 0),
     deprecations:
       classes.filter((c) => c.typeDeprecated).length + classes.reduce((n, c) => n + (c.deprecated?.length ?? 0), 0),
-    breaking: classes.filter((c) => c.breaking || c.status === 'REMOVED').length,
+    // A type counts as breaking when it was removed, has incompatible class-level changes,
+    // or lost or changed members.
+    breaking: classes.filter((c) => c.breaking || c.status === 'REMOVED' || c.removed?.length || c.changed?.length).length,
   };
   await writeFile(
     file,
