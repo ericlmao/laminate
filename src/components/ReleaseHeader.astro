@@ -1,0 +1,37 @@
+---
+import ChannelBadge from './ChannelBadge.astro';
+import { fmtDate, type Release } from '../lib/data';
+import { url } from '../lib/url';
+interface Props { release: Release; prev?: Release; next?: Release }
+const { release: r, prev, next } = Astro.props;
+const title = r.doc?.data.title ?? `Paper ${r.version}`;
+---
+<header class="rel-head">
+  <div class="row crumbs muted"><a href={url('/releases/')}>Releases</a><span>/</span><span>{r.group}</span></div>
+  <div class="row" style="--gap:.75rem">
+    <h1>{title}</h1>
+    <ChannelBadge channel={r.latestChannel} />
+  </div>
+  {r.doc && <p class="lede">{r.doc.data.summary}</p>}
+  <dl class="facts">
+    <div><dt>First build</dt><dd>{fmtDate(r.firstTime)}</dd></div>
+    <div><dt>Latest build</dt><dd>{fmtDate(r.latestTime)}</dd></div>
+    <div><dt>Builds</dt><dd class="num">{r.builds}</dd></div>
+    {r.fill.length > 1 && <div><dt>Includes</dt><dd class="mono" style="font-size:.85rem">{r.fill.map((f) => f.version).join(', ')}</dd></div>}
+    {r.diff && <div><dt>API delta</dt><dd class="num"><span style="color:var(--t-added)">+{r.diff.stats.membersAdded}</span> / <span style="color:var(--t-removed)">−{r.diff.stats.membersRemoved}</span> members</dd></div>}
+  </dl>
+  <div class="row pn">
+    {prev && <a href={url(`/releases/${prev.version}/`)}>← {prev.version}</a>}
+    {next && <a href={url(`/releases/${next.version}/`)} style="margin-left:auto">{next.version} →</a>}
+  </div>
+</header>
+<style>
+  .rel-head { display: flex; flex-direction: column; gap: 0.9rem; }
+  .crumbs { font-size: 0.85rem; --gap: 0.4rem; }
+  .lede { font-size: var(--step-1); color: var(--fg-soft); max-width: 70ch; }
+  .facts { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; margin: 0.25rem 0 0; }
+  .facts div { display: flex; flex-direction: column; gap: 0.1rem; }
+  .facts dt { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+  .facts dd { margin: 0; font-weight: 500; }
+  .pn { font-size: 0.875rem; }
+</style>

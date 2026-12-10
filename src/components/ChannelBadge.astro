@@ -1,0 +1,6 @@
+---
+interface Props { channel: string | null | undefined }
+const { channel } = Astro.props;
+const label = channel ? channel[0] + channel.slice(1).toLowerCase() : 'Unknown';
+---
+{channel && <span class={`badge ch-${channel}`} title={`Latest build channel: ${label}`}>{label}</span>}

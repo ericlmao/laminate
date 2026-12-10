@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
+---
+<Base title="About" description="How Laminate documents PaperMC changes and where its data comes from." section="about">
+  <div class="wrap">
+    <article class="prose about">
+      <h1>About Laminate</h1>
+      <p>
+        <a href="https://papermc.io">Paper</a> is the most widely used Minecraft server software for plugins. It ships a new build
+        almost every day, and its release notes are mostly a list of commit titles. Many API additions never get mentioned,
+        and the ones that do rarely say what you should change in your plugin.
+      </p>
+      <p>Laminate fills that gap. For every release it gives you:</p>
+      <ul>
+        <li><strong>Written entries</strong> for each meaningful API change, with what it did before, what it does now, how to use it, and how to migrate.</li>
+        <li><strong>A full API diff</strong> between the published <code>paper-api</code> jars of consecutive releases (1.17 onward), so nothing is left out, including changes hidden inside large "update to 1.x" commits.</li>
+        <li><strong>The complete build log</strong>: every build, its channel, and each commit classified as API, server, upstream or build change, linked to its pull request.</li>
+        <li><strong>Class histories</strong>: pick any API type and see every release that touched it.</li>
+      </ul>
+
+      <h2>How entries are written</h2>
+      <p>
+        Each entry is based on the actual commit diff, the pull request, and the released jar. Signatures in entries are checked
+        against the published API. Entries link to the commits and pull requests they describe so you can verify them.
+        Corrections are welcome as pull requests on <a href="https://github.com/ericlmao/laminate">GitHub</a>.
+      </p>
+
+      <h2>Why it is static</h2>
+      <p>
+        The whole site is generated at build time and served from GitHub Pages. Build data, commits and API diffs are stored in
+        the repository as JSON, so old releases never need to be re-indexed. A scheduled job fetches new builds for the newest
+        version and rebuilds the site.
+      </p>
+
+      <h2>Reading the colors</h2>
+      <p>
+        Change types: <span class="badge t-added">Added</span> <span class="badge t-changed">Changed</span>
+        <span class="badge t-deprecated">Deprecated</span> <span class="badge t-removed">Removed</span>
+        <span class="badge t-fixed">Fixed</span> <span class="badge t-breaking">Breaking</span>.
+        Build channels use Paper's own colors: <span class="badge ch-ALPHA">Alpha</span> <span class="badge ch-BETA">Beta</span>
+        <span class="badge ch-STABLE">Stable</span> <span class="badge ch-RECOMMENDED">Recommended</span>.
+      </p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>Builds and channels: <a href="https://fill.papermc.io/v3/projects/paper">PaperMC Fill API</a></li>
+        <li>History: <a href="https://github.com/PaperMC/Paper">PaperMC/Paper</a> and, for everything before the December 2024 hard fork, <a href="https://github.com/PaperMC/Paper-archive">PaperMC/Paper-archive</a></li>
+        <li>API jars: <code>io.papermc.paper:paper-api</code> on <a href="https://repo.papermc.io">repo.papermc.io</a>, compared with <a href="https://github.com/siom79/japicmp">japicmp</a></li>
+      </ul>
+      <p class="muted">Laminate is a community project and is not affiliated with or endorsed by the PaperMC team. Minecraft is a trademark of Mojang.</p>
+      <p><a class="btn" href={url('/')}>Back to the start page</a></p>
+    </article>
+  </div>
+</Base>
+<style>
+  .about h1 { margin-bottom: 1.5rem; }
+  .about .badge { vertical-align: middle; }
+</style>

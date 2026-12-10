@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
+---
+<Base title="Page not found" index={false}>
+  <div class="wrap stack" style="--gap:1rem;padding-block:3rem">
+    <span class="eyebrow">404</span>
+    <h1>That page is not in the changelog</h1>
+    <p class="muted">The link may point to a release or entry that was renamed. Try searching instead.</p>
+    <div class="row"><button class="btn primary" type="button" data-open-search>Search</button><a class="btn" href={url('/releases/')}>All releases</a></div>
+  </div>
+</Base>

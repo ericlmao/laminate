@@ -1,0 +1,29 @@
+---
+import { url } from '../lib/url';
+import { AREA_LABEL, TYPE_LABEL, fmtDate, type Change } from '../lib/data';
+interface Props { change: Change; showVersion?: boolean }
+const { change, showVersion = true } = Astro.props;
+const d = change.data;
+---
+<li
+  data-type={d.type}
+  data-breaking={String(d.breaking)}
+  data-areas={d.areas.join(' ')}
+  data-version={d.version}
+  data-search={`${d.title} ${d.summary} ${d.classes.join(' ')} ${d.prs.map((p) => '#' + p).join(' ')}`.toLowerCase()}
+>
+  <a class={`change-row t-${d.breaking ? 'breaking' : d.type}`} href={url(`/changes/${change.id}/`)}>
+    <span class="stripe" aria-hidden="true"></span>
+    <span class="body">
+      <span class="title">{d.title}</span>
+      <span class="summary">{d.summary}</span>
+      <span class="meta">
+        <span class={`badge t-${d.type}`}>{d.roundup ? 'Roundup' : TYPE_LABEL[d.type]}</span>
+        {d.breaking && <span class="badge t-breaking">Breaking</span>}
+        {showVersion && <span class="mono">{d.version}{d.build ? ` #${d.build}` : ''}</span>}
+        <span>{fmtDate(d.date)}</span>
+        {d.areas.slice(0, 4).map((a) => <span class="area">{AREA_LABEL[a] ?? a}</span>)}
+      </span>
+    </span>
+  </a>
+</li>

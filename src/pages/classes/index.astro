@@ -1,0 +1,67 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allClasses } from '../../lib/classes';
+import { simple, pkg, classSlug } from '../../lib/data';
+import { url } from '../../lib/url';
+
+const classes = await allClasses();
+const pkgs = new Map<string, typeof classes>();
+for (const c of classes) { const p = pkg(c.name); if (!pkgs.has(p)) pkgs.set(p, []); pkgs.get(p)!.push(c); }
+const sorted = [...pkgs.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+---
+<Base title="Classes" description="Look up any Paper API type and see every release that added, changed, deprecated or removed it." section="classes" index={false}>
+  <div class="wrap">
+    <header class="stack head" style="--gap:.6rem">
+      <h1>Classes</h1>
+      <p class="muted lede">Every Paper API type that changed since 1.17, plus every type a written entry mentions. Open one to see its full history: when it appeared, which members were added or deprecated, and when it was removed.</p>
+      <div class="row filter">
+        <label for="cq" class="sr-only">Filter classes</label>
+        <input id="cq" class="field" type="search" placeholder="Player, ItemStack, org.bukkit.event…" autocomplete="off" />
+        <span class="muted num" id="ccount">{classes.length} types</span>
+      </div>
+    </header>
+    <div class="pkgs">
+      {sorted.map(([p, list]) => (
+        <section class="pkg" data-pkg={p.toLowerCase()}>
+          <h2 class="mono">{p}</h2>
+          <ul>
+            {list.map((c) => (
+              <li data-name={c.name.toLowerCase()}>
+                <a class="mono" href={url(`/classes/${classSlug(c.name)}/`)}>{simple(c.name)}</a>
+                {c.changes.length > 0 && <span class="dot" title={`${c.changes.length} written entries`}></span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>
+<script>
+  const input = document.getElementById('cq') as HTMLInputElement;
+  const count = document.getElementById('ccount')!;
+  const items = [...document.querySelectorAll<HTMLLIElement>('.pkg li')];
+  const pkgs = [...document.querySelectorAll<HTMLElement>('.pkg')];
+  const total = items.length;
+  function apply() {
+    const q = input.value.trim().toLowerCase();
+    let n = 0;
+    for (const li of items) { const hit = !q || li.dataset.name!.includes(q); li.hidden = !hit; if (hit) n++; }
+    for (const p of pkgs) p.hidden = !p.querySelector('li:not([hidden])');
+    count.textContent = q ? `${n} of ${total} types` : `${total} types`;
+  }
+  input.addEventListener('input', apply);
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) { input.value = q; apply(); }
+</script>
+<style>
+  .head { margin-bottom: 2rem; }
+  .lede { max-width: 72ch; font-size: var(--step-1); }
+  .filter { position: sticky; top: calc(60px + env(safe-area-inset-top, 0px)); background: var(--bg); padding-block: 0.6rem; z-index: 5; }
+  .filter input { flex: 1; max-width: 520px; }
+  .pkgs { display: flex; flex-direction: column; gap: 1.75rem; }
+  .pkg h2 { font-family: var(--font-mono); font-size: 0.9rem; font-weight: 500; color: var(--muted); margin-bottom: 0.5rem; }
+  .pkg ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0.2rem 1rem; font-size: 0.88rem; }
+  .pkg li { display: flex; align-items: center; gap: 0.4rem; min-width: 0; overflow-wrap: anywhere; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex: none; }
+</style>

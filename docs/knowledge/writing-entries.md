@@ -88,7 +88,7 @@ list grouped by area, each line naming the exact member and what it does.
 ---
 version: "1.21.4"
 title: "Paper 1.21.4"
-date: 2024-12-01          # first build date (data/builds/versions.json firstTime)
+date: 2024-12-01          # first build date (data/versions.json firstTime)
 summary: "One or two sentences: the theme of this release for plugin developers."
 highlights:               # 3 to 6 short bullet strings, most important first
   - "Paper hard fork: Paper no longer tracks Spigot, the API is now developed in-tree"

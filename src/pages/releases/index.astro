@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import ChannelBadge from '../../components/ChannelBadge.astro';
+import { releases, fmtDate } from '../../lib/data';
+import { url } from '../../lib/url';
+
+const all = await releases();
+const lineOf = (v: string) => (v.startsWith('1.') ? v.split('.').slice(0, 2).join('.') : `${v.split('.')[0]}.x`);
+const lines: { line: string; list: typeof all }[] = [];
+for (const r of all) {
+  const l = lineOf(r.version);
+  let g = lines.find((x) => x.line === l);
+  if (!g) lines.push((g = { line: l, list: [] }));
+  g.list.push(r);
+}
+const year = (r: (typeof all)[number]) => (r.firstTime ? new Date(r.firstTime).getUTCFullYear() : '');
+---
+<Base title="Releases" description="Every Paper release from 1.7.10 to today, with written API changes, full API diffs and build logs." section="releases">
+  <div class="wrap">
+    <header class="stack head" style="--gap:.6rem">
+      <h1>Releases</h1>
+      <p class="muted lede">Every Paper version that ever shipped a build, newest first. Each has a written overview where one exists, the full API diff against the previous release, and the complete build log.</p>
+      <nav class="jump row" aria-label="Jump to version line">
+        {lines.map((g) => <a href={`#line-${g.line}`} class="area mono">{g.line}</a>)}
+      </nav>
+    </header>
+
+    {lines.map((g) => (
+      <section class="line" id={`line-${g.line}`}>
+        <h2 class="mono">{g.line}</h2>
+        <div class="grid">
+          {g.list.map((r) => (
+            <a class="rel" href={url(`/releases/${r.version}/`)}>
+              <div class="top">
+                <span class="v mono">{r.version}</span>
+                <ChannelBadge channel={r.latestChannel} />
+              </div>
+              <p class="sum">{r.doc?.data.summary ?? `${r.builds} builds. API diff and build log available.`}</p>
+              <div class="foot muted">
+                <span>{fmtDate(r.firstTime)}</span>
+                <span class="num">{r.changes.length} entries</span>
+                <span class="num">{r.builds} builds</span>
+                {r.diff && <span class="num"><span style="color:var(--t-added)">+{r.diff.stats.membersAdded}</span> API</span>}
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .head { margin-bottom: 2rem; }
+  .lede { max-width: 70ch; font-size: var(--step-1); }
+  .jump { --gap: 0.35rem; margin-top: 0.5rem; }
+  .line { margin-top: 2.5rem; }
+  .line h2 { font-size: 1.1rem; color: var(--muted); margin-bottom: 0.9rem; font-family: var(--font-mono); font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 0.9rem; }
+  .rel { display: flex; flex-direction: column; gap: 0.6rem; padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--fg); }
+  .rel:hover { border-color: var(--accent); text-decoration: none; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+  .v { font-size: 1.25rem; font-weight: 700; }
+  .sum { color: var(--fg-soft); font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .foot { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; font-size: 0.8rem; margin-top: auto; }
+</style>

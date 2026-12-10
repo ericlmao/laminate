@@ -1,0 +1,142 @@
+---
+import Base from '../../layouts/Base.astro';
+import ChangeRow from '../../components/ChangeRow.astro';
+import { allChanges, releases, AREA_LABEL, TYPE_LABEL } from '../../lib/data';
+import { AREAS, TYPES } from '../../content.config';
+
+const changes = await allChanges();
+const rels = (await releases()).filter((r) => r.changes.length);
+const count = (pred: (c: (typeof changes)[number]) => boolean) => changes.filter(pred).length;
+const areaCounts = AREAS.map((a) => ({ a, n: count((c) => c.data.areas.includes(a)) })).filter((x) => x.n).sort((x, y) => y.n - x.n);
+const typeCounts = TYPES.map((t) => ({ t, n: count((c) => c.data.type === t) }));
+const breaking = count((c) => c.data.breaking);
+---
+<Base title="API changes" description="Every documented PaperMC API change, filterable by release, type and area." section="changes" index={false}>
+  <div class="wrap">
+    <header class="stack head" style="--gap:.6rem">
+      <h1>API changes</h1>
+      <p class="muted lede">Every documented change to the Paper API, newest first. Each entry says what changed, how it worked before, how it works now, and how to use it.</p>
+    </header>
+
+    <div class="layout">
+      <aside class="filters stack" style="--gap:1.4rem" aria-label="Filters">
+        <div class="stack" style="--gap:.5rem">
+          <label for="q" class="eyebrow">Text</label>
+          <input id="q" class="field" type="search" placeholder="Title, class or #PR…" autocomplete="off" />
+        </div>
+        <div class="stack" style="--gap:.5rem">
+          <label for="version" class="eyebrow">Release</label>
+          <select id="version" class="field">
+            <option value="">All releases</option>
+            {rels.map((r) => <option value={r.version}>{r.version} ({r.changes.length})</option>)}
+          </select>
+        </div>
+        <div class="stack" style="--gap:.5rem">
+          <span class="eyebrow">Type</span>
+          <div class="row" style="--gap:.35rem">
+            {typeCounts.map(({ t, n }) => <button type="button" class={`chip t-${t}`} data-type={t} aria-pressed="false">{TYPE_LABEL[t]} <span class="count">{n}</span></button>)}
+            <button type="button" class="chip t-breaking" id="breaking" aria-pressed="false">Breaking only <span class="count">{breaking}</span></button>
+          </div>
+        </div>
+        <div class="stack" style="--gap:.5rem">
+          <span class="eyebrow">Area</span>
+          <div class="row" style="--gap:.35rem">
+            {areaCounts.map(({ a, n }) => <button type="button" class="chip" data-area={a} aria-pressed="false">{AREA_LABEL[a]} <span class="count">{n}</span></button>)}
+          </div>
+        </div>
+        <button type="button" class="btn" id="reset">Clear filters</button>
+      </aside>
+
+      <section class="results">
+        <p class="muted status" id="status" aria-live="polite">{changes.length} changes</p>
+        <ul class="change-list" id="list">
+          {changes.map((c) => <ChangeRow change={c} />)}
+        </ul>
+        <p class="muted" id="empty" hidden>No changes match these filters.</p>
+        <button type="button" class="btn more" id="more" hidden>Show more</button>
+      </section>
+    </div>
+  </div>
+</Base>
+<script>
+  const PAGE = 60;
+  const q = document.getElementById('q') as HTMLInputElement;
+  const version = document.getElementById('version') as HTMLSelectElement;
+  const breakingBtn = document.getElementById('breaking') as HTMLButtonElement;
+  const typeBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-type]')].filter((b) => b.tagName === 'BUTTON');
+  const areaBtns = [...document.querySelectorAll<HTMLButtonElement>('button[data-area]')];
+  const items = [...document.querySelectorAll<HTMLLIElement>('#list > li')];
+  const status = document.getElementById('status')!;
+  const empty = document.getElementById('empty')!;
+  const more = document.getElementById('more')!;
+  let limit = PAGE;
+
+  const pressed = (b: HTMLButtonElement) => b.getAttribute('aria-pressed') === 'true';
+  const toggle = (b: HTMLButtonElement) => { b.setAttribute('aria-pressed', String(!pressed(b))); limit = PAGE; apply(); };
+
+  function apply(push = true) {
+    const text = q.value.trim().toLowerCase();
+    const types = typeBtns.filter(pressed).map((b) => b.dataset.type!);
+    const areas = areaBtns.filter(pressed).map((b) => b.dataset.area!);
+    const v = version.value;
+    const br = pressed(breakingBtn);
+    let shown = 0, total = 0;
+    for (const li of items) {
+      const ok = (!text || li.dataset.search!.includes(text))
+        && (!v || li.dataset.version === v)
+        && (!types.length || types.includes(li.dataset.type!))
+        && (!areas.length || li.dataset.areas!.split(' ').some((a) => areas.includes(a)))
+        && (!br || li.dataset.breaking === 'true');
+      if (ok) total++;
+      const visible = ok && shown < limit;
+      if (visible) shown++;
+      li.hidden = !visible;
+    }
+    status.textContent = `${total} change${total === 1 ? '' : 's'}${total > shown ? `, showing ${shown}` : ''}`;
+    empty.hidden = total > 0;
+    more.hidden = total <= shown;
+    if (push) {
+      const p = new URLSearchParams();
+      if (text) p.set('q', text);
+      if (v) p.set('version', v);
+      if (types.length) p.set('type', types.join(','));
+      if (areas.length) p.set('area', areas.join(','));
+      if (br) p.set('breaking', '1');
+      history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+    }
+  }
+
+  const params = new URLSearchParams(location.search);
+  q.value = params.get('q') ?? '';
+  version.value = params.get('version') ?? '';
+  const pt = (params.get('type') ?? '').split(',');
+  const pa = (params.get('area') ?? '').split(',');
+  typeBtns.forEach((b) => b.setAttribute('aria-pressed', String(pt.includes(b.dataset.type!))));
+  areaBtns.forEach((b) => b.setAttribute('aria-pressed', String(pa.includes(b.dataset.area!))));
+  breakingBtn.setAttribute('aria-pressed', String(params.get('breaking') === '1'));
+
+  typeBtns.forEach((b) => b.addEventListener('click', () => toggle(b)));
+  areaBtns.forEach((b) => b.addEventListener('click', () => toggle(b)));
+  breakingBtn.addEventListener('click', () => toggle(breakingBtn));
+  q.addEventListener('input', () => { limit = PAGE; apply(); });
+  version.addEventListener('change', () => { limit = PAGE; apply(); });
+  more.addEventListener('click', () => { limit += PAGE * 2; apply(false); });
+  document.getElementById('reset')!.addEventListener('click', () => {
+    q.value = ''; version.value = '';
+    [...typeBtns, ...areaBtns, breakingBtn].forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    limit = PAGE; apply();
+  });
+  apply(false);
+</script>
+<style>
+  .head { margin-bottom: 2rem; }
+  .lede { max-width: 70ch; font-size: var(--step-1); }
+  .layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+  .filters { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; padding-right: 0.25rem; }
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+    .filters { position: static; max-height: none; }
+  }
+  .status { margin-bottom: 0.75rem; font-size: 0.9rem; }
+  .more { margin-top: 1rem; }
+</style>

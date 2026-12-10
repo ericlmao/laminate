@@ -1,0 +1,166 @@
+---
+import '@fontsource/poppins/500.css';
+import '@fontsource/poppins/600.css';
+import '@fontsource/poppins/700.css';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/jetbrains-mono';
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import { url } from '../lib/url';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Section of the nav to mark as current. */
+  section?: 'home' | 'releases' | 'changes' | 'classes' | 'search' | 'about';
+  /** Set to false to exclude a page from the search index. */
+  index?: boolean;
+}
+const { title, description = 'Clear, searchable changelogs for every PaperMC release: what changed, before vs now, and how to use it.', section, index = true } = Astro.props;
+const fullTitle = title ? `${title} · Laminate` : 'Laminate: PaperMC changes, explained';
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const nav = [
+  { key: 'releases', href: url('/releases/'), label: 'Releases' },
+  { key: 'changes', href: url('/changes/'), label: 'API changes' },
+  { key: 'classes', href: url('/classes/'), label: 'Classes' },
+  { key: 'about', href: url('/about/'), label: 'About' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="Laminate: new PaperMC API changes" href={url('/rss.xml')} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta name="theme-color" content="#0f1113" />
+    <script is:inline>
+      try {
+        const t = localStorage.getItem('laminate-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={url('/')} aria-label="Laminate home">
+          <Logo />
+          <span>laminate</span>
+          <small>for Paper</small>
+        </a>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          {nav.map((n) => <a href={n.href} aria-current={section === n.key ? 'page' : undefined}>{n.label}</a>)}
+        </nav>
+        <div class="header-tools">
+          <button class="search-btn" type="button" data-open-search aria-label="Search (Ctrl K)">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <span class="label">Search changes, classes…</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <button class="icon-btn" type="button" id="theme-toggle" aria-label="Toggle light or dark theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
+          </button>
+          <button class="icon-btn menu-btn" type="button" id="menu-toggle" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main {...(index ? { 'data-pagefind-body': '' } : {})}>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="stack" style="--gap:.35rem">
+          <strong style="color:var(--fg)">Laminate</strong>
+          <span>An unofficial, community changelog for <a href="https://papermc.io">PaperMC</a>. Not affiliated with the PaperMC team.</span>
+          <span>Data: Paper's <a href="https://fill.papermc.io/v3/projects/paper">build API</a>, <a href="https://github.com/PaperMC/Paper">git history</a> and published <code>paper-api</code> jars.</span>
+        </div>
+        <div class="row" style="--gap:1.25rem;align-items:flex-start">
+          <a href={url('/releases/')}>Releases</a>
+          <a href={url('/changes/')}>API changes</a>
+          <a href={url('/classes/')}>Classes</a>
+          <a href={url('/rss.xml')}>RSS</a>
+          <a href="https://github.com/ericlmao/laminate">Source</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="search" id="search-dialog" aria-label="Search">
+      <div class="search-inner">
+        <div id="search-ui"></div>
+        <p class="muted" style="font-size:.8rem;margin-top:.75rem">Search covers every change entry, release, API diff and class history. Press <kbd>Esc</kbd> to close.</p>
+      </div>
+    </dialog>
+
+    <script is:inline define:vars={{ base: url('/') }}>
+      (() => {
+        const root = document.documentElement;
+        document.getElementById('theme-toggle')?.addEventListener('click', () => {
+          const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          const next = dark ? 'light' : 'dark';
+          root.dataset.theme = next;
+          try { localStorage.setItem('laminate-theme', next); } catch {}
+        });
+        const menu = document.getElementById('menu-toggle');
+        menu?.addEventListener('click', () => {
+          const nav = document.getElementById('site-nav');
+          const open = nav.classList.toggle('open');
+          menu.setAttribute('aria-expanded', String(open));
+        });
+
+        const dialog = document.getElementById('search-dialog');
+        let loaded = false;
+        async function load() {
+          if (loaded) return;
+          loaded = true;
+          const css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = base + 'pagefind/pagefind-ui.css';
+          document.head.append(css);
+          await new Promise((res, rej) => {
+            const s = document.createElement('script');
+            s.src = base + 'pagefind/pagefind-ui.js';
+            s.onload = res; s.onerror = rej;
+            document.head.append(s);
+          }).catch(() => {
+            document.getElementById('search-ui').textContent = 'Search is available on the built site (run npm run build).';
+          });
+          if (window.PagefindUI) {
+            new window.PagefindUI({ element: '#search-ui', showSubResults: true, showImages: false, resetStyles: false, autofocus: true, pageSize: 8 });
+          }
+        }
+        function open(q) {
+          load().then(() => {
+            const input = dialog.querySelector('input');
+            if (input) {
+              if (q) { input.value = q; input.dispatchEvent(new Event('input')); }
+              input.focus();
+            }
+          });
+          if (!dialog.open) dialog.showModal();
+        }
+        window.laminateSearch = open;
+        document.querySelectorAll('[data-open-search]').forEach((b) => b.addEventListener('click', () => open()));
+        document.addEventListener('keydown', (e) => {
+          const typing = /input|textarea|select/i.test(document.activeElement?.tagName ?? '');
+          if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') || (e.key === '/' && !typing)) {
+            e.preventDefault();
+            open();
+          }
+        });
+        dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+      })();
+    </script>
+  </body>
+</html>

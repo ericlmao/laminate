@@ -1,0 +1,24 @@
+---
+import { url } from '../lib/url';
+interface Props { version: string; current: 'overview' | 'api' | 'builds'; hasDiff: boolean; builds: number; changes: number }
+const { version, current, hasDiff, builds, changes } = Astro.props;
+const tabs = [
+  { key: 'overview', href: url(`/releases/${version}/`), label: 'Overview', count: changes },
+  ...(hasDiff ? [{ key: 'api', href: url(`/releases/${version}/api/`), label: 'Full API diff', count: null }] : []),
+  { key: 'builds', href: url(`/releases/${version}/builds/`), label: 'Build log', count: builds },
+];
+---
+<nav class="tabs" aria-label="Release sections">
+  {tabs.map((t) => (
+    <a href={t.href} aria-current={current === t.key ? 'page' : undefined}>
+      {t.label}{t.count != null && <span class="count num">{t.count}</span>}
+    </a>
+  ))}
+</nav>
+<style>
+  .tabs { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--line); margin-block: 1.5rem 2rem; overflow-x: auto; }
+  .tabs a { padding: 0.6rem 0.9rem; color: var(--muted); font-weight: 500; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; display: flex; gap: 0.45rem; align-items: center; }
+  .tabs a:hover { color: var(--fg); text-decoration: none; }
+  .tabs a[aria-current='page'] { color: var(--fg); border-bottom-color: var(--accent); }
+  .count { font-size: 0.75rem; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 0 0.45rem; color: var(--muted); }
+</style>

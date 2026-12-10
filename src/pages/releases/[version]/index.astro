@@ -1,0 +1,113 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ReleaseHeader from '../../../components/ReleaseHeader.astro';
+import ReleaseTabs from '../../../components/ReleaseTabs.astro';
+import ChangeRow from '../../../components/ChangeRow.astro';
+import { render } from 'astro:content';
+import { releases, commitsOf, TYPE_LABEL, simple, classSlug, type Release } from '../../../lib/data';
+import { url } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  const all = await releases();
+  return all.map((r, i) => ({ params: { version: r.version }, props: { release: r, prev: all[i + 1], next: all[i - 1] } }));
+}
+interface Props { release: Release; prev?: Release; next?: Release }
+const { release: r, prev, next } = Astro.props;
+const Content = r.doc ? (await render(r.doc)).Content : null;
+const commits = r.fill.flatMap((f) => commitsOf(f.version));
+const apiCommits = commits.filter((c) => c.kind === 'api');
+const breaking = r.changes.filter((c) => c.data.breaking);
+const byType = Object.keys(TYPE_LABEL).map((t) => ({ t, list: r.changes.filter((c) => c.data.type === t && !c.data.roundup) })).filter((g) => g.list.length);
+const roundups = r.changes.filter((c) => c.data.roundup);
+const newClasses = r.diff?.classes.filter((c) => c.status === 'NEW') ?? [];
+const highlights = r.doc?.data.highlights ?? [];
+---
+<Base title={`Paper ${r.version}`} description={r.doc?.data.summary ?? `Every API change, build and commit in Paper ${r.version}.`} section="releases">
+  <div class="wrap">
+    <ReleaseHeader release={r} prev={prev} next={next} />
+    <ReleaseTabs version={r.version} current="overview" hasDiff={!!r.diff} builds={r.builds} changes={r.changes.length} />
+
+    <div class="layout">
+      <div class="main stack" style="--gap:2.5rem">
+        {highlights.length > 0 && (
+          <section class="highlights">
+            <h2 class="eyebrow">Highlights</h2>
+            <ul>{highlights.map((h) => <li set:html={h.replace(/`([^`]+)`/g, '<code>$1</code>')} />)}</ul>
+          </section>
+        )}
+
+        {breaking.length > 0 && (
+          <section>
+            <div class="section-head"><h2 style="color:var(--t-removed)">Breaking changes</h2><span class="muted">{breaking.length}</span></div>
+            <ul class="change-list">{breaking.map((c) => <ChangeRow change={c} showVersion={false} />)}</ul>
+          </section>
+        )}
+
+        {Content && (
+          <section class="prose release-body"><Content /></section>
+        )}
+
+        {byType.map((g) => (
+          <section>
+            <div class="section-head"><h2>{TYPE_LABEL[g.t]}</h2><span class="muted num">{g.list.length}</span></div>
+            <ul class="change-list">{g.list.map((c) => <ChangeRow change={c} showVersion={false} />)}</ul>
+          </section>
+        ))}
+        {roundups.length > 0 && (
+          <section>
+            <div class="section-head"><h2>Smaller changes</h2></div>
+            <ul class="change-list">{roundups.map((c) => <ChangeRow change={c} showVersion={false} />)}</ul>
+          </section>
+        )}
+
+        {r.changes.length === 0 && !Content && (
+          <section class="panel empty">
+            <h2>No written entries for this release yet</h2>
+            <p class="muted">The build log and API diff below are complete and generated from Paper's own data. Hand-written explanations for this release are still to come.</p>
+          </section>
+        )}
+      </div>
+
+      <aside class="side stack" style="--gap:1.25rem">
+        <div class="panel box">
+          <h2 class="eyebrow">At a glance</h2>
+          <dl class="kv">
+            <dt>Documented changes</dt><dd class="num">{r.changes.length}</dd>
+            <dt>API commits</dt><dd class="num">{apiCommits.length}</dd>
+            <dt>All commits</dt><dd class="num">{commits.length}</dd>
+            {r.diff && <><dt>New classes</dt><dd class="num">{r.diff.stats.classesAdded}</dd>
+            <dt>Removed classes</dt><dd class="num">{r.diff.stats.classesRemoved}</dd>
+            <dt>Deprecations</dt><dd class="num">{r.diff.stats.deprecations}</dd></>}
+          </dl>
+          {r.diff && <a class="btn" href={url(`/releases/${r.version}/api/`)}>Full API diff vs {r.diff.from}</a>}
+          <a class="btn" href={url(`/releases/${r.version}/builds/`)}>Build log</a>
+        </div>
+        {newClasses.length > 0 && (
+          <div class="panel box">
+            <h2 class="eyebrow">New types ({newClasses.length})</h2>
+            <ul class="types">
+              {newClasses.slice(0, 40).map((c) => <li><a class="mono" href={url(`/classes/${classSlug(c.name)}/`)} title={c.name}>{simple(c.name)}</a></li>)}
+            </ul>
+            {newClasses.length > 40 && <a href={url(`/releases/${r.version}/api/#new`)}>All {newClasses.length} new types →</a>}
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+</Base>
+<style>
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 2.5rem; align-items: start; }
+  @media (max-width: 960px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+  .main { min-width: 0; }
+  .highlights { border: 1px solid color-mix(in oklab, var(--accent) 35%, var(--line)); background: var(--accent-soft); border-radius: var(--radius); padding: 1rem 1.25rem; }
+  .highlights ul { margin: 0.6rem 0 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.35rem; color: var(--fg); }
+  .box { padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.8rem; }
+  .kv { display: grid; grid-template-columns: 1fr auto; gap: 0.35rem 1rem; margin: 0; font-size: 0.9rem; }
+  .kv dt { color: var(--muted); }
+  .kv dd { margin: 0; text-align: right; font-weight: 600; }
+  .types { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 0.7rem; font-size: 0.82rem; }
+  .empty { padding: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
+  .release-body { max-width: 78ch; }
+  .side { position: sticky; top: 80px; }
+  @media (max-width: 960px) { .side { position: static; } }
+</style>

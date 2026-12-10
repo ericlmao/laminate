@@ -69,13 +69,18 @@ const prOf = (msg) => {
 };
 
 await mkdir(OUT, { recursive: true });
-const versions = (await readdir(BUILDS)).filter((f) => f.endsWith('.json') && f !== 'versions.json').map((f) => f.slice(0, -5));
+const versions = (await readdir(BUILDS)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
 const seen = new Map();
 for (const version of versions) {
   if (only && version !== only) continue;
   const file = new URL(`${version}.json`, OUT);
-  if (existsSync(file) && !force) continue;
   const builds = JSON.parse(await readFile(new URL(`${version}.json`, BUILDS), 'utf8'));
+  // Existing files are kept unless the build list has grown since they were written.
+  if (existsSync(file) && !force) {
+    const have = JSON.parse(await readFile(file, 'utf8')).length;
+    const want = builds.reduce((n, b) => n + b.commits.length, 0);
+    if (have === want) continue;
+  }
   const commits = [];
   for (const b of builds) {
     for (const c of b.commits) {

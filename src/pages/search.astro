@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
+---
+<Base title="Search" section="search" index={false}>
+  <div class="wrap stack" style="--gap:1.25rem">
+    <h1>Search</h1>
+    <link rel="stylesheet" href={url('/pagefind/pagefind-ui.css')} />
+    <div id="page-search"></div>
+  </div>
+  <script is:inline define:vars={{ src: url('/pagefind/pagefind-ui.js') }}>
+    const s = document.createElement('script');
+    s.src = src;
+    s.onload = () => {
+      const ui = new PagefindUI({ element: '#page-search', showSubResults: true, showImages: false, resetStyles: false });
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
+    };
+    document.head.append(s);
+  </script>
+</Base>

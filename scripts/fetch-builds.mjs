@@ -20,8 +20,9 @@ for (const [group, versions] of groups) {
   for (const version of versions) {
     const file = new URL(`${version}.json`, OUT);
     let builds;
-    // Only the newest group keeps changing; everything else is frozen history.
-    if (!all && existsSync(file) && group !== groups[0][0]) {
+    // Only the two newest version groups still receive builds; everything else is frozen history.
+    const live = groups.slice(0, 2).some(([g]) => g === group);
+    if (!all && existsSync(file) && !live) {
       builds = JSON.parse(await readFile(file, 'utf8'));
     } else {
       const r = await fetch(`${API}/versions/${encodeURIComponent(version)}/builds`, { headers: UA });

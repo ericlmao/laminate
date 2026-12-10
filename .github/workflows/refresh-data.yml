@@ -1,0 +1,49 @@
+name: Refresh data
+
+# Pulls new Paper builds once a day, classifies their commits and recomputes the API
+# diff of the newest releases. Old releases are never re-indexed. When data changed it
+# is committed and the Deploy workflow is dispatched (pushes made with GITHUB_TOKEN do
+# not trigger workflows on their own).
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: npm ci
+      - name: Clone Paper history
+        run: git clone --quiet --filter=blob:none --no-checkout https://github.com/PaperMC/Paper.git "$HOME/.cache/laminate/Paper"
+      - run: node scripts/fetch-builds.mjs
+      - run: node scripts/extract-commits.mjs
+      - run: node scripts/api-diff.mjs --latest
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain data)" ]; then echo "No new data"; exit 0; fi
+          git config user.name "laminate-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "data: refresh Paper builds ($(date -u +%F))"
+          git push
+          gh workflow run deploy.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

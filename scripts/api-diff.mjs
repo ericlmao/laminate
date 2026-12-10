@@ -6,7 +6,7 @@
 // Requirements: Java 21+ on PATH. Jars and japicmp are cached in
 // $LAMINATE_CACHE (default ~/.cache/laminate).
 //
-// Usage: node scripts/api-diff.mjs [--force] [--only 26.4]
+// Usage: node scripts/api-diff.mjs [--force] [--latest] [--only 26.4]
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -22,23 +22,31 @@ const JAPICMP_URL =
 const REPO = 'https://repo.papermc.io/repository/maven-public';
 const OUT = new URL('../data/apidiff/', import.meta.url);
 const force = process.argv.includes('--force');
+// --latest recomputes the diffs of the two newest releases, whose jars change with every build.
+const latest = process.argv.includes('--latest');
 const onlyIdx = process.argv.indexOf('--only');
 const only = onlyIdx > -1 ? process.argv[onlyIdx + 1] : null;
 
-// Release order. `coord` resolves the jar on the Paper Maven repository.
-export const RELEASES = [
-  { version: '1.16.5', coord: { group: 'com/destroystokyo/paper', snapshot: '1.16.5-R0.1-SNAPSHOT' } },
-  ...['1.17', '1.17.1', '1.18', '1.18.1', '1.18.2', '1.19', '1.19.1', '1.19.2', '1.19.3', '1.19.4',
-    '1.20', '1.20.1', '1.20.2', '1.20.4', '1.20.5', '1.20.6', '1.21', '1.21.1', '1.21.3', '1.21.4',
-    '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11'].map((v) => ({
+// Release order, derived from the Fill version list (data/versions.json): every
+// final release from 1.16.5 on. `coord` resolves the jar on the Paper Maven repository.
+const isFinal = (v) => !/-(pre|rc)/.test(v);
+const cmp = (a, b) => {
+  const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) if ((pa[i] ?? 0) !== (pb[i] ?? 0)) return (pa[i] ?? 0) - (pb[i] ?? 0);
+  return 0;
+};
+const fillVersions = JSON.parse(await readFile(new URL('../data/versions.json', import.meta.url), 'utf8')).map((v) => v.version);
+export const RELEASES = fillVersions
+  .filter((v) => isFinal(v) && cmp(v, '1.16.5') >= 0)
+  .sort(cmp)
+  .map((v) => ({
     version: v,
-    coord: { group: 'io/papermc/paper', snapshot: `${v}-R0.1-SNAPSHOT` },
-  })),
-  ...['26.1.1', '26.1.2', '26.2', '26.3', '26.4'].map((v) => ({
-    version: v,
-    coord: { group: 'io/papermc/paper', buildPrefix: `${v}.build.` },
-  })),
-];
+    coord: v === '1.16.5'
+      ? { group: 'com/destroystokyo/paper', snapshot: '1.16.5-R0.1-SNAPSHOT' }
+      : v.startsWith('1.')
+        ? { group: 'io/papermc/paper', snapshot: `${v}-R0.1-SNAPSHOT` }
+        : { group: 'io/papermc/paper', buildPrefix: `${v}.build.` },
+  }));
 
 const UA = { 'User-Agent': 'laminate-changelog-builder' };
 async function text(url) {
@@ -184,7 +192,8 @@ for (let i = 1; i < RELEASES.length; i++) {
   const cur = RELEASES[i];
   if (only && cur.version !== only) continue;
   const file = new URL(`${cur.version}.json`, OUT);
-  if (existsSync(file) && !force) continue;
+  const isLatest = latest && i >= RELEASES.length - 2;
+  if (existsSync(file) && !force && !isLatest) continue;
   console.log(`${prev.version} → ${cur.version}`);
   const oldJar = await ensureJar(prev);
   const newJar = await ensureJar(cur);

@@ -1,0 +1,103 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ReleaseHeader from '../../../components/ReleaseHeader.astro';
+import ReleaseTabs from '../../../components/ReleaseTabs.astro';
+import { releases, buildsOf, commitsOf, fmtDate, commitUrl, prUrl, type Release, type Commit } from '../../../lib/data';
+import { url } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  const all = await releases();
+  return all.filter((r) => r.fill.length).map((r, i, arr) => ({ params: { version: r.version }, props: { release: r, prev: arr[i + 1], next: arr[i - 1] } }));
+}
+interface Props { release: Release; prev?: Release; next?: Release }
+const { release: r, prev, next } = Astro.props;
+const groups = r.fill.slice().reverse().map((f) => {
+  const info = new Map<string, Commit>(commitsOf(f.version).map((c) => [c.sha, c]));
+  return { version: f.version, builds: buildsOf(f.version).slice().reverse().map((b) => ({ ...b, commits: b.commits.map((c) => ({ ...c, info: info.get(c.sha) })) })) };
+});
+const KIND: Record<string, string> = { api: 'API', server: 'Server', upstream: 'Upstream', build: 'Build', meta: 'Docs' };
+// Commits that reference a written entry link to it.
+const entryBySha = new Map<string, string>();
+for (const c of r.changes) for (const sha of c.data.commits) entryBySha.set(sha.slice(0, 10), c.id);
+---
+<Base title={`Paper ${r.version} build log`} description={`Every Paper ${r.version} build with its commits, classified as API, server or upstream changes.`} section="releases">
+  <div class="wrap">
+    <ReleaseHeader release={r} prev={prev} next={next} />
+    <ReleaseTabs version={r.version} current="builds" hasDiff={!!r.diff} builds={r.builds} changes={r.changes.length} />
+
+    <div class="row toolbar" role="group" aria-label="Filter commits">
+      <span class="muted">Show</span>
+      <button class="chip" type="button" data-kind="all" aria-pressed="true">All commits</button>
+      <button class="chip t-added" type="button" data-kind="api" aria-pressed="false" style="--c:var(--accent)">API only</button>
+    </div>
+
+    {groups.map((g) => (
+      <section class="ver">
+        {r.fill.length > 1 && <h2 class="mono">{g.version}</h2>}
+        <ol class="builds">
+          {g.builds.map((b) => (
+            <li class="build" data-api={String(b.commits.some((c) => c.info?.kind === 'api'))}>
+              <div class="bhead">
+                <span class="bnum mono">#{b.id}</span>
+                <span class={`badge ch-${b.channel}`}>{b.channel.toLowerCase()}</span>
+                <time class="muted" datetime={b.time}>{fmtDate(b.time)}</time>
+              </div>
+              <ul class="commits">
+                {b.commits.length === 0 && <li class="muted">No commits recorded for this build.</li>}
+                {b.commits.map((c) => {
+                  const kind = c.info?.kind ?? 'server';
+                  const entry = entryBySha.get(c.sha.slice(0, 10));
+                  return (
+                    <li class={`commit k-${kind}`} data-kind={kind}>
+                      <span class={`kind k-${kind}`}>{KIND[kind]}</span>
+                      <span class="msg">
+                        {c.message.split('\n')[0]}
+                        {entry && <a class="explained" href={url(`/changes/${entry}/`)}>Explained →</a>}
+                      </span>
+                      <span class="links mono">
+                        {c.info?.pr && <a href={prUrl(c.info.pr)}>#{c.info.pr}</a>}
+                        <a href={commitUrl(c.sha, c.info?.repo)}>{c.sha.slice(0, 7)}</a>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+</Base>
+<script>
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.toolbar .chip')];
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+    const api = chip.dataset.kind === 'api';
+    document.querySelectorAll<HTMLElement>('.build').forEach((b) => (b.hidden = api && b.dataset.api !== 'true'));
+    document.querySelectorAll<HTMLElement>('.commit').forEach((c) => (c.hidden = api && c.dataset.kind !== 'api'));
+  }));
+</script>
+<style>
+  .toolbar { margin-bottom: 1.5rem; }
+  .ver { margin-bottom: 2.5rem; }
+  .ver h2 { font-size: 1rem; margin-bottom: 0.75rem; color: var(--muted); }
+  .builds { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  .build { position: relative; padding: 0 0 1.25rem 1.25rem; }
+  .build::before { content: ''; position: absolute; left: -6px; top: 0.45rem; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); border: 2px solid var(--line-strong); }
+  .build[data-api='true']::before { border-color: var(--accent); background: var(--accent); }
+  .bhead { display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap; margin-bottom: 0.35rem; }
+  .bnum { font-weight: 700; color: var(--fg); }
+  .commits { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.25rem; }
+  .commit { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 0.6rem; align-items: baseline; font-size: 0.9rem; }
+  .kind { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .kind.k-api { color: var(--accent); }
+  .kind.k-upstream { color: var(--t-fixed); }
+  .commit.k-api .msg { color: var(--fg); font-weight: 500; }
+  .msg { color: var(--fg-soft); overflow-wrap: anywhere; }
+  .explained { margin-left: 0.5rem; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+  .links { display: flex; gap: 0.6rem; font-size: 0.8rem; }
+  @media (max-width: 640px) {
+    .commit { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; padding-bottom: 0.35rem; }
+  }
+</style>

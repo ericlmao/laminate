@@ -1,0 +1,159 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ReleaseHeader from '../../../components/ReleaseHeader.astro';
+import ReleaseTabs from '../../../components/ReleaseTabs.astro';
+import { releases, simple, pkg, shortSig, classSlug, type Release, type DiffClass } from '../../../lib/data';
+import { url } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  const all = await releases();
+  return all.map((r, i) => ({ r, prev: all[i + 1], next: all[i - 1] })).filter((x) => x.r.diff)
+    .map(({ r, prev, next }) => ({ params: { version: r.version }, props: { release: r, prev, next } }));
+}
+interface Props { release: Release; prev?: Release; next?: Release }
+const { release: r, prev, next } = Astro.props;
+const diff = r.diff!;
+const created = diff.classes.filter((c) => c.status === 'NEW');
+const removed = diff.classes.filter((c) => c.status === 'REMOVED');
+const modified = diff.classes.filter((c) => c.status !== 'NEW' && c.status !== 'REMOVED');
+const byPkg = (list: DiffClass[]) => {
+  const m = new Map<string, DiffClass[]>();
+  for (const c of list) { const p = pkg(c.name); if (!m.has(p)) m.set(p, []); m.get(p)!.push(c); }
+  return [...m.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+};
+const depList = (c: DiffClass) => (Array.isArray(c.deprecated) ? c.deprecated : []);
+const s = diff.stats;
+---
+<Base title={`Paper ${r.version} API diff`} description={`Every public API addition, removal and deprecation between Paper ${diff.from} and ${r.version}.`} section="releases">
+  <div class="wrap">
+    <ReleaseHeader release={r} prev={prev} next={next} />
+    <ReleaseTabs version={r.version} current="api" hasDiff={true} builds={r.builds} changes={r.changes.length} />
+
+    <p class="muted intro">
+      Mechanical comparison of the published <code>paper-api</code> jars <code>{diff.fromArtifact}</code> → <code>{diff.toArtifact}</code>
+      (public and protected members, generated with japicmp). It lists everything, including Minecraft-driven additions such as new
+      block, item and sound constants. Read the <a href={url(`/releases/${r.version}/`)}>overview</a> for what matters.
+    </p>
+
+    <div class="stats">
+      <a href="#new" class="stat"><span class="n num" style="color:var(--t-added)">{s.classesAdded}</span><span>new types</span></a>
+      <a href="#removed" class="stat"><span class="n num" style="color:var(--t-removed)">{s.classesRemoved}</span><span>removed types</span></a>
+      <a href="#modified" class="stat"><span class="n num" style="color:var(--t-changed)">{s.classesChanged}</span><span>changed types</span></a>
+      <div class="stat"><span class="n num" style="color:var(--t-added)">+{s.membersAdded}</span><span>members added</span></div>
+      <div class="stat"><span class="n num" style="color:var(--t-removed)">−{s.membersRemoved}</span><span>members removed</span></div>
+      <div class="stat"><span class="n num" style="color:var(--t-deprecated)">{s.deprecations}</span><span>deprecations</span></div>
+    </div>
+
+    <div class="filter row">
+      <label for="diff-filter" class="sr-only">Filter types</label>
+      <input id="diff-filter" class="field" type="search" placeholder="Filter by class, method or package…" autocomplete="off" />
+      <span class="muted" id="diff-count"></span>
+    </div>
+
+    <section id="new" class="block">
+      <h2>New types <span class="muted num">{created.length}</span></h2>
+      {byPkg(created).map(([p, list]) => (
+        <div class="pkg" data-pkg={p}>
+          <h3 class="mono">{p}</h3>
+          <ul class="cls-list">
+            {list.map((c) => (
+              <li class="cls" data-name={c.name.toLowerCase()}>
+                <a class="mono" href={url(`/classes/${classSlug(c.name)}/`)}>{simple(c.name)}</a>
+                <span class="muted kind">{c.kind}</span>
+                {c.members ? <span class="muted">{c.members} members</span> : null}
+                {c.deprecated && <span class="badge t-deprecated">deprecated</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+
+    {removed.length > 0 && (
+      <section id="removed" class="block">
+        <h2>Removed types <span class="muted num">{removed.length}</span></h2>
+        <ul class="cls-list">
+          {removed.map((c) => (
+            <li class="cls" data-name={c.name.toLowerCase()}>
+              <a class="mono" href={url(`/classes/${classSlug(c.name)}/`)}>{c.name}</a>
+              <span class="badge t-removed">removed</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section id="modified" class="block">
+      <h2>Changed types <span class="muted num">{modified.length}</span></h2>
+      {byPkg(modified).map(([p, list]) => (
+        <div class="pkg" data-pkg={p}>
+          <h3 class="mono">{p}</h3>
+          {list.map((c) => (
+            <details class="cls mod" data-name={`${c.name} ${(c.added ?? []).join(' ')} ${(c.removed ?? []).join(' ')} ${depList(c).join(' ')}`.toLowerCase()} open={(c.added?.length ?? 0) + (c.removed?.length ?? 0) + depList(c).length <= 6}>
+              <summary>
+                <a class="mono" href={url(`/classes/${classSlug(c.name)}/`)}>{simple(c.name)}</a>
+                {c.added?.length ? <span class="pill add">+{c.added.length}</span> : null}
+                {c.removed?.length ? <span class="pill rem">−{c.removed.length}</span> : null}
+                {depList(c).length ? <span class="pill dep">{depList(c).length} deprecated</span> : null}
+                {c.deprecated === true || c.deprecated === 'for-removal' ? <span class="badge t-deprecated">type deprecated{c.deprecated === 'for-removal' ? ' for removal' : ''}</span> : null}
+                {c.breaking && <span class="badge t-breaking" title={c.breaking.join(', ')}>breaking</span>}
+              </summary>
+              <ul class="members mono">
+                {(c.added ?? []).map((m) => <li class="add" title={m}>+ {shortSig(m)}</li>)}
+                {(c.removed ?? []).map((m) => <li class="rem" title={m}>− {shortSig(m)}</li>)}
+                {(c.changed ?? []).map((m) => <li class="chg" title={m}>~ {shortSig(m)}</li>)}
+                {depList(c).map((m) => <li class="dep" title={m}>! {shortSig(m)}</li>)}
+              </ul>
+            </details>
+          ))}
+        </div>
+      ))}
+    </section>
+  </div>
+</Base>
+<script>
+  const input = document.getElementById('diff-filter') as HTMLInputElement;
+  const count = document.getElementById('diff-count')!;
+  const items = [...document.querySelectorAll<HTMLElement>('.cls')];
+  const pkgs = [...document.querySelectorAll<HTMLElement>('.pkg')];
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    let n = 0;
+    for (const el of items) {
+      const hit = !q || el.dataset.name!.includes(q) || (el.closest('.pkg') as HTMLElement | null)?.dataset.pkg?.includes(q);
+      el.hidden = !hit;
+      if (hit) n++;
+      if (hit && q && el instanceof HTMLDetailsElement) el.open = true;
+    }
+    for (const p of pkgs) p.hidden = ![...p.querySelectorAll<HTMLElement>('.cls')].some((c) => !c.hidden);
+    count.textContent = q ? `${n} matching types` : '';
+  });
+</script>
+<style>
+  .intro { max-width: 80ch; margin-bottom: 1.5rem; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem; margin-bottom: 1.5rem; }
+  .stat { display: flex; flex-direction: column; padding: 0.8rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--muted); font-size: 0.85rem; }
+  a.stat:hover { border-color: var(--line-strong); text-decoration: none; }
+  .stat .n { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; line-height: 1.2; }
+  .filter { position: sticky; top: calc(60px + env(safe-area-inset-top, 0px)); z-index: 5; background: var(--bg); padding-block: 0.6rem; }
+  .filter input { flex: 1; max-width: 520px; }
+  .block { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1rem; }
+  .block > h2 { display: flex; gap: 0.6rem; align-items: baseline; }
+  .pkg { display: flex; flex-direction: column; gap: 0.35rem; }
+  .pkg h3 { font-size: 0.85rem; color: var(--muted); font-weight: 500; font-family: var(--font-mono); }
+  .cls-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.25rem 1rem; }
+  .cls-list li { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; font-size: 0.88rem; min-width: 0; }
+  .cls-list .kind { font-size: 0.75rem; }
+  details.mod { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+  details.mod summary { cursor: pointer; padding: 0.5rem 0.8rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-size: 0.9rem; }
+  .pill { font-size: 0.75rem; font-family: var(--font-mono); padding: 0 0.4rem; border-radius: 4px; }
+  .pill.add { color: var(--t-added); background: color-mix(in oklab, var(--t-added) 12%, transparent); }
+  .pill.rem { color: var(--t-removed); background: color-mix(in oklab, var(--t-removed) 12%, transparent); }
+  .pill.dep { color: var(--t-deprecated); background: color-mix(in oklab, var(--t-deprecated) 12%, transparent); }
+  .members { list-style: none; margin: 0; padding: 0.25rem 0.8rem 0.7rem; font-size: 0.8rem; overflow-x: auto; }
+  .members li { white-space: pre; padding: 0.05rem 0; }
+  .members .add { color: var(--t-added); }
+  .members .rem { color: var(--t-removed); }
+  .members .chg { color: var(--t-changed); }
+  .members .dep { color: var(--t-deprecated); }
+</style>

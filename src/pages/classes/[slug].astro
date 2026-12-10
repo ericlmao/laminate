@@ -1,0 +1,94 @@
+---
+import Base from '../../layouts/Base.astro';
+import ChangeRow from '../../components/ChangeRow.astro';
+import { allClasses, type ClassInfo } from '../../lib/classes';
+import { simple, pkg, shortSig, classSlug } from '../../lib/data';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  return (await allClasses()).map((c) => ({ params: { slug: classSlug(c.name) }, props: { info: c } }));
+}
+interface Props { info: ClassInfo }
+const { info } = Astro.props;
+const events = info.events.slice().reverse();
+const STATUS: Record<string, { label: string; cls: string }> = {
+  NEW: { label: 'Added', cls: 't-added' },
+  REMOVED: { label: 'Removed', cls: 't-removed' },
+  MODIFIED: { label: 'Changed', cls: 't-changed' },
+  UNCHANGED: { label: 'Changed', cls: 't-changed' },
+};
+const deps = (d: unknown) => (Array.isArray(d) ? (d as string[]) : []);
+const kind = info.events.at(-1)?.cls.kind;
+---
+<Base title={simple(info.name)} description={`History of ${info.name} in the Paper API: every release that added, changed, deprecated or removed it.`} section="classes">
+  <div class="wrap">
+    <article class="stack" style="--gap:2rem">
+      <header class="stack" style="--gap:.7rem">
+        <div class="row crumbs muted"><a href={url('/classes/')}>Classes</a><span>/</span><a class="mono" href={url(`/classes/?q=${encodeURIComponent(pkg(info.name))}`)}>{pkg(info.name)}</a></div>
+        <h1 class="mono name">{simple(info.name)}</h1>
+        <p class="muted mono fq">{info.name}{kind && <span> · {kind}</span>}</p>
+        <span class="sr-only" data-pagefind-filter="section">Class</span>
+        <div class="row" style="--gap:.5rem">
+          <a class="btn" href={`https://github.com/search?q=repo%3APaperMC%2FPaper+${encodeURIComponent(simple(info.name).split('.')[0])}&type=code`}>Find in Paper source</a>
+        </div>
+      </header>
+
+      {info.changes.length > 0 && (
+        <section>
+          <div class="section-head"><h2>Written entries</h2><span class="muted num">{info.changes.length}</span></div>
+          <ul class="change-list">{info.changes.map((c) => <ChangeRow change={c} />)}</ul>
+        </section>
+      )}
+
+      {events.length > 0 ? (
+        <section>
+          <div class="section-head"><h2>API history</h2><span class="muted">from the published jars, since 1.17</span></div>
+          <ol class="timeline">
+            {events.map((e) => {
+              const st = STATUS[e.cls.status];
+              const dep = deps(e.cls.deprecated);
+              return (
+                <li>
+                  <div class="th row" style="--gap:.5rem">
+                    <a class="mono ver" href={url(`/releases/${e.version}/api/`)}>{e.version}</a>
+                    <span class={`badge ${st.cls}`}>{st.label}</span>
+                    {e.cls.deprecated === true || e.cls.deprecated === 'for-removal' ? <span class="badge t-deprecated">Type deprecated{e.cls.deprecated === 'for-removal' ? ' for removal' : ''}</span> : null}
+                    {e.cls.breaking && <span class="badge t-breaking" title={e.cls.breaking.join(', ')}>Breaking</span>}
+                    {e.cls.status === 'NEW' && e.cls.members ? <span class="muted">{e.cls.members} members</span> : null}
+                  </div>
+                  {(e.cls.added?.length || e.cls.removed?.length || e.cls.changed?.length || dep.length) ? (
+                    <ul class="members mono">
+                      {(e.cls.added ?? []).map((m) => <li class="add" title={m}>+ {shortSig(m)}</li>)}
+                      {(e.cls.removed ?? []).map((m) => <li class="rem" title={m}>− {shortSig(m)}</li>)}
+                      {(e.cls.changed ?? []).map((m) => <li class="chg" title={m}>~ {shortSig(m)}</li>)}
+                      {dep.map((m) => <li class="dep" title={m}>! deprecated {shortSig(m)}</li>)}
+                    </ul>
+                  ) : null}
+                </li>
+              );
+            })}
+          </ol>
+          <p class="muted legend"><span class="add">+ added</span> <span class="rem">− removed</span> <span class="chg">~ signature changed</span> <span class="dep">! deprecated</span></p>
+        </section>
+      ) : (
+        <p class="muted">This type has not changed in any release since 1.17 (the oldest published API jar). Its written entries are listed above.</p>
+      )}
+    </article>
+  </div>
+</Base>
+<style>
+  .crumbs { font-size: 0.85rem; --gap: 0.4rem; }
+  .name { font-family: var(--font-mono); font-size: clamp(1.6rem, 5vw, 2.4rem); overflow-wrap: anywhere; }
+  .fq { font-size: 0.9rem; overflow-wrap: anywhere; }
+  .timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); display: flex; flex-direction: column; gap: 1.25rem; }
+  .timeline > li { padding-left: 1.25rem; position: relative; min-width: 0; }
+  .timeline > li::before { content: ''; position: absolute; left: -6px; top: 0.45rem; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .ver { font-weight: 700; }
+  .members { list-style: none; margin: 0.5rem 0 0; padding: 0.6rem 0.8rem; font-size: 0.8rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); overflow-x: auto; }
+  .members li { white-space: pre; }
+  .add { color: var(--t-added); }
+  .rem { color: var(--t-removed); }
+  .chg { color: var(--t-changed); }
+  .dep { color: var(--t-deprecated); }
+  .legend { font-size: 0.8rem; margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; font-family: var(--font-mono); }
+</style>

@@ -4,7 +4,7 @@ All generated data lives in `data/` and is committed. The site build only reads 
 
 | Script | Output | Source |
 | --- | --- | --- |
-| `npm run data:builds` (`scripts/fetch-builds.mjs`) | `data/builds/<version>.json`, `data/builds/versions.json` | PaperMC Fill v3 API (`fill.papermc.io/v3/projects/paper`). Only the newest version group is refetched unless `--all`. |
+| `npm run data:builds` (`scripts/fetch-builds.mjs`) | `data/builds/<version>.json`, `data/versions.json` | PaperMC Fill v3 API (`fill.papermc.io/v3/projects/paper`). Only the newest version group is refetched unless `--all`. |
 | `npm run data:commits` (`scripts/extract-commits.mjs`) | `data/commits/<version>.json` | Joins builds with local clones of `PaperMC/Paper` and `PaperMC/Paper-archive` (pre hard fork history, up to 1.21.4) to classify commits as `api`, `server`, `upstream`, `build`, `meta`. Skips existing files unless `--force`/`--only`. |
 | `npm run data:apidiff` (`scripts/api-diff.mjs`) | `data/apidiff/<version>.json` | japicmp 0.28.0 run on consecutive `paper-api` jars from `repo.papermc.io`. 1.16.5 is the oldest jar there, so diffs start at 1.17. Skips existing files unless `--force`/`--only`. |
 
