@@ -17,7 +17,6 @@ const STATUS: Record<string, { label: string; cls: string }> = {
   MODIFIED: { label: 'Changed', cls: 't-changed' },
   UNCHANGED: { label: 'Changed', cls: 't-changed' },
 };
-const deps = (d: unknown) => (Array.isArray(d) ? (d as string[]) : []);
 const kind = info.events.at(-1)?.cls.kind;
 ---
 <Base title={simple(info.name)} description={`History of ${info.name} in the Paper API: every release that added, changed, deprecated or removed it.`} section="classes">
@@ -46,13 +45,13 @@ const kind = info.events.at(-1)?.cls.kind;
           <ol class="timeline">
             {events.map((e) => {
               const st = STATUS[e.cls.status];
-              const dep = deps(e.cls.deprecated);
+              const dep = e.cls.deprecated ?? [];
               return (
                 <li>
                   <div class="th row" style="--gap:.5rem">
                     <a class="mono ver" href={url(`/releases/${e.version}/api/`)}>{e.version}</a>
                     <span class={`badge ${st.cls}`}>{st.label}</span>
-                    {e.cls.deprecated === true || e.cls.deprecated === 'for-removal' ? <span class="badge t-deprecated">Type deprecated{e.cls.deprecated === 'for-removal' ? ' for removal' : ''}</span> : null}
+                    {e.cls.typeDeprecated ? <span class="badge t-deprecated">Type deprecated{e.cls.typeDeprecated === 'for-removal' ? ' for removal' : ''}</span> : null}
                     {e.cls.breaking && <span class="badge t-breaking" title={e.cls.breaking.join(', ')}>Breaking</span>}
                     {e.cls.status === 'NEW' && e.cls.members ? <span class="muted">{e.cls.members} members</span> : null}
                   </div>

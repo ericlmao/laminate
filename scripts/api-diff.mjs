@@ -6,7 +6,7 @@
 // Requirements: Java 21+ on PATH. Jars and japicmp are cached in
 // $LAMINATE_CACHE (default ~/.cache/laminate).
 //
-// Usage: node scripts/api-diff.mjs [--force] [--latest] [--only 26.4]
+// Usage: node scripts/api-diff.mjs [--force] [--latest] [--only 26.4] [--reuse-xml]
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -122,7 +122,8 @@ function summarise(xml) {
       .filter((x) => x['@_binaryCompatible'] === 'false' || x['@_sourceCompatible'] === 'false')
       .map((x) => x['@_type']);
     if (incompat.length) entry.breaking = [...new Set(incompat)];
-    if (deprecationAdded(c.annotations)) entry.deprecated = deprecationForRemoval(c.annotations) ? 'for-removal' : true;
+    // Type-level deprecation lives in typeDeprecated; `deprecated` is the list of deprecated members.
+    if (deprecationAdded(c.annotations)) entry.typeDeprecated = deprecationForRemoval(c.annotations) ? 'for-removal' : true;
     if (deprecationRemoved(c.annotations)) entry.undeprecated = true;
 
     const members = { added: [], removed: [], changed: [], deprecated: [] };
@@ -156,7 +157,7 @@ function summarise(xml) {
     }
     for (const k of Object.keys(members)) if (members[k].length) entry[k] = members[k].sort();
     const interesting =
-      status !== 'UNCHANGED' || entry.deprecated || Object.keys(members).some((k) => members[k].length);
+      status !== 'UNCHANGED' || entry.typeDeprecated || Object.keys(members).some((k) => members[k].length);
     if (!interesting) continue;
     // A brand new or removed class lists members implicitly; keep only the count.
     if (status === 'NEW' || status === 'REMOVED') {
@@ -198,7 +199,7 @@ for (let i = 1; i < RELEASES.length; i++) {
   const oldJar = await ensureJar(prev);
   const newJar = await ensureJar(cur);
   const xmlPath = join(CACHE, `japicmp-${cur.version}.xml`);
-  execFileSync(
+  if (!(process.argv.includes('--reuse-xml') && existsSync(xmlPath))) execFileSync(
     'java',
     ['-jar', JAPICMP, '-o', oldJar.path, '-n', newJar.path, '-a', 'protected', '--ignore-missing-classes',
       '--only-modified', '-x', xmlPath, '--report-only-summary'],
@@ -212,7 +213,7 @@ for (let i = 1; i < RELEASES.length; i++) {
     membersAdded: classes.reduce((n, c) => n + (c.added?.length ?? 0), 0),
     membersRemoved: classes.reduce((n, c) => n + (c.removed?.length ?? 0), 0),
     deprecations:
-      classes.filter((c) => c.deprecated).length + classes.reduce((n, c) => n + (c.deprecated?.length ?? 0), 0),
+      classes.filter((c) => c.typeDeprecated).length + classes.reduce((n, c) => n + (c.deprecated?.length ?? 0), 0),
     breaking: classes.filter((c) => c.breaking || c.status === 'REMOVED').length,
   };
   await writeFile(

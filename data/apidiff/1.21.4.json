@@ -9,7 +9,7 @@
   "classesChanged": 79,
   "membersAdded": 244,
   "membersRemoved": 36,
-  "deprecations": 62,
+  "deprecations": 47,
   "breaking": 10
  },
  "classes": [
@@ -81,7 +81,7 @@
    "name": "com.destroystokyo.paper.event.player.PlayerArmorChangeEvent$SlotType",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "com.destroystokyo.paper.event.player.PlayerClientOptionsChangeEvent",

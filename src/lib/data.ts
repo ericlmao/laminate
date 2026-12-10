@@ -20,7 +20,7 @@ export interface Commit {
 }
 export interface DiffClass {
   name: string; status: 'NEW' | 'REMOVED' | 'MODIFIED' | 'UNCHANGED'; kind?: string; breaking?: string[];
-  deprecated?: true | 'for-removal' | string[]; undeprecated?: boolean; added?: string[]; removed?: string[];
+  typeDeprecated?: true | 'for-removal'; deprecated?: string[]; undeprecated?: boolean; added?: string[]; removed?: string[];
   changed?: string[]; members?: number;
 }
 export interface ApiDiff {

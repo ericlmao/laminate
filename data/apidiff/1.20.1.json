@@ -9,7 +9,7 @@
   "classesChanged": 62,
   "membersAdded": 151,
   "membersRemoved": 17,
-  "deprecations": 88,
+  "deprecations": 48,
   "breaking": 5
  },
  "classes": [
@@ -359,7 +359,7 @@
    "name": "org.bukkit.Effect$Type",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.entity.AreaEffectCloud",
@@ -425,6 +425,7 @@
    "name": "org.bukkit.entity.LightningStrike$Spigot",
    "status": "UNCHANGED",
    "kind": "class",
+   "typeDeprecated": true,
    "deprecated": [
     "isSilent(): boolean"
    ]
@@ -607,14 +608,14 @@
    "name": "org.bukkit.event.player.PlayerRecipeBookClickEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 8
   },
   {
    "name": "org.bukkit.event.player.PlayerSignOpenEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 8
   },
   {
@@ -907,6 +908,7 @@
    "name": "org.bukkit.World$Spigot",
    "status": "UNCHANGED",
    "kind": "class",
+   "typeDeprecated": true,
    "deprecated": [
     "strikeLightning(org.bukkit.Location, boolean): org.bukkit.entity.LightningStrike",
     "strikeLightningEffect(org.bukkit.Location, boolean): org.bukkit.entity.LightningStrike"

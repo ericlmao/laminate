@@ -9,7 +9,7 @@
   "classesChanged": 59,
   "membersAdded": 96,
   "membersRemoved": 10,
-  "deprecations": 84,
+  "deprecations": 46,
   "breaking": 1
  },
  "classes": [
@@ -17,6 +17,7 @@
    "name": "com.destroystokyo.paper.block.BlockSoundGroup",
    "status": "UNCHANGED",
    "kind": "interface",
+   "typeDeprecated": "for-removal",
    "deprecated": [
     "getBreakSound(): org.bukkit.Sound [for removal]",
     "getFallSound(): org.bukkit.Sound [for removal]",
@@ -70,7 +71,7 @@
    "name": "io.papermc.paper.event.world.StructureLocateEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.event.world.StructuresLocateEvent",
@@ -111,7 +112,7 @@
    "name": "org.bukkit.advancement.AdvancementDisplay",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 9
   },
   {
@@ -452,7 +453,7 @@
    "name": "org.bukkit.GrassSpecies",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.inventory.CreativeCategory",
@@ -539,13 +540,13 @@
    "name": "org.bukkit.material.types.MushroomBlockTexture",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.NetherWartsState",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.plugin.Plugin",
@@ -581,7 +582,7 @@
    "name": "org.bukkit.SandstoneType",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.scoreboard.Team",

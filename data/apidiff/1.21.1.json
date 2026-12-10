@@ -9,7 +9,7 @@
   "classesChanged": 65,
   "membersAdded": 88,
   "membersRemoved": 7,
-  "deprecations": 57,
+  "deprecations": 24,
   "breaking": 10
  },
  "classes": [
@@ -35,14 +35,14 @@
    "name": "com.destroystokyo.paper.Namespaced",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 2
   },
   {
    "name": "com.destroystokyo.paper.NamespacedTag",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 11
   },
   {
@@ -746,13 +746,13 @@
    "name": "org.bukkit.util.io.BukkitObjectInputStream",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.util.io.BukkitObjectOutputStream",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.World",

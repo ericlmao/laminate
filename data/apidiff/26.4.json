@@ -2,14 +2,14 @@
  "from": "26.3",
  "to": "26.4",
  "fromArtifact": "26.3.build.273-stable",
- "toArtifact": "26.4.build.58-alpha",
+ "toArtifact": "26.4.build.59-alpha",
  "stats": {
   "classesAdded": 33,
   "classesRemoved": 2,
   "classesChanged": 101,
   "membersAdded": 400,
   "membersRemoved": 28,
-  "deprecations": 91,
+  "deprecations": 46,
   "breaking": 35
  },
  "classes": [
@@ -399,7 +399,7 @@
     "CLASS_GENERIC_TEMPLATE_CHANGED",
     "CLASS_GENERIC_TEMPLATE_GENERICS_CHANGED"
    ],
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.registry.event.RegistryEvents",
@@ -796,13 +796,13 @@
    "name": "io.papermc.paper.registry.set.RegistryValueSet",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.registry.set.RegistryValueSetBuilder",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.world.Timeline",

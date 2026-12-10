@@ -9,7 +9,7 @@
   "classesChanged": 82,
   "membersAdded": 212,
   "membersRemoved": 8,
-  "deprecations": 52,
+  "deprecations": 30,
   "breaking": 3
  },
  "classes": [
@@ -894,7 +894,7 @@
    "name": "org.bukkit.scoreboard.Criterias",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.scoreboard.Objective",

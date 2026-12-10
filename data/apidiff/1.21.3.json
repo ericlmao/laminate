@@ -9,7 +9,7 @@
   "classesChanged": 62,
   "membersAdded": 446,
   "membersRemoved": 61,
-  "deprecations": 57,
+  "deprecations": 40,
   "breaking": 8
  },
  "classes": [
@@ -1296,7 +1296,7 @@
    "name": "org.bukkit.entity.Boat$Type",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.entity.Creaking",

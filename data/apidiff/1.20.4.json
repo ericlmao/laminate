@@ -9,7 +9,7 @@
   "classesChanged": 105,
   "membersAdded": 370,
   "membersRemoved": 60,
-  "deprecations": 100,
+  "deprecations": 51,
   "breaking": 6
  },
  "classes": [
@@ -424,7 +424,7 @@
    "name": "org.bukkit.BanList$Type",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.block.banner.PatternType",
@@ -705,7 +705,7 @@
     "CLASS_NOW_ABSTRACT",
     "METHOD_REMOVED_IN_SUPERCLASS"
    ],
-   "deprecated": true,
+   "typeDeprecated": true,
    "added": [
     "<init>()"
    ],
@@ -1008,14 +1008,14 @@
    "name": "org.bukkit.event.entity.EntityKnockbackByEntityEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 2
   },
   {
    "name": "org.bukkit.event.entity.EntityKnockbackEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 11
   },
   {
@@ -1034,7 +1034,7 @@
    "name": "org.bukkit.event.entity.EntityRemoveEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 4
   },
   {
@@ -1471,7 +1471,7 @@
     "CLASS_NOW_ABSTRACT",
     "METHOD_REMOVED_IN_SUPERCLASS"
    ],
-   "deprecated": true,
+   "typeDeprecated": true,
    "added": [
     "<init>()"
    ],
@@ -1693,13 +1693,13 @@
    "name": "org.spigotmc.event.entity.EntityDismountEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.spigotmc.event.entity.EntityMountEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   }
  ]
 }

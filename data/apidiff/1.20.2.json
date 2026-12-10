@@ -9,7 +9,7 @@
   "classesChanged": 61,
   "membersAdded": 163,
   "membersRemoved": 11,
-  "deprecations": 66,
+  "deprecations": 45,
   "breaking": 0
  },
  "classes": [
@@ -165,13 +165,13 @@
    "name": "org.bukkit.CoalType",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.CropState",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.enchantments.Enchantment",
@@ -601,7 +601,7 @@
    "name": "org.bukkit.potion.PotionData",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.potion.PotionType",
@@ -642,7 +642,7 @@
    "name": "org.bukkit.potion.PotionType$InternalPotionData",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 6
   },
   {
@@ -754,7 +754,7 @@
    "name": "org.bukkit.util.Consumer",
    "status": "MODIFIED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.util.EntityTransformer",

@@ -9,7 +9,7 @@
   "classesChanged": 76,
   "membersAdded": 210,
   "membersRemoved": 21,
-  "deprecations": 84,
+  "deprecations": 52,
   "breaking": 2
  },
  "classes": [
@@ -34,7 +34,7 @@
    "name": "com.destroystokyo.paper.event.player.PlayerInitialSpawnEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "com.destroystokyo.paper.event.player.PlayerSetSpawnEvent",
@@ -111,7 +111,7 @@
    "name": "io.papermc.paper.world.generation.ProtoWorld",
    "status": "MODIFIED",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "added": [
     "getBlockState(int, int, int): org.bukkit.block.BlockState",
     "getBlockState(org.bukkit.util.Vector): org.bukkit.block.BlockState",
@@ -393,7 +393,7 @@
    "name": "org.bukkit.entity.LingeringPotion",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.entity.LivingEntity",
@@ -673,7 +673,7 @@
    "name": "org.bukkit.generator.ChunkGenerator$BiomeGrid",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.generator.ChunkGenerator$ChunkData",

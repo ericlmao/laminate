@@ -9,7 +9,7 @@
   "classesChanged": 79,
   "membersAdded": 144,
   "membersRemoved": 172,
-  "deprecations": 133,
+  "deprecations": 62,
   "breaking": 17
  },
  "classes": [
@@ -581,7 +581,7 @@
    "name": "org.bukkit.command.BufferedCommandSender",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.command.Command",
@@ -596,7 +596,7 @@
    "name": "org.bukkit.command.MessageCommandSender",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.damage.DamageType",
@@ -722,7 +722,7 @@
    "name": "org.bukkit.entity.Shearable",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 2
   },
   {
@@ -1052,7 +1052,7 @@
    "name": "org.bukkit.inventory.InventoryView$Property",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.inventory.ItemStack",
@@ -1414,7 +1414,7 @@
    "name": "org.bukkit.util.OldEnum",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 3
   },
   {

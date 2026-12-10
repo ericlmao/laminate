@@ -9,7 +9,7 @@
   "classesChanged": 86,
   "membersAdded": 500,
   "membersRemoved": 64,
-  "deprecations": 74,
+  "deprecations": 39,
   "breaking": 4
  },
  "classes": [
@@ -703,7 +703,7 @@
    "name": "org.bukkit.block.Bed",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.block.Biome",
@@ -766,7 +766,7 @@
    "breaking": [
     "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
    ],
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "removed": [
     "getThickness(): org.bukkit.block.data.type.PointedDripstone$Thickness",
     "getVerticalDirection(): org.bukkit.block.BlockFace",
@@ -1065,6 +1065,7 @@
    "name": "org.bukkit.event.entity.PigZapEvent",
    "status": "UNCHANGED",
    "kind": "class",
+   "typeDeprecated": true,
    "deprecated": [
     "getLightning(): org.bukkit.entity.LightningStrike"
    ]

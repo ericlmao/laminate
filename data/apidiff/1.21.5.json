@@ -9,7 +9,7 @@
   "classesChanged": 121,
   "membersAdded": 409,
   "membersRemoved": 43,
-  "deprecations": 94,
+  "deprecations": 41,
   "breaking": 6
  },
  "classes": [
@@ -812,7 +812,7 @@
    "name": "org.bukkit.block.data.type.Crafter$Orientation",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.block.data.type.CreakingHeart",
@@ -857,7 +857,7 @@
    "name": "org.bukkit.block.data.type.Jigsaw$Orientation",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.block.data.type.Jukebox",
@@ -899,13 +899,13 @@
    "name": "org.bukkit.block.data.type.MossyCarpet$Height",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.block.data.type.PinkPetals",
    "status": "MODIFIED",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "removed": [
     "getFlowerAmount(): int",
     "getMaximumFlowerAmount(): int",
@@ -990,13 +990,13 @@
    "name": "org.bukkit.command.defaults.VersionCommand",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.enchantments.EnchantmentTarget",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.entity.AbstractCow",

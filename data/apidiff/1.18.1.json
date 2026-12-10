@@ -9,7 +9,7 @@
   "classesChanged": 64,
   "membersAdded": 192,
   "membersRemoved": 10,
-  "deprecations": 109,
+  "deprecations": 88,
   "breaking": 3
  },
  "classes": [
@@ -456,14 +456,14 @@
    "name": "org.bukkit.event.player.PlayerHideEntityEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 4
   },
   {
    "name": "org.bukkit.event.player.PlayerShowEntityEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 4
   },
   {
@@ -671,7 +671,7 @@
    "name": "org.bukkit.profile.PlayerProfile",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 7
   },
   {

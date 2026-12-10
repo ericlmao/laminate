@@ -9,7 +9,7 @@
   "classesChanged": 75,
   "membersAdded": 521,
   "membersRemoved": 16,
-  "deprecations": 320,
+  "deprecations": 49,
   "breaking": 7
  },
  "classes": [
@@ -579,133 +579,133 @@
    "name": "org.bukkit.conversations.BooleanPrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.Conversable",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.Conversation",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ConversationAbandonedEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ConversationAbandonedListener",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ConversationCanceller",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ConversationContext",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ConversationFactory",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ConversationPrefix",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ExactMatchConversationCanceller",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.FixedSetPrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.InactivityConversationCanceller",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ManuallyAbandonedConversationCanceller",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.MessagePrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.NullConversationPrefix",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.NumericPrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.PlayerNamePrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.PluginNameConversationPrefix",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.Prompt",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.RegexPrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.StringPrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.conversations.ValidatingPrompt",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.entity.CopperGolem",
@@ -1083,61 +1083,61 @@
    "name": "org.bukkit.material.PressureSensor",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.metadata.FixedMetadataValue",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.LazyMetadataValue",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.Metadatable",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.MetadataConversionException",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.MetadataEvaluationException",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.MetadataStore",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.MetadataStoreBase",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.MetadataValue",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.metadata.MetadataValueAdapter",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.OfflinePlayer",
@@ -1443,7 +1443,7 @@
    "name": "org.spigotmc.event.player.PlayerSpawnLocationEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   }
  ]
 }

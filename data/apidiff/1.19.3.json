@@ -9,7 +9,7 @@
   "classesChanged": 80,
   "membersAdded": 272,
   "membersRemoved": 43,
-  "deprecations": 155,
+  "deprecations": 51,
   "breaking": 3
  },
  "classes": [
@@ -17,13 +17,13 @@
    "name": "com.destroystokyo.paper.block.TargetBlockInfo",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "com.destroystokyo.paper.block.TargetBlockInfo$FluidMode",
    "status": "MODIFIED",
    "kind": "enum",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "added": [
     "bukkit: org.bukkit.FluidCollisionMode"
    ]
@@ -40,7 +40,7 @@
    "name": "com.destroystokyo.paper.entity.TargetEntityInfo",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "com.destroystokyo.paper.event.entity.EntityKnockbackByEntityEvent",
@@ -58,7 +58,7 @@
    "name": "com.destroystokyo.paper.event.entity.ProjectileCollideEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "com.destroystokyo.paper.event.inventory.PrepareResultEvent",
@@ -369,7 +369,7 @@
    "name": "io.papermc.paper.world.structure.ConfiguredStructure",
    "status": "MODIFIED",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "added": [
     "fromModern(org.bukkit.generator.structure.Structure): io.papermc.paper.world.structure.ConfiguredStructure",
     "toModern(): org.bukkit.generator.structure.Structure"
@@ -675,7 +675,7 @@
    "name": "org.bukkit.event.block.InventoryBlockStartEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 4
   },
   {
@@ -739,7 +739,7 @@
    "name": "org.bukkit.event.inventory.PrepareInventoryResultEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 5
   },
   {
@@ -1035,7 +1035,7 @@
    "name": "org.bukkit.plugin.java.JavaPluginLoader",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.plugin.java.LibraryLoader",
@@ -1089,7 +1089,7 @@
    "name": "org.bukkit.plugin.PluginLoader",
    "status": "MODIFIED",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "removed": [
     "disablePlugin(org.bukkit.plugin.Plugin, boolean)"
    ]
@@ -1116,7 +1116,7 @@
    "name": "org.bukkit.plugin.SimplePluginManager",
    "status": "MODIFIED",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "added": [
     "addPermissions(java.util.List)",
     "isTransitiveDependency(io.papermc.paper.plugin.configuration.PluginMeta, io.papermc.paper.plugin.configuration.PluginMeta): boolean",
@@ -1257,7 +1257,7 @@
    "name": "org.bukkit.Translatable",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 1
   },
   {

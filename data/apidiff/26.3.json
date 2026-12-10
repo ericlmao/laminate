@@ -9,7 +9,7 @@
   "classesChanged": 90,
   "membersAdded": 961,
   "membersRemoved": 38,
-  "deprecations": 71,
+  "deprecations": 38,
   "breaking": 3
  },
  "classes": [
@@ -362,7 +362,7 @@
    "name": "io.papermc.paper.potion.PotionMix",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.registry.data.DecoratedPotPatternRegistryEntry",
@@ -1387,7 +1387,7 @@
    "name": "org.bukkit.event.player.PlayerAnimationEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.event.player.PlayerLoginEvent",
@@ -1837,6 +1837,7 @@
    "name": "org.bukkit.potion.PotionBrewer",
    "status": "MODIFIED",
    "kind": "interface",
+   "typeDeprecated": "for-removal",
    "deprecated": [
     "addPotionMix(io.papermc.paper.potion.PotionMix) [for removal]",
     "removePotionMix(org.bukkit.NamespacedKey) [for removal]",
@@ -1855,7 +1856,7 @@
    "name": "org.bukkit.potion.PotionEffectTypeCategory",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.Server",

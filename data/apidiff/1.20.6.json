@@ -9,7 +9,7 @@
   "classesChanged": 59,
   "membersAdded": 101,
   "membersRemoved": 22,
-  "deprecations": 81,
+  "deprecations": 27,
   "breaking": 1
  },
  "classes": [
@@ -17,14 +17,14 @@
    "name": "com.destroystokyo.paper.brigadier.BukkitBrigadierCommand",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 0
   },
   {
    "name": "com.destroystokyo.paper.brigadier.BukkitBrigadierCommandSource",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 4
   },
   {
@@ -51,7 +51,7 @@
    "name": "com.destroystokyo.paper.event.brigadier.CommandRegisteredEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 14
   },
   {
@@ -87,7 +87,7 @@
    "name": "io.papermc.paper.brigadier.PaperBrigadier",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 2
   },
   {
@@ -300,6 +300,7 @@
    "name": "io.papermc.paper.registry.Reference",
    "status": "UNCHANGED",
    "kind": "interface",
+   "typeDeprecated": "for-removal",
    "deprecated": [
     "create(org.bukkit.Registry, org.bukkit.NamespacedKey): io.papermc.paper.registry.Reference [for removal]",
     "value(): org.bukkit.Keyed [for removal]",
@@ -789,7 +790,7 @@
    "name": "org.bukkit.potion.PotionData",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 7
   },
   {

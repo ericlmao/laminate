@@ -21,7 +21,7 @@ const byPkg = (list: DiffClass[]) => {
   for (const c of list) { const p = pkg(c.name); if (!m.has(p)) m.set(p, []); m.get(p)!.push(c); }
   return [...m.entries()].sort((a, b) => a[0].localeCompare(b[0]));
 };
-const depList = (c: DiffClass) => (Array.isArray(c.deprecated) ? c.deprecated : []);
+const depList = (c: DiffClass) => c.deprecated ?? [];
 const s = diff.stats;
 ---
 <Base title={`Paper ${r.version} API diff`} description={`Every public API addition, removal and deprecation between Paper ${diff.from} and ${r.version}.`} section="releases">
@@ -61,7 +61,7 @@ const s = diff.stats;
                 <a class="mono" href={url(`/classes/${classSlug(c.name)}/`)}>{simple(c.name)}</a>
                 <span class="muted kind">{c.kind}</span>
                 {c.members ? <span class="muted">{c.members} members</span> : null}
-                {c.deprecated && <span class="badge t-deprecated">deprecated</span>}
+                {c.typeDeprecated && <span class="badge t-deprecated">deprecated</span>}
               </li>
             ))}
           </ul>
@@ -95,7 +95,7 @@ const s = diff.stats;
                 {c.added?.length ? <span class="pill add">+{c.added.length}</span> : null}
                 {c.removed?.length ? <span class="pill rem">−{c.removed.length}</span> : null}
                 {depList(c).length ? <span class="pill dep">{depList(c).length} deprecated</span> : null}
-                {c.deprecated === true || c.deprecated === 'for-removal' ? <span class="badge t-deprecated">type deprecated{c.deprecated === 'for-removal' ? ' for removal' : ''}</span> : null}
+                {c.typeDeprecated ? <span class="badge t-deprecated">type deprecated{c.typeDeprecated === 'for-removal' ? ' for removal' : ''}</span> : null}
                 {c.breaking && <span class="badge t-breaking" title={c.breaking.join(', ')}>breaking</span>}
               </summary>
               <ul class="members mono">

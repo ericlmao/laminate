@@ -9,7 +9,7 @@
   "classesChanged": 39,
   "membersAdded": 195,
   "membersRemoved": 42,
-  "deprecations": 32,
+  "deprecations": 6,
   "breaking": 0
  },
  "classes": [
@@ -246,7 +246,7 @@
    "name": "io.papermc.paper.registry.event.RegistryFreezeEvent",
    "status": "MODIFIED",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "removed": [
     "getOrCreateTag(io.papermc.paper.registry.tag.TagKey): io.papermc.paper.registry.tag.Tag",
     "registry(): io.papermc.paper.registry.event.WritableRegistry"
@@ -449,7 +449,7 @@
    "name": "org.bukkit.entity.Flying",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.entity.HappyGhast",

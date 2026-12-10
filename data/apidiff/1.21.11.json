@@ -9,7 +9,7 @@
   "classesChanged": 62,
   "membersAdded": 293,
   "membersRemoved": 30,
-  "deprecations": 90,
+  "deprecations": 82,
   "breaking": 2
  },
  "classes": [
@@ -845,6 +845,7 @@
    "name": "org.bukkit.inventory.meta.BookMeta$BookMetaBuilder",
    "status": "UNCHANGED",
    "kind": "interface",
+   "typeDeprecated": "for-removal",
    "deprecated": [
     "addPage(net.kyori.adventure.text.Component): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]",
     "author(net.kyori.adventure.text.Component): org.bukkit.inventory.meta.BookMeta$BookMetaBuilder [for removal]",

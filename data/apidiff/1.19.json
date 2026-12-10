@@ -9,7 +9,7 @@
   "classesChanged": 53,
   "membersAdded": 318,
   "membersRemoved": 12,
-  "deprecations": 52,
+  "deprecations": 31,
   "breaking": 2
  },
  "classes": [
@@ -68,7 +68,7 @@
    "name": "org.bukkit.advancement.AdvancementDisplayType",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.Art",
@@ -836,7 +836,7 @@
    "name": "org.bukkit.StructureType",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.Tag",
@@ -877,7 +877,7 @@
    "name": "org.bukkit.TreeSpecies",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.TreeType",

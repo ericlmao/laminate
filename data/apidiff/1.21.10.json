@@ -9,7 +9,7 @@
   "classesChanged": 10,
   "membersAdded": 10,
   "membersRemoved": 0,
-  "deprecations": 11,
+  "deprecations": 9,
   "breaking": 0
  },
  "classes": [
@@ -25,6 +25,7 @@
    "name": "io.papermc.paper.entity.TeleportFlag$EntityState",
    "status": "UNCHANGED",
    "kind": "enum",
+   "typeDeprecated": "for-removal",
    "deprecated": [
     "RETAIN_OPEN_INVENTORY: io.papermc.paper.entity.TeleportFlag$EntityState [for removal]",
     "RETAIN_PASSENGERS: io.papermc.paper.entity.TeleportFlag$EntityState [for removal]",

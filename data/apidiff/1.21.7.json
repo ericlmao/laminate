@@ -9,7 +9,7 @@
   "classesChanged": 24,
   "membersAdded": 27,
   "membersRemoved": 2,
-  "deprecations": 5,
+  "deprecations": 3,
   "breaking": 0
  },
  "classes": [
@@ -475,7 +475,7 @@
    "name": "org.bukkit.event.player.PlayerLoginEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.inventory.ItemType",

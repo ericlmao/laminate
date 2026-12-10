@@ -9,7 +9,7 @@
   "classesChanged": 24,
   "membersAdded": 28,
   "membersRemoved": 26,
-  "deprecations": 37,
+  "deprecations": 9,
   "breaking": 2
  },
  "classes": [
@@ -17,7 +17,7 @@
    "name": "com.destroystokyo.paper.event.player.PlayerAttackEntityCooldownResetEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "com.destroystokyo.paper.MaterialTags",
@@ -271,7 +271,7 @@
    "name": "org.bukkit.plugin.TimedRegisteredListener",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.potion.PotionEffectTypeWrapper",

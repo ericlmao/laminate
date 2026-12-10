@@ -9,7 +9,7 @@
   "classesChanged": 59,
   "membersAdded": 417,
   "membersRemoved": 150,
-  "deprecations": 62,
+  "deprecations": 25,
   "breaking": 6
  },
  "classes": [
@@ -35,13 +35,13 @@
    "name": "io.papermc.paper.enchantments.EnchantmentRarity",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.inventory.ItemRarity",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.registry.keys.TrimPatternKeys",

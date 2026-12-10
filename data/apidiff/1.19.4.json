@@ -9,7 +9,7 @@
   "classesChanged": 79,
   "membersAdded": 263,
   "membersRemoved": 20,
-  "deprecations": 265,
+  "deprecations": 43,
   "breaking": 1
  },
  "classes": [
@@ -17,37 +17,37 @@
    "name": "co.aikar.timings.FullServerTickHandler",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.timings.NullTimingHandler",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.timings.TimedEventExecutor",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.timings.Timing",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.timings.TimingHistory",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.timings.Timings",
    "status": "MODIFIED",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "added": [
     "deprecationMessage(): net.kyori.adventure.text.Component"
    ]
@@ -56,55 +56,55 @@
    "name": "co.aikar.timings.TimingsCommand",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.timings.TimingsManager",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.timings.TimingsReportListener",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.util.Counter",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.util.JSONUtil",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.util.LoadingIntMap",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.util.LoadingMap",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "co.aikar.util.MRUMapCache",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "com.destroystokyo.paper.event.block.TNTPrimeEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "io.papermc.paper.entity.Shearable",
@@ -116,13 +116,13 @@
    "name": "io.papermc.paper.event.block.BellRevealRaiderEvent",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "io.papermc.paper.event.block.BellRingEvent",
    "status": "MODIFIED",
    "kind": "class",
-   "deprecated": true,
+   "typeDeprecated": true,
    "added": [
     "<init>(org.bukkit.block.Block, org.bukkit.block.BlockFace, org.bukkit.entity.Entity)"
    ],
@@ -281,7 +281,7 @@
    "name": "org.bukkit.ChatColor",
    "status": "UNCHANGED",
    "kind": "enum",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.Chunk",
@@ -323,7 +323,7 @@
    "name": "org.bukkit.command.defaults.PluginsCommand",
    "status": "UNCHANGED",
    "kind": "class",
-   "deprecated": "for-removal"
+   "typeDeprecated": "for-removal"
   },
   {
    "name": "org.bukkit.configuration.file.YamlConstructor",
@@ -708,7 +708,7 @@
    "name": "org.bukkit.event.player.PlayerSpawnChangeEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 10
   },
   {
@@ -912,13 +912,13 @@
    "name": "org.bukkit.material.Openable",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.material.Redstone",
    "status": "UNCHANGED",
    "kind": "interface",
-   "deprecated": true
+   "typeDeprecated": true
   },
   {
    "name": "org.bukkit.MinecraftExperimental",
@@ -930,7 +930,7 @@
    "name": "org.bukkit.packs.DataPack",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 8
   },
   {
@@ -949,7 +949,7 @@
    "name": "org.bukkit.packs.DataPackManager",
    "status": "NEW",
    "kind": "interface",
-   "deprecated": "for-removal",
+   "typeDeprecated": "for-removal",
    "members": 6
   },
   {

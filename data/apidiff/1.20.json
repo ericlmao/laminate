@@ -9,7 +9,7 @@
   "classesChanged": 26,
   "membersAdded": 120,
   "membersRemoved": 24,
-  "deprecations": 25,
+  "deprecations": 19,
   "breaking": 1
  },
  "classes": [
@@ -120,7 +120,7 @@
    "name": "org.bukkit.block.SuspiciousSand",
    "status": "MODIFIED",
    "kind": "interface",
-   "deprecated": true,
+   "typeDeprecated": true,
    "removed": [
     "getItem(): org.bukkit.inventory.ItemStack",
     "setItem(org.bukkit.inventory.ItemStack)"

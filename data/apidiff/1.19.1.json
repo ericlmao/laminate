@@ -81,7 +81,7 @@
    "name": "org.bukkit.event.player.AsyncPlayerChatPreviewEvent",
    "status": "NEW",
    "kind": "class",
-   "deprecated": true,
+   "typeDeprecated": true,
    "members": 3
   },
   {
