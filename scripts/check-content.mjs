@@ -49,7 +49,23 @@ for (const f of files) {
   }
 }
 
-// 2. Coverage of API commits per release.
+// 2. Internal links to entries and releases must resolve.
+const releaseFiles = new Set(walk(RELEASES).map((f) => f.slice(RELEASES.length + 1, -3)));
+const fillVersions = new Set(JSON.parse(readFileSync(join(ROOT, 'data/versions.json'), 'utf8')).map((v) => v.version));
+let broken = 0;
+for (const f of [...files, ...walk(RELEASES)]) {
+  const text = readFileSync(f, 'utf8');
+  for (const m of text.matchAll(/\/laminate\/(changes|releases)\/([^)\s"'#?]+?)\/?(?=[)\s"'#?])/g)) {
+    const [, kind, path] = m;
+    const ok = kind === 'changes'
+      ? existsSync(join(CHANGES, `${path}.md`)) || !path.includes('/')
+      : releaseFiles.has(path.split('/')[0]) || fillVersions.has(path.split('/')[0]);
+    if (!ok) { broken++; console.log(`broken link /laminate/${kind}/${path}/ in ${f.replace(ROOT, '')}`); }
+  }
+}
+if (broken) problems += broken;
+
+// 3. Coverage of API commits per release.
 const releaseIncludes = new Map();
 for (const f of walk(RELEASES)) {
   const text = readFileSync(f, 'utf8');
