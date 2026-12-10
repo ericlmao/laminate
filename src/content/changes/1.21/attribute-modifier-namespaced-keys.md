@@ -2,8 +2,8 @@
 title: "Attribute modifiers are now identified by NamespacedKey instead of UUID"
 summary: "Minecraft 1.21 replaced attribute modifier UUIDs and names with resource locations; AttributeModifier gained NamespacedKey constructors and getKey(), and the UUID-based constructors and lookups are deprecated."
 version: "1.21"
-build: 67
-date: 2024-07-15
+build: 1
+date: 2024-06-17
 type: changed
 breaking: false
 areas: [entities, items]
