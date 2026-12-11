@@ -2,12 +2,12 @@
  "from": "26.3",
  "to": "26.4",
  "fromArtifact": "26.3.build.273-stable",
- "toArtifact": "26.4.build.59-alpha",
+ "toArtifact": "26.4.build.61-alpha",
  "stats": {
   "classesAdded": 33,
   "classesRemoved": 2,
-  "classesChanged": 101,
-  "membersAdded": 400,
+  "classesChanged": 102,
+  "membersAdded": 401,
   "membersRemoved": 28,
   "deprecations": 46,
   "breaking": 58
@@ -1288,6 +1288,14 @@
    "kind": "interface",
    "breaking": [
     "METHOD_ABSTRACT_ADDED_IN_IMPLEMENTED_INTERFACE"
+   ]
+  },
+  {
+   "name": "org.bukkit.map.MapRenderer",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "allowsMapUnload(): boolean"
    ]
   },
   {

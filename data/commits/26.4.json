@@ -136,5 +136,32 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "994c6ed38d571ed2238e5cb434e61878ee2e6b0e",
+  "build": 60,
+  "channel": "ALPHA",
+  "time": "2026-12-10T23:35:49Z",
+  "title": "Use pearl 0.0.2 (#14583)",
+  "pr": 14583,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "3aa4df6671c542b208ca45d0549b94743563a1af",
+  "build": 61,
+  "channel": "ALPHA",
+  "time": "2026-12-11T02:15:31Z",
+  "title": "Make map update rates independent of the number of copies seen by a player (#14534)",
+  "pr": 14534,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/server/MapInitializeEvent.java",
+   "paper-api/src/main/java/org/bukkit/map/MapRenderer.java"
+  ]
  }
 ]

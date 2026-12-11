@@ -118,5 +118,29 @@
     "message": "Replace TerminalConsoleAppender with pearl (#14579)"
    }
   ]
+ },
+ {
+  "id": 60,
+  "time": "2026-12-10T23:36:04Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "994c6ed38d571ed2238e5cb434e61878ee2e6b0e",
+    "time": "2026-12-10T23:35:49Z",
+    "message": "Use pearl 0.0.2 (#14583)"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "time": "2026-12-11T02:15:46Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "3aa4df6671c542b208ca45d0549b94743563a1af",
+    "time": "2026-12-11T02:15:31Z",
+    "message": "Make map update rates independent of the number of copies seen by a player (#14534)"
+   }
+  ]
  }
 ]
