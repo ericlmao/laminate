@@ -2377,5 +2377,49 @@
     "message": "Fix default disconnect not showing leave message (#14530)"
    }
   ]
+ },
+ {
+  "id": 276,
+  "time": "2026-12-12T19:14:56Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "017191b1a7876578c3f0ad31c424149a3937e3bb",
+    "time": "2026-12-12T19:11:06Z",
+    "message": "Fix release workflow target branch\n"
+   },
+   {
+    "sha": "eaf2b8ecb20d344be2765c65498322e6281a38d7",
+    "time": "2026-12-12T18:47:12Z",
+    "message": "Don't leak drops of reverted block changes\n"
+   },
+   {
+    "sha": "b27c01f70d506c88d9d8d8add031e8bb8f87e693",
+    "time": "2026-12-07T09:30:30Z",
+    "message": "Call BlockFadeEvent for Dirt Path (#14543)"
+   },
+   {
+    "sha": "4b734f7eea9cc8ad999111771fb143fdf4651a56",
+    "time": "2026-12-07T09:28:13Z",
+    "message": "[ci skip] Update target branch\n"
+   },
+   {
+    "sha": "d03ab77e914d61aa060b81646b40ac4221391ba9",
+    "time": "2026-12-01T12:01:09Z",
+    "message": "[ci skip] Update reference for exploit Discord channel (#14488)"
+   }
+  ]
+ },
+ {
+  "id": 277,
+  "time": "2026-12-12T21:58:22Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "1f0289c0fb4ee09305f07053638e58b2a015975c",
+    "time": "2026-12-11T02:15:31Z",
+    "message": "Make map update rates independent of the number of copies seen by a player (#14534)\n"
+   }
+  ]
  }
 ]

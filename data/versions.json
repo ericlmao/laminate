@@ -2,11 +2,11 @@
  {
   "group": "26.4",
   "version": "26.4",
-  "builds": 12,
+  "builds": 16,
   "firstBuild": 50,
-  "latestBuild": 61,
+  "latestBuild": 65,
   "firstTime": "2026-12-08T16:08:59Z",
-  "latestTime": "2026-12-11T02:15:46Z",
+  "latestTime": "2026-12-12T18:49:07Z",
   "latestChannel": "ALPHA"
  },
  {
@@ -32,11 +32,11 @@
  {
   "group": "26.3",
   "version": "26.3",
-  "builds": 182,
+  "builds": 184,
   "firstBuild": 3,
-  "latestBuild": 273,
+  "latestBuild": 277,
   "firstTime": "2026-09-15T15:17:12Z",
-  "latestTime": "2026-12-01T09:41:35Z",
+  "latestTime": "2026-12-12T21:58:22Z",
   "latestChannel": "STABLE"
  },
  {

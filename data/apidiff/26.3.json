@@ -2,12 +2,12 @@
  "from": "26.2",
  "to": "26.3",
  "fromArtifact": "26.2.build.135-stable",
- "toArtifact": "26.3.build.273-stable",
+ "toArtifact": "26.3.build.277-stable",
  "stats": {
   "classesAdded": 42,
   "classesRemoved": 3,
-  "classesChanged": 90,
-  "membersAdded": 961,
+  "classesChanged": 91,
+  "membersAdded": 962,
   "membersRemoved": 38,
   "deprecations": 38,
   "breaking": 30
@@ -1675,6 +1675,14 @@
     "DESERT_PYRAMID: org.bukkit.map.MapCursor$Type",
     "MINESHAFT: org.bukkit.map.MapCursor$Type",
     "OCEAN_RUIN_WARM: org.bukkit.map.MapCursor$Type"
+   ]
+  },
+  {
+   "name": "org.bukkit.map.MapRenderer",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "allowsMapUnload(): boolean"
    ]
   },
   {

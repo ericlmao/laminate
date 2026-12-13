@@ -163,5 +163,68 @@
    "paper-api/src/main/java/org/bukkit/event/server/MapInitializeEvent.java",
    "paper-api/src/main/java/org/bukkit/map/MapRenderer.java"
   ]
+ },
+ {
+  "sha": "ea3937e3ccdb8c9949069a6a17b4e7ab6de50041",
+  "build": 62,
+  "channel": "ALPHA",
+  "time": "2026-12-11T05:19:29Z",
+  "title": "Add config docs export and generate Paper configs with --initSettings",
+  "body": "Add the --export-config-docs <dir> option, which writes the default\nglobal and world-defaults configurations with their comments, defaults\nand docs metadata as YAML for the docs site, then exits. Settings whose\ncomment the docs always show are marked with @DocsCallout, and the\nunsupported-settings sections now have a warning comment in the\nconfig files too.\n\n--initSettings now also creates paper-global.yml and\npaper-world-defaults.yml if they are missing, without converting legacy\nconfigs or upgrading existing files. Both options load only the\nbuilt-in data packs, so they need no EULA and never open the world.\n\nReplace @PostProcess in Paper configs with @PostLoad, which computes\nstate and always runs, and @SideEffect, which applies values to the\nserver and only runs when the server loads its configs. The item\nsanitizer now gets the registries from the load instead of the server.\n\nCo-authored-by: Nassim Jahnke <nassim@njahnke.dev>",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "88a20a81b608e93d94a915b6b1a64eee9f66b1ac",
+  "build": 63,
+  "channel": "ALPHA",
+  "time": "2026-12-11T17:40:05Z",
+  "title": "Warn for and ignore old configs on already merged setups",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "fa1a15dc6d2ac96c1b37a608113a8c820e7ab8d6",
+  "build": 64,
+  "channel": "ALPHA",
+  "time": "2026-12-11T19:00:59Z",
+  "title": "Sync latest Moonrise changes",
+  "body": "Deduplicate block state shapes\nhttps://github.com/Tuinity/Moonrise/commit/6ac72a094fd120d503d671912efbaaab8c3a3b9d",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "b7147929abeedb8609c44bfef76cdb0ea24cfe39",
+  "build": 65,
+  "channel": "ALPHA",
+  "time": "2026-12-12T18:47:12Z",
+  "title": "Don't leak drops of reverted block changes",
+  "pr": null,
+  "author": "RICE0707",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "eb4941cde8e69c9e01a529174ea9eb448722c28e",
+  "build": 65,
+  "channel": "ALPHA",
+  "time": "2026-12-12T00:09:28Z",
+  "title": "[ci skip] Drop Maven Central from build repositories",
+  "body": "Central is rate limiting the GitHub-hosted runners used for PR preview\nbuilds, and Paper's maven-public already proxies it.",
+  "pr": null,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "build",
+  "apiFiles": []
  }
 ]
