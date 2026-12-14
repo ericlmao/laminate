@@ -226,5 +226,48 @@
   "repo": "Paper",
   "kind": "build",
   "apiFiles": []
+ },
+ {
+  "sha": "d949c6dc34d245268b2a5a8f82e22c961529172f",
+  "build": 66,
+  "channel": "ALPHA",
+  "time": "2026-12-13T14:27:15Z",
+  "title": "Always send zombie villager data to players that start tracking them (#14509)",
+  "pr": 14509,
+  "author": "kaydnn",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "38c3e50eb5d6212ca8ac279c65ea8f08179f041a",
+  "build": 66,
+  "channel": "ALPHA",
+  "time": "2026-12-13T14:13:04Z",
+  "title": "Fix checkstyle suppressions (#14491) [ci skip]",
+  "pr": null,
+  "author": "Jake Potrebic",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/.checkstyle/checkstyle.xml",
+   "paper-api/src/main/java/io/papermc/paper/text/Filtered.java",
+   "paper-api/src/main/java/org/bukkit/entity/CopperGolem.java"
+  ]
+ },
+ {
+  "sha": "b22115c0da3604c946b6be8130db17d22ffc4124",
+  "build": 67,
+  "channel": "ALPHA",
+  "time": "2026-12-13T15:34:35Z",
+  "title": "Add relative position teleport flags (#14420)",
+  "pr": 14420,
+  "author": "Red",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/entity/TeleportFlag.java",
+   "paper-api/src/main/java/org/bukkit/event/player/PlayerTeleportEvent.java"
+  ]
  }
 ]
