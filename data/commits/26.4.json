@@ -269,5 +269,53 @@
    "paper-api/src/main/java/io/papermc/paper/entity/TeleportFlag.java",
    "paper-api/src/main/java/org/bukkit/event/player/PlayerTeleportEvent.java"
   ]
+ },
+ {
+  "sha": "f3689e0dafdccb96112cee24a6c11de08f7c73b5",
+  "build": 68,
+  "channel": "ALPHA",
+  "time": "2026-12-14T20:30:44Z",
+  "title": "Fix config migration for invalid `advancements.disabled` values from spigot.yml (#14599)",
+  "pr": 14599,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "048d67b449516bd1bcf52b3162b7cdfd494527b9",
+  "build": 68,
+  "channel": "ALPHA",
+  "time": "2026-12-14T20:28:52Z",
+  "title": "Add sanity checks to mod_list",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "1c48cede1416b064d1bb0c97079ee041bb255e3f",
+  "build": 68,
+  "channel": "ALPHA",
+  "time": "2026-12-13T19:58:40Z",
+  "title": "[ci skip] Rebuild patches",
+  "pr": null,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "a9c57203d755e7d713cc5d3026f01a9526d9bfca",
+  "build": 70,
+  "channel": "ALPHA",
+  "time": "2026-12-14T20:31:07Z",
+  "title": "Fix NPE during server startup crash (#14598)",
+  "pr": 14598,
+  "author": "David",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]

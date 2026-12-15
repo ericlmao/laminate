@@ -224,5 +224,39 @@
     "message": "Add relative position teleport flags (#14420)"
    }
   ]
+ },
+ {
+  "id": 68,
+  "time": "2026-12-14T20:30:40Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "f3689e0dafdccb96112cee24a6c11de08f7c73b5",
+    "time": "2026-12-14T20:30:44Z",
+    "message": "Fix config migration for invalid `advancements.disabled` values from spigot.yml (#14599)"
+   },
+   {
+    "sha": "048d67b449516bd1bcf52b3162b7cdfd494527b9",
+    "time": "2026-12-14T20:28:52Z",
+    "message": "Add sanity checks to mod_list\n"
+   },
+   {
+    "sha": "1c48cede1416b064d1bb0c97079ee041bb255e3f",
+    "time": "2026-12-13T19:58:40Z",
+    "message": "[ci skip] Rebuild patches\n"
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "time": "2026-12-14T20:36:27Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "a9c57203d755e7d713cc5d3026f01a9526d9bfca",
+    "time": "2026-12-14T20:31:07Z",
+    "message": "Fix NPE during server startup crash (#14598)"
+   }
+  ]
  }
 ]
