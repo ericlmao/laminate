@@ -2,11 +2,11 @@
  {
   "group": "26.4",
   "version": "26.4",
-  "builds": 20,
+  "builds": 21,
   "firstBuild": 50,
-  "latestBuild": 70,
+  "latestBuild": 71,
   "firstTime": "2026-12-08T16:08:59Z",
-  "latestTime": "2026-12-14T20:36:27Z",
+  "latestTime": "2026-12-16T12:39:46Z",
   "latestChannel": "ALPHA"
  },
  {

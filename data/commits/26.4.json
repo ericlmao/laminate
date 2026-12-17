@@ -317,5 +317,17 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "9e5b47f41b94350675f18514f93cd76ac643ee52",
+  "build": 71,
+  "channel": "ALPHA",
+  "time": "2026-12-16T12:39:30Z",
+  "title": "Send supported plugin channels during configuration phase (#14507)",
+  "pr": 14507,
+  "author": "CJH3139",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]

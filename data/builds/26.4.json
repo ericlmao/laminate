@@ -258,5 +258,17 @@
     "message": "Fix NPE during server startup crash (#14598)"
    }
   ]
+ },
+ {
+  "id": 71,
+  "time": "2026-12-16T12:39:46Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9e5b47f41b94350675f18514f93cd76ac643ee52",
+    "time": "2026-12-16T12:39:30Z",
+    "message": "Send supported plugin channels during configuration phase (#14507)"
+   }
+  ]
  }
 ]
