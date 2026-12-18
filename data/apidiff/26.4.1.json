@@ -1,0 +1,16 @@
+{
+ "from": "26.4",
+ "to": "26.4.1",
+ "fromArtifact": "26.4.build.71-alpha",
+ "toArtifact": "26.4.1.build.73-alpha",
+ "stats": {
+  "classesAdded": 0,
+  "classesRemoved": 0,
+  "classesChanged": 0,
+  "membersAdded": 0,
+  "membersRemoved": 0,
+  "deprecations": 0,
+  "breaking": 0
+ },
+ "classes": []
+}

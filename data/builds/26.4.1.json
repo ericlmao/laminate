@@ -1,0 +1,31 @@
+[
+ {
+  "id": 72,
+  "time": "2026-12-17T16:20:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "2e86cf03f6fbeb79bed754f70d06abdfcfc0b3f3",
+    "time": "2026-12-16T18:46:40Z",
+    "message": "26.4.1\n\nCo-authored-by: MiniDigger | Martin <admin@minidigger.dev>\n"
+   },
+   {
+    "sha": "e31a9a8909b2d16a2836ccb99d6605cb84755a16",
+    "time": "2026-12-16T17:13:08Z",
+    "message": "Keep a ridden player's passengers visible on teleport\n\nRiders of a teleported player could stay at the old position, for that\nplayer and for others (PaperMC/Paper#14612). Spawn passengers and\nplayers at their real position, and seat a player's riders when it\nteleports.\n"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "time": "2026-12-17T20:18:35Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "8e8510ac0a09a4c3ade4cb64d7e5bb7780d0166e",
+    "time": "2026-12-17T20:07:57Z",
+    "message": "Add netty channel attribute to change the protocol version used in the key exchange\n"
+   }
+  ]
+ }
+]
