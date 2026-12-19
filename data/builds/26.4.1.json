@@ -27,5 +27,17 @@
     "message": "Add netty channel attribute to change the protocol version used in the key exchange\n"
    }
   ]
+ },
+ {
+  "id": 74,
+  "time": "2026-12-18T09:51:51Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "9f4248b5f745d796695a1c04c4c5d49776d890e3",
+    "time": "2026-12-18T09:51:36Z",
+    "message": "Add Precondition check in BlockDispenseEvent#setItem (#14609)"
+   }
+  ]
  }
 ]

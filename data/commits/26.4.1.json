@@ -36,5 +36,19 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "9f4248b5f745d796695a1c04c4c5d49776d890e3",
+  "build": 74,
+  "channel": "ALPHA",
+  "time": "2026-12-18T09:51:36Z",
+  "title": "Add Precondition check in BlockDispenseEvent#setItem (#14609)",
+  "pr": 14609,
+  "author": "Noah",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/block/BlockDispenseEvent.java"
+  ]
  }
 ]
