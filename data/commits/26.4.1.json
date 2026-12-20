@@ -50,5 +50,41 @@
   "apiFiles": [
    "paper-api/src/main/java/org/bukkit/event/block/BlockDispenseEvent.java"
   ]
+ },
+ {
+  "sha": "e8db5ee90e6bac7bb7b6fb085763ab37558547d1",
+  "build": 75,
+  "channel": "ALPHA",
+  "time": "2026-12-19T16:14:24Z",
+  "title": "Restrict CachedCheck to same input (#14597)",
+  "pr": 14597,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c938907c372b8fc508717cdae3d527c33585496d",
+  "build": 76,
+  "channel": "ALPHA",
+  "time": "2026-12-19T21:21:33Z",
+  "title": "Fix team name lookup in PlayerList (#14625)",
+  "pr": 14625,
+  "author": "Rocco",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c1c93d0911b2bee60879deff4a946025c1b348a1",
+  "build": 76,
+  "channel": "ALPHA",
+  "time": "2026-12-19T19:24:55Z",
+  "title": "[ci skip] Add run script to run test servers without Gradle in between (#14588)",
+  "pr": 14588,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]

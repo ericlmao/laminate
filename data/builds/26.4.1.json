@@ -39,5 +39,34 @@
     "message": "Add Precondition check in BlockDispenseEvent#setItem (#14609)"
    }
   ]
+ },
+ {
+  "id": 75,
+  "time": "2026-12-19T16:14:38Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e8db5ee90e6bac7bb7b6fb085763ab37558547d1",
+    "time": "2026-12-19T16:14:24Z",
+    "message": "Restrict CachedCheck to same input (#14597)"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "time": "2026-12-19T21:21:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "c938907c372b8fc508717cdae3d527c33585496d",
+    "time": "2026-12-19T21:21:33Z",
+    "message": "Fix team name lookup in PlayerList (#14625)"
+   },
+   {
+    "sha": "c1c93d0911b2bee60879deff4a946025c1b348a1",
+    "time": "2026-12-19T19:24:55Z",
+    "message": "[ci skip] Add run script to run test servers without Gradle in between (#14588)"
+   }
+  ]
  }
 ]
