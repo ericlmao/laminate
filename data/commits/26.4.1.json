@@ -86,5 +86,77 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "e93cc8401502c6e0963053649078bd903139fbe1",
+  "build": 77,
+  "channel": "ALPHA",
+  "time": "2026-12-20T09:59:25Z",
+  "title": "Updata DataConverter patch",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "1c37835e50fea320f21a7897c74361e5734cd643",
+  "build": 78,
+  "channel": "ALPHA",
+  "time": "2026-12-20T11:35:32Z",
+  "title": "Add addToPluginClasspath API (#14580)",
+  "body": "This doesn't go through plugin class rewriting, but makes classes added through the API available under the same classloader, so they can be accessed by other plugins as well.",
+  "pr": 14580,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/plugin/loader/PluginClasspathBuilder.java",
+   "paper-api/src/main/java/org/bukkit/plugin/java/PluginClassLoader.java"
+  ]
+ },
+ {
+  "sha": "6bf9945d59964c8e82da6af71cee88a3022e399f",
+  "build": 79,
+  "channel": "ALPHA",
+  "time": "2026-12-20T11:52:36Z",
+  "title": "Reimplement noise and surface chunk generator calls (#14623)",
+  "pr": 14623,
+  "author": "Bjarne Koll",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "e6eb841b63ca3746d5155dbedc05871c37fcab60",
+  "build": 80,
+  "channel": "ALPHA",
+  "time": "2026-12-20T18:59:44Z",
+  "title": "Support for get Mod Properties send from client (#14606)",
+  "pr": 14606,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/connection/PlayerCommonConnection.java",
+   "paper-api/src/main/java/io/papermc/paper/mods/ClientMod.java",
+   "paper-api/src/main/java/io/papermc/paper/mods/ModList.java",
+   "paper-api/src/main/java/io/papermc/paper/mods/ModProperty.java",
+   "paper-api/src/main/java/io/papermc/paper/mods/package-info.java",
+   "paper-api/src/main/java/org/bukkit/entity/Player.java"
+  ]
+ },
+ {
+  "sha": "28342c2c9477ef86b96c1b5a09c99f305ede4872",
+  "build": 81,
+  "channel": "ALPHA",
+  "time": "2026-12-20T21:38:32Z",
+  "title": "Treat the console like a local client for command input (#14586)",
+  "body": "Co-authored-by: Doc <git@mrdoc.dev>",
+  "pr": 14586,
+  "author": "Jason Penilla",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]

@@ -68,5 +68,65 @@
     "message": "[ci skip] Add run script to run test servers without Gradle in between (#14588)"
    }
   ]
+ },
+ {
+  "id": 77,
+  "time": "2026-12-20T09:59:46Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e93cc8401502c6e0963053649078bd903139fbe1",
+    "time": "2026-12-20T09:59:25Z",
+    "message": "Updata DataConverter patch\n"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "time": "2026-12-20T11:35:45Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "1c37835e50fea320f21a7897c74361e5734cd643",
+    "time": "2026-12-20T11:35:32Z",
+    "message": "Add addToPluginClasspath API (#14580)\n\nThis doesn't go through plugin class rewriting, but makes classes added through the API available under the same classloader, so they can be accessed by other plugins as well."
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "time": "2026-12-20T11:52:50Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "6bf9945d59964c8e82da6af71cee88a3022e399f",
+    "time": "2026-12-20T11:52:36Z",
+    "message": "Reimplement noise and surface chunk generator calls (#14623)"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "time": "2026-12-20T18:59:58Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "e6eb841b63ca3746d5155dbedc05871c37fcab60",
+    "time": "2026-12-20T18:59:44Z",
+    "message": "Support for get Mod Properties send from client (#14606)"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "time": "2026-12-20T21:38:47Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "28342c2c9477ef86b96c1b5a09c99f305ede4872",
+    "time": "2026-12-20T21:38:32Z",
+    "message": "Treat the console like a local client for command input (#14586)\n\nCo-authored-by: Doc <git@mrdoc.dev>"
+   }
+  ]
  }
 ]

@@ -2,15 +2,66 @@
  "from": "26.4",
  "to": "26.4.1",
  "fromArtifact": "26.4.build.71-alpha",
- "toArtifact": "26.4.1.build.76-alpha",
+ "toArtifact": "26.4.1.build.81-alpha",
  "stats": {
-  "classesAdded": 0,
+  "classesAdded": 3,
   "classesRemoved": 0,
-  "classesChanged": 0,
-  "membersAdded": 0,
+  "classesChanged": 4,
+  "membersAdded": 4,
   "membersRemoved": 0,
   "deprecations": 0,
   "breaking": 0
  },
- "classes": []
+ "classes": [
+  {
+   "name": "io.papermc.paper.connection.PlayerCommonConnection",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getModList(): io.papermc.paper.mods.ModList"
+   ]
+  },
+  {
+   "name": "io.papermc.paper.mods.ClientMod",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 3
+  },
+  {
+   "name": "io.papermc.paper.mods.ModList",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.mods.ModProperty",
+   "status": "NEW",
+   "kind": "interface",
+   "members": 2
+  },
+  {
+   "name": "io.papermc.paper.plugin.loader.PluginClasspathBuilder",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "addToPluginClasspath(java.nio.file.Path): io.papermc.paper.plugin.loader.PluginClasspathBuilder"
+   ]
+  },
+  {
+   "name": "org.bukkit.entity.Player",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getModList(): io.papermc.paper.mods.ModList"
+   ]
+  },
+  {
+   "name": "org.bukkit.plugin.java.PluginClassLoader",
+   "status": "MODIFIED",
+   "kind": "class",
+   "added": [
+    "<init>(java.lang.ClassLoader, org.bukkit.plugin.PluginDescriptionFile, java.io.File, java.io.File, java.lang.ClassLoader, java.util.jar.JarFile, io.papermc.paper.plugin.provider.entrypoint.DependencyContext, java.util.List)"
+   ]
+  }
+ ]
 }
