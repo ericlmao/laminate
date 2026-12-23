@@ -128,5 +128,29 @@
     "message": "Treat the console like a local client for command input (#14586)\n\nCo-authored-by: Doc <git@mrdoc.dev>"
    }
   ]
+ },
+ {
+  "id": 82,
+  "time": "2026-12-22T12:53:10Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "65b51ad96f4cc9c8b97481c2536b81c59bf4e50f",
+    "time": "2026-12-22T12:52:56Z",
+    "message": "Do not disconnect on out-of-order keepalive responses (#14602)"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "time": "2026-12-22T13:22:05Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "54df8c55305b1d79c785e30ae657845b6e5814e1",
+    "time": "2026-12-22T13:21:50Z",
+    "message": "Skip block entity ticker cleanup when no tickers were removed (#14608)"
+   }
+  ]
  }
 ]

@@ -158,5 +158,29 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "65b51ad96f4cc9c8b97481c2536b81c59bf4e50f",
+  "build": 82,
+  "channel": "ALPHA",
+  "time": "2026-12-22T12:52:56Z",
+  "title": "Do not disconnect on out-of-order keepalive responses (#14602)",
+  "pr": 14602,
+  "author": "eastmadc",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "54df8c55305b1d79c785e30ae657845b6e5814e1",
+  "build": 83,
+  "channel": "ALPHA",
+  "time": "2026-12-22T13:21:50Z",
+  "title": "Skip block entity ticker cleanup when no tickers were removed (#14608)",
+  "pr": 14608,
+  "author": "Eduard",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]
