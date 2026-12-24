@@ -2421,5 +2421,62 @@
     "message": "Make map update rates independent of the number of copies seen by a player (#14534)\n"
    }
   ]
+ },
+ {
+  "id": 278,
+  "time": "2026-12-23T17:38:36Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "3ea487e49eb132f29170873cde9bf5816a4dfda3",
+    "time": "2026-12-23T17:17:05Z",
+    "message": "Add sanity check before sending registries\n"
+   },
+   {
+    "sha": "c4d95a10e8f0cee32694a0250cc7817638585063",
+    "time": "2026-12-23T17:16:54Z",
+    "message": "Reduce a bit of log spam\n"
+   },
+   {
+    "sha": "3b67521b57f3f8718f71eb52b840e96a91023461",
+    "time": "2026-12-23T17:16:41Z",
+    "message": "Don't create snapshots for dropper and crafter item moves\n"
+   },
+   {
+    "sha": "cfb5c81836680d7c17026c6c15dfefa95dda7d93",
+    "time": "2026-12-23T17:16:20Z",
+    "message": "Don't disconnect players with oversized items\n\nSend the item without its container or bundle contents instead.\n"
+   },
+   {
+    "sha": "f6daf26e66d874e6f1d1aa5612e9565a7a78c4e2",
+    "time": "2026-12-23T17:16:07Z",
+    "message": "Cache hashes of certain item components separately\n"
+   },
+   {
+    "sha": "3f625172a0344f0dab3087eed5148c80c14690ba",
+    "time": "2026-12-23T17:15:53Z",
+    "message": "Apply move allowance more broadly\n"
+   },
+   {
+    "sha": "85e1bb31a50499ea4f1eb53e0fc688850ba5ad42",
+    "time": "2026-12-23T17:15:38Z",
+    "message": "Count empty parts in component visitors as well\n"
+   },
+   {
+    "sha": "cdd77a9af890c8280b24ba5d407dcf4c067597a6",
+    "time": "2026-12-23T17:15:25Z",
+    "message": "Prevent raytraces from loading chunks\n\nThis was lost for most raytraces when porting the Moonrise collision changes.\n"
+   },
+   {
+    "sha": "4b61d6d7d2fa73e9fa6c58a6786909acb9e33482",
+    "time": "2026-12-23T17:15:08Z",
+    "message": "Add raytrace sanity check\n"
+   },
+   {
+    "sha": "779d54b231602b3b82ee587dc9de785c4e1495d0",
+    "time": "2026-12-23T17:14:54Z",
+    "message": "Disconnect async during login\n"
+   }
+  ]
  }
 ]

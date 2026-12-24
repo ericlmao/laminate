@@ -152,5 +152,110 @@
     "message": "Skip block entity ticker cleanup when no tickers were removed (#14608)"
    }
   ]
+ },
+ {
+  "id": 84,
+  "time": "2026-12-23T10:15:04Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "caa416a432d4b7aa513c158707141f55b6bb79e4",
+    "time": "2026-12-23T10:14:50Z",
+    "message": "Disable JLine event expansion in the console (#14639)"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "time": "2026-12-23T12:34:50Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "5ec64b32fb254d86875f1d4537f4bc71bdd25aa9",
+    "time": "2026-12-23T12:29:34Z",
+    "message": "Fix negative auto-save-interval not disabling save\n"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "time": "2026-12-23T17:37:13Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "abd2eee55ad145cdc088bd417950f6b6ee61babc",
+    "time": "2026-12-23T17:17:05Z",
+    "message": "Add sanity check before sending registries\n"
+   },
+   {
+    "sha": "64795e81e96fbbde4f784b662cc7d3f06da24728",
+    "time": "2026-12-23T17:16:54Z",
+    "message": "Reduce a bit of log spam\n"
+   },
+   {
+    "sha": "4756ad9e6fa303e25e848d1aa9592bf5622a789d",
+    "time": "2026-12-23T17:16:41Z",
+    "message": "Don't create snapshots for dropper and crafter item moves\n"
+   },
+   {
+    "sha": "a5ca7b82c01193269402ed58f835e02e2ccc9c08",
+    "time": "2026-12-23T17:16:20Z",
+    "message": "Don't disconnect players with oversized items\n\nSend the item without its container or bundle contents instead.\n"
+   },
+   {
+    "sha": "d09cd223b0c36f1539aef72f3123a9456af99a0a",
+    "time": "2026-12-23T17:16:07Z",
+    "message": "Cache hashes of certain item components separately\n"
+   },
+   {
+    "sha": "2de8ca0847465a1a5aec4616d4db770421124dc2",
+    "time": "2026-12-23T17:15:53Z",
+    "message": "Apply move allowance more broadly\n"
+   },
+   {
+    "sha": "34e44ee5802721ebf9c4bb08a013efde4d728d32",
+    "time": "2026-12-23T17:15:38Z",
+    "message": "Count empty parts in component visitors as well\n"
+   },
+   {
+    "sha": "0d778361a61c83e32098ef0b2ce4e61acebb0096",
+    "time": "2026-12-23T17:15:25Z",
+    "message": "Prevent raytraces from loading chunks\n\nThis was lost for most raytraces when porting the Moonrise collision changes.\n"
+   },
+   {
+    "sha": "d4f73431104adba5076699b5e2b99ca980eff1b4",
+    "time": "2026-12-23T17:15:08Z",
+    "message": "Add raytrace sanity check\n"
+   },
+   {
+    "sha": "ae0ab1b77227bee85585b505dcf1602c3f47d679",
+    "time": "2026-12-23T17:14:54Z",
+    "message": "Disconnect async during login\n"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "time": "2026-12-23T17:40:44Z",
+  "channel": "ALPHA",
+  "commits": [
+   {
+    "sha": "20e38818fc96b9f42f7bf43c05adabf751e72328",
+    "time": "2026-12-23T17:39:23Z",
+    "message": "Use PaperMC/crumple for native encryption & compression (#14585)"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "time": "2026-12-23T17:45:45Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "92686827661e206af72e2691c02797f087807988",
+    "time": "2026-12-23T17:45:17Z",
+    "message": "Promote build channel to `beta`\n"
+   }
+  ]
  }
 ]

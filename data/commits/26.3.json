@@ -3053,5 +3053,127 @@
    "paper-api/src/main/java/org/bukkit/event/server/MapInitializeEvent.java",
    "paper-api/src/main/java/org/bukkit/map/MapRenderer.java"
   ]
+ },
+ {
+  "sha": "3ea487e49eb132f29170873cde9bf5816a4dfda3",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:17:05Z",
+  "title": "Add sanity check before sending registries",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "c4d95a10e8f0cee32694a0250cc7817638585063",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:16:54Z",
+  "title": "Reduce a bit of log spam",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "3b67521b57f3f8718f71eb52b840e96a91023461",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:16:41Z",
+  "title": "Don't create snapshots for dropper and crafter item moves",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "cfb5c81836680d7c17026c6c15dfefa95dda7d93",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:16:20Z",
+  "title": "Don't disconnect players with oversized items",
+  "body": "Send the item without its container or bundle contents instead.",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "f6daf26e66d874e6f1d1aa5612e9565a7a78c4e2",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:16:07Z",
+  "title": "Cache hashes of certain item components separately",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "3f625172a0344f0dab3087eed5148c80c14690ba",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:15:53Z",
+  "title": "Apply move allowance more broadly",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "85e1bb31a50499ea4f1eb53e0fc688850ba5ad42",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:15:38Z",
+  "title": "Count empty parts in component visitors as well",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "cdd77a9af890c8280b24ba5d407dcf4c067597a6",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:15:25Z",
+  "title": "Prevent raytraces from loading chunks",
+  "body": "This was lost for most raytraces when porting the Moonrise collision changes.",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "4b61d6d7d2fa73e9fa6c58a6786909acb9e33482",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:15:08Z",
+  "title": "Add raytrace sanity check",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "779d54b231602b3b82ee587dc9de785c4e1495d0",
+  "build": 278,
+  "channel": "STABLE",
+  "time": "2026-12-23T17:14:54Z",
+  "title": "Disconnect async during login",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]
