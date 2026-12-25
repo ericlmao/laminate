@@ -352,5 +352,45 @@
   "repo": "Paper",
   "kind": "build",
   "apiFiles": []
+ },
+ {
+  "sha": "033775e9be5b3e18a1bf337434d7ba77f44755d6",
+  "build": 89,
+  "channel": "BETA",
+  "time": "2026-12-24T13:23:32Z",
+  "title": "Add JukeboxPlaylistAdvanceEvent (#14577)",
+  "pr": 14577,
+  "author": "Emilia Kond",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/event/block/JukeboxPlaylistAdvanceEvent.java"
+  ]
+ },
+ {
+  "sha": "64a78c4faeba5d0f64f31ace34b0c439abfe225d",
+  "build": 89,
+  "channel": "BETA",
+  "time": "2026-12-24T12:56:04Z",
+  "title": "Fix style for LootContext [ci skip] (#14641)",
+  "pr": 14641,
+  "author": "Pedro",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/loot/LootContext.java"
+  ]
+ },
+ {
+  "sha": "2f41c8a75997fae4a1195aed684acedab2a017c4",
+  "build": 90,
+  "channel": "BETA",
+  "time": "2026-12-24T14:27:05Z",
+  "title": "Reset player position before join teleport acknowledgement (#14605)",
+  "pr": 14605,
+  "author": "Apfelsaft",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]

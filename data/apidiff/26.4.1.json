@@ -2,9 +2,9 @@
  "from": "26.4",
  "to": "26.4.1",
  "fromArtifact": "26.4.build.71-alpha",
- "toArtifact": "26.4.1.build.88-beta",
+ "toArtifact": "26.4.1.build.90-beta",
  "stats": {
-  "classesAdded": 3,
+  "classesAdded": 4,
   "classesRemoved": 0,
   "classesChanged": 4,
   "membersAdded": 4,
@@ -20,6 +20,12 @@
    "added": [
     "getModList(): io.papermc.paper.mods.ModList"
    ]
+  },
+  {
+   "name": "io.papermc.paper.event.block.JukeboxPlaylistAdvanceEvent",
+   "status": "NEW",
+   "kind": "class",
+   "members": 9
   },
   {
    "name": "io.papermc.paper.mods.ClientMod",

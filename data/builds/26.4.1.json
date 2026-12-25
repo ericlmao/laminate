@@ -257,5 +257,34 @@
     "message": "Promote build channel to `beta`\n"
    }
   ]
+ },
+ {
+  "id": 89,
+  "time": "2026-12-24T13:23:47Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "033775e9be5b3e18a1bf337434d7ba77f44755d6",
+    "time": "2026-12-24T13:23:32Z",
+    "message": "Add JukeboxPlaylistAdvanceEvent (#14577)"
+   },
+   {
+    "sha": "64a78c4faeba5d0f64f31ace34b0c439abfe225d",
+    "time": "2026-12-24T12:56:04Z",
+    "message": "Fix style for LootContext [ci skip] (#14641)"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "time": "2026-12-24T14:27:18Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "2f41c8a75997fae4a1195aed684acedab2a017c4",
+    "time": "2026-12-24T14:27:05Z",
+    "message": "Reset player position before join teleport acknowledgement (#14605)"
+   }
+  ]
  }
 ]
