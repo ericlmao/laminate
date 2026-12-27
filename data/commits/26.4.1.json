@@ -392,5 +392,20 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "3e9f9805c77372666feb7ad6dca14d9b50855581",
+  "build": 91,
+  "channel": "BETA",
+  "time": "2026-12-26T14:59:12Z",
+  "title": "Expose pattern argument type (#14582)",
+  "pr": 14582,
+  "author": "Strokkur24",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/io/papermc/paper/command/brigadier/argument/ArgumentTypes.java",
+   "paper-api/src/main/java/io/papermc/paper/command/brigadier/argument/VanillaArgumentProvider.java"
+  ]
  }
 ]

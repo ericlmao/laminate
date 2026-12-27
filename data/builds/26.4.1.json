@@ -286,5 +286,17 @@
     "message": "Reset player position before join teleport acknowledgement (#14605)"
    }
   ]
+ },
+ {
+  "id": 91,
+  "time": "2026-12-26T14:59:28Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "3e9f9805c77372666feb7ad6dca14d9b50855581",
+    "time": "2026-12-26T14:59:12Z",
+    "message": "Expose pattern argument type (#14582)"
+   }
+  ]
  }
 ]
