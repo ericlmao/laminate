@@ -298,5 +298,29 @@
     "message": "Expose pattern argument type (#14582)"
    }
   ]
+ },
+ {
+  "id": 92,
+  "time": "2026-12-27T12:58:54Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "456e4a00f70513c4a319b593c9a7f96a31527896",
+    "time": "2026-12-27T12:58:40Z",
+    "message": "Catch attribute modification off the main thread (#13639)\n\nCo-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "time": "2026-12-27T15:04:23Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "287332f2c9591e54bba6373ba9e910f038fa77a2",
+    "time": "2026-12-27T15:04:08Z",
+    "message": "Add quit reason when a player enters reconfiguration (#14589)"
+   }
+  ]
  }
 ]

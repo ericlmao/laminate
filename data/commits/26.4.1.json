@@ -407,5 +407,32 @@
    "paper-api/src/main/java/io/papermc/paper/command/brigadier/argument/ArgumentTypes.java",
    "paper-api/src/main/java/io/papermc/paper/command/brigadier/argument/VanillaArgumentProvider.java"
   ]
+ },
+ {
+  "sha": "456e4a00f70513c4a319b593c9a7f96a31527896",
+  "build": 92,
+  "channel": "BETA",
+  "time": "2026-12-27T12:58:40Z",
+  "title": "Catch attribute modification off the main thread (#13639)",
+  "body": "Co-authored-by: Lulu13022002 <41980282+Lulu13022002@users.noreply.github.com>\nCo-authored-by: Warrior <50800980+Warriorrrr@users.noreply.github.com>",
+  "pr": 13639,
+  "author": "Matt Baxter",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "287332f2c9591e54bba6373ba9e910f038fa77a2",
+  "build": 93,
+  "channel": "BETA",
+  "time": "2026-12-27T15:04:08Z",
+  "title": "Add quit reason when a player enters reconfiguration (#14589)",
+  "pr": 14589,
+  "author": "Cubicake",
+  "repo": "Paper",
+  "kind": "api",
+  "apiFiles": [
+   "paper-api/src/main/java/org/bukkit/event/player/PlayerQuitEvent.java"
+  ]
  }
 ]
