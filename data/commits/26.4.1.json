@@ -434,5 +434,17 @@
   "apiFiles": [
    "paper-api/src/main/java/org/bukkit/event/player/PlayerQuitEvent.java"
   ]
+ },
+ {
+  "sha": "49db02fd765e228ec8a39a86e44ea808e12ea6d0",
+  "build": 94,
+  "channel": "BETA",
+  "time": "2026-12-29T08:55:12Z",
+  "title": "Clean up sponge patch",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]
