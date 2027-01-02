@@ -3175,5 +3175,65 @@
   "repo": "Paper",
   "kind": "server",
   "apiFiles": []
+ },
+ {
+  "sha": "feb0a53d8f41af8daecc0d9e4d10ff1808fc0cde",
+  "build": 279,
+  "channel": "STABLE",
+  "time": "2027-01-01T15:14:59Z",
+  "title": "Kick duplicate configuration-phase connections on join",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "3e15627b103a9f69f00d993551b270301bbb88f0",
+  "build": 279,
+  "channel": "STABLE",
+  "time": "2027-01-01T15:14:55Z",
+  "title": "Don't post-process cartography results that can't be moved",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "82c27d9ea8182399c0a06e51dda62e5400f98510",
+  "build": 279,
+  "channel": "STABLE",
+  "time": "2027-01-01T15:14:51Z",
+  "title": "Fix time base of move packet allowance",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "798c51cfa18693b1314f57a22eafb5772740af10",
+  "build": 279,
+  "channel": "STABLE",
+  "time": "2027-01-01T15:14:47Z",
+  "title": "Fix predicate choice ingredients being counted twice",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
+ },
+ {
+  "sha": "b1683e4d08bdac3109bfa1692ba6b39e0a2679f9",
+  "build": 279,
+  "channel": "STABLE",
+  "time": "2027-01-01T15:14:15Z",
+  "title": "Add missing entity visibility checks",
+  "pr": null,
+  "author": "Nassim Jahnke",
+  "repo": "Paper",
+  "kind": "server",
+  "apiFiles": []
  }
 ]

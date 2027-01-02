@@ -334,5 +334,143 @@
     "message": "Clean up sponge patch\n"
    }
   ]
+ },
+ {
+  "id": 95,
+  "time": "2027-01-01T13:16:27Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "ec05f5e4de1a879d4444b8936ee3cbdb500ba2e2",
+    "time": "2027-01-01T13:16:13Z",
+    "message": "Support multiple example stacks in PredicateChoice (#14506)"
+   },
+   {
+    "sha": "f882058a08e49c0abfd9f1fd0ee14a55c6c08fd7",
+    "time": "2026-12-29T12:05:19Z",
+    "message": "[ci skip] Remove issue label workflow\n"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "time": "2027-01-01T13:32:45Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "01b245368cc71a30973a002fea24cecd74ba4caf",
+    "time": "2027-01-01T13:32:31Z",
+    "message": "Call BlockFadeEvent for melting icicles (#14593)"
+   },
+   {
+    "sha": "c16b629d7ba4f8bcd8af480fcf8a16fe1402e97c",
+    "time": "2027-01-01T13:25:46Z",
+    "message": "Remove inaccurate async-safety note from ParticleBuilder javadocs [ci skip] (#14519)"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "time": "2027-01-01T13:48:49Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "23082d181ae3e615cec1f7d85ea9f5b8c4ddb82f",
+    "time": "2027-01-01T13:48:36Z",
+    "message": "Add public constructors taking primitives for clientbound packet objects (#14613)\n\nCo-authored-by: Doc <git@mrdoc.dev>"
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "time": "2027-01-01T14:00:28Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "700fdb4c6207b2c48b71d469881b03e2f0995f1c",
+    "time": "2027-01-01T14:00:12Z",
+    "message": "Fix baby foxes not dropping held items on death (#14595)\n\nCo-authored-by: Doc <git@mrdoc.dev>"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "time": "2027-01-01T14:05:01Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "0deb91bde5eed4347400266a1af9ac045a7d9c94",
+    "time": "2027-01-01T14:03:25Z",
+    "message": "Add missing entity visibility checks\n"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "time": "2027-01-01T14:16:25Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "c535674469b5c5fa16d2e5f6984e4aa396d28887",
+    "time": "2027-01-01T14:16:11Z",
+    "message": "Fix Arrow#setColor(null) not clearing the color (#14668)"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "time": "2027-01-01T15:09:31Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "605d4695dbcf49ddb5767db908a9f0d3c9e3a362",
+    "time": "2027-01-01T14:28:59Z",
+    "message": "Kick duplicate configuration-phase connections on join\n"
+   },
+   {
+    "sha": "61348f4a0a6386624b402497a9960c23f7c109bb",
+    "time": "2027-01-01T14:28:59Z",
+    "message": "Don't post-process cartography results that can't be moved\n"
+   },
+   {
+    "sha": "d1b60769919fffd30b7f0402b02f00f5035e7a2e",
+    "time": "2027-01-01T14:28:58Z",
+    "message": "Fix time base of move packet allowance\n"
+   },
+   {
+    "sha": "5ad63f6504bf647b43b81428b8fca5aef03051c6",
+    "time": "2027-01-01T14:28:58Z",
+    "message": "Fix predicate choice ingredients being counted twice\n"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "time": "2027-01-01T15:17:48Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "8657c6da7e8ec081fe13febb7433e35ecd00bdd7",
+    "time": "2027-01-01T15:10:07Z",
+    "message": "Fix firework meta not syncing after spawn (#14667)"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "time": "2027-01-01T17:19:58Z",
+  "channel": "BETA",
+  "commits": [
+   {
+    "sha": "27da48d2fb749733eacce74967e6edba6a7aa326",
+    "time": "2027-01-01T17:07:53Z",
+    "message": "Don't allow container clicks on the lectern book slot\n"
+   },
+   {
+    "sha": "b71aed390ec2320ab8508f8de028ae791231c025",
+    "time": "2027-01-01T16:59:56Z",
+    "message": "Release proxy protocol messages\n"
+   }
+  ]
  }
 ]

@@ -2,12 +2,12 @@
  "from": "26.4",
  "to": "26.4.1",
  "fromArtifact": "26.4.build.71-alpha",
- "toArtifact": "26.4.1.build.94-beta",
+ "toArtifact": "26.4.1.build.103-beta",
  "stats": {
   "classesAdded": 4,
   "classesRemoved": 0,
-  "classesChanged": 6,
-  "membersAdded": 9,
+  "classesChanged": 8,
+  "membersAdded": 12,
   "membersRemoved": 0,
   "deprecations": 0,
   "breaking": 0
@@ -78,6 +78,23 @@
    "kind": "enum",
    "added": [
     "RECONFIGURATION: org.bukkit.event.player.PlayerQuitEvent$QuitReason"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.RecipeChoice",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "predicateChoice(java.util.function.Predicate, java.util.List): org.bukkit.inventory.RecipeChoice$PredicateChoice"
+   ]
+  },
+  {
+   "name": "org.bukkit.inventory.RecipeChoice$PredicateChoice",
+   "status": "MODIFIED",
+   "kind": "interface",
+   "added": [
+    "getExampleStacks(): java.util.List",
+    "getStackPredicate(): java.util.function.Predicate"
    ]
   },
   {

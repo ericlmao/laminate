@@ -2478,5 +2478,37 @@
     "message": "Disconnect async during login\n"
    }
   ]
+ },
+ {
+  "id": 279,
+  "time": "2027-01-01T15:23:33Z",
+  "channel": "STABLE",
+  "commits": [
+   {
+    "sha": "feb0a53d8f41af8daecc0d9e4d10ff1808fc0cde",
+    "time": "2027-01-01T15:14:59Z",
+    "message": "Kick duplicate configuration-phase connections on join\n"
+   },
+   {
+    "sha": "3e15627b103a9f69f00d993551b270301bbb88f0",
+    "time": "2027-01-01T15:14:55Z",
+    "message": "Don't post-process cartography results that can't be moved\n"
+   },
+   {
+    "sha": "82c27d9ea8182399c0a06e51dda62e5400f98510",
+    "time": "2027-01-01T15:14:51Z",
+    "message": "Fix time base of move packet allowance\n"
+   },
+   {
+    "sha": "798c51cfa18693b1314f57a22eafb5772740af10",
+    "time": "2027-01-01T15:14:47Z",
+    "message": "Fix predicate choice ingredients being counted twice\n"
+   },
+   {
+    "sha": "b1683e4d08bdac3109bfa1692ba6b39e0a2679f9",
+    "time": "2027-01-01T15:14:15Z",
+    "message": "Add missing entity visibility checks\n"
+   }
+  ]
  }
 ]
